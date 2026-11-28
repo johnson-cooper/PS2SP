@@ -1,0 +1,16 @@
+{
+  "repository": "lxp0simon-0q/Orbisys",
+  "repositoryId": "1476012873",
+  "url": "https://github.com/lxp0simon-0q/Orbisys",
+  "description": "Bare-metal dCore Linux ecosystem that boots PCs directly into classic console BIOS environments (PS1, PS2, OG Xbox, Xbox 360) with zero desktop bloat.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-11-28T21:53:40.144Z",
+  "checkedAt": "2026-11-28T21:53:40.144Z"
+}
