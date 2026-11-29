@@ -22678,6 +22678,126 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-audio — ps2xTest/gs_cache",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-audio/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-audio",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-gs — ps2xTest/gs_cache",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-gs/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-gs",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@claude/rta-port — android/app",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/claude/rta-port/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "claude/rta-port",
+          "android/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@claude/rta-port — ps2xRecomp",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/claude/rta-port/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "claude/rta-port",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — android/app",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/roadtrip-money-menu/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu",
+          "android/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — ps2xRecomp",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/roadtrip-money-menu/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@upstream-main-2026-10-09 — ps2xTest/gs_cache",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/upstream-main-2026-10-09/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "upstream-main-2026-10-09",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "caunas/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/hdd/xhdd",
         "url": "https://github.com/caunas/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/hdd/xhdd",
         "keywords": [
@@ -56907,6 +57027,21 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@POPS-Delete — vmc_fs",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/POPS-Delete/vmc_fs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "POPS-Delete",
+          "vmc_fs"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@704x480 — iop/ds34bt/ee",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/704x480/iop/ds34bt/ee",
         "keywords": [
@@ -57012,6 +57147,141 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR@smb-browse — iop/oldlibs/libcdvd/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/smb-browse/iop/oldlibs/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "smb-browse",
+          "iop/oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop/AllowDVDV",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop/AllowDVDV",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop/AllowDVDV"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-2 — iop/oldlibs/libcdvd/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-2/iop/oldlibs/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-2",
+          "iop/oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-at-last — iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-at-last/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-at-last",
+          "iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-at-last — iop/ps2host",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-at-last/iop/ps2host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-at-last",
+          "iop/ps2host"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — pc/opl2iso",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/extractor/icon-debugger-tools — extractor",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/extractor/icon-debugger-tools/extractor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/extractor/icon-debugger-tools",
+          "extractor"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/web-extractor — website",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/web-extractor/website",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/web-extractor",
+          "website"
+        ]
+      },
+      {
         "name": "ItachiUchiha0331/tyra@master — template",
         "url": "https://github.com/ItachiUchiha0331/tyra/tree/master/template",
         "keywords": [
@@ -57024,6 +57294,23 @@
           "ItachiUchiha0331/tyra",
           "master",
           "template"
+        ]
+      },
+      {
+        "name": "ItsPepperpot/IndustrialPark@master — RenderWareFile",
+        "url": "https://github.com/ItsPepperpot/IndustrialPark/tree/master/RenderWareFile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ItsPepperpot/IndustrialPark",
+          "master",
+          "RenderWareFile",
+          "gitlink",
+          "submodule"
         ]
       },
       {

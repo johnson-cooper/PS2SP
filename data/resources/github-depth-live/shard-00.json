@@ -22469,6 +22469,81 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp@claude/rta-port — ps2xIOP",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/claude/rta-port/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "claude/rta-port",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@claude/rta-port — ps2xRuntime",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/claude/rta-port/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "claude/rta-port",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xRecomp",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — ps2xIOP",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/roadtrip-money-menu/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — ps2xRuntime",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/roadtrip-money-menu/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "caunas/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/debug/ps2link",
         "url": "https://github.com/caunas/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/debug/ps2link",
         "keywords": [
@@ -58071,6 +58146,36 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@main — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/main/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "main",
+          "loader"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR_HDD@orig — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/orig/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "orig",
+          "loader"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@ata_bd — iop/oldlibs/libcdvd/iop",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/ata_bd/iop/oldlibs/libcdvd/iop",
         "keywords": [
@@ -58323,6 +58428,171 @@
           "israpps/wLaunchELF_ISR",
           "mx4sio-revert-1.2",
           "iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@smb-browse — iop/ds34bt/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/smb-browse/iop/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "smb-browse",
+          "iop/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "loader"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@udpbd — iop/ds34bt/iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/udpbd/iop/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "udpbd",
+          "iop/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@udpbd — iop/ds34usb/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/udpbd/iop/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "udpbd",
+          "iop/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@udpbd — iop/oldlibs/libcdvd/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/udpbd/iop/oldlibs/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "udpbd",
+          "iop/oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-2 — iop/ds34bt/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-2/iop/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-2",
+          "iop/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-at-last — iop/oldlibs/libcdvd/example",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-at-last/iop/oldlibs/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-at-last",
+          "iop/oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@bugfix/logo-fix-and-design-credits-in-faq — Documentation/PS2IconSys c++ tool",
+        "url": "https://github.com/Issung/PS2IODB/tree/bugfix/logo-fix-and-design-credits-in-faq/Documentation/PS2IconSys%20c%2B%2B%20tool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "bugfix/logo-fix-and-design-credits-in-faq",
+          "Documentation/PS2IconSys c++ tool"
         ]
       },
       {

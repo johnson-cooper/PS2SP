@@ -23327,6 +23327,51 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-mtgs — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-mtgs/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-mtgs",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/original-local-main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/original-local-main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/original-local-main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@main — android",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
         "name": "caunas/Open-PS2-Loader@master — labs/opltestiso",
         "url": "https://github.com/caunas/Open-PS2-Loader/tree/master/labs/opltestiso",
         "keywords": [
@@ -57565,6 +57610,21 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@no-network — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/no-network/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "no-network",
+          "loader"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@ata_bd — loader",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/ata_bd/loader",
         "keywords": [
@@ -57667,6 +57727,141 @@
           "israpps/wLaunchELF_ISR",
           "mx4sio-v1.2",
           "iop/oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@revert-mx4sio1.2 — iop/ds34bt/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/revert-mx4sio1.2/iop/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "revert-mx4sio1.2",
+          "iop/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@revert-mx4sio1.2 — iop/oldlibs/libcdvd/iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/revert-mx4sio1.2/iop/oldlibs/libcdvd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "revert-mx4sio1.2",
+          "iop/oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@smb-browse — iop/ds34usb",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/smb-browse/iop/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "smb-browse",
+          "iop/ds34usb"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@src-subdir — iop/ds34usb/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/src-subdir/iop/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "src-subdir",
+          "iop/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/oldlibs/libcdvd/example",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/oldlibs/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-2 — iop/ds34usb",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-2/iop/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-2",
+          "iop/ds34usb"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/#56-website-animation-playback-keyframing — Documentation/PS2IconSys c++ tool",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/%2356-website-animation-playback-keyframing/Documentation/PS2IconSys%20c%2B%2B%20tool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/#56-website-animation-playback-keyframing",
+          "Documentation/PS2IconSys c++ tool"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/python-tool-rename — website",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/python-tool-rename/website",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/python-tool-rename",
+          "website"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@master — cmake/Modules",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/master/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "master",
+          "cmake/Modules"
         ]
       },
       {

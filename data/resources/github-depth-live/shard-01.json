@@ -1005,6 +1005,19 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp — branch: feature/iop-emulator",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/iop-emulator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "feature/iop-emulator"
+        ]
+      },
+      {
         "name": "chaoticgd/pcsx2 — branch: 0.9.8",
         "url": "https://github.com/chaoticgd/pcsx2/tree/0.9.8",
         "keywords": [
@@ -22867,6 +22880,51 @@
           "casrielasriel/Butterscotch",
           "audiooffsync-fix",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-mtgs — ps2xRuntime/vita/module",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-mtgs/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-mtgs",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -57650,6 +57708,36 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@no-network — oldlibs/ps2ftpd",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/no-network/oldlibs/ps2ftpd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "no-network",
+          "oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR_HDD@writeMBR — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/writeMBR/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "writeMBR",
+          "loader"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@704x480 — iop/oldlibs/libcdvd",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/704x480/iop/oldlibs/libcdvd",
         "keywords": [
@@ -57815,6 +57903,66 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR@stable — AllowDVDV",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/stable/AllowDVDV",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "stable",
+          "AllowDVDV"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/ds34bt/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop/vmc_fs",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop/vmc_fs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop/vmc_fs"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/every-icon-view-page — mymc++",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/every-icon-view-page/mymc%2B%2B",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/every-icon-view-page",
+          "mymc++"
+        ]
+      },
+      {
         "name": "ItachiUchiha0331/tyra@master — tutorials/04-de_dust2",
         "url": "https://github.com/ItachiUchiha0331/tyra/tree/master/tutorials/04-de_dust2",
         "keywords": [
@@ -57827,6 +57975,21 @@
           "ItachiUchiha0331/tyra",
           "master",
           "tutorials/04-de_dust2"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@master — lib",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/master/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "master",
+          "lib"
         ]
       },
       {

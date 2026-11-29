@@ -21959,6 +21959,21 @@
         ]
       },
       {
+        "name": "blowfish64/softdev2-launcher@main — loader-old",
+        "url": "https://github.com/blowfish64/softdev2-launcher/tree/main/loader-old",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "blowfish64/softdev2-launcher",
+          "main",
+          "loader-old"
+        ]
+      },
+      {
         "name": "bmdhacks/malisx2@hakux-shadow — mesa-glue/src/vulkan/wsi",
         "url": "https://github.com/bmdhacks/malisx2/tree/hakux-shadow/mesa-glue/src/vulkan/wsi",
         "keywords": [
@@ -23164,6 +23179,51 @@
           "casrielasriel/Butterscotch",
           "flowerycoinfix",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-mtgs — ps2xRecomp/tools",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-mtgs/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-mtgs",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {
@@ -57166,6 +57226,36 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@main — __Headers",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/main/__Headers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "main",
+          "__Headers"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR_HDD@POPS-Delete — ps2host",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/POPS-Delete/ps2host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "POPS-Delete",
+          "ps2host"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@bdtable — iop/ds34usb/ee",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/bdtable/iop/ds34usb/ee",
         "keywords": [
@@ -57313,6 +57403,66 @@
           "israpps/wLaunchELF_ISR",
           "mx4sio-v1.2",
           "iop/oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/ds34usb/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-at-last — iop/oldlibs/libcdvd",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-at-last/iop/oldlibs/libcdvd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-at-last",
+          "iop/oldlibs/libcdvd"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/contributors-view — website",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/contributors-view/website",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/contributors-view",
+          "website"
         ]
       },
       {

@@ -836,6 +836,32 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp — branch: claude/rta-port",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/claude/rta-port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "claude/rta-port"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp — branch: roadtrip-money-menu",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/roadtrip-money-menu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu"
+        ]
+      },
+      {
         "name": "chaoticgd/pcsx2 — branch: avoid_resetting_symbol_trees",
         "url": "https://github.com/chaoticgd/pcsx2/tree/avoid_resetting_symbol_trees",
         "keywords": [
@@ -20909,6 +20935,21 @@
         ]
       },
       {
+        "name": "blowfish64/softdev2-launcher@main — mbr/lzma",
+        "url": "https://github.com/blowfish64/softdev2-launcher/tree/main/mbr/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "blowfish64/softdev2-launcher",
+          "main",
+          "mbr/lzma"
+        ]
+      },
+      {
         "name": "bmdhacks/malisx2@hakux-shadow — mesa-glue/src/panfrost/compiler/midgard",
         "url": "https://github.com/bmdhacks/malisx2/tree/hakux-shadow/mesa-glue/src/panfrost/compiler/midgard",
         "keywords": [
@@ -21857,6 +21898,96 @@
           "casrielasriel/Butterscotch",
           "3d",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-vu1 — ps2xRuntime/vita/module",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-vu1/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-vu1",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/original-local-main — android/app",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/original-local-main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/original-local-main",
+          "android/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/original-local-main — ps2xStudio",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/original-local-main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/original-local-main",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xTest",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest"
         ]
       },
       {
@@ -57331,6 +57462,171 @@
           "israpps/wLaunchELF_ISR",
           "mmceX",
           "iop/ds34usb"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-1 — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-1/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-1",
+          "loader"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-2 — iop/hdl_info",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-2/iop/hdl_info",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-2",
+          "iop/hdl_info"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-6 — vmc_fs",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-6/vmc_fs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-6",
+          "vmc_fs"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/vmc_fs",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/vmc_fs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/vmc_fs"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@udpbd — iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/udpbd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "udpbd",
+          "iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xparam-reset — iop/oldlibs/libcdvd/example",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xparam-reset/iop/oldlibs/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xparam-reset",
+          "iop/oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — ee_core",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/isofs",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/#56-website-animation-playback-keyframing — mymc++",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/%2356-website-animation-playback-keyframing/mymc%2B%2B",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/#56-website-animation-playback-keyframing",
+          "mymc++"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/web-extractor — Documentation/PS2IconSys c++ tool",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/web-extractor/Documentation/PS2IconSys%20c%2B%2B%20tool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/web-extractor",
+          "Documentation/PS2IconSys c++ tool"
         ]
       },
       {

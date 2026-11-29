@@ -22756,6 +22756,36 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-mtgs — ps2xAnalyzer",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-mtgs/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-mtgs",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/performance-patch-1 — ps2xIOP/src/modules",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "caunas/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/network/SMSTCPIP",
         "url": "https://github.com/caunas/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/network/SMSTCPIP",
         "keywords": [
@@ -57707,6 +57737,21 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@writeMBR — ps2host",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/writeMBR/ps2host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "writeMBR",
+          "ps2host"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@bump-usbd-bdm — iop/ds34usb",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/bump-usbd-bdm/iop/ds34usb",
         "keywords": [
@@ -57899,6 +57944,126 @@
           "israpps/wLaunchELF_ISR",
           "new-bdm-scheme",
           "iop/ps2host"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-1 — vmc_fs",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-1/vmc_fs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-1",
+          "vmc_fs"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-2 — iop/ds34usb",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-2/iop/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-2",
+          "iop/ds34usb"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-2 — iop/oldlibs/libcdvd",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-2/iop/oldlibs/libcdvd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-2",
+          "iop/oldlibs/libcdvd"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-6 — loader",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-6/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-6",
+          "loader"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/hdd/xhdd",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@master — examples",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/master/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "master",
+          "examples"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@sphaira — cmake/Modules",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/sphaira/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "sphaira",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@sphaira — include/picow",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/sphaira/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "sphaira",
+          "include/picow"
         ]
       },
       {

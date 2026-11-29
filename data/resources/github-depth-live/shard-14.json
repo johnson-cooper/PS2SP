@@ -1226,6 +1226,45 @@
         ]
       },
       {
+        "name": "catsandsoup/PS2Recomp — branch: archive/2026-10-09-audio",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-audio"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp — branch: archive/2026-10-09-gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp — branch: upstream-main-2026-10-09",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/upstream-main-2026-10-09",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "catsandsoup/PS2Recomp",
+          "upstream-main-2026-10-09"
+        ]
+      },
+      {
         "name": "chadalvarez/libsmb2 — branch: master",
         "url": "https://github.com/chadalvarez/libsmb2/tree/master",
         "keywords": [
@@ -22162,6 +22201,111 @@
           "casrielasriel/Butterscotch",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-audio — ps2xAnalyzer",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-audio/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-audio",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-audio — ps2xRecomp/tools",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-audio/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-audio",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-gs — ps2xAnalyzer",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-gs/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-gs",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-gs — ps2xRecomp/tools",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-gs/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-gs",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@feature/iop-emulator — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@upstream-main-2026-10-09 — ps2xAnalyzer",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/upstream-main-2026-10-09/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "upstream-main-2026-10-09",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@upstream-main-2026-10-09 — ps2xRecomp/tools",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/upstream-main-2026-10-09/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "upstream-main-2026-10-09",
+          "ps2xRecomp/tools"
         ]
       },
       {
@@ -57492,6 +57636,21 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR_HDD@writeMBR — __Headers",
+        "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/writeMBR/__Headers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR_HDD",
+          "writeMBR",
+          "__Headers"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@bdtable — iop/ds34usb",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/bdtable/iop/ds34usb",
         "keywords": [
@@ -57657,6 +57816,126 @@
         ]
       },
       {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/ds34usb",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/ds34usb"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop/ds34bt/iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop/ds34usb/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@test-mx4sio — iop/oldlibs/ps2ftpd",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/test-mx4sio/iop/oldlibs/ps2ftpd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "test-mx4sio",
+          "iop/oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@udpbd — iop/ps2host",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/udpbd/iop/ps2host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "udpbd",
+          "iop/ps2host"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@xfrom-at-last — iop/ds34bt/ee",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/xfrom-at-last/iop/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "xfrom-at-last",
+          "iop/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/vertex-colors-display — mymc++",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/vertex-colors-display/mymc%2B%2B",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/vertex-colors-display",
+          "mymc++"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@release/animation-v2 — extractor",
+        "url": "https://github.com/Issung/PS2IODB/tree/release/animation-v2/extractor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "release/animation-v2",
+          "extractor"
+        ]
+      },
+      {
         "name": "ItachiUchiha0331/tyra@master — engine/inc/loaders",
         "url": "https://github.com/ItachiUchiha0331/tyra/tree/master/engine/inc/loaders",
         "keywords": [
@@ -57684,6 +57963,21 @@
           "ItachiUchiha0331/tyra",
           "master",
           "engine/src/renderer/core/gs"
+        ]
+      },
+      {
+        "name": "ITotalJustice/libsmb2@sphaira — examples/picow",
+        "url": "https://github.com/ITotalJustice/libsmb2/tree/sphaira/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ITotalJustice/libsmb2",
+          "sphaira",
+          "examples/picow"
         ]
       },
       {

@@ -22355,6 +22355,21 @@
         ]
       },
       {
+        "name": "blowfish64/softdev2-launcher@main — mbr",
+        "url": "https://github.com/blowfish64/softdev2-launcher/tree/main/mbr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "blowfish64/softdev2-launcher",
+          "main",
+          "mbr"
+        ]
+      },
+      {
         "name": "bmdhacks/EmuCoreX@main — app/src/main/cpp/pcsx2/3rdparty/rainterface",
         "url": "https://github.com/bmdhacks/EmuCoreX/tree/main/app/src/main/cpp/pcsx2/3rdparty/rainterface",
         "keywords": [
@@ -23376,6 +23391,36 @@
           "casrielasriel/Butterscotch",
           "audiogroup_set_gain",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@archive/2026-10-09-vu1 — ps2xIOP/src/modules",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-vu1/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "archive/2026-10-09-vu1",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/catsandsoup/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -58324,6 +58369,126 @@
           "israpps/wLaunchELF_ISR",
           "mx4sio-v1.2",
           "iop/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@patch-2 — iop/vmcman",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/patch-2/iop/vmcman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "patch-2",
+          "iop/vmcman"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@revert-mx4sio1.2 — iop/AllowDVDV",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/revert-mx4sio1.2/iop/AllowDVDV",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "revert-mx4sio1.2",
+          "iop/AllowDVDV"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@stable — hdl_info",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/stable/hdl_info",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "stable",
+          "hdl_info"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@stable — oldlibs/ps2ftpd",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/stable/oldlibs/ps2ftpd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "stable",
+          "oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "israpps/wLaunchELF_ISR@system-2x6-support — iop/oldlibs/libcdvd/iop",
+        "url": "https://github.com/israpps/wLaunchELF_ISR/tree/system-2x6-support/iop/oldlibs/libcdvd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/wLaunchELF_ISR",
+          "system-2x6-support",
+          "iop/oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "isshhdusbhsushe-rgb/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/isshhdusbhsushe-rgb/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "isshhdusbhsushe-rgb/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/#52-mymcpp-build-spike — Documentation/PS2IconSys c++ tool",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/%2352-mymcpp-build-spike/Documentation/PS2IconSys%20c%2B%2B%20tool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/#52-mymcpp-build-spike",
+          "Documentation/PS2IconSys c++ tool"
+        ]
+      },
+      {
+        "name": "Issung/PS2IODB@feature/#52-mymcpp-build-spike — website",
+        "url": "https://github.com/Issung/PS2IODB/tree/feature/%2352-mymcpp-build-spike/website",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Issung/PS2IODB",
+          "feature/#52-mymcpp-build-spike",
+          "website"
         ]
       },
       {
