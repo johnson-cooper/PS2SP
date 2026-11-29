@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ps2devForum": {
-    "nextStart": 1400,
+    "nextStart": 1450,
     "maxStart": 2100,
-    "lastRun": "2026-11-29T08:37:33.347Z",
+    "lastRun": "2026-11-29T17:40:54.913Z",
     "latestSucceeded": true,
     "historicalSucceeded": true
   }
