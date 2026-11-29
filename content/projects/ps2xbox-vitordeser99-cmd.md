@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T22:35:59.439Z'
+  lastSynchronized: '2026-11-29T17:54:12.916Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"371d3ab33bb97d2624670db383d01728dbd28704a19af729e25642fcb65bc076"
+    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
 discovery:
   method: 'fork-network:vdsvvd9999/PS2toXBOX99'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: vdsvvd9999/PS2toXBOX99
   source: ran-j/PS2Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/FMCB-Installer-Via-Any-Device/releases/tag/latest
 activity:
-  lastSynchronized: '2026-11-24T17:45:18.078Z'
+  lastSynchronized: '2026-11-29T17:52:27.035Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5313956d555f4bc87bfb6875e52c4f2e69cb42702811405cf7c37d8b08c34970"
-    releasesEtag: W/"86fddcdc2c6e8c98314bf89832e52a0233831f7ea7b302ea9f24a955328985e0"
+    repoEtag: W/"acab5778097baf785406aac61a3b2e393af7cf5fc2b14c959093f565220a8b2c"
+    releasesEtag: W/"8187ce1ccdf36c7ff3331fe8c2e4c0015d4ed90ad34692aa958f6d2d43c4a628"
 discovery:
   method: curated-owner
   confidence: 100

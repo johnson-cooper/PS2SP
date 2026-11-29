@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 206
+  stars: 207
   forks: 27
   lastCommit: '2026-11-01T20:00:22Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-25T22:32:25Z'
   url: 'https://github.com/PS2Homebrew-arcade/pcsx2x6/releases/tag/v0.2.20'
 activity:
-  lastSynchronized: '2026-11-24T17:46:43.262Z'
+  lastSynchronized: '2026-11-29T17:53:26.682Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c52b39e75f5143b0b70d52235ab78182614bf8d7fa86dcd178c7b309015b9e4"
-    releasesEtag: W/"fe60710c805fbf3e7e835c9c10edeabb831fe4b32b61f001e9fbb29016ef1e08"
+    repoEtag: W/"11203ae7c6e5a30cca52db51eb9b63195abe17885458895967baa15d78dc15bf"
+    releasesEtag: W/"a01f5a2f92c4fd074336e98b23f62ace0e52a3fc166d625ee5edc148968d6cd2"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2-coh'
   confidence: 95

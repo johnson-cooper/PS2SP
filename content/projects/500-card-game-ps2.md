@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-10-01T22:51:21Z'
   url: 'https://github.com/khant735/500-Card-Game-PS2/releases/tag/v501B'
 activity:
-  lastSynchronized: '2026-11-24T17:44:50.698Z'
+  lastSynchronized: '2026-11-29T17:52:07.544Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7185e6472fe2422599f971164008d8342b057d72bd9ffc2442b448b1229e0bfd"
-    releasesEtag: W/"bf1780e025a011833aac9aa6dda395eec6fb496c3ce106f562b9dfa2c0104168"
+    repoEtag: W/"cba0134c10581c64376d062e089f1ec5b828d11e7d0dfe32e47f339f5f13e226"
+    releasesEtag: W/"81055f82242153fce3e2a254eb825f95b95b64c582f40f54df15d98b65cf1138"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

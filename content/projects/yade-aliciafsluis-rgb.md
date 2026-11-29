@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T17:48:14.135Z'
+  lastSynchronized: '2026-11-29T17:54:37.179Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c57ce45df5c32c0f82d527b05906ea3aae47140fa4c8e90005509e4b7afc11e1"
-    releasesEtag: '"5ac5c7b45b819dfd7b86689a99c92eb57767a2a65c23758534a6505685e4576b"'
+    repoEtag: W/"440c9ff844c2126d8aff31ae7eb798467362ff96cc9b6ee12a82a09b5119fbd9"
+    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
 discovery:
   method: 'fork-network:MFDGaming/YADE'
   confidence: 95

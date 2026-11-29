@@ -15,7 +15,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -24,19 +24,23 @@ source:
   url: 'https://github.com/ExtCan/Blender-Halcyon-Engine'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 4
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-29T16:31:07Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: '1.92'
+  name: Version 1.92.0
+  publishedAt: '2026-11-29T10:13:55Z'
+  url: 'https://github.com/ExtCan/Blender-Halcyon-Engine/releases/tag/1.92'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
+  lastSynchronized: '2026-11-29T17:52:12.822Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5ba0ae13d9e9a79a204956e57b1ba05f039da5f5b17576adf2e88c45afdd4a80"
+    releasesEtag: W/"7c3d0a27613da8f5378a2d552b95f3834f3cc4b08db236fc9ea7c971a48bd213"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90
@@ -49,5 +53,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

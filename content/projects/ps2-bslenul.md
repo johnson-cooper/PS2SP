@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T17:46:59.869Z'
+  lastSynchronized: '2026-11-29T17:53:39.606Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7e96fc5c7aeb022758ff2c03c27c1e418474dff1e873826f256680ff7f73ef3"
-    releasesEtag: '"5ac5c7b45b819dfd7b86689a99c92eb57767a2a65c23758534a6505685e4576b"'
+    repoEtag: W/"9f36290b2c24204e0d76e2c7dcb52b2d603e9fe635b225a824885e50a70b03f5"
+    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 95

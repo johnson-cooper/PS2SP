@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-23T04:10:44Z'
+  lastCommit: '2026-11-26T04:50:38Z'
 latestRelease:
-  tag: 1.0.0
+  tag: 1.1.0
   name: ARMSX2 NASCAR EDITION!
   publishedAt: '2026-11-12T03:08:55Z'
-  url: 'https://github.com/RoadDawg1997/ARMSX2-NASCAR-EDITION/releases/tag/1.0.0'
+  url: 'https://github.com/RoadDawg1997/ARMSX2-NASCAR-EDITION/releases/tag/1.1.0'
 activity:
-  lastSynchronized: '2026-11-24T17:44:54.529Z'
+  lastSynchronized: '2026-11-29T17:52:10.272Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"58d422b4e8770b2ca1f88e1f35edc03df4ffce2b75625643741d411d18441626"
-    releasesEtag: W/"a3cf39ee088ea7fff3fd79b4536256d51014c0e18a6021b8017ef84fd3031885"
+    repoEtag: W/"cea15d341762c2281818cc87a410cc20e094a4f0c8319ed3dd8deb23dc1c2f86"
+    releasesEtag: W/"46c699c66be15329f2bf6257c51de40d24d2ff16dc0ef635c918ee9d8dc44495"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
