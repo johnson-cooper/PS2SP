@@ -3722,6 +3722,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/quicknes-vn156-35-209",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209"
+        ]
+      },
+      {
         "name": "izzy2lost/ps2-covers — branch: main",
         "url": "https://github.com/izzy2lost/ps2-covers/tree/main",
         "keywords": [
@@ -58135,6 +58148,21 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn208-558-mirrors — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn208-558-mirrors/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — src/platform/ps2/iop/aurora_ps2mouse",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/src/platform/ps2/iop/aurora_ps2mouse",
         "keywords": [
@@ -82416,6 +82444,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@feature/player-inventory — src/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/player-inventory/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/player-inventory",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-20081103-branch — ld",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-20081103-branch/ld",
         "keywords": [
@@ -87168,6 +87211,36 @@
           "REVENGE977/FreeMcBoot",
           "master",
           "FMCB_Configurator/notused/ps2host"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — matching",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/matching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "matching"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — original",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "original"
         ]
       },
       {

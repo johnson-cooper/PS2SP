@@ -3514,6 +3514,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/seven-mappers-vn206-jyasic-chr",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr"
+        ]
+      },
+      {
         "name": "jakyote/FreeDVDBoot — branch: master",
         "url": "https://github.com/jakyote/FreeDVDBoot/tree/master",
         "keywords": [
@@ -57936,6 +57949,126 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn210-jy-downclock — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn210-jy-downclock/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "src/nes"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/pademu",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/pademu",
         "keywords": [
@@ -86509,6 +86642,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@main — analysis/archive",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/analysis/archive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "analysis/archive"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — docs",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "docs"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/mounted-state-roots — src/nes",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/mounted-state-roots/src/nes",
         "keywords": [
@@ -91939,6 +92102,36 @@
           "shoui520/vitasx2",
           "main",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D3 — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D3/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D3",
+          "Burnout3_rust/tools"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@main — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/main/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "main",
+          "Burnout3_rust/tools"
         ]
       },
       {
@@ -113497,6 +113690,42 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/picodrive",
+        "url": "https://github.com/itsveenee/picodrive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "1247847495/gba-anyi",
+          "dev",
+          "src/third_party/picodrive",
+          "https://github.com/itsveenee/picodrive.git",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
+          "Stayhye/SNESticleAurora",
+          "SumavisionQ5/SNESticleRevive",
+          "with_picodrive",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
         "name": "JHstrutton2000/ps2toolchain@master — submodule: scripts/ps2toolchain-dvp",
         "url": "https://github.com/ps2dev/ps2toolchain-dvp",
         "keywords": [
@@ -113583,27 +113812,6 @@
           "parrado/pfsshell",
           "phy1um/pfsshell",
           "SolomLorr/PS2---pfsshell"
-        ]
-      },
-      {
-        "name": "SumavisionQ5/SNESticleRevive@with_picodrive — submodule: src/third_party/picodrive",
-        "url": "https://github.com/itsveenee/picodrive",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "1247847495/gba-anyi",
-          "dev",
-          "src/third_party/picodrive",
-          "https://github.com/itsveenee/picodrive.git",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
-          "Stayhye/SNESticleAurora",
-          "SumavisionQ5/SNESticleRevive",
-          "with_picodrive"
         ]
       },
       {

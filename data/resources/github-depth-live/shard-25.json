@@ -3514,6 +3514,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/quicknes-vn145-219-249",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249"
+        ]
+      },
+      {
         "name": "jakenastysnake88/ps2-covers — branch: main",
         "url": "https://github.com/jakenastysnake88/ps2-covers/tree/main",
         "keywords": [
@@ -6501,6 +6514,19 @@
           "repository",
           "redthing1/dds-decomp",
           "field-lb-source-v1"
+        ]
+      },
+      {
+        "name": "retlAairtlA/tyracraft — branch: master",
+        "url": "https://github.com/retlAairtlA/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "retlAairtlA/tyracraft",
+          "master"
         ]
       },
       {
@@ -57335,6 +57361,36 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn206-jyasic-chr — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "src/gba"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -87330,6 +87386,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/draw/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/draw/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/graph/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/graph/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/graph/samples"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@main — tools/cputest",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/main/tools/cputest",
         "keywords": [
@@ -92683,6 +92769,51 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D3 — Burnout3_decomp/c_cpp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D3/Burnout3_decomp/c_cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D3",
+          "Burnout3_decomp/c_cpp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@main — Burnout3_decomp/c_cpp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/main/Burnout3_decomp/c_cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "main",
+          "Burnout3_decomp/c_cpp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@update_readme — Burnout3_decomp/assembly",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme/Burnout3_decomp/assembly",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "update_readme",
+          "Burnout3_decomp/assembly"
         ]
       },
       {

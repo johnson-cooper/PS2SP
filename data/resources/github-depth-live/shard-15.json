@@ -6660,6 +6660,32 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/Burnout3 — branch: D3",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "siddharthakumar-98/Burnout3",
+          "D3"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3 — branch: main",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "siddharthakumar-98/Burnout3",
+          "main"
+        ]
+      },
+      {
         "name": "simplekube-ro/libsmb2 — branch: ps2",
         "url": "https://github.com/simplekube-ro/libsmb2/tree/ps2",
         "keywords": [
@@ -56986,6 +57012,111 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@dev — labs/opltestiso/iop",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/dev/labs/opltestiso/iop",
         "keywords": [
@@ -85571,6 +85702,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/draw/samples/cube",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/draw/samples/cube",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/draw/samples/cube"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/draw/samples/teapot",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/draw/samples/teapot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/draw/samples/teapot"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@backup/mesen-ps2-source-export-20261002 — src/nes",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/backup/mesen-ps2-source-export-20261002/src/nes",
         "keywords": [
@@ -87055,6 +87216,21 @@
           "root670/ps2rd",
           "test",
           "ee/videomod"
+        ]
+      },
+      {
+        "name": "rorrexatnys/tyracraft@master — inc/entities/items/tools",
+        "url": "https://github.com/rorrexatnys/tyracraft/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rorrexatnys/tyracraft",
+          "master",
+          "inc/entities/items/tools"
         ]
       },
       {
@@ -96175,6 +96351,21 @@
           "tguillem/libsmb2",
           "getaddrinfo",
           "lib"
+        ]
+      },
+      {
+        "name": "thehanslevi/tyracraft@codex/fix-tyracraft-readme-enviroment-typo — inc/entities/items/tools",
+        "url": "https://github.com/thehanslevi/tyracraft/tree/codex/fix-tyracraft-readme-enviroment-typo/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thehanslevi/tyracraft",
+          "codex/fix-tyracraft-readme-enviroment-typo",
+          "inc/entities/items/tools"
         ]
       },
       {

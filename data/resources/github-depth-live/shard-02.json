@@ -58075,6 +58075,51 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn206-jyasic-chr — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn208-558-mirrors — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn208-558-mirrors/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "LICENSES"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@dev — modules/ds34bt/ee",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/dev/modules/ds34bt/ee",
         "keywords": [
@@ -81776,6 +81821,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@master — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "master",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-insight_6_8-branch — sim/frv",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-insight_6_8-branch/sim/frv",
         "keywords": [
@@ -86607,6 +86667,36 @@
           "Revers-BR/AthenaEnv",
           "v4-float32-mode",
           "iop_modules/ds34bt"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/mpeg/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/mpeg/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/mpeg/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — src/snes9x/historical_reference",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/src/snes9x/historical_reference",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "src/snes9x/historical_reference"
         ]
       },
       {
@@ -91886,6 +91976,66 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_decomp/c_cpp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_decomp/c_cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_decomp/c_cpp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_decomp/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_decomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_decomp/tools"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_decomp/c_cpp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_decomp/c_cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_decomp/c_cpp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_decomp/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_decomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_decomp/tools"
+        ]
+      },
+      {
         "name": "silentsudin/PS2Recomp@main — android",
         "url": "https://github.com/silentsudin/PS2Recomp/tree/main/android",
         "keywords": [
@@ -92965,6 +93115,21 @@
           "SomeoneIsWorking/pcsx2",
           "sw-c-scanline-fix",
           "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "sounddrill31/raylib4PlayStation2@main — samples/shapes/collision_area",
+        "url": "https://github.com/sounddrill31/raylib4PlayStation2/tree/main/samples/shapes/collision_area",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sounddrill31/raylib4PlayStation2",
+          "main",
+          "samples/shapes/collision_area"
         ]
       },
       {

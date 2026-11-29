@@ -57512,6 +57512,51 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/ds34bt/iop",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/ds34bt/iop",
         "keywords": [
@@ -81775,6 +81820,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@gh-pages — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/gh-pages/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "gh-pages",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-insight_6_8-branch — gdb/osf-share",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-insight_6_8-branch/gdb/osf-share",
         "keywords": [
@@ -91536,6 +91596,36 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_decomp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_decomp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_decomp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_decomp"
+        ]
+      },
+      {
         "name": "silentsudin/PS2Recomp@main — ps2xAnalyzer",
         "url": "https://github.com/silentsudin/PS2Recomp/tree/main/ps2xAnalyzer",
         "keywords": [
@@ -96587,6 +96677,21 @@
           "tguillem/libsmb2",
           "eacces",
           "examples"
+        ]
+      },
+      {
+        "name": "thehanslevi/tyracraft@master — inc/3libs/mazegen",
+        "url": "https://github.com/thehanslevi/tyracraft/tree/master/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thehanslevi/tyracraft",
+          "master",
+          "inc/3libs/mazegen"
         ]
       },
       {

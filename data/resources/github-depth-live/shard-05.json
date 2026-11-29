@@ -6049,6 +6049,32 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: feat/lighting",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feat/lighting",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feat/lighting"
+        ]
+      },
+      {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: feature/terrain-generation",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/terrain-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/terrain-generation"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_23-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_23-branch",
         "keywords": [
@@ -57565,6 +57591,96 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn179-mmc5-exram — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn179-mmc5-exram/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn206-jyasic-chr — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn208-558-mirrors — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn208-558-mirrors/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "tools"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/network/httpclient",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/network/httpclient",
         "keywords": [
@@ -85341,6 +85457,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@main — reference",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/reference",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "reference"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@backup/mesen-ps2-source-export-20261002 — tools/romlab",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/backup/mesen-ps2-source-export-20261002/tools/romlab",
         "keywords": [
@@ -90364,6 +90495,36 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "pcsx2-driverdiag"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D3 — Burnout3_decomp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D3/Burnout3_decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D3",
+          "Burnout3_decomp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@main — Burnout3_decomp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/main/Burnout3_decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "main",
+          "Burnout3_decomp"
         ]
       },
       {
@@ -104760,6 +104921,21 @@
           "WalneyNF/tyra",
           "master",
           "engine/inc/loaders"
+        ]
+      },
+      {
+        "name": "WalneyNF/tyracraft@master — inc/3libs/mazegen",
+        "url": "https://github.com/WalneyNF/tyracraft/tree/master/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WalneyNF/tyracraft",
+          "master",
+          "inc/3libs/mazegen"
         ]
       },
       {

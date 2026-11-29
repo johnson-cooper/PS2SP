@@ -57918,6 +57918,111 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn210-jy-downclock — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn210-jy-downclock/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@dev — modules/ds34bt",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/dev/modules/ds34bt",
         "keywords": [
@@ -86483,6 +86588,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/debug/samples/helloworld",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/debug/samples/helloworld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/debug/samples/helloworld"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/rpc/ps2snd/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/rpc/ps2snd/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/rpc/ps2snd/samples"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@backup/mesen-ps2-source-export-20261002 — tools",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/backup/mesen-ps2-source-export-20261002/tools",
         "keywords": [
@@ -108358,6 +108493,21 @@
           "YAGAMI55/Open-PS2-Loader-SvenGDK",
           "main",
           "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "YAGAMI55/SoftDev2@main — launcher-hdd/payload",
+        "url": "https://github.com/YAGAMI55/SoftDev2/tree/main/launcher-hdd/payload",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "YAGAMI55/SoftDev2",
+          "main",
+          "launcher-hdd/payload"
         ]
       },
       {

@@ -3553,6 +3553,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/seven-mappers-vn209-jy-softreset",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset"
+        ]
+      },
+      {
         "name": "Ixeuticus/HDL-Batch-installer — branch: main",
         "url": "https://github.com/Ixeuticus/HDL-Batch-installer/tree/main",
         "keywords": [
@@ -6101,6 +6114,32 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: feature/manual-render-mode",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/manual-render-mode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/manual-render-mode"
+        ]
+      },
+      {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: fix/water-transparency",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/fix/water-transparency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "fix/water-transparency"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_17-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_17-branch",
         "keywords": [
@@ -6904,6 +6943,19 @@
           "repository",
           "retrobone/pcsx2",
           "misc_auto_blend"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp — branch: canonical-recovery",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery"
         ]
       },
       {
@@ -57214,6 +57266,111 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn210-jy-downclock — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn210-jy-downclock/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn214-release-candidate — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn214-release-candidate/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn216-consolidated — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn216-consolidated/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn216-consolidated",
+          "src/nes"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@master — labs/genvmclab",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/master/labs/genvmclab",
         "keywords": [
@@ -80727,6 +80884,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@gh-pages — src/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/gh-pages/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "gh-pages",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@binutils-2_11-branch — gas",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_11-branch/gas",
         "keywords": [
@@ -85858,6 +86030,21 @@
           "ReyFxck/RFAuds2",
           "fix/comprehensive-hardening",
           "examples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — tools/history",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/tools/history",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "tools/history"
         ]
       },
       {
@@ -113029,6 +113216,37 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/gpsp",
+        "url": "https://github.com/itsveenee/gpsp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "src/third_party/gpsp",
+          "https://github.com/itsveenee/gpsp.git",
+          "Stayhye/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
         "name": "mlafeldt/ps2sdk-ports@master — submodule: libtap",
         "url": "https://github.com/mlafeldt/ps2sdk-ports/tree/master/libtap",
         "keywords": [
@@ -113072,22 +113290,6 @@
           "main",
           "3rdparty/lucent",
           "https://github.com/SomeoneIsWorking/lucent.git"
-        ]
-      },
-      {
-        "name": "Stayhye/SNESticleAurora@main — submodule: src/third_party/gpsp",
-        "url": "https://github.com/itsveenee/gpsp",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "src/third_party/gpsp",
-          "https://github.com/itsveenee/gpsp.git",
-          "Stayhye/SNESticleAurora"
         ]
       },
       {

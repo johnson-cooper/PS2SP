@@ -58097,6 +58097,126 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn208-558-mirrors — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn208-558-mirrors/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "src/app"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — src/platform/ps2/iop",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/src/platform/ps2/iop",
         "keywords": [
@@ -85053,6 +85173,21 @@
         ]
       },
       {
+        "name": "PuccamiteTech/raylib4PlayStation2@main — samples/shapes/mix",
+        "url": "https://github.com/PuccamiteTech/raylib4PlayStation2/tree/main/samples/shapes/mix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PuccamiteTech/raylib4PlayStation2",
+          "main",
+          "samples/shapes/mix"
+        ]
+      },
+      {
         "name": "purabshah8/Lombyte@codex/menu-buffer-pool-20261020 — include/rnc/sdk",
         "url": "https://github.com/purabshah8/Lombyte/tree/codex/menu-buffer-pool-20261020/include/rnc/sdk",
         "keywords": [
@@ -87482,6 +87617,21 @@
           "Revers-BR/AthenaEnv",
           "v4-float32-mode",
           "iop_modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/iop/fs/libbdm/tests",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/iop/fs/libbdm/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/iop/fs/libbdm/tests"
         ]
       },
       {
@@ -97826,6 +97976,21 @@
           "tguillem/libsmb2",
           "sign-required",
           "examples"
+        ]
+      },
+      {
+        "name": "thehanslevi/tyracraft@master — inc/entities/items/tools",
+        "url": "https://github.com/thehanslevi/tyracraft/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thehanslevi/tyracraft",
+          "master",
+          "inc/entities/items/tools"
         ]
       },
       {
@@ -113582,6 +113747,37 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/gambatte",
+        "url": "https://github.com/itsveenee/gambatte-libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "src/third_party/gambatte",
+          "https://github.com/itsveenee/gambatte-libretro.git",
+          "Stayhye/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
         "name": "paradajz/Stroom@master — submodule: third_party/MilkDrop3",
         "url": "https://github.com/milkdrop2077/MilkDrop3",
         "keywords": [
@@ -113594,22 +113790,6 @@
           "master",
           "third_party/MilkDrop3",
           "https://github.com/milkdrop2077/MilkDrop3.git"
-        ]
-      },
-      {
-        "name": "Stayhye/SNESticleAurora@main — submodule: src/third_party/gambatte",
-        "url": "https://github.com/itsveenee/gambatte-libretro",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "src/third_party/gambatte",
-          "https://github.com/itsveenee/gambatte-libretro.git",
-          "Stayhye/SNESticleAurora"
         ]
       },
       {

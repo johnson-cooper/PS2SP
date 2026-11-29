@@ -59300,6 +59300,81 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn179-mmc5-exram — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn179-mmc5-exram/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn214-release-candidate — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn214-release-candidate/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/ds34bt/ee",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/ds34bt/ee",
         "keywords": [
@@ -83930,6 +84005,51 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@feature/manual-render-mode — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/manual-render-mode/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/manual-render-mode",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "PROGAMERCSSFIL/tyracraftm@fix/water-transparency — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/fix/water-transparency/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "fix/water-transparency",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "PROGAMERCSSFIL/tyracraftm@master — src/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "master",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-20081103-branch — gas",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-20081103-branch/gas",
         "keywords": [
@@ -88776,6 +88896,81 @@
           "ReyFxck/RFAuds2",
           "main",
           "src/iop"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/elf-loader",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/elf-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/elf-loader"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/elf-loader-nocolour",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/elf-loader-nocolour",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/elf-loader-nocolour"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/erl/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/erl/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/rpc/audsrv/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/rpc/camera/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/rpc/camera/samples"
         ]
       },
       {
@@ -94065,6 +94260,66 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_rust/tools"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D4 — Burnout3_decomp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D4/Burnout3_decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D4",
+          "Burnout3_decomp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_rust/tools"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@update_readme — Burnout3_decomp/c_cpp",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme/Burnout3_decomp/c_cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "update_readme",
+          "Burnout3_decomp/c_cpp"
         ]
       },
       {

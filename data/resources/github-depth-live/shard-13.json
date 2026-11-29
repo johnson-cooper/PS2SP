@@ -6153,6 +6153,19 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: develop",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/develop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "develop"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: cagney_framebase-20030326-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/cagney_framebase-20030326-branch",
         "keywords": [
@@ -58580,6 +58593,111 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "src/gba"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn210-jy-downclock — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn210-jy-downclock/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "itwasneverover9000/PSBBN-Definitive-English-Patch@main — games",
         "url": "https://github.com/itwasneverover9000/PSBBN-Definitive-English-Patch/tree/main/games",
         "keywords": [
@@ -81883,6 +82001,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@feature/player-inventory — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/player-inventory/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/player-inventory",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-20081103-branch — gold",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-20081103-branch/gold",
         "keywords": [
@@ -84360,6 +84493,21 @@
         ]
       },
       {
+        "name": "PuccamiteTech/raylib4PlayStation2@main — samples/shapes/collision_area",
+        "url": "https://github.com/PuccamiteTech/raylib4PlayStation2/tree/main/samples/shapes/collision_area",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PuccamiteTech/raylib4PlayStation2",
+          "main",
+          "samples/shapes/collision_area"
+        ]
+      },
+      {
         "name": "purabshah8/Lombyte@codex/decomp-pr-ready-20261006 — dumps",
         "url": "https://github.com/purabshah8/Lombyte/tree/codex/decomp-pr-ready-20261006/dumps",
         "keywords": [
@@ -86806,6 +86954,36 @@
           "Revers-BR/AthenaEnv",
           "v4-float32-mode",
           "iop_modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/elf-loader-nocolour/src/loader",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/elf-loader-nocolour/src/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/elf-loader-nocolour/src/loader"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/elf-loader/src/loader",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/elf-loader/src/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/elf-loader/src/loader"
         ]
       },
       {

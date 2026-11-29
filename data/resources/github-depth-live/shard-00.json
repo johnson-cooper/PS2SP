@@ -58721,6 +58721,36 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn206-jyasic-chr — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "src/gba"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — src/modules",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/src/modules",
         "keywords": [
@@ -87726,6 +87756,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/libgs/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/libgs/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/libgs/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/rpc/tcpips/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/rpc/tcpips/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/rpc/tcpips/samples"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — src/nes",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/src/nes",
         "keywords": [
@@ -89193,6 +89253,21 @@
           "root670/ps2rd",
           "master",
           "ee/libconfig-1.4.5"
+        ]
+      },
+      {
+        "name": "rorrexatnys/tyracraft@master — inc/3libs/mazegen",
+        "url": "https://github.com/rorrexatnys/tyracraft/tree/master/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rorrexatnys/tyracraft",
+          "master",
+          "inc/3libs/mazegen"
         ]
       },
       {
@@ -93030,6 +93105,21 @@
           "shoui520/vitasx2",
           "main",
           "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@update_readme — Burnout3_decomp/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme/Burnout3_decomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "update_readme",
+          "Burnout3_decomp/tools"
         ]
       },
       {
@@ -98277,6 +98367,21 @@
           "tguillem/libsmb2",
           "builtin-ntlmssp-gssapi-include-fix",
           "lib"
+        ]
+      },
+      {
+        "name": "thehanslevi/tyracraft@codex/fix-tyracraft-readme-enviroment-typo — inc/3libs/mazegen",
+        "url": "https://github.com/thehanslevi/tyracraft/tree/codex/fix-tyracraft-readme-enviroment-typo/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thehanslevi/tyracraft",
+          "codex/fix-tyracraft-readme-enviroment-typo",
+          "inc/3libs/mazegen"
         ]
       },
       {

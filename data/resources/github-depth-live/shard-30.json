@@ -3462,6 +3462,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/seven-mappers-vn214-release-candidate",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn214-release-candidate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn214-release-candidate"
+        ]
+      },
+      {
         "name": "Ixeuticus/ps2-covers — branch: main",
         "url": "https://github.com/Ixeuticus/ps2-covers/tree/main",
         "keywords": [
@@ -58873,6 +58886,36 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn206-jyasic-chr — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn206-jyasic-chr/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn216-consolidated — src/platform/ps2/gs",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn216-consolidated/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn216-consolidated",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@master — pc/genvmc",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/master/pc/genvmc",
         "keywords": [
@@ -88118,6 +88161,66 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/elf-loader2",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/elf-loader2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/elf-loader2"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — docs/archive",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/docs/archive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "docs/archive"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — src",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "src"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — irx",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/irx",
         "keywords": [
@@ -93092,6 +93195,21 @@
           "shooter556/FreeMcBoot-Installer",
           "master",
           "mbr/EELOAD"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@update_readme — Burnout3_rust/tools/iso_extract",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme/Burnout3_rust/tools/iso_extract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "update_readme",
+          "Burnout3_rust/tools/iso_extract"
         ]
       },
       {

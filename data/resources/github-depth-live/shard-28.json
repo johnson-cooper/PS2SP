@@ -5971,6 +5971,19 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: feature/multi-texture-support",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/multi-texture-support",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/multi-texture-support"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_26-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_26-branch",
         "keywords": [
@@ -56568,6 +56581,51 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn172-ps2 — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn172-ps2/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn172-ps2",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn202-jy-chr-guard — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn202-jy-chr-guard/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn214-release-candidate — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn214-release-candidate/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "src/gba"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/ds34usb/iop",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/ds34usb/iop",
         "keywords": [
@@ -91172,6 +91230,36 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_rust",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_rust",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_rust"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_rust",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_rust",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_rust"
         ]
       },
       {

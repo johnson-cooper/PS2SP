@@ -6075,6 +6075,19 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: master",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "master"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_33-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_33-branch",
         "keywords": [
@@ -7440,6 +7453,19 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/Burnout3 — branch: update_readme",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "siddharthakumar-98/Burnout3",
+          "update_readme"
+        ]
+      },
+      {
         "name": "silentsudin/PS2Recomp — branch: roadtrip",
         "url": "https://github.com/silentsudin/PS2Recomp/tree/roadtrip",
         "keywords": [
@@ -7567,6 +7593,19 @@
           "repository",
           "SomeoneIsWorking/pcsx2",
           "1.6.x"
+        ]
+      },
+      {
+        "name": "sounddrill31/raylib4PlayStation2 — branch: main",
+        "url": "https://github.com/sounddrill31/raylib4PlayStation2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sounddrill31/raylib4PlayStation2",
+          "main"
         ]
       },
       {
@@ -58845,6 +58884,81 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn156-35-209 — src/modules/cdfs_stream",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn156-35-209/src/modules/cdfs_stream",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn156-35-209",
+          "src/modules/cdfs_stream"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — LICENSES",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/LICENSES",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "LICENSES"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn208-558-mirrors — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn208-558-mirrors/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "src/modules"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@master — modules/ds34usb",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/master/modules/ds34usb",
         "keywords": [
@@ -87917,6 +88031,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/debug",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/debug"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/network/tcpip/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/network/tcpip/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/network/tcpip/samples"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@backup/mesen-ps2-source-export-20261002 — src/modules/cdfs_stream",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/backup/mesen-ps2-source-export-20261002/src/modules/cdfs_stream",
         "keywords": [
@@ -93450,6 +93594,21 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D4 — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D4/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D4",
+          "Burnout3_rust/tools"
         ]
       },
       {

@@ -5828,6 +5828,19 @@
         ]
       },
       {
+        "name": "o1line/tyracraft — branch: master",
+        "url": "https://github.com/o1line/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "o1line/tyracraft",
+          "master"
+        ]
+      },
+      {
         "name": "oldman63/POPSLoader — branch: backup/master-before-dkwdrv-merge-20260523-132143",
         "url": "https://github.com/oldman63/POPSLoader/tree/backup/master-before-dkwdrv-merge-20260523-132143",
         "keywords": [
@@ -57413,6 +57426,51 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn199-558-video — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn199-558-video/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn199-558-video",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — irx",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "irx"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — src/app",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/src/app",
         "keywords": [
@@ -82211,6 +82269,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@feature/multi-texture-support — src/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/multi-texture-support/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/multi-texture-support",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-insight_6_8-branch — gdb/config/djgpp",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-insight_6_8-branch/gdb/config/djgpp",
         "keywords": [
@@ -87419,6 +87492,36 @@
           "ReyFxck/RFAuds2",
           "main",
           "src/ee"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/rpc/memorycard/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/rpc/memorycard/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/rpc/memorycard/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — analysis/decompdev",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/analysis/decompdev",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "analysis/decompdev"
         ]
       },
       {

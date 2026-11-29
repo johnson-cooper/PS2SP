@@ -5919,6 +5919,19 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm — branch: gh-pages",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/gh-pages",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PROGAMERCSSFIL/tyracraftm",
+          "gh-pages"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_19-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_19-branch",
         "keywords": [
@@ -8606,6 +8619,19 @@
           "branch",
           "repository",
           "YAGAMI55/Open-PS2-Loader-SvenGDK",
+          "main"
+        ]
+      },
+      {
+        "name": "YAGAMI55/SoftDev2 — branch: main",
+        "url": "https://github.com/YAGAMI55/SoftDev2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "YAGAMI55/SoftDev2",
           "main"
         ]
       },
@@ -58065,6 +58091,66 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn179-mmc5-exram — src/modules",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn179-mmc5-exram/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "src/modules"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn207-register-accuracy — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn207-register-accuracy/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn216-consolidated — src/gba",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn216-consolidated/src/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn216-consolidated",
+          "src/gba"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — src/modules/cdfs_stream",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/src/modules/cdfs_stream",
         "keywords": [
@@ -86817,6 +86903,36 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/draw/samples/vu1",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/draw/samples/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/draw/samples/vu1"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — analysis/link_identity",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/analysis/link_identity",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "analysis/link_identity"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/rfauds2-backend — src/modules",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/rfauds2-backend/src/modules",
         "keywords": [
@@ -92020,6 +92136,36 @@
           "Shriyashzzz/ARMSX2",
           "master",
           "common"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D4 — Burnout3_rust",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D4/Burnout3_rust",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D4",
+          "Burnout3_rust"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@update_readme — Burnout3_rust/tools",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/update_readme/Burnout3_rust/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "update_readme",
+          "Burnout3_rust/tools"
         ]
       },
       {

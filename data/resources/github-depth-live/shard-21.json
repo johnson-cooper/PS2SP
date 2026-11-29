@@ -3618,6 +3618,19 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora — branch: experiment/seven-mappers-vn179-mmc5-exram",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn179-mmc5-exram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn179-mmc5-exram"
+        ]
+      },
+      {
         "name": "jamestiotio/ps2sdk — branch: master",
         "url": "https://github.com/jamestiotio/ps2sdk/tree/master",
         "keywords": [
@@ -56234,6 +56247,66 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/quicknes-vn145-219-249 — src/nes",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/quicknes-vn145-219-249/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn204-jy-chr-protect — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn204-jy-chr-protect/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn205-jy-chr-bank-write — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn205-jy-chr-bank-write/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn216-consolidated — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn216-consolidated/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn216-consolidated",
+          "src/app"
+        ]
+      },
+      {
         "name": "itsveenee/SNESticleAurora@main — irx",
         "url": "https://github.com/itsveenee/SNESticleAurora/tree/main/irx",
         "keywords": [
@@ -85114,6 +85187,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/draw/samples/texture",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/draw/samples/texture",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/draw/samples/texture"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — src/modules/cdfs_stream",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/src/modules/cdfs_stream",
         "keywords": [
@@ -86761,6 +86849,21 @@
           "root670/ps2rd",
           "test",
           "iop"
+        ]
+      },
+      {
+        "name": "rorrexatnys/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/rorrexatnys/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rorrexatnys/tyracraft",
+          "master",
+          "src/entities/items/tools"
         ]
       },
       {
@@ -90552,6 +90655,21 @@
           "sholjun/Open-PS2-Loader-Custom",
           "main",
           "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D4 — Burnout3_decomp/assembly",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D4/Burnout3_decomp/assembly",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D4",
+          "Burnout3_decomp/assembly"
         ]
       },
       {
@@ -95934,6 +96052,21 @@
           "thatsprettygood/PSBBN-Definitive-Project",
           "release-v2.11",
           "assets/neutrino/modules"
+        ]
+      },
+      {
+        "name": "thehanslevi/tyracraft@codex/fix-tyracraft-readme-enviroment-typo — src/entities/items/tools",
+        "url": "https://github.com/thehanslevi/tyracraft/tree/codex/fix-tyracraft-readme-enviroment-typo/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thehanslevi/tyracraft",
+          "codex/fix-tyracraft-readme-enviroment-typo",
+          "src/entities/items/tools"
         ]
       },
       {
@@ -108295,6 +108428,21 @@
           "YAGAMI55/Open-PS2-Loader-SvenGDK",
           "main",
           "modules/isofs"
+        ]
+      },
+      {
+        "name": "YAGAMI55/SoftDev2@main — installer",
+        "url": "https://github.com/YAGAMI55/SoftDev2/tree/main/installer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "YAGAMI55/SoftDev2",
+          "main",
+          "installer"
         ]
       },
       {

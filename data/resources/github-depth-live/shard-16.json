@@ -7453,6 +7453,32 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/Burnout3 — branch: burnout3-rescope",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3 — branch: D6",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "siddharthakumar-98/Burnout3",
+          "D6"
+        ]
+      },
+      {
         "name": "SilversHotsuin/jak-project — branch: master",
         "url": "https://github.com/SilversHotsuin/jak-project/tree/master",
         "keywords": [
@@ -56858,6 +56884,66 @@
         ]
       },
       {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn179-mmc5-exram — src/app",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn179-mmc5-exram/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "src/app"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — src/platform/ps2/iop",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/src/platform/ps2/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "src/platform/ps2/iop"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn209-jy-softreset — tools",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn209-jy-softreset/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "tools"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@experiment/seven-mappers-vn214-release-candidate — src/platform/ps2/iop/aurora_ps2mouse",
+        "url": "https://github.com/itsveenee/SNESticleAurora/tree/experiment/seven-mappers-vn214-release-candidate/src/platform/ps2/iop/aurora_ps2mouse",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "itsveenee/SNESticleAurora",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "src/platform/ps2/iop/aurora_ps2mouse"
+        ]
+      },
+      {
         "name": "ivan119/Open-PS2-Loader@debug1337 — modules/iopcore/imgdrv",
         "url": "https://github.com/ivan119/Open-PS2-Loader/tree/debug1337/modules/iopcore/imgdrv",
         "keywords": [
@@ -76122,6 +76208,21 @@
         ]
       },
       {
+        "name": "o1line/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/o1line/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "o1line/tyracraft",
+          "master",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "obiot/NeoCD-PS2@main — src/cpu_68k/c68k",
         "url": "https://github.com/obiot/NeoCD-PS2/tree/main/src/cpu_68k/c68k",
         "keywords": [
@@ -81106,6 +81207,21 @@
         ]
       },
       {
+        "name": "PROGAMERCSSFIL/tyracraftm@feature/multi-texture-support — inc/entities/items/tools",
+        "url": "https://github.com/PROGAMERCSSFIL/tyracraftm/tree/feature/multi-texture-support/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PROGAMERCSSFIL/tyracraftm",
+          "feature/multi-texture-support",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-insight_6_8-branch — readline/examples",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-insight_6_8-branch/readline/examples",
         "keywords": [
@@ -86074,6 +86190,36 @@
           "Revers-BR/AthenaEnv",
           "v4-float32-mode",
           "src/quickjs/examples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@canonical-recovery — third_party_sources/ps2sdk-master/ee/libprofglue/samples",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/canonical-recovery/third_party_sources/ps2sdk-master/ee/libprofglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "canonical-recovery",
+          "third_party_sources/ps2sdk-master/ee/libprofglue/samples"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESstation-Decomp@main — analysis/matching",
+        "url": "https://github.com/ReyFxck/SNESstation-Decomp/tree/main/analysis/matching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESstation-Decomp",
+          "main",
+          "analysis/matching"
         ]
       },
       {
@@ -91494,6 +91640,36 @@
           "SHUJA-RIYAZ/ps2-covers",
           "copilot/create-wrapper-for-nethersx2",
           "android-wrapper/app"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@burnout3-rescope — Burnout3_rust/tools/iso_extract",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope/Burnout3_rust/tools/iso_extract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "burnout3-rescope",
+          "Burnout3_rust/tools/iso_extract"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/Burnout3@D6 — Burnout3_rust/tools/iso_extract",
+        "url": "https://github.com/siddharthakumar-98/Burnout3/tree/D6/Burnout3_rust/tools/iso_extract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/Burnout3",
+          "D6",
+          "Burnout3_rust/tools/iso_extract"
         ]
       },
       {
