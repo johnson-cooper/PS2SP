@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/doctorspider42/tyraX/releases/tag/v2.15.0'
 activity:
   lastChecked: '2026-09-29T00:27:52.254Z'
-  lastSynchronized: '2026-11-27T08:37:13.415Z'
+  lastSynchronized: '2026-11-29T08:50:02.778Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"105fe96aa5e9000146dd2e95ea26c5a7eca7c250bafc623ee0f83bc860fe799e"
-    releasesEtag: W/"5fd432c433a609c779f8c77d507b09a6cf03a22bcb19c19997c1a79569aa4d24"
+    repoEtag: W/"31b901c0170d7ab828ea04e40084f0011c774ee0b3ea522e2df72454bd8982f3"
+    releasesEtag: W/"135a164072345e869155210a8cc967662b6f334f7293e7059763356c035d23b3"
 discovery:
   method: github-search
   confidence: 100

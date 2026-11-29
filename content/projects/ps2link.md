@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 117
+  stars: 118
   forks: 26
   lastCommit: '2026-11-24T20:08:12Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2link/releases/tag/RenameMe'
 activity:
   lastChecked: '2026-09-29T00:27:12.819Z'
-  lastSynchronized: '2026-11-27T08:36:26.894Z'
+  lastSynchronized: '2026-11-29T08:49:34.632Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aa7715314329818db840b5d66a55d0d1e86ae8ef9c7d6bce53e987a26b8e0542"
-    releasesEtag: W/"f9579938a1ae25d4b7059d70127cceaf0fcdaa9f02fe9d9d65707c6bd83351d1"
+    repoEtag: W/"52ea4e077413bf20c95e6ee773f173a9c3e0e29b329132f9e93d1971f63f7a07"
+    releasesEtag: W/"7e13849c089a8932c269d9f221ec6175bab5dc97b7fdf91409eea31a87bc66f4"
 discovery:
   method: curated
   confidence: 100

@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-02-15T19:02:13Z'
   url: 'https://github.com/AKuHAK/AthenaEnv/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-27T08:33:29.898Z'
+  lastSynchronized: '2026-11-29T08:47:51.122Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"55e39fa4feb32926fe14f390aaa7e0805c189bf3f1674bdcf032114ecfda2723"
-    releasesEtag: W/"544e423b9d5c3aea7c1319a719f8cf8946a88d660898450efbdf8b543890f5c9"
+    repoEtag: W/"4e6b9a99260f5702365d97e1831b471f397409be5ee867b504932baddc3b6cb6"
+    releasesEtag: W/"ad1c1cf91e37f47bfb34d1ea4e2e019e1431b2284fc0541be15152ab44dfead6"
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

@@ -20,7 +20,7 @@ source:
   repository: eggBrainX/sengoku-basara-2-heroes-id
   repositoryId: '1463457603'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 0
   forks: 0
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T08:37:05.895Z'
+  lastSynchronized: '2026-11-29T08:49:57.449Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0796c12da36bda91924650b831b9785763c38360c1b5098f3db52b895a204a5"
-    releasesEtag: '"16208236851f74c42eac13873cc4181c55047f06f9f0e8a4ed3bfffb11ba8a51"'
+    repoEtag: W/"42fe7dac8ddc9b5306ea58e5d7217885ae33b35a5532775b22d61443e7f7efcd"
+    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

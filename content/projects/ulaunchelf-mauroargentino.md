@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T08:37:15.774Z'
+  lastSynchronized: '2026-11-29T08:50:04.223Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"382b69f3d7c5002cd364f69dba072994992331012fe94f0930dc4b67908eadf9"
-    releasesEtag: '"16208236851f74c42eac13873cc4181c55047f06f9f0e8a4ed3bfffb11ba8a51"'
+    repoEtag: W/"2dccf46891e2ac392d83b4e297f327778344970bcf70ac6ea7050d45133574d0"
+    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
 discovery:
   method: 'fork-network:Jay-Jay-OPL/uLaunchELF'
   confidence: 100

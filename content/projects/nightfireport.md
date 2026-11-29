@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 18
+  stars: 19
   forks: 1
-  lastCommit: '2026-11-26T15:54:11Z'
+  lastCommit: '2026-11-29T08:48:27Z'
 latestRelease:
-  tag: v0.1.44
-  name: Nightfire Rust 0.1.44 alpha
-  publishedAt: '2026-11-23T08:12:46Z'
-  url: 'https://github.com/YodaMMM/NightfirePort/releases/tag/v0.1.44'
+  tag: v0.1.45
+  name: Nightfire Rust 0.1.45 alpha
+  publishedAt: '2026-11-27T09:13:36Z'
+  url: 'https://github.com/YodaMMM/NightfirePort/releases/tag/v0.1.45'
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-11-27T08:34:38.314Z'
+  lastSynchronized: '2026-11-29T08:48:33.769Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a5eaeb9af9b333a5f63d7457df93230b1d4581baa0fd84697ea70c857eb23dd"
-    releasesEtag: W/"30426575e40d8a547955cc65bd27d329d153a46dba16657d8224ccf71d495d34"
+    repoEtag: W/"ea1caffcf62c90c6c106d00814fb6cdc4f15b43a003fe2a403dca99e30829170"
+    releasesEtag: W/"18c1e988897611f4224f18977fc46a58e94efb553bbc5f48c52d4eea72eba268"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-23T05:37:38Z'
   url: 'https://github.com/mesetamusic/votoms-ps2-english-patch/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-11-27T08:37:18.432Z'
+  lastSynchronized: '2026-11-29T08:50:06.019Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7a496144a7f91eb84c153d5f6bbaafe61b01233a9c52f0fb2360b8d06967bc85"
-    releasesEtag: W/"6993df805aeb59aa4fbaac7e88b7596463d5c76e43d8a8c9fea3ec0745fb923a"
+    repoEtag: W/"20d7f6516253a67601ee1d056d2e82504ced696d858c13a37e518dd32c6c004b"
+    releasesEtag: W/"4541694fb12504e1448d82ab1e5f5766ae0b371cb6f8656e01fc051bd5104c2a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

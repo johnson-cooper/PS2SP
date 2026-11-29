@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/PS2-Save-Icon-Swap-Stamp-Rotate-Texture-Workflow-of-Chaos/releases/tag/latest
 activity:
-  lastSynchronized: '2026-11-27T08:36:16.317Z'
+  lastSynchronized: '2026-11-29T08:49:28.548Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ae81cf31e91a4411f93cd35ff24f14f058f686b9a76ce39969447e1d1404d621"
-    releasesEtag: W/"b0105b64f2ba0fc862adf0ede936544cb5455bc568797bd33869a6baafe515bb"
+    repoEtag: W/"067f9ddf2b27bd97bd534ba6abc54ae94c0706ced87a77900768cb0796c6bb1d"
+    releasesEtag: W/"e46aacd7c7d2dce6722731305624c3ee108d73d7563f26f135cb184766913842"
 discovery:
   method: curated-owner
   confidence: 100

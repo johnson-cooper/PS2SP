@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-15T18:22:55Z'
   url: 'https://github.com/BruxinCore/Balatro-PS2/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-27T08:33:31.854Z'
+  lastSynchronized: '2026-11-29T08:47:52.443Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ade3bc065f32a1c00ccbc3739efca905399b29934522e2bfdfb206a7271b651"
-    releasesEtag: W/"a02b1674c0597f36406112a4c703a00cd2d70d2529b1298166a4dc6bcb3fe574"
+    repoEtag: W/"837120c18db12a8ecf037644cbdb9083b5edda5e8b24474136f24c7638e71bad"
+    releasesEtag: W/"7402de18e63ef44f767b63f755b26124fc93d1a2d4d6e957ff47e40490415445"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/coregiu/rush-car/releases/tag/v3.0-finish-all-integrate'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-11-27T08:37:02.222Z'
+  lastSynchronized: '2026-11-29T08:49:55.447Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9c1ddeb4c81fef5a6e8a506716a40b8418aed9b939adfe5dfd2326f2a5c9a6aa"
-    releasesEtag: W/"ea29feda2d3a5913e3cc15352d2cf0c41bf4bf1a2da25d91ef7db342913602d5"
+    repoEtag: W/"8c9d69ef2c776091c536d756dd63ee52c81621721dd942a2cc52523e26014091"
+    releasesEtag: W/"07bb687288e1862bbd806746c865834b8f55bcb5d7b392019cbe9c1df2e55c7a"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80

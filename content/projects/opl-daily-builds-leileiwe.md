@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2020-11-25T08:14:03Z'
   url: 'https://github.com/leileiwe/OPL-Daily-Builds/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-27T08:35:03.377Z'
+  lastSynchronized: '2026-11-29T08:48:48.444Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6278d93627a843c5b7250ef23fa304a4a37b55451bb0c4a7b8ca83416f265179"
-    releasesEtag: W/"0e23643e641902b90b8cf927915bbd264c70f4ded3b2fdd3e786ecf6c5d2002c"
+    repoEtag: W/"28405f4a2fe7a11ded512d95e5ffed4f157646eab644fd218347b8e5bedd187c"
+    releasesEtag: W/"0a4ceea87d9cfcb081893d222e04c0c5b587d9d473c79d8658280055aecc0194"
 discovery:
   method: 'fork-network:Jay-Jay-OPL/OPL-Daily-Builds'
   confidence: 100

@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T08:36:25.444Z'
+  lastSynchronized: '2026-11-29T08:49:33.764Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3ecbcecee15dc467acbc4de886b33d9c86fb7026e02aa15b15d313db5bc2653"
-    releasesEtag: '"16208236851f74c42eac13873cc4181c55047f06f9f0e8a4ed3bfffb11ba8a51"'
+    repoEtag: W/"efccaa762f17cf293a19fa7b499e6dc155c30df34d82caafebd2fdab84004216"
+    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
 discovery:
   method: 'fork-network:AKuHAK/PS2Ident'
   confidence: 100

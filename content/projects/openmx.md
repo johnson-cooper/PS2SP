@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/FIZL0/openmx/releases/tag/v0.20.0'
 activity:
   lastChecked: '2026-10-28T19:07:21.883Z'
-  lastSynchronized: '2026-11-27T08:35:00.374Z'
+  lastSynchronized: '2026-11-29T08:48:46.607Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"baf8e2e37600b81cc65e70c840bf1a99bcad18d23458b707c92b73d92ff3afeb"
-    releasesEtag: W/"cb0ece7cb693d7a96ef9aabb2072febbda8513422292f29bd7187c9951e6b756"
+    repoEtag: W/"28f712e714ce2691a65c1c53b5dd6b2496777a21eb3862b6162ce050f70b74cf"
+    releasesEtag: W/"2c1b6c1ee68f08569e2a2d06462502f1c187f0707a78f581e519fcdca490621a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

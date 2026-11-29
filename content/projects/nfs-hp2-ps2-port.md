@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-19T16:21:13Z'
   url: 'https://github.com/sanyokkua/nfs-hp2-ps2-port/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-11-27T08:34:34.854Z'
+  lastSynchronized: '2026-11-29T08:48:31.336Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c6d639c9e5dbb1690ca6da9a43c58d36a499b7e711c70511974e13d7179bf37"
-    releasesEtag: W/"f358b3ffb49805401e1183701dbe5aee2ecf8979550c9988466945f230827313"
+    repoEtag: W/"42cd5fcc57c7914162750095eeb24a0f55b31bced70b00dba06986ce03102add"
+    releasesEtag: W/"0a9fa343ec8160d01907a9553980cdfe9eb2697a1c631b6f802d286c786b9f75"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 95

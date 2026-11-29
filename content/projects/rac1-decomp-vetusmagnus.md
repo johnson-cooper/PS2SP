@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T08:36:57.805Z'
+  lastSynchronized: '2026-11-29T08:49:52.493Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"83ddee8465565794242c55ab019b1ae86275cfa2f60e5b03bbbc00c0b58457f1"
-    releasesEtag: '"16208236851f74c42eac13873cc4181c55047f06f9f0e8a4ed3bfffb11ba8a51"'
+    repoEtag: W/"8734dc7a4f060202b90119b697ec5ef0aed1ff1c73d2a9b182106a11f1e841af"
+    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
 discovery:
   method: 'fork-network:OpenRAC/rac1-decomp'
   confidence: 100

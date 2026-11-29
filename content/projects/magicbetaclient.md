@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/BrownNPC/MagicBetaClient/releases/tag/0.0.1'
 activity:
   lastChecked: '2026-10-07T16:24:32.585Z'
-  lastSynchronized: '2026-11-27T08:34:27.163Z'
+  lastSynchronized: '2026-11-29T08:48:26.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"26941d529ebe4490e6e3fdb1406e637a60ce7acc78c3fac18c54d94e1fa3f1f2"
-    releasesEtag: W/"fc2f24d12a67d19e1e1f3bb332a89697c49caa2dfef7a59cdb95ce3d1194c52a"
+    repoEtag: W/"b9611ff3c56aa70aa6a53ad2249d7216fbe64df5a9cd4be8c7128b7c47eb4f0e"
+    releasesEtag: W/"066d9e4542390c279ec8ea74470f20419508b0c7bc4cdb775744985be87ffda6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
