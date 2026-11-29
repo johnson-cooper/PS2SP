@@ -1,0 +1,16 @@
+{
+  "repository": "WeAreTommyBruh/Mystics",
+  "repositoryId": "1475813413",
+  "url": "https://github.com/WeAreTommyBruh/Mystics",
+  "description": "Experimental static recomp of Legaia 2: Duel Saga (SLUS-20414)",
+  "score": 85,
+  "evidence": [
+    "PS2-specific topic",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "historical-or-discontinued",
+  "fork": null,
+  "discoveredAt": "2026-11-29T12:36:44.217Z",
+  "checkedAt": "2026-11-29T12:36:44.217Z"
+}
