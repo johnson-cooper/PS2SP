@@ -25,21 +25,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 3
   forks: 0
-  lastCommit: '2026-11-05T09:53:47Z'
+  lastCommit: '2026-11-26T17:04:34Z'
 latestRelease:
-  tag: 1.000.000
-  name: ICO for PS5 1.000.000
-  publishedAt: '2026-11-03T16:02:43Z'
-  url: 'https://github.com/bystritskiy/ico-ps5/releases/tag/1.000.000'
+  tag: 01.001.000
+  name: ICO for PS5 01.001.000
+  publishedAt: '2026-11-26T16:52:57Z'
+  url: 'https://github.com/bystritskiy/ico-ps5/releases/tag/01.001.000'
 activity:
-  lastSynchronized: '2026-11-23T00:54:15.062Z'
+  lastSynchronized: '2026-11-29T00:40:31.541Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"87411a38cb366bcdda78679292b06ae921c3412d9fb4cfbc3e22d8c176627bc0"
-    releasesEtag: W/"cd30b98a241345643b3851d7fcf0fb177651033ab581bc06c3b1fe52ffa64e7f"
+    repoEtag: W/"367658c70b525858f26185fb66cfa629965480e3aeaa93021b1a0854e605bb57"
+    releasesEtag: W/"00fa86c56b929a57fdb095f0a4f76fbe7383c63a06fd040c6f85f133a1952ead"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

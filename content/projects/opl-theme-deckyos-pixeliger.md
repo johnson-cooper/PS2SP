@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-03-20T06:02:59Z'
   url: 'https://github.com/PixeliGer/OPL-Theme-DeckyOS/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-23T00:54:52.329Z'
+  lastSynchronized: '2026-11-29T00:41:11.207Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2e5c6fecfa87250cf259e732a49e24cf27bce4604ad883adb202ac3467238918"
-    releasesEtag: W/"1fd99fc85e65791f05d19af87061a4922c1c42fea2a999b269c3a34adc9c48ac"
+    repoEtag: W/"21362002e934afbab1119e9b66584f7f46a30c6eb799ffab05400e291f8a600d"
+    releasesEtag: W/"6164cdd7d643a3d38e15e55f931e2978b237a6a0a2be0eb65ba722f4b5497c89"
 discovery:
   method: pending-recheck
   confidence: 100

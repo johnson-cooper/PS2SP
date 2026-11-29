@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/angelicaunt/ORBIT-Ps4-Ps5-Jailbrake/releases/tag/FIXrelease
 activity:
   lastChecked: '2026-10-27T00:05:09.259Z'
-  lastSynchronized: '2026-11-23T00:54:54.763Z'
+  lastSynchronized: '2026-11-29T00:41:13.732Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"da0e371f5f120baa74f3f9142b4e4fc1e9eea3b19a4ecd6494b64c69a66e8dcc"
-    releasesEtag: W/"9d8440ec42cc4b4df74ca9053df3b79df65df63e5fd71012f732157e4183392b"
+    repoEtag: W/"e8138d9d75d4d3b376bb31a9f2008d574843821596cb99638c49ed4e320492e1"
+    releasesEtag: W/"0232fc73e3de40bdcbee92beb456031b0597a86db41a5a666460a80917e8841d"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

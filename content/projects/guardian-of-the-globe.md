@@ -13,8 +13,8 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
-homepage: null
+license: MIT
+homepage: 'https://eliasm108.github.io/guardian-of-the-globe/'
 source:
   provider: github
   repository: EliasM108/guardian-of-the-globe
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/EliasM108/guardian-of-the-globe'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-25T14:04:13Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: Guardian of the Globe v0.1.0
+  publishedAt: '2026-11-25T14:21:36Z'
+  url: 'https://github.com/EliasM108/guardian-of-the-globe/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-11-24T01:20:59.707Z'
+  lastSynchronized: '2026-11-29T00:40:29.775Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2cb5a2b801655f92df1cf1589538b52b7f451ea13c9447720139022e311feaa3"
+    releasesEtag: W/"e493e3aac947fe2531fed842b7ab5fd797e4be89260ecc466f36a1434d7cb6ae"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

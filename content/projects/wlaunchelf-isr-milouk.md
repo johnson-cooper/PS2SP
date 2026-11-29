@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2022-02-06T15:14:06Z'
   url: 'https://github.com/milouk/wLaunchELF_ISR/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-23T00:56:22.543Z'
+  lastSynchronized: '2026-11-29T00:42:49.864Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8615a2943febba35ef03bc84ad41513abd22d8fb1c7123c2da3ca0a9e4bf0d97"
-    releasesEtag: W/"d9d5890329e0d39efc7538dd6e7d3d1833057bd00a8f8811826051059ca0e267"
+    repoEtag: W/"1399de61e249e419897dbff00dc4ee5a8b057366a606d99d4133845a82bf7c72"
+    releasesEtag: W/"bdc48ba7f36f90d47fe10add44ab7fb769471a8a3715bd890ecbc8fe27848315"
 discovery:
   method: 'fork-network:israpps/wLaunchELF_ISR'
   confidence: 95

@@ -22,16 +22,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-23T20:47:39Z'
+  lastCommit: '2026-11-28T02:15:25Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: 0.5.0
+  name: Disney's Extreme Skate Adventure 0.5.0
+  publishedAt: '2026-11-28T02:15:25Z'
+  url: >-
+    https://github.com/vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure/releases/tag/0.5.0
 activity:
-  lastSynchronized: '2026-11-24T01:20:59.707Z'
+  lastSynchronized: '2026-11-29T00:42:30.501Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"64e1dd5c0d7494c5f73ee4b9aab05a1509666024cf0255429466401222af5164"
+    releasesEtag: W/"ac91654e0c1d648a5b534c4db076c5f6639c50b6e7a1cff9c86a813298c4b6ae"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -43,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

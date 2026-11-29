@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T00:56:23.743Z'
+  lastSynchronized: '2026-11-29T00:42:51.076Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98ba88c8fb3129031d3a592c0109cdca0f26bd171c3d89dc2159c0b199eedc6d"
-    releasesEtag: '"c8fdb0ff9b1b306d443ac14d219293cd8f1f6440506ec7a56074c5ca01740e56"'
+    repoEtag: W/"6207be0a28f28df2779eaf2d35715b9344328ccadeeabfcfe3c71ad75636d971"
+    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
 discovery:
   method: 'fork-network:saildot4k/wLaunchELF_R3Z'
   confidence: 100

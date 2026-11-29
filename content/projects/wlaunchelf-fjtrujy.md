@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2020-12-17T09:08:06Z'
   url: 'https://github.com/fjtrujy/wLaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-23T00:56:21.917Z'
+  lastSynchronized: '2026-11-29T00:42:49.216Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"10df7b51c1b2cafdc75bb6f8e0c17e8aafdefe850220f7cbac0f56cd8ec21735"
-    releasesEtag: W/"6a26bff6c587c94890861f70aa7d7e0fbe1b44eed3a10083f01f8c285008d7aa"
+    repoEtag: W/"9cdc65ae817486de2f71b6e7df95d78c06196e50a4dcf6dcc3207501f4195dfe"
+    releasesEtag: W/"409aeb24320ae0e69879ed4a368016e58d64e1acc5736138136cec0e222c72cc"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

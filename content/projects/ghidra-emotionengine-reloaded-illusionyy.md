@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/illusionyy/ghidra-emotionengine-reloaded/releases/tag/unstable
 activity:
-  lastSynchronized: '2026-11-23T00:54:12.392Z'
+  lastSynchronized: '2026-11-29T00:40:28.067Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c301f6a84f00168e33bc5ceae009471a2ebd0a5c191436f30ec04bd5c712d4f8"
-    releasesEtag: W/"4e78f5a24d659945386b2b9ea63fe74a08ea20dd7f76965747e39e0cba50d909"
+    repoEtag: W/"0d3738bd88a057f7737c7660e45933f8830b8add20df6b7ca9c950d122713a10"
+    releasesEtag: W/"3adf09e19c9e63afaa254e1610a1b334e0f95f704e9e366379c2a4700d9d61fe"
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

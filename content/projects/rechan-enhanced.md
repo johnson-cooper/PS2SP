@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 3
   forks: 0
   lastCommit: '2026-10-21T12:33:57Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/luckvice/ReChan-Enhanced/releases/tag/v1.0.0-beta5_PSP'
 activity:
   lastChecked: '2026-10-19T23:56:10.760Z'
-  lastSynchronized: '2026-11-23T00:56:05.589Z'
+  lastSynchronized: '2026-11-29T00:42:29.994Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9fdfa906bfb78fe30b0c9881d91775864bdedc1530cf4885e039dc694e39bd37"
-    releasesEtag: W/"cbb8d8ba49c5ece35d01cb464b7a0ba047615687f7c8889b37c56af946498ab8"
+    repoEtag: W/"bfd37be8c0b9206dc63bf165f0a3aa9bcfb2ab188193d2f4af3b53abe9f7fe75"
+    releasesEtag: W/"785a18921b64d58194c761b631771e3001357f686a37f8a198647a352b6d6ece"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

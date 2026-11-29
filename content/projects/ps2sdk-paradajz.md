@@ -17,7 +17,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: paradajz/ps2sdk
+  repository: somemisopaste/ps2sdk
   repositoryId: '1404121136'
 repository:
   archived: false
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T00:55:52.056Z'
+  lastSynchronized: '2026-11-29T00:42:15.138Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82350647cff3367f93826f76a4928194ae4845efb3a31dfb80189dd2cb4024be"
-    releasesEtag: '"c8fdb0ff9b1b306d443ac14d219293cd8f1f6440506ec7a56074c5ca01740e56"'
+    repoEtag: W/"bb103b8892f97cdbdc23ca4c7876ea82bfbc3c03fc43008791c7308c03880724"
+    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
 discovery:
   method: 'fork-network:ps2dev/ps2sdk'
   confidence: 100

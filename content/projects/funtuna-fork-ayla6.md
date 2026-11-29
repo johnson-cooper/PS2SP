@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-01-21T11:00:23Z'
   url: 'https://github.com/ayla6/Funtuna-Fork/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-23T00:54:11.828Z'
+  lastSynchronized: '2026-11-29T00:40:27.377Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b247e15a7892216804d0076dbed28fd7db4b05f3560ca4afb1c24b7227f152a"
-    releasesEtag: W/"aa68c1ac6d2c16595c405539ab780cd39c87738106cf67b7b1a9b876da847243"
+    repoEtag: W/"af5b3fe33860f0ce614bd5cd3e8f769446ca83244f9c115ebe22c620b33420b9"
+    releasesEtag: W/"4eb35af59a82dbe27a5e37c43c8c50d545f9ee43bf6f019be2f32d2ff8fb16b9"
 discovery:
   method: 'fork-network:israpps/Funtuna-Fork'
   confidence: 95

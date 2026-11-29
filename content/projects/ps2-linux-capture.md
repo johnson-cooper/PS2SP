@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T00:55:25.311Z'
+  lastSynchronized: '2026-11-29T00:41:46.633Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17c1df1d61b50b48b4ace0dddea81687fa6d69b56b0056b638676e1dd4b3ae37"
-    releasesEtag: '"c8fdb0ff9b1b306d443ac14d219293cd8f1f6440506ec7a56074c5ca01740e56"'
+    repoEtag: W/"ff1b532fe1ac5e5f27b8debfdeb1fa2850b6cc3b084545ee685e157efbd87105"
+    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

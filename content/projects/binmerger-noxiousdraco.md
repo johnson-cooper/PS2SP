@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T00:53:54.996Z'
+  lastSynchronized: '2026-11-29T00:40:08.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f38a8dcf13590a822a6f96b319d43961728de630ef4155afeea816cf95830e4"
-    releasesEtag: '"c8fdb0ff9b1b306d443ac14d219293cd8f1f6440506ec7a56074c5ca01740e56"'
+    repoEtag: W/"4877bf583dae2856b00b6e0a35a78ab48302bfc2c462ae922bffb3e2a4bae5b5"
+    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
 discovery:
   method: 'fork-network:israpps/BinMerger'
   confidence: 95

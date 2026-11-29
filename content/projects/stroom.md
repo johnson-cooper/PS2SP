@@ -12,26 +12,26 @@ license: BSD-3-Clause
 homepage: null
 source:
   provider: github
-  repository: paradajz/Stroom
+  repository: somemisopaste/Stroom
   repositoryId: '1409087277'
 repository:
   archived: false
   defaultBranch: master
-  stars: 4
-  forks: 0
-  lastCommit: '2026-11-06T21:10:26Z'
+  stars: 8
+  forks: 1
+  lastCommit: '2026-11-26T21:53:12Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T00:56:12.502Z'
+  lastSynchronized: '2026-11-29T00:42:39.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3769098d5b08e23093d6686a7c5bd39c43f30fafbba09ce33dfbf6216ebce89d"
-    releasesEtag: '"c8fdb0ff9b1b306d443ac14d219293cd8f1f6440506ec7a56074c5ca01740e56"'
+    repoEtag: W/"a5d31c1fbb26c9132909bac0e99e253a1306f469d65e70a5a16e28c68e5b6ab5"
+    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
