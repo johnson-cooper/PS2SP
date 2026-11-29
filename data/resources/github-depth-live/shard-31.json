@@ -2474,6 +2474,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/trees-generation",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/trees-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/trees-generation"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: belek666-1",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/belek666-1",
         "keywords": [
@@ -3485,6 +3498,19 @@
           "repository",
           "israpps/Open-PS2-Loader",
           "belek666-1"
+        ]
+      },
+      {
+        "name": "israpps/SoftDev2 — branch: patch-1",
+        "url": "https://github.com/israpps/SoftDev2/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/SoftDev2",
+          "patch-1"
         ]
       },
       {
@@ -57610,6 +57636,36 @@
         ]
       },
       {
+        "name": "israpps/RDB@main — modules/imgdrv",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/imgdrv"
+        ]
+      },
+      {
+        "name": "israpps/SoftDev2@main — installer",
+        "url": "https://github.com/israpps/SoftDev2/tree/main/installer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/SoftDev2",
+          "main",
+          "installer"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR_HDD@no-network — loader",
         "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/no-network/loader",
         "keywords": [
@@ -70092,6 +70148,38 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@test_branch — ps2gl",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/test_branch/ps2gl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "test_branch",
+          "ps2gl",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — samples/shapes/logo_raylib_anim",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/test_branch/samples/shapes/logo_raylib_anim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "test_branch",
+          "samples/shapes/logo_raylib_anim"
+        ]
+      },
+      {
         "name": "miguedevel/Open-PS2-Loader@master — modules/vmc/genvmc",
         "url": "https://github.com/miguedevel/Open-PS2-Loader/tree/master/modules/vmc/genvmc",
         "keywords": [
@@ -76101,6 +76189,21 @@
           "NexusChaser/tyra",
           "187-docker-image-ps2sdk-update",
           "tutorials/07-lighting"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@refactore/optimizations — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/refactore/optimizations/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "refactore/optimizations",
+          "inc/entities/items/tools"
         ]
       },
       {

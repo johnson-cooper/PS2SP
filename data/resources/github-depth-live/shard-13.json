@@ -5607,6 +5607,19 @@
         ]
       },
       {
+        "name": "NexusChaser/tyracraft — branch: gh-pages",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/gh-pages",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "gh-pages"
+        ]
+      },
+      {
         "name": "nicknytko/sly1 — branch: splice-bif",
         "url": "https://github.com/nicknytko/sly1/tree/splice-bif",
         "keywords": [
@@ -25446,6 +25459,36 @@
           "christophermowrey/jak-project",
           "master",
           "goal_src/jak1/pc"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/render",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/render"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/rhi/ffx",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/rhi/ffx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/rhi/ffx"
         ]
       },
       {
@@ -58222,6 +58265,21 @@
         ]
       },
       {
+        "name": "israpps/SoftDev2@patch-1 — launcher-hdd/elf-loader",
+        "url": "https://github.com/israpps/SoftDev2/tree/patch-1/launcher-hdd/elf-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/SoftDev2",
+          "patch-1",
+          "launcher-hdd/elf-loader"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR@704x480 — loader",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/704x480/loader",
         "keywords": [
@@ -76268,6 +76326,21 @@
           "neurocontrarian/PS2Recomp",
           "feature/performance-patch-1",
           "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@fix/water-transparency — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/fix/water-transparency/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "fix/water-transparency",
+          "inc/entities/items/tools"
         ]
       },
       {

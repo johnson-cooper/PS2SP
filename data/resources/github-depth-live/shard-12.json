@@ -3332,6 +3332,19 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus — branch: master",
+        "url": "https://github.com/israpps/prboom-plus/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/prboom-plus",
+          "master"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR — branch: conf_iop_ldr",
         "url": "https://github.com/israpps/wLaunchELF_ISR/tree/conf_iop_ldr",
         "keywords": [
@@ -24381,6 +24394,21 @@
           "chouquette/libsmb2",
           "dce-unfragment-ioctl",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/state_legacy",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/state_legacy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/state_legacy"
         ]
       },
       {
@@ -57743,6 +57771,21 @@
         ]
       },
       {
+        "name": "israpps/SoftDev2@patch-1 — launcher-hdd/payload",
+        "url": "https://github.com/israpps/SoftDev2/tree/patch-1/launcher-hdd/payload",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/SoftDev2",
+          "patch-1",
+          "launcher-hdd/payload"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR_HDD@main — AllowDVDV",
         "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/main/AllowDVDV",
         "keywords": [
@@ -76487,6 +76530,51 @@
           "NexusChaser/tyra",
           "tyrav1-rocket_league",
           "src/samples"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@develop — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/develop/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "develop",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feat/sun-and-moon — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/sun-and-moon/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feat/sun-and-moon",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@refactore/tick-system — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/refactore/tick-system/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "refactore/tick-system",
+          "src/entities/items/tools"
         ]
       },
       {

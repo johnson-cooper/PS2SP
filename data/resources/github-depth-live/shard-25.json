@@ -2422,6 +2422,32 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/player-inventory",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/player-inventory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/player-inventory"
+        ]
+      },
+      {
+        "name": "Dydanbr/tyracraft — branch: feature/terrain-modification",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/terrain-modification",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/terrain-modification"
+        ]
+      },
+      {
         "name": "ecklf/mkps4 — branch: main",
         "url": "https://github.com/ecklf/mkps4/tree/main",
         "keywords": [
@@ -2965,6 +2991,19 @@
           "repository",
           "h4570/tyra",
           "187-docker-image-ps2sdk-update"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/trees-generation",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/trees-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/trees-generation"
         ]
       },
       {
@@ -24583,6 +24622,36 @@
         ]
       },
       {
+        "name": "chudczan/ico-pc@main — port/audio",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/render/tools",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
         "name": "citronalco/OPL-Daily-Builds@master — modules/debug/ps2link",
         "url": "https://github.com/citronalco/OPL-Daily-Builds/tree/master/modules/debug/ps2link",
         "keywords": [
@@ -24715,6 +24784,21 @@
           "closer/PSBBN-Definitive-Project",
           "PSBBN-Definitive-Project-v2.1",
           "assets/neutrino"
+        ]
+      },
+      {
+        "name": "Codiak540/OptiCraftHeritageEdition@3ds-port — src/3ds/tools",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/3ds-port/src/3ds/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Codiak540/OptiCraftHeritageEdition",
+          "3ds-port",
+          "src/3ds/tools"
         ]
       },
       {
@@ -56816,6 +56900,21 @@
         ]
       },
       {
+        "name": "israpps/RDB@main — modules/drvtif",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/drvtif",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/drvtif"
+        ]
+      },
+      {
         "name": "israpps/SMS@original — iop/SMSMAP",
         "url": "https://github.com/israpps/SMS/tree/original/iop/SMSMAP",
         "keywords": [
@@ -70040,6 +70139,23 @@
           "meisei4/ps2gl",
           "experimentation_only",
           "examples/nehe/lesson04"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@main — ps2gl",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/ps2gl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "ps2gl",
+          "gitlink",
+          "submodule"
         ]
       },
       {

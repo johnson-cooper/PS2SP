@@ -1499,6 +1499,19 @@
         ]
       },
       {
+        "name": "Codiak540/OptiCraftHeritageEdition — branch: 3ds-port",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/3ds-port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Codiak540/OptiCraftHeritageEdition",
+          "3ds-port"
+        ]
+      },
+      {
         "name": "codingncaffeine/ps2 — branch: newrebasing",
         "url": "https://github.com/codingncaffeine/ps2/tree/newrebasing",
         "keywords": [
@@ -25128,6 +25141,36 @@
         ]
       },
       {
+        "name": "chudczan/ico-pc@main — port/config",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/config"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/game",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/game"
+        ]
+      },
+      {
         "name": "citronalco/OPL-Daily-Builds@master — labs/lwnbdsvr",
         "url": "https://github.com/citronalco/OPL-Daily-Builds/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -35041,6 +35084,21 @@
           "DiscoStarslayer/pcsx2-reliquary",
           "usb_qt_wip",
           "tests/ctest/x86emitter"
+        ]
+      },
+      {
+        "name": "DiscoStarslayer/proverb@main — loader",
+        "url": "https://github.com/DiscoStarslayer/proverb/tree/main/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DiscoStarslayer/proverb",
+          "main",
+          "loader"
         ]
       },
       {
@@ -57657,6 +57715,21 @@
         ]
       },
       {
+        "name": "israpps/RDB@main — modules/common/lwip-2.0.0",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/common/lwip-2.0.0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/common/lwip-2.0.0"
+        ]
+      },
+      {
         "name": "israpps/SMS@master — utils/Loader",
         "url": "https://github.com/israpps/SMS/tree/master/utils/Loader",
         "keywords": [
@@ -76733,6 +76806,21 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/11-texture-region-repeat"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@fix/water-transparency — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/fix/water-transparency/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "fix/water-transparency",
+          "src/entities/items/tools"
         ]
       },
       {

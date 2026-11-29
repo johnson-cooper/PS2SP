@@ -2461,6 +2461,32 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/menu",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/menu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/menu"
+        ]
+      },
+      {
+        "name": "Dydanbr/tyracraft — branch: readme-update",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/readme-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "readme-update"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: patch-21",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/patch-21",
         "keywords": [
@@ -3017,6 +3043,19 @@
           "repository",
           "gustavocanepa/gt4-decomp",
           "progress"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/camera-manager",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/camera-manager",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/camera-manager"
         ]
       },
       {
@@ -58293,6 +58332,21 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus@master — prboom2",
+        "url": "https://github.com/israpps/prboom-plus/tree/master/prboom2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "master",
+          "prboom2"
+        ]
+      },
+      {
         "name": "israpps/PS2Ident@coh — usbhdfsdfsv",
         "url": "https://github.com/israpps/PS2Ident/tree/coh/usbhdfsdfsv",
         "keywords": [
@@ -58470,6 +58524,21 @@
           "israpps/ps2sdk-ports",
           "sio-cookie",
           "romfs/regress"
+        ]
+      },
+      {
+        "name": "israpps/SoftDev2@main — launcher-hdd/elf-loader",
+        "url": "https://github.com/israpps/SoftDev2/tree/main/launcher-hdd/elf-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/SoftDev2",
+          "main",
+          "launcher-hdd/elf-loader"
         ]
       },
       {
@@ -77058,6 +77127,21 @@
           "NexusChaser/tyra",
           "187-docker-image-ps2sdk-update",
           "tutorials/04-de_dust2"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feat/lighting — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/lighting/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feat/lighting",
+          "src/entities/items/tools"
         ]
       },
       {
@@ -113787,6 +113871,22 @@
           "xz",
           "xz",
           "https://git.tukaani.org/xz.git"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — submodule: ps2gl",
+        "url": "https://github.com/ps2dev/ps2gl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "ps2gl",
+          "https://github.com/ps2dev/ps2gl.git",
+          "test_branch"
         ]
       },
       {

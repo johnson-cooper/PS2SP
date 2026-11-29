@@ -1252,6 +1252,19 @@
         ]
       },
       {
+        "name": "chudczan/ico-pc — branch: main",
+        "url": "https://github.com/chudczan/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "chudczan/ico-pc",
+          "main"
+        ]
+      },
+      {
         "name": "cmivxx/NetherSX2-patch — branch: main",
         "url": "https://github.com/cmivxx/NetherSX2-patch/tree/main",
         "keywords": [
@@ -3199,6 +3212,19 @@
           "repository",
           "guiprav/AthenaEnv",
           "v2.0"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/state-manager",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/state-manager",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/state-manager"
         ]
       },
       {
@@ -5565,6 +5591,19 @@
           "repository",
           "NathanNeurotic/tonyhax",
           "jptest"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/block-compression",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/block-compression",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/block-compression"
         ]
       },
       {
@@ -24571,6 +24610,36 @@
           "christophermowrey/jak-project",
           "fix/jak2-duplicate-right-analog-left",
           "common/global_profiler"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/rhi",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/shaders/test",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/shaders/test"
         ]
       },
       {
@@ -58071,6 +58140,21 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus@ps2 — prboom2/data",
+        "url": "https://github.com/israpps/prboom-plus/tree/ps2/prboom2/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "ps2",
+          "prboom2/data"
+        ]
+      },
+      {
         "name": "israpps/PS2Ident@patch-6 — sysman",
         "url": "https://github.com/israpps/PS2Ident/tree/patch-6/sysman",
         "keywords": [
@@ -58383,6 +58467,21 @@
           "israpps/ps2sdk-ports",
           "v1.0-arcade",
           "romfs/regress"
+        ]
+      },
+      {
+        "name": "israpps/RDB@main — thmon",
+        "url": "https://github.com/israpps/RDB/tree/main/thmon",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "thmon"
         ]
       },
       {
@@ -77451,6 +77550,36 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/09-manual-mode"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/frustum-clipping — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/frustum-clipping/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/frustum-clipping",
+          "inc/3libs/mazegen"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mob-ai — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mob-ai/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mob-ai",
+          "inc/3libs/mazegen"
         ]
       },
       {

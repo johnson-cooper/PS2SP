@@ -1889,6 +1889,19 @@
         ]
       },
       {
+        "name": "DiscoStarslayer/proverb — branch: main",
+        "url": "https://github.com/DiscoStarslayer/proverb/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DiscoStarslayer/proverb",
+          "main"
+        ]
+      },
+      {
         "name": "djpain/retronas — branch: main",
         "url": "https://github.com/djpain/retronas/tree/main",
         "keywords": [
@@ -2978,6 +2991,19 @@
           "repository",
           "GusseDev/HDL-Batch-installer",
           "main"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/physic",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/physic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/physic"
         ]
       },
       {
@@ -5500,6 +5526,45 @@
           "repository",
           "neko68k/ps2rd",
           "gh-pages"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/manual-render-mode",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/manual-render-mode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/manual-render-mode"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/mesh-builder",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mesh-builder",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/mesh-builder"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/mobs",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mobs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/mobs"
         ]
       },
       {
@@ -76886,6 +76951,36 @@
           "NexusChaser/tyra",
           "tyrav1-rocket_league",
           "src/samples/rocket_league"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/block-compression — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/block-compression/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/block-compression",
+          "inc/3libs/mazegen"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@gh-pages — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/gh-pages/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "gh-pages",
+          "inc/entities/items/tools"
         ]
       },
       {

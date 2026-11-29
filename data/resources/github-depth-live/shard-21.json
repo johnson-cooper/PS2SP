@@ -5373,6 +5373,19 @@
         ]
       },
       {
+        "name": "NexusChaser/tyracraft — branch: master",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "master"
+        ]
+      },
+      {
         "name": "nikitalita/OPL-Widescreen-Cheats — branch: nikitalita-patch-1",
         "url": "https://github.com/nikitalita/OPL-Widescreen-Cheats/tree/nikitalita-patch-1",
         "keywords": [
@@ -67152,6 +67165,21 @@
         ]
       },
       {
+        "name": "matias1979/tyracraft@master — inc/entities/items/tools",
+        "url": "https://github.com/matias1979/tyracraft/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matias1979/tyracraft",
+          "master",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@master — goal_src/jak1/levels/demo",
         "url": "https://github.com/mattib1/jak-project/tree/master/goal_src/jak1/levels/demo",
         "keywords": [
@@ -67839,6 +67867,21 @@
           "mehrab-shafae/myMCpp",
           "master",
           "3rdparty/zlib/contrib/iostream3/test"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@main — samples/shapes/logo_raylib_anim",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/shapes/logo_raylib_anim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/shapes/logo_raylib_anim"
         ]
       },
       {
@@ -74241,6 +74284,21 @@
           "NexusChaser/tyra",
           "tyrav1-rocket_league",
           "src/engine/modules"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feat/chunk-update — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/chunk-update/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feat/chunk-update",
+          "src/entities/items/tools"
         ]
       },
       {

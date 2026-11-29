@@ -3332,6 +3332,19 @@
         ]
       },
       {
+        "name": "h4570/tyracraft — branch: develop",
+        "url": "https://github.com/h4570/tyracraft/tree/develop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "develop"
+        ]
+      },
+      {
         "name": "hafis0058-art/pcsx2 — branch: stats_avgvps",
         "url": "https://github.com/hafis0058-art/pcsx2/tree/stats_avgvps",
         "keywords": [
@@ -25628,6 +25641,21 @@
           "closer/PSBBN-Definitive-Project",
           "PSBBN-Definitive-Project-v4.2",
           "games"
+        ]
+      },
+      {
+        "name": "Codiak540/OptiCraftHeritageEdition@main — src/ps2/vu0",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/main/src/ps2/vu0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Codiak540/OptiCraftHeritageEdition",
+          "main",
+          "src/ps2/vu0"
         ]
       },
       {
@@ -57867,6 +57895,21 @@
         ]
       },
       {
+        "name": "israpps/RDB@main — modules/deci2load",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/deci2load",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/deci2load"
+        ]
+      },
+      {
         "name": "israpps/SMS@master — docs",
         "url": "https://github.com/israpps/SMS/tree/master/docs",
         "keywords": [
@@ -69314,6 +69357,21 @@
         ]
       },
       {
+        "name": "Matisiowy/tyracraft@master — inc/3libs/mazegen",
+        "url": "https://github.com/Matisiowy/tyracraft/tree/master/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Matisiowy/tyracraft",
+          "master",
+          "inc/3libs/mazegen"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@mbarsk/jak3-style-darkjak-to-jak2 — common/formatter",
         "url": "https://github.com/mattib1/jak-project/tree/mbarsk/jak3-style-darkjak-to-jak2/common/formatter",
         "keywords": [
@@ -76797,6 +76855,36 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/10-sprite-sheet"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mini-game/mazecraft — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mini-game/mazecraft/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mini-game/mazecraft",
+          "inc/3libs/mazegen"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@gh-pages — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/gh-pages/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "gh-pages",
+          "src/entities/items/tools"
         ]
       },
       {

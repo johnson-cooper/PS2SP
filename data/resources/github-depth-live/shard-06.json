@@ -2435,6 +2435,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/hud",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/hud",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/hud"
+        ]
+      },
+      {
         "name": "edvvienasnas/PS1VModeNeg — branch: force-ntsc",
         "url": "https://github.com/edvvienasnas/PS1VModeNeg/tree/force-ntsc",
         "keywords": [
@@ -2977,6 +2990,19 @@
           "branch",
           "repository",
           "GuiRafaCL/Open-PS2-Loader",
+          "master"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: master",
+        "url": "https://github.com/h4570/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
           "master"
         ]
       },
@@ -24374,6 +24400,21 @@
           "christophermowrey/jak-project",
           "master",
           "goal_src/jak2/levels/demo"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — docs/port",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "docs/port"
         ]
       },
       {
@@ -69732,6 +69773,38 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — raylib",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/raylib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "raylib",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — samples/shapes/collision_area",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/test_branch/samples/shapes/collision_area",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "test_branch",
+          "samples/shapes/collision_area"
+        ]
+      },
+      {
         "name": "MeowBoy326/tyra-engine@master — tutorials/03-minecraft",
         "url": "https://github.com/MeowBoy326/tyra-engine/tree/master/tutorials/03-minecraft",
         "keywords": [
@@ -75756,6 +75829,21 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/05-animation"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/player-inventory — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/player-inventory/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/player-inventory",
+          "src/entities/items/tools"
         ]
       },
       {

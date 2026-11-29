@@ -2175,6 +2175,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/terrain-generation",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/terrain-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/terrain-generation"
+        ]
+      },
+      {
         "name": "EboChain/pcsx2-libretro — branch: newrebase",
         "url": "https://github.com/EboChain/pcsx2-libretro/tree/newrebase",
         "keywords": [
@@ -3277,6 +3290,19 @@
           "repository",
           "israpps/PlayStation2-Basic-BootLoader",
           "gh_pages"
+        ]
+      },
+      {
+        "name": "israpps/prboom-plus — branch: ps2",
+        "url": "https://github.com/israpps/prboom-plus/tree/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/prboom-plus",
+          "ps2"
         ]
       },
       {
@@ -24598,6 +24624,21 @@
           "clagrisenti/jak-project-fork",
           "master",
           "test"
+        ]
+      },
+      {
+        "name": "Codiak540/OptiCraftHeritageEdition@main — src/wii/tools",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/main/src/wii/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Codiak540/OptiCraftHeritageEdition",
+          "main",
+          "src/wii/tools"
         ]
       },
       {
@@ -57157,6 +57198,21 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus@master — prboom2/src",
+        "url": "https://github.com/israpps/prboom-plus/tree/master/prboom2/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "master",
+          "prboom2/src"
+        ]
+      },
+      {
         "name": "israpps/ps2link@new-icons — iop",
         "url": "https://github.com/israpps/ps2link/tree/new-icons/iop",
         "keywords": [
@@ -57349,6 +57405,21 @@
           "israpps/ps2sdk-ports",
           "v1.0-arcade",
           "ode/ode/test"
+        ]
+      },
+      {
+        "name": "israpps/RDB@main — modules/tifinet",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/tifinet",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/tifinet"
         ]
       },
       {
@@ -69757,6 +69828,36 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples/models/mesh_deform",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/models/mesh_deform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/models/mesh_deform"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — samples/shapes/basic_shapes",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/test_branch/samples/shapes/basic_shapes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "test_branch",
+          "samples/shapes/basic_shapes"
+        ]
+      },
+      {
         "name": "michaelizatt/PSBBN-Definitive-English-Patch@main — games",
         "url": "https://github.com/michaelizatt/PSBBN-Definitive-English-Patch/tree/main/games",
         "keywords": [
@@ -75826,6 +75927,21 @@
           "NexusChaser/tyra",
           "develop",
           "tutorials/01-hello"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@master — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "master",
+          "inc/entities/items/tools"
         ]
       },
       {

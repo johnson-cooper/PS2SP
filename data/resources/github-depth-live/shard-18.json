@@ -3332,6 +3332,32 @@
         ]
       },
       {
+        "name": "h4570/tyracraft — branch: feature/main-menu",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/main-menu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/main-menu"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: terrain-generation",
+        "url": "https://github.com/h4570/tyracraft/tree/terrain-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "terrain-generation"
+        ]
+      },
+      {
         "name": "hafis0058-art/pcsx2 — branch: 2.6.x",
         "url": "https://github.com/hafis0058-art/pcsx2/tree/2.6.x",
         "keywords": [
@@ -4941,6 +4967,19 @@
           "repository",
           "mathewbeall/firmware",
           "feat/updatePicoSDK2-1-1"
+        ]
+      },
+      {
+        "name": "MatthewBlenk/bully-ps2-16x10 — branch: main",
+        "url": "https://github.com/MatthewBlenk/bully-ps2-16x10/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MatthewBlenk/bully-ps2-16x10",
+          "main"
         ]
       },
       {
@@ -24655,6 +24694,21 @@
           "christophermowrey/jak-project",
           "master",
           "lsp"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/platform",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/platform"
         ]
       },
       {
@@ -44869,6 +44923,21 @@
         ]
       },
       {
+        "name": "felipe13yt/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/felipe13yt/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "felipe13yt/tyracraft",
+          "master",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "fengjixuchui/okhi@main — stuff/espcode/managed_components/espressif__esp_modem/examples/pppos_client",
         "url": "https://github.com/fengjixuchui/okhi/tree/main/stuff/espcode/managed_components/espressif__esp_modem/examples/pppos_client",
         "keywords": [
@@ -56964,6 +57033,21 @@
           "israpps/ps2sdk-ports",
           "sio-cookie",
           "sdlmixer/test"
+        ]
+      },
+      {
+        "name": "israpps/RDB@main — modules/deci2dru",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/deci2dru",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/deci2dru"
         ]
       },
       {
@@ -69291,6 +69375,21 @@
         ]
       },
       {
+        "name": "Matisiowy/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/Matisiowy/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Matisiowy/tyracraft",
+          "master",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@mbarsk/jak3-style-darkjak-to-jak2 — custom_assets",
         "url": "https://github.com/mattib1/jak-project/tree/mbarsk/jak3-style-darkjak-to-jak2/custom_assets",
         "keywords": [
@@ -69907,6 +70006,21 @@
           "meisei4/ps2gl",
           "proper_pvc_no_lights",
           "examples/logo"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@main — samples/models/models",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/models/models",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/models/models"
         ]
       },
       {
@@ -76073,6 +76187,21 @@
           "NexusChaser/tyra",
           "tyrav1-develop",
           "src/samples/rocket_league"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mini-game/mazecraft — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mini-game/mazecraft/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mini-game/mazecraft",
+          "src/entities/items/tools"
         ]
       },
       {

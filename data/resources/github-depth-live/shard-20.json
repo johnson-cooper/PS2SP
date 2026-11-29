@@ -5594,6 +5594,19 @@
         ]
       },
       {
+        "name": "NexusChaser/tyracraft — branch: feat/lighting",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/lighting",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feat/lighting"
+        ]
+      },
+      {
         "name": "nghiadhd/psx-pi-smbshare — branch: master",
         "url": "https://github.com/nghiadhd/psx-pi-smbshare/tree/master",
         "keywords": [
@@ -40786,6 +40799,21 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft@feature/player — inc/entities/items/tools",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/player/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dydanbr/tyracraft",
+          "feature/player",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
         "name": "EboChain/pcsx2-libretro@ee-on-libretro-thread — 3rdparty/fmt/fmt",
         "url": "https://github.com/EboChain/pcsx2-libretro/tree/ee-on-libretro-thread/3rdparty/fmt/fmt",
         "keywords": [
@@ -40907,6 +40935,21 @@
           "ecklf/mkps4",
           "main",
           "apps/mkps4-gui"
+        ]
+      },
+      {
+        "name": "edersonRB/tyracraft@master — inc/entities/items/tools",
+        "url": "https://github.com/edersonRB/tyracraft/tree/master/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "edersonRB/tyracraft",
+          "master",
+          "inc/entities/items/tools"
         ]
       },
       {

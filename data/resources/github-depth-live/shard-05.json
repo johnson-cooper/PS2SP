@@ -2721,6 +2721,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/physic",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/physic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/physic"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: 1.0.0-OSDLng",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/1.0.0-OSDLng",
         "keywords": [
@@ -5526,6 +5539,32 @@
           "repository",
           "NathanNeurotic/ssb-decomp-re",
           "fix/pink-iop-preserve-hang"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/multi-texture-support",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/multi-texture-support",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/multi-texture-support"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/slabs",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/slabs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/slabs"
         ]
       },
       {
@@ -25118,6 +25157,51 @@
           "christophermowrey/jak-project",
           "master",
           "game/sound"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — docs/textures",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/docs/textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "docs/textures"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/data",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/data"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/test",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/test"
         ]
       },
       {
@@ -75487,6 +75571,36 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/03-minecraft"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@develop — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/develop/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "develop",
+          "inc/3libs/mazegen"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@refactore/optimizations — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/refactore/optimizations/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "refactore/optimizations",
+          "src/entities/items/tools"
         ]
       },
       {

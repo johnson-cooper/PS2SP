@@ -3150,6 +3150,19 @@
         ]
       },
       {
+        "name": "h4570/tyracraft — branch: feature/player-inventory",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/player-inventory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/player-inventory"
+        ]
+      },
+      {
         "name": "HappyMay2003/CheatDevicePS2 — branch: sys2x6",
         "url": "https://github.com/HappyMay2003/CheatDevicePS2/tree/sys2x6",
         "keywords": [
@@ -42815,6 +42828,21 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft@feature/player — res/meshes/tools",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/player/res/meshes/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dydanbr/tyracraft",
+          "feature/player",
+          "res/meshes/tools"
+        ]
+      },
+      {
         "name": "EboChain/pcsx2-libretro@higher-samplerate — 3rdparty/zlib/examples",
         "url": "https://github.com/EboChain/pcsx2-libretro/tree/higher-samplerate/3rdparty/zlib/examples",
         "keywords": [
@@ -58882,6 +58910,21 @@
           "israpps/pfsshell",
           "master",
           "subprojects/fakeps2sdk"
+        ]
+      },
+      {
+        "name": "israpps/prboom-plus@master — prboom2/data",
+        "url": "https://github.com/israpps/prboom-plus/tree/master/prboom2/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "master",
+          "prboom2/data"
         ]
       },
       {
@@ -76561,6 +76604,51 @@
           "NexusChaser/tyra",
           "develop",
           "template"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/manual-render-mode — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/manual-render-mode/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/manual-render-mode",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mesh-builder — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mesh-builder/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mesh-builder",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mobs — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mobs/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mobs",
+          "src/entities/items/tools"
         ]
       },
       {

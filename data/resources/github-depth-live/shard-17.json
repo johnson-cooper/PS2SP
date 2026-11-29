@@ -2344,6 +2344,32 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/chunck-manager",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/chunck-manager",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/chunck-manager"
+        ]
+      },
+      {
+        "name": "Dydanbr/tyracraft — branch: feature/renderer-optimizations",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/renderer-optimizations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/renderer-optimizations"
+        ]
+      },
+      {
         "name": "Edson-Souza/AthenaEnv-osd-menu-ps2 — branch: v4-mpeg-video",
         "url": "https://github.com/Edson-Souza/AthenaEnv-osd-menu-ps2/tree/v4-mpeg-video",
         "keywords": [
@@ -5760,6 +5786,19 @@
           "repository",
           "NexusChaser/tyra",
           "master"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: refactore/optimizations",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/refactore/optimizations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "refactore/optimizations"
         ]
       },
       {
@@ -57818,6 +57857,21 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus@ps2 — prboom2",
+        "url": "https://github.com/israpps/prboom-plus/tree/ps2/prboom2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "ps2",
+          "prboom2"
+        ]
+      },
+      {
         "name": "israpps/ps2_drivers@patch-1 — samples",
         "url": "https://github.com/israpps/ps2_drivers/tree/patch-1/samples",
         "keywords": [
@@ -71038,6 +71092,21 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples/shapes/cube",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/shapes/cube",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/shapes/cube"
+        ]
+      },
+      {
         "name": "MidnightChems/sly1@main — scripts",
         "url": "https://github.com/MidnightChems/sly1/tree/main/scripts",
         "keywords": [
@@ -77148,6 +77217,111 @@
           "NexusChaser/tyra",
           "master",
           "tutorials/08-skybox-debug"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/frustum-clipping — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/frustum-clipping/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/frustum-clipping",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/mob-ai — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mob-ai/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/mob-ai",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/multi-texture-support — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/multi-texture-support/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/multi-texture-support",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/particles — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/particles/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/particles",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/settings-service — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/settings-service/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/settings-service",
+          "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/slabs — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/slabs/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/slabs",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/third-person-cam — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/third-person-cam/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/third-person-cam",
+          "inc/entities/items/tools"
         ]
       },
       {

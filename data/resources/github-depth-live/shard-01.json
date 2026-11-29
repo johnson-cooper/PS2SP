@@ -2136,6 +2136,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/collision-detection",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/collision-detection",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/collision-detection"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: more-printf",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/more-printf",
         "keywords": [
@@ -2705,6 +2718,19 @@
           "repository",
           "Guilt3d/jak-project",
           "w/type-pass-2"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/terrain-generation",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/terrain-generation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/terrain-generation"
         ]
       },
       {
@@ -5266,6 +5292,19 @@
           "repository",
           "NexusChaser/tyra",
           "tyrav1-rocket_league"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feat/chunk-update",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/chunk-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feat/chunk-update"
         ]
       },
       {
@@ -24650,6 +24689,21 @@
           "christophermowrey/jak-project",
           "master",
           "goalc"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/shaders",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/shaders"
         ]
       },
       {
@@ -57708,6 +57762,51 @@
         ]
       },
       {
+        "name": "israpps/RDB@main — modules/common/lwip-2.0.0/src/netif/ppp/polarssl",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/common/lwip-2.0.0/src/netif/ppp/polarssl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/common/lwip-2.0.0/src/netif/ppp/polarssl"
+        ]
+      },
+      {
+        "name": "israpps/RDB@main — RDB-UIF",
+        "url": "https://github.com/israpps/RDB/tree/main/RDB-UIF",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "RDB-UIF"
+        ]
+      },
+      {
+        "name": "israpps/SoftDev2@main — launcher-hdd/payload",
+        "url": "https://github.com/israpps/SoftDev2/tree/main/launcher-hdd/payload",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/SoftDev2",
+          "main",
+          "launcher-hdd/payload"
+        ]
+      },
+      {
         "name": "israpps/wLaunchELF_ISR_HDD@no-network — oldlibs/ps2ftpd",
         "url": "https://github.com/israpps/wLaunchELF_ISR_HDD/tree/no-network/oldlibs/ps2ftpd",
         "keywords": [
@@ -69620,6 +69719,21 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples/shapes/basic_shapes",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/shapes/basic_shapes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/shapes/basic_shapes"
+        ]
+      },
+      {
         "name": "MerchantISO/TonyHawksProStrcpy@main — Playstation 2/Tony Hawk's Pro Skater 4",
         "url": "https://github.com/MerchantISO/TonyHawksProStrcpy/tree/main/Playstation%202/Tony%20Hawk's%20Pro%20Skater%204",
         "keywords": [
@@ -75440,6 +75554,21 @@
           "NexusChaser/tyra",
           "tyrav1-develop",
           "src/samples/floors"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "master",
+          "src/entities/items/tools"
         ]
       },
       {

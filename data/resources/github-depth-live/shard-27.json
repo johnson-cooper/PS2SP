@@ -2396,6 +2396,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: develop",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/develop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "develop"
+        ]
+      },
+      {
         "name": "eclipsebladestudio/AthenaEnv-H264 — branch: main",
         "url": "https://github.com/eclipsebladestudio/AthenaEnv-H264/tree/main",
         "keywords": [
@@ -2952,6 +2965,19 @@
           "repository",
           "gustavocanepa/gt4-decomp",
           "gemini/audio-and-matches"
+        ]
+      },
+      {
+        "name": "gymzatan/Digital-Devil-Saga-First-Person — branch: main",
+        "url": "https://github.com/gymzatan/Digital-Devil-Saga-First-Person/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gymzatan/Digital-Devil-Saga-First-Person",
+          "main"
         ]
       },
       {
@@ -5175,6 +5201,19 @@
           "repository",
           "NathanNeurotic/wOPL",
           "wOPL-base"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: fix/water-transparency",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/fix/water-transparency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "fix/water-transparency"
         ]
       },
       {
@@ -24649,6 +24688,36 @@
           "christophermowrey/jak-project",
           "fix/jak2-duplicate-right-analog-left",
           "goalc"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/input",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/ui",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/ui"
         ]
       },
       {
@@ -58043,6 +58112,21 @@
           "israpps/PlayStation2-Basic-BootLoader",
           "awaken1ng-kpatch",
           "embed/iop"
+        ]
+      },
+      {
+        "name": "israpps/prboom-plus@master — prboom2/doc",
+        "url": "https://github.com/israpps/prboom-plus/tree/master/prboom2/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "master",
+          "prboom2/doc"
         ]
       },
       {

@@ -2773,6 +2773,19 @@
         ]
       },
       {
+        "name": "h4570/tyracraft — branch: feature/terrain-modification",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/terrain-modification",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/terrain-modification"
+        ]
+      },
+      {
         "name": "hafis0058-art/pcsx2 — branch: 1.0",
         "url": "https://github.com/hafis0058-art/pcsx2/tree/1.0",
         "keywords": [
@@ -5110,6 +5123,71 @@
           "repository",
           "NathanNeurotic/ssb-decomp-re",
           "test/mass-device-discovery-parity"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/frustum-clipping",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/frustum-clipping",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/frustum-clipping"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/mob-ai",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mob-ai",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/mob-ai"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/particles",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/particles",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/particles"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/settings-service",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/settings-service",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/settings-service"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/third-person-cam",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/third-person-cam",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/third-person-cam"
         ]
       },
       {
@@ -23979,6 +24057,21 @@
         ]
       },
       {
+        "name": "chudczan/ico-pc@main — port/math",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/math",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/math"
+        ]
+      },
+      {
         "name": "citronalco/OPL-Daily-Builds@master — modules/bdmevent",
         "url": "https://github.com/citronalco/OPL-Daily-Builds/tree/master/modules/bdmevent",
         "keywords": [
@@ -24051,6 +24144,21 @@
           "clagrisenti/jak-project-fork",
           "master",
           "common/formatter"
+        ]
+      },
+      {
+        "name": "Codiak540/OptiCraftHeritageEdition@main — src/client",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/main/src/client",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Codiak540/OptiCraftHeritageEdition",
+          "main",
+          "src/client"
         ]
       },
       {
@@ -46968,6 +47076,21 @@
         ]
       },
       {
+        "name": "gmh5225/raylib4PlayStation2@main — samples/shapes/logo_raylib_anim",
+        "url": "https://github.com/gmh5225/raylib4PlayStation2/tree/main/samples/shapes/logo_raylib_anim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/raylib4PlayStation2",
+          "main",
+          "samples/shapes/logo_raylib_anim"
+        ]
+      },
+      {
         "name": "gmh5225/TonyHawksProStrcpy@main — Xbox 360",
         "url": "https://github.com/gmh5225/TonyHawksProStrcpy/tree/main/Xbox%20360",
         "keywords": [
@@ -49202,6 +49325,21 @@
           "GustavoFurtad2/tyra",
           "tests",
           "tutorials/05-animation"
+        ]
+      },
+      {
+        "name": "gymzatan/Digital-Devil-Saga-First-Person@main — tools",
+        "url": "https://github.com/gymzatan/Digital-Devil-Saga-First-Person/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gymzatan/Digital-Devil-Saga-First-Person",
+          "main",
+          "tools"
         ]
       },
       {
@@ -56350,6 +56488,21 @@
           "israpps/ps2sdk-ports",
           "sdl_sane_iop",
           "sdlmixer"
+        ]
+      },
+      {
+        "name": "israpps/RDB@main — modules/common/lwip-2.0.0/src/apps",
+        "url": "https://github.com/israpps/RDB/tree/main/modules/common/lwip-2.0.0/src/apps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/RDB",
+          "main",
+          "modules/common/lwip-2.0.0/src/apps"
         ]
       },
       {
@@ -68064,6 +68217,21 @@
         ]
       },
       {
+        "name": "matias1979/tyracraft@master — src/entities/items/tools",
+        "url": "https://github.com/matias1979/tyracraft/tree/master/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matias1979/tyracraft",
+          "master",
+          "src/entities/items/tools"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@master — game",
         "url": "https://github.com/mattib1/jak-project/tree/master/game",
         "keywords": [
@@ -75003,6 +75171,21 @@
           "NexusChaser/tyra",
           "tyrav1-develop",
           "src/engine/loaders"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feat/chunk-update — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/chunk-update/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feat/chunk-update",
+          "inc/entities/items/tools"
         ]
       },
       {

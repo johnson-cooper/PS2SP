@@ -2422,6 +2422,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/font-support",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/font-support",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/font-support"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: patch-1",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/patch-1",
         "keywords": [
@@ -69664,6 +69677,21 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples/shapes/mix",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/shapes/mix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/shapes/mix"
+        ]
+      },
+      {
         "name": "MerchantISO/TonyHawksProStrcpy@main — Gamecube",
         "url": "https://github.com/MerchantISO/TonyHawksProStrcpy/tree/main/Gamecube",
         "keywords": [
@@ -75362,6 +75390,21 @@
           "NexusChaser/tyra",
           "tyrav1-rocket_league",
           "src/engine/include/modules"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/block-compression — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/block-compression/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/block-compression",
+          "inc/entities/items/tools"
         ]
       },
       {

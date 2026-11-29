@@ -2084,6 +2084,19 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/migration-to-tyrav2",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/migration-to-tyrav2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/migration-to-tyrav2"
+        ]
+      },
+      {
         "name": "EboChain/pcsx2-libretro — branch: newrebasing",
         "url": "https://github.com/EboChain/pcsx2-libretro/tree/newrebasing",
         "keywords": [
@@ -2809,6 +2822,19 @@
           "repository",
           "Guilt3d/jak-project",
           "master"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: readme-update",
+        "url": "https://github.com/h4570/tyracraft/tree/readme-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "readme-update"
         ]
       },
       {
@@ -24712,6 +24738,51 @@
         ]
       },
       {
+        "name": "chudczan/ico-pc@main — port/null",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/null"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/rhi/ffx/sc",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/rhi/ffx/sc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/rhi/ffx/sc"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — tools/test/vu1",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/tools/test/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "tools/test/vu1"
+        ]
+      },
+      {
         "name": "citronalco/OPL-Daily-Builds@master — labs/opltestiso/ee",
         "url": "https://github.com/citronalco/OPL-Daily-Builds/tree/master/labs/opltestiso/ee",
         "keywords": [
@@ -24874,6 +24945,21 @@
           "closer/PSBBN-Definitive-Project",
           "main",
           "games"
+        ]
+      },
+      {
+        "name": "Codiak540/OptiCraftHeritageEdition@3ds-port — src/client",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/3ds-port/src/client",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Codiak540/OptiCraftHeritageEdition",
+          "3ds-port",
+          "src/client"
         ]
       },
       {
@@ -57339,6 +57425,21 @@
         ]
       },
       {
+        "name": "israpps/prboom-plus@ps2 — prboom2/doc",
+        "url": "https://github.com/israpps/prboom-plus/tree/ps2/prboom2/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "ps2",
+          "prboom2/doc"
+        ]
+      },
+      {
         "name": "israpps/protopwn@main — kpatch",
         "url": "https://github.com/israpps/protopwn/tree/main/kpatch",
         "keywords": [
@@ -70712,6 +70813,53 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples/models/mesh_gen",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/models/mesh_gen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/models/mesh_gen"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@main — samples/models/models_indexed",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples/models/models_indexed",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples/models/models_indexed"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — raylib",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/test_branch/raylib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "test_branch",
+          "raylib",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "MerchantISO/TonyHawksProStrcpy@main — Xbox 360",
         "url": "https://github.com/MerchantISO/TonyHawksProStrcpy/tree/main/Xbox%20360",
         "keywords": [
@@ -76896,6 +77044,51 @@
           "NexusChaser/tyra",
           "master",
           "demo/inc/states/game"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/save-game — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/save-game/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/save-game",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/terrain-generation — src/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/terrain-generation/src/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/terrain-generation",
+          "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@master — inc/3libs/mazegen",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/master/inc/3libs/mazegen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "master",
+          "inc/3libs/mazegen"
         ]
       },
       {

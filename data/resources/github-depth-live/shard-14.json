@@ -1460,6 +1460,19 @@
         ]
       },
       {
+        "name": "Codiak540/OptiCraftHeritageEdition — branch: main",
+        "url": "https://github.com/Codiak540/OptiCraftHeritageEdition/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Codiak540/OptiCraftHeritageEdition",
+          "main"
+        ]
+      },
+      {
         "name": "codingncaffeine/ps2 — branch: parallel-gs",
         "url": "https://github.com/codingncaffeine/ps2/tree/parallel-gs",
         "keywords": [
@@ -3293,6 +3306,19 @@
         ]
       },
       {
+        "name": "gmh5225/raylib4PlayStation2 — branch: main",
+        "url": "https://github.com/gmh5225/raylib4PlayStation2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gmh5225/raylib4PlayStation2",
+          "main"
+        ]
+      },
+      {
         "name": "gnaomo/Open-PS2-Loader — branch: main",
         "url": "https://github.com/gnaomo/Open-PS2-Loader/tree/main",
         "keywords": [
@@ -3407,6 +3433,19 @@
           "repository",
           "GustavoFurtad2/tyra",
           "tests"
+        ]
+      },
+      {
+        "name": "h4570/tyracraft — branch: feature/migration-to-tyrav2",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/migration-to-tyrav2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/migration-to-tyrav2"
         ]
       },
       {
@@ -47628,6 +47667,21 @@
           "gmh5225/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__mdns/examples/query_advertise"
+        ]
+      },
+      {
+        "name": "gmh5225/raylib4PlayStation2@main — samples",
+        "url": "https://github.com/gmh5225/raylib4PlayStation2/tree/main/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/raylib4PlayStation2",
+          "main",
+          "samples"
         ]
       },
       {

@@ -3176,6 +3176,19 @@
         ]
       },
       {
+        "name": "h4570/tyracraft — branch: feature/hud",
+        "url": "https://github.com/h4570/tyracraft/tree/feature/hud",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "h4570/tyracraft",
+          "feature/hud"
+        ]
+      },
+      {
         "name": "helworks/helengine-demo-disc — branch: codex/main-menu-footer-identity",
         "url": "https://github.com/helworks/helengine-demo-disc/tree/codex/main-menu-footer-identity",
         "keywords": [
@@ -4957,6 +4970,19 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2 — branch: main",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "meisei4/raylib4PlayStation2",
+          "main"
+        ]
+      },
+      {
         "name": "memecode/libsmb2 — branch: fix-issue-404",
         "url": "https://github.com/memecode/libsmb2/tree/fix-issue-404",
         "keywords": [
@@ -5682,6 +5708,32 @@
           "repository",
           "neurocontrarian/PS2Recomp",
           "docs/recomp-json"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: develop",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/develop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "develop"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feat/sun-and-moon",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feat/sun-and-moon",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feat/sun-and-moon"
         ]
       },
       {
@@ -24893,6 +24945,36 @@
           "christophermowrey/jak-project",
           "fix/jak2-duplicate-right-analog-left",
           "goal_src/jak2/levels/demo"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/save",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/save"
         ]
       },
       {
@@ -58526,6 +58608,21 @@
           "israpps/PlayStation2-Basic-BootLoader",
           "system2x6",
           "embed"
+        ]
+      },
+      {
+        "name": "israpps/prboom-plus@ps2 — prboom2/src",
+        "url": "https://github.com/israpps/prboom-plus/tree/ps2/prboom2/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/prboom-plus",
+          "ps2",
+          "prboom2/src"
         ]
       },
       {

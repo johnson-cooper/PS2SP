@@ -2266,6 +2266,32 @@
         ]
       },
       {
+        "name": "Dydanbr/tyracraft — branch: feature/tools",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/feature/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "feature/tools"
+        ]
+      },
+      {
+        "name": "Dydanbr/tyracraft — branch: master",
+        "url": "https://github.com/Dydanbr/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dydanbr/tyracraft",
+          "master"
+        ]
+      },
+      {
         "name": "EboChain/pcsx2-libretro — branch: ee-on-libretro-thread",
         "url": "https://github.com/EboChain/pcsx2-libretro/tree/ee-on-libretro-thread",
         "keywords": [
@@ -2432,6 +2458,19 @@
           "repository",
           "feiyunwill/PS2Recomp",
           "main"
+        ]
+      },
+      {
+        "name": "felipe13yt/tyracraft — branch: master",
+        "url": "https://github.com/felipe13yt/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "felipe13yt/tyracraft",
+          "master"
         ]
       },
       {
@@ -4606,6 +4645,19 @@
         ]
       },
       {
+        "name": "Matisiowy/tyracraft — branch: master",
+        "url": "https://github.com/Matisiowy/tyracraft/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Matisiowy/tyracraft",
+          "master"
+        ]
+      },
+      {
         "name": "MaxwellBo/PS2IODB — branch: bugfix/mymc++-icon-fixes",
         "url": "https://github.com/MaxwellBo/PS2IODB/tree/bugfix/mymc%2B%2B-icon-fixes",
         "keywords": [
@@ -5539,6 +5591,19 @@
           "repository",
           "NexusChaser/tyra",
           "tyrav1-develop"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft — branch: feature/mini-game/mazecraft",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/mini-game/mazecraft",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NexusChaser/tyracraft",
+          "feature/mini-game/mazecraft"
         ]
       },
       {
@@ -24031,6 +24096,21 @@
           "ChickenHin/pcsx2",
           "master",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "chudczan/ico-pc@main — port/save/tools",
+        "url": "https://github.com/chudczan/ico-pc/tree/main/port/save/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chudczan/ico-pc",
+          "main",
+          "port/save/tools"
         ]
       },
       {
@@ -69092,6 +69172,21 @@
         ]
       },
       {
+        "name": "meisei4/raylib4PlayStation2@main — samples",
+        "url": "https://github.com/meisei4/raylib4PlayStation2/tree/main/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "samples"
+        ]
+      },
+      {
         "name": "MidnightChems/sly1@main — reference",
         "url": "https://github.com/MidnightChems/sly1/tree/main/reference",
         "keywords": [
@@ -74987,6 +75082,21 @@
           "NexusChaser/tyra",
           "tyrav1-rocket_league",
           "src/engine/loaders"
+        ]
+      },
+      {
+        "name": "NexusChaser/tyracraft@feature/player-inventory — inc/entities/items/tools",
+        "url": "https://github.com/NexusChaser/tyracraft/tree/feature/player-inventory/inc/entities/items/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NexusChaser/tyracraft",
+          "feature/player-inventory",
+          "inc/entities/items/tools"
         ]
       },
       {
