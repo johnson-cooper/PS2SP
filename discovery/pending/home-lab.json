@@ -1,0 +1,16 @@
+{
+  "repository": "JASMEHRR/home-lab",
+  "repositoryId": "1470717174",
+  "url": "https://github.com/JASMEHRR/home-lab",
+  "description": "PS2 Home Lab: EyeToy camera, Buzz buzzers and a posture coach on Windows",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-11-29T20:55:22.739Z",
+  "checkedAt": "2026-11-29T20:55:22.739Z"
+}
