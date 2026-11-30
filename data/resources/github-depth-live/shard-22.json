@@ -3358,6 +3358,32 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.125.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.125.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.125.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.64.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.64.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.64.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/psx-pi-smbshare — branch: master",
         "url": "https://github.com/Jay-Jay-OPL/psx-pi-smbshare/tree/master",
         "keywords": [
@@ -61140,6 +61166,66 @@
           "Jay-Jay-OPL/newlib",
           "cr-0x5f1",
           "winsup/mingw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cr-0x9d — winsup/cygwin/regexp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cr-0x9d/winsup/cygwin/regexp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cr-0x9d",
+          "winsup/cygwin/regexp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-1-3-8-1 — winsup/w32api",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-1-3-8-1/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-1-3-8-1",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-acl — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-acl/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-acl",
+          "newlib/libm/mathfp"
         ]
       },
       {

@@ -4190,6 +4190,58 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.248.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.248.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.248.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.31.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.31.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.31.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.44.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.44.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.44.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.90.2.1.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.90.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.90.2.1.4"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2rd — branch: test",
         "url": "https://github.com/Jay-Jay-OPL/ps2rd/tree/test",
         "keywords": [
@@ -61200,6 +61252,51 @@
           "Jay-Jay-OPL/lwip",
           "master",
           "test/fuzz"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — winsup",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "newlib/libm/mathfp"
         ]
       },
       {

@@ -3488,6 +3488,19 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.1042.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.1042.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.1042.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.13.10",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.13.10",
         "keywords": [
@@ -3498,6 +3511,32 @@
           "repository",
           "Jay-Jay-OPL/newlib",
           "unlabeled-1.13.10"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.1370.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.1370.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.1370.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.69.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.69.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.69.4"
         ]
       },
       {
@@ -60153,6 +60192,126 @@
           "Jay-Jay-OPL/newlib",
           "cr-0x9b",
           "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cv-branch-2 — winsup/testsuite",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch-2/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch-2",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-1-3-6-4 — winsup/w32api",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-1-3-6-4/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-1-3-6-4",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — libgloss/m68k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — libgloss/pa",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/pa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-64bit-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-64bit-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-64bit-branch — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-64bit-branch/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-64bit-branch",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — newlib",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "newlib"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — libgloss/m68k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "libgloss/m68k"
         ]
       },
       {

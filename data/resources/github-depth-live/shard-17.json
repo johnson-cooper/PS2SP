@@ -3696,6 +3696,32 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.120.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.120.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.120.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.135.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.135.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.135.4"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.15.10",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.15.10",
         "keywords": [
@@ -3719,6 +3745,58 @@
           "repository",
           "Jay-Jay-OPL/newlib",
           "unlabeled-1.18.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.23.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.23.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.23.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.32.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.32.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.32.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.35.12",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.35.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.35.12"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.90.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.90.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.90.2"
         ]
       },
       {
@@ -61863,6 +61941,81 @@
           "repository internals",
           "Jay-Jay-OPL/newlib",
           "cagney_writestrings-20030508-branch",
+          "include/mpw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygnus — include/mpw",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygnus/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygnus",
+          "include/mpw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — libgloss/or1k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-64bit-branch — winsup",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-64bit-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-64bit-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — winsup/cygserver",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ezannoni_pie-20040323-branch — include/mpw",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ezannoni_pie-20040323-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ezannoni_pie-20040323-branch",
           "include/mpw"
         ]
       },

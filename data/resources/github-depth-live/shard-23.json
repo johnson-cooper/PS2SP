@@ -3813,6 +3813,45 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.106.8",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.106.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.106.8"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.23.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.23.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.23.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.52.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.52.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.52.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2sdk-ports — branch: master",
         "url": "https://github.com/Jay-Jay-OPL/ps2sdk-ports/tree/master",
         "keywords": [
@@ -63137,6 +63176,36 @@
           "Jay-Jay-OPL/newlib",
           "cgf-deleteme",
           "winsup/cygwin/regexp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cv-branch-2 — winsup/mingw/mingwex/gdtoa",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch-2/winsup/mingw/mingwex/gdtoa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch-2",
+          "winsup/mingw/mingwex/gdtoa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — winsup/doc",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "winsup/doc"
         ]
       },
       {

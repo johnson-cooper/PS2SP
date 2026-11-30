@@ -3709,6 +3709,45 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.134.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.134.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.134.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.22.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.22.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.22.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.65.12",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.65.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.65.12"
+        ]
+      },
+      {
         "name": "JDHalfrack/pcsx2 — branch: 2.6.x",
         "url": "https://github.com/JDHalfrack/pcsx2/tree/2.6.x",
         "keywords": [
@@ -61561,6 +61600,66 @@
           "Jay-Jay-OPL/newlib",
           "cr-0x5f1",
           "winsup/doc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — libgloss/hp74x",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — libgloss/pa",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "libgloss/pa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — libgloss/hp74x",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — libgloss/pa",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "libgloss/pa"
         ]
       },
       {
