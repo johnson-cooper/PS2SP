@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 5
   forks: 0
-  lastCommit: '2026-11-25T20:36:04Z'
+  lastCommit: '2026-11-29T16:19:52Z'
 latestRelease:
-  tag: v0.1
-  name: Rebloom 0.1
-  publishedAt: '2026-11-24T21:30:11Z'
+  tag: v0.2
+  name: Rebloom 0.2
+  publishedAt: '2026-11-29T05:46:54Z'
   url: >-
-    https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/tag/v0.1
+    https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/tag/v0.2
 activity:
-  lastSynchronized: '2026-11-25T22:35:26.588Z'
+  lastSynchronized: '2026-11-30T22:38:49.303Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e95ee7dc0d4867b1145f68c6ebae173f3e111f88b1d8f38c8448b329a5ff1013"
-    releasesEtag: W/"9ce9b5b6bfe6d0a808adab2b404094f1f9ddd7a63d1fd1427aec2f857bacee0b"
+    repoEtag: W/"a72b4cea67a8e402c2da305f5a3ac263f97c14dc35912c0e63693a6613933baf"
+    releasesEtag: W/"3b463b1b3399ca49ee25ea70b4184aca1177dcbc82bcd322b45ef54e07594d26"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

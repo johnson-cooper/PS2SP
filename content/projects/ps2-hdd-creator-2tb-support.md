@@ -21,7 +21,7 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-11-14T18:40:39Z'
+  lastCommit: '2026-11-29T13:46:14Z'
 latestRelease:
   tag: Version_1.0_x64
   name: PS2_HDD_CREATOR_v1.0_Win64
@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/R3BU1LD/PS2-HDD-CREATOR-2TB-Support/releases/tag/Version_1.0_x64
 activity:
-  lastSynchronized: '2026-11-25T22:34:42.421Z'
+  lastSynchronized: '2026-11-30T22:38:02.084Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f3cf1e3b8c142581b87f7924f834b843aee3eac5cf53f86af41a117b6a3baba"
-    releasesEtag: W/"27f10b7252d6bb30b80b6c5891b2e269704c78cf6e53f42d16368ff1ceb1bce2"
+    repoEtag: W/"bec6661169a035bcda78e3dc57da185c980b7c44f5f346b01df58ebfdcc63530"
+    releasesEtag: W/"7f38f5677a5a0bc73d826853b70c95c977dbc38c1438d9dacb7efc3b4aa2c1fc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

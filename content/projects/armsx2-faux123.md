@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-14T21:49:07Z'
   url: 'https://github.com/faux123/ARMSX2/releases/tag/panvk-roaa-test1'
 activity:
-  lastSynchronized: '2026-11-25T22:32:47.926Z'
+  lastSynchronized: '2026-11-30T22:36:04.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3743f4f1f5c1ca04214365dceae48c865e4a7c909e8edf50960f46fabca32b2b"
-    releasesEtag: W/"c46e3d8f236b5a7ed688fecc755404098f7cc678fd5ac589f0b0d254f25707e5"
+    repoEtag: W/"d4f42e2b2934930bdc25544c6f7b895b7c2d18117bb101d90ee7ea3ea66f2e9f"
+    releasesEtag: W/"9244183429d2f5620b5120deb54d65a15d49c3ff34ccd0bbee1c608a67a1fc14"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

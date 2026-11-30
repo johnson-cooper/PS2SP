@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/RDU800/Ani-driver-fork-of-malisx-/releases/tag/ani-driver-build-5-run32
 activity:
-  lastSynchronized: '2026-11-25T22:33:38.618Z'
+  lastSynchronized: '2026-11-30T22:36:57.331Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c9bda3f8efb7cbf7046cef6c22d16f72dc24c47659393780481a2d3c9b28953"
-    releasesEtag: W/"325498e7e1e20e4676e90bda4e0df24bb8df3cd5a3fd36a9a2b42f61158b3114"
+    repoEtag: W/"6ad2a7ffc24d53393ea693788150d02883ff5146fb12b00f15fae8e5939720a7"
+    releasesEtag: W/"445b3e36ea224bd3c751e741378e7c696746d3695509487e2773f4b3f69b46a2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

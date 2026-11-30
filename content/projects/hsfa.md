@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 7
+  stars: 6
   forks: 0
-  lastCommit: '2026-11-24T16:21:06Z'
+  lastCommit: '2026-11-29T16:52:24Z'
 latestRelease:
-  tag: v0.1.12
-  name: HSFA v0.1.12
-  publishedAt: '2026-11-17T12:04:27Z'
-  url: 'https://github.com/Rickow/HSFA/releases/tag/v0.1.12'
+  tag: v0.1.13
+  name: HSFA v0.1.13
+  publishedAt: '2026-11-28T18:51:15Z'
+  url: 'https://github.com/Rickow/HSFA/releases/tag/v0.1.13'
 activity:
   lastChecked: '2026-11-01T23:54:36.997Z'
-  lastSynchronized: '2026-11-25T22:33:28.049Z'
+  lastSynchronized: '2026-11-30T22:36:46.393Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8875fc8d1909b9d92460c94a471b0ed53719587bbb261ee1bf94a2211b28fc7e"
-    releasesEtag: W/"8bef5c838138c0f858e97f15d28e5dd06776651f365ffa5b45ad486955d8aac0"
+    repoEtag: W/"c032bf37753343a49c7d279f42b76e618ee311b4c418c619274b38504f0e5e21"
+    releasesEtag: W/"0fcf163c5f97c1f405d2da02d2fce7f675c9e90d65827e01047bdab5cf4f8c48"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

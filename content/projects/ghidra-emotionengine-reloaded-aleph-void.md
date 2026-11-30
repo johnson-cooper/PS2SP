@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/aleph-void/ghidra-emotionengine-reloaded/releases/tag/ghidra-rare-v1.0.0
 activity:
-  lastSynchronized: '2026-11-25T22:33:24.104Z'
+  lastSynchronized: '2026-11-30T22:36:42.108Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"57ddeeed42f71ad7ae5e11eda8cab7286c848225749c33489ac5fa53236d1bd0"
-    releasesEtag: W/"4f418002ede764ac1dc2e00541b196b53021ee3a871fdd2c254b58f207a59c6e"
+    repoEtag: W/"c2a3023c343c6db76cb4d6bfac276c8981945cc371f4d095b4375e3e1a84b3b9"
+    releasesEtag: W/"5de8745f3c67739b3b81383567a32fa8b0a558132fa9c46baba749c320e0ccac"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

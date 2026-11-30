@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-14T01:27:55Z'
+  lastCommit: '2026-11-28T16:01:35Z'
 latestRelease:
   tag: Amongusps2
   name: '#Among Us Port Demo ps2'
   publishedAt: '2026-11-05T20:16:40Z'
   url: 'https://github.com/mrgamer456-ciber/Ps2-among-us/releases/tag/Amongusps2'
 activity:
-  lastSynchronized: '2026-11-25T22:34:33.485Z'
+  lastSynchronized: '2026-11-30T22:37:52.802Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"115230afb36f4eecb04e465bb6b7e5a995206732b78ea68748d483a7ed93c0ba"
-    releasesEtag: W/"29718a353dff4926ba79053f04c1fba26bcbe225819709a8be73917df0b32490"
+    repoEtag: W/"1c0de71718d3bc3ae71a6698bc9f534eb796aabfee28d6d07496e22235953cf6"
+    releasesEtag: W/"1025c51575d984e52cb8e80162f92248d42dae9622ee7654a246c68e49c8088e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

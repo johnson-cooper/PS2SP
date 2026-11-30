@@ -28,9 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T03:17:31.498Z'
+  lastSynchronized: '2026-11-30T22:38:52.640Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"53e8cdca0f9d9df4c4a117619b23fa59d8638af733c256258050d6a844ca55fe"
+    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: Megami-Decomps/smt3-decomp
   source: Megami-Decomps/smt3-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

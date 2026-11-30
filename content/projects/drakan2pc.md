@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 22
+  stars: 24
   forks: 2
-  lastCommit: '2026-11-25T11:38:09Z'
+  lastCommit: '2026-11-30T22:02:30Z'
 latestRelease:
-  tag: v0.1.42
-  name: Drakan PC v0.1.42
-  publishedAt: '2026-11-25T11:38:09Z'
-  url: 'https://github.com/ChristopherVR/Drakan2PC/releases/tag/v0.1.42'
+  tag: v0.1.58
+  name: Drakan PC v0.1.58
+  publishedAt: '2026-11-30T07:01:16Z'
+  url: 'https://github.com/ChristopherVR/Drakan2PC/releases/tag/v0.1.58'
 activity:
   lastChecked: '2026-10-28T13:32:49.340Z'
-  lastSynchronized: '2026-11-25T22:33:12.957Z'
+  lastSynchronized: '2026-11-30T22:36:30.591Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4dae5b1ed493cee928a8c5fab970f6b7883d6505e7c3d259efb5bc86e4f5dc26"
-    releasesEtag: W/"f28914d8b6e1513c31d9546d87f736e6c0cefc8b853dae3c296f64ed68476e5e"
+    repoEtag: W/"46c1acfe9cd282ff306e85a6ef9d0faea95516739b2d65be61cc230a46d293fe"
+    releasesEtag: W/"d6ffb9dcb64ad0f673f74e58c606dc0fddabb41f5a2e3d701f37c47cf003d493"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

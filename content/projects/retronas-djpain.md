@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T22:35:24.477Z'
+  lastSynchronized: '2026-11-30T22:38:46.821Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"61223d40cca3e08c4bdab0a15a251b1ca9c2c83656712659d8adbdbce15d2cb2"
-    releasesEtag: '"bd19fda27fbea3e90c592115e5e6a3616d7cd84491d4bee2ae1e97d97a4a32cf"'
+    repoEtag: W/"cf892334af44c53dfbf6b1f7ad790abd2edf0506c0216dec0b06b080497f2ca2"
+    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
 discovery:
   method: 'fork-network:retronas/retronas'
   confidence: 95

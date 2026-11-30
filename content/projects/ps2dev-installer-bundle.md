@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/ps2dev-installer-bundle/releases/tag/Alpha-1
 activity:
-  lastSynchronized: '2026-11-25T22:34:51.925Z'
+  lastSynchronized: '2026-11-30T22:38:13.417Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5d31076ad82fc4b65356b59c0cc3a62adee9b4df2e1cfc928ae658ef9166c90b"
-    releasesEtag: W/"7a4ddfe85f953b5483d68b32ef9f8e36fd3f54254cadd489c3fdb193d9abb79a"
+    repoEtag: W/"58f3551c537936945ea920c29abf0cbf3f04666b10589247b90709b3fae83b90"
+    releasesEtag: W/"1e8c4def1dd58586e16aef97a662e3f7a636cb3566bdb3f7cba91b8c5699224a"
 discovery:
   method: curated-owner
   confidence: 100

@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2026-11-28T05:08:20Z'
   url: 'https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.0'
 activity:
-  lastSynchronized: '2026-11-28T14:32:08.474Z'
+  lastSynchronized: '2026-11-30T22:36:51.696Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"c7d8e3c6baf5367dc478cb595519541ff3d06df1e04086eb5480e435fcd8307b"
+    releasesEtag: W/"bb6e7252132dc3d5c02cae07f0fdca48b4434de66a6b8158bde927f01577124a"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

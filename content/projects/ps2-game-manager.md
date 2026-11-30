@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2024-03-22T16:50:03Z'
   url: 'https://github.com/dheison0/ps2-game-manager/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-11-25T22:34:41.427Z'
+  lastSynchronized: '2026-11-30T22:38:01.103Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9ce5b6e36c0385b77d6dee8fc4b2b93f8ce6a3635a8587a88b920f17239edd1f"
-    releasesEtag: W/"2c87841f9318ad609029e5a9134ad26796602a813eed85718421ad1fb7c74258"
+    repoEtag: W/"81dfdb17ab6dbe2941cc44c4f421a00915f91305e5a007096ae638a2f7a7f170"
+    releasesEtag: W/"23f1ef8cff8ff5d68c32f33bbbb5675443a15558d6a012934ef12269df6e2376"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

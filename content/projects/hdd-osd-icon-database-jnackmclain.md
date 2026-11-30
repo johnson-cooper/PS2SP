@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T22:33:26.037Z'
+  lastSynchronized: '2026-11-30T22:36:44.225Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e41512cb302a7a8e2661572011175fa7abcdbf719a249c53ee3aeb2d49e1df1c"
-    releasesEtag: '"bd19fda27fbea3e90c592115e5e6a3616d7cd84491d4bee2ae1e97d97a4a32cf"'
+    repoEtag: W/"9075d11f24de8b1cb1df29ee54269ebdd23840e594f05c4869319b7f5fd463d8"
+    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
 discovery:
   method: 'fork-network:CosmicScale/HDD-OSD-Icon-Database'
   confidence: 95

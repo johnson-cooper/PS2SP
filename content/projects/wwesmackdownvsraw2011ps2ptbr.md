@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-09-06T23:15:50Z'
   url: 'https://github.com/refresh50/WWESmackDownVsRaw2011PS2PTBR/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-11-25T22:35:39.413Z'
+  lastSynchronized: '2026-11-30T22:39:03.211Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a8c66b64b47a99d0e841fa1bcc4cf45dbc74d341a2dc8afaa0b95a4633ab12a7"
-    releasesEtag: W/"c074009e5c7d2ee368eeae3e510a0e7c9cc19c2844559d223445b0d6baadc8e1"
+    repoEtag: W/"1f02c3dcfff928c70baff6e15f6f26a38c73452198f2e772164ac7b16067e0ed"
+    releasesEtag: W/"22855e8a2c17279d8c10b0126c8036797f20659ff5f146ecaf139e503d8d0492"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

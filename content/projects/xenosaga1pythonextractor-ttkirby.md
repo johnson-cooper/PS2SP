@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T22:35:40.896Z'
+  lastSynchronized: '2026-11-30T22:39:04.602Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f352edaaf4320a7ee707c726390d088c95fa4ca9d346591fa86382269052bc22"
-    releasesEtag: '"bd19fda27fbea3e90c592115e5e6a3616d7cd84491d4bee2ae1e97d97a4a32cf"'
+    repoEtag: W/"64c3df6875d536c076ba035d2a70a6c99a959a37e3c480da88c3f1befea40161"
+    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
 discovery:
   method: 'fork-network:LinuxJessi/Xenosaga1PythonExtractor'
   confidence: 95

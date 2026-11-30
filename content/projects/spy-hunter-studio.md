@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/SpecMyDec/Spy-Hunter-Studio'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-30T20:20:58Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.11.4
+  name: Spy Hunter Studio 1.11.4
+  publishedAt: '2026-11-30T20:20:59Z'
+  url: 'https://github.com/SpecMyDec/Spy-Hunter-Studio/releases/tag/v1.11.4'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
+  lastSynchronized: '2026-11-30T22:38:53.184Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"befda3d76a389e908abf42d20711e23102e7f8c148e41e1e381e618d952faecc"
+    releasesEtag: W/"340d6454ade6427443608c9d9565471095deec73731b7b66bf3c1a5d93cf0c18"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

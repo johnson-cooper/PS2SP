@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T22:34:12.319Z'
+  lastSynchronized: '2026-11-30T22:37:29.927Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"575d3f2db94f8ce5bd043ed36f7c38167c276cc9b12812705a288b1d6bc84af4"
-    releasesEtag: '"bd19fda27fbea3e90c592115e5e6a3616d7cd84491d4bee2ae1e97d97a4a32cf"'
+    repoEtag: W/"0e441f348a0d976bad6c2ae56f597bc7d749917593512b66f24be4b58dc5ec8b"
+    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
 discovery:
   method: 'fork-network:ddobokki/pcsx2_modem'
   confidence: 95
