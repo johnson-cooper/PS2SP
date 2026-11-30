@@ -3579,6 +3579,19 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/binutils-gdb — branch: users/palves/pr26199-busy-loop-target-events",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/pr26199-busy-loop-target-events",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/pr26199-busy-loop-target-events"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/gcc — branch: releases/gcc-4.5",
         "url": "https://github.com/Jay-Jay-OPL/gcc/tree/releases/gcc-4.5",
         "keywords": [
@@ -60692,6 +60705,1221 @@
           "Jay-Jay-OPL/binutils-gdb",
           "drow-cplus-branch",
           "sim/ppc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@ee-v2.35.1 — gdb/guile",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/ee-v2.35.1/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "ee-v2.35.1",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@ee-v2.36.0 — sim/frv",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/ee-v2.36.0/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "ee-v2.36.0",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@ezannoni_pie-20040323-branch — include/mpw",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/ezannoni_pie-20040323-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "ezannoni_pie-20040323-branch",
+          "include/mpw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_5_1_0_1-2002-01-03-branch — gdb/config/djgpp",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_5_1_0_1-2002-01-03-branch/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_5_1_0_1-2002-01-03-branch",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_5_1-2001-07-29-branch — gdb/nindy-share",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_5_1-2001-07-29-branch/gdb/nindy-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_5_1-2001-07-29-branch",
+          "gdb/nindy-share"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_5_1-2001-07-29-branch — libiberty",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_5_1-2001-07-29-branch/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_5_1-2001-07-29-branch",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_5_3-branch — gdb/nindy-share",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_5_3-branch/gdb/nindy-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_5_3-branch",
+          "gdb/nindy-share"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_5_3-branch — libiberty",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_5_3-branch/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_5_3-branch",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_0-branch — gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_0-branch/gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_0-branch",
+          "gdb/testsuite/gdb.hp/gdb.objdbg/tools"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_1-branch — include/mpw",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_1-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_1-branch",
+          "include/mpw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_2-branch — sim/frv",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_2-branch/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_2-branch",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_4-branch — readline/examples",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_4-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_4-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_7-branch — gdb",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_7-branch/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_7-branch",
+          "gdb"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_6_8-branch — gdb/gdbserver",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_6_8-branch/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_6_8-branch",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_7_3-branch — sim/arm",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_7_3-branch/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_7_3-branch",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb_7_5-branch — sim/m32r",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb_7_5-branch/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb_7_5-branch",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.11-branch — gdb/config/djgpp",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.11-branch/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.11-branch",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.11-branch — gold",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.11-branch/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.11-branch",
+          "gold"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.11-branch — gprof",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.11-branch/gprof",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.11-branch",
+          "gprof"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.12-branch — gdb/features",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.12-branch/gdb/features",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.12-branch",
+          "gdb/features"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.12-branch — sim/ppc",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.12-branch/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.12-branch",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-7.8-branch — libiberty",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-7.8-branch/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-7.8-branch",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.0-branch — gdb",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.0-branch/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.0-branch",
+          "gdb"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.1-branch — gas/testsuite/gas/hppa",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.1-branch/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.1-branch",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.1-branch — zlib/contrib/minizip",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.1-branch/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.1-branch",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.1-branch — zlib/nintendods",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.1-branch/zlib/nintendods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.1-branch",
+          "zlib/nintendods"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.2-branch — gas",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.2-branch/gas",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.2-branch",
+          "gas"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.2-branch — zlib/examples",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.2-branch/zlib/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.2-branch",
+          "zlib/examples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@gdb-8.3-branch — readline/examples",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/gdb-8.3-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "gdb-8.3-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr17878 — intl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr17878/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr17878",
+          "intl"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr18599 — ld",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr18599/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr18599",
+          "ld"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr18599 — sim/m32r",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr18599/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr18599",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr19818 — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr19818/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr19818",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr19827/binutils-2_26-branch — gdb",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr19827/binutils-2_26-branch/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr19827/binutils-2_26-branch",
+          "gdb"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22032 — gdb",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22032/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22032",
+          "gdb"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22101 — gdb/config/djgpp",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22101/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22101",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22101 — gold",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22101/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22101",
+          "gold"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22101 — gprof",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22101/gprof",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22101",
+          "gprof"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22393/master — gdb/guile",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22393/master/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22393/master",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/pr22393/relro — ld/emultempl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/pr22393/relro/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/pr22393/relro",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/relocs — gdb/guile",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/relocs/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/relocs",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/sharable — gas/testsuite/gas/hppa",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/sharable/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/sharable",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/sharable — zlib/contrib/minizip",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/sharable/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/sharable",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/sharable — zlib/nintendods",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/sharable/zlib/nintendods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/sharable",
+          "zlib/nintendods"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/sizeof — binutils",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/sizeof/binutils",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/sizeof",
+          "binutils"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/hjl/version — gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/hjl/version/gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/hjl/version",
+          "gdb/testsuite/gdb.hp/gdb.objdbg/tools"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/keiths/intelligent-breakpoint_re_set — libiberty",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/keiths/intelligent-breakpoint_re_set/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/keiths/intelligent-breakpoint_re_set",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/keiths/intelligent-breakpoint_re_set — zlib/contrib/untgz",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/keiths/intelligent-breakpoint_re_set/zlib/contrib/untgz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/keiths/intelligent-breakpoint_re_set",
+          "zlib/contrib/untgz"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/linaro/binutils-2_25-branch — intl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/linaro/binutils-2_25-branch/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/linaro/binutils-2_25-branch",
+          "intl"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/linaro/binutils-2_27-branch — zlib/contrib/puff",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/linaro/binutils-2_27-branch/zlib/contrib/puff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/linaro/binutils-2_27-branch",
+          "zlib/contrib/puff"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/linaro/binutils-2_28-branch — readline/examples",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/linaro/binutils-2_28-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/linaro/binutils-2_28-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v1 — gdb/testsuite/gdb.perf",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v1/gdb/testsuite/gdb.perf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v1",
+          "gdb/testsuite/gdb.perf"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v1 — zlib",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v1/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v1",
+          "zlib"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v2 — sim/arm",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v2 — zlib/contrib/blast",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/zlib/contrib/blast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "zlib/contrib/blast"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v3 — gdb/features",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v3/gdb/features",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v3",
+          "gdb/features"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v3 — readline/readline",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v3/readline/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v3",
+          "readline/readline"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/luisgpm/aarch64-mte-v3 — sim/ppc",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/luisgpm/aarch64-mte-v3/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v3",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/mmetzger/fsgs — ld/emultempl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/mmetzger/fsgs/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/mmetzger/fsgs",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/mmetzger/record-goto-mi — gdb/features",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/mmetzger/record-goto-mi/gdb/features",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/mmetzger/record-goto-mi",
+          "gdb/features"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/mmetzger/record-goto-mi — sim/ppc",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/mmetzger/record-goto-mi/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/mmetzger/record-goto-mi",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/mwk/s390-relro-old — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/mwk/s390-relro-old/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/mwk/s390-relro-old",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/mwk/s390-relro-rel — gdb",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/mwk/s390-relro-rel/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/mwk/s390-relro-rel",
+          "gdb"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/advance-until-fixes — binutils",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/advance-until-fixes/binutils",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/advance-until-fixes",
+          "binutils"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/catch_exceptions — gdb/features",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/catch_exceptions/gdb/features",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/catch_exceptions",
+          "gdb/features"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/catch_exceptions — sim/ppc",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/catch_exceptions/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/catch_exceptions",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/cli-options — readline",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/cli-options/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/cli-options",
+          "readline"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/config.h — gdb/testsuite/gdb.perf",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/config.h/gdb/testsuite/gdb.perf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/config.h",
+          "gdb/testsuite/gdb.perf"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/config.h — zlib",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/config.h/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/config.h",
+          "zlib"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/core-prstatus-rework — readline",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/core-prstatus-rework/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/core-prstatus-rework",
+          "readline"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/enum-flags-rewrite — readline/readline/examples/rlfe",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/enum-flags-rewrite/readline/readline/examples/rlfe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/enum-flags-rewrite",
+          "readline/readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/gdbserver-extract-unsigned-integer — ld/emultempl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/gdbserver-extract-unsigned-integer/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/gdbserver-extract-unsigned-integer",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/gnulib-largefile — libiberty",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/gnulib-largefile/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/gnulib-largefile",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/gnulib-largefile — zlib/contrib/untgz",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/gnulib-largefile/zlib/contrib/untgz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/gnulib-largefile",
+          "zlib/contrib/untgz"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/interrupt-while-step-over-v1 — gas/testsuite/gas/hppa",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/interrupt-while-step-over-v1/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/interrupt-while-step-over-v1",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/interrupt-while-step-over-v1 — zlib/contrib/minizip",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/interrupt-while-step-over-v1/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/interrupt-while-step-over-v1",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/interrupt-while-step-over-v1 — zlib/nintendods",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/interrupt-while-step-over-v1/zlib/nintendods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/interrupt-while-step-over-v1",
+          "zlib/nintendods"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/runto_main — sim/or1k",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/runto_main/sim/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/runto_main",
+          "sim/or1k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/runto_main — zlib/contrib/infback9",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/runto_main/zlib/contrib/infback9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/runto_main",
+          "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/stat — gnulib",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/stat/gnulib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/stat",
+          "gnulib"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/binutils-gdb@users/palves/stat — intl",
+        "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/users/palves/stat/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/binutils-gdb",
+          "users/palves/stat",
+          "intl"
         ]
       },
       {
