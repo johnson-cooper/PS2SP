@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-11T21:18:14Z'
   url: 'https://github.com/frankyfife/psmemoman/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-29T00:42:21.266Z'
+  lastSynchronized: '2026-11-30T00:17:33.654Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d9a5f886de52f5e7df0cb3dc21341acf2b20718eeb7cad6504bbee61a42c21b1"
-    releasesEtag: W/"f791e1b86d3f976457752c65316482ccf10cace33d8f0bb7fc75384b968532e4"
+    repoEtag: W/"e395c20b973daba4ac69f2f1e7c622d993e35ae7fd95f6c8b0cac15cccdb69b2"
+    releasesEtag: W/"06b6052be424e0bd2ca0fa7df750da51d0e03158a80d15683154d45bfdabdc84"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

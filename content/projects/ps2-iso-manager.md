@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-27T16:41:33Z'
   url: 'https://github.com/ZonalRipper/PS2-ISO-Manager/releases/tag/V2.1.1'
 activity:
-  lastSynchronized: '2026-11-29T00:41:46.206Z'
+  lastSynchronized: '2026-11-30T00:17:05.451Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"975294327ec88460a6a3244bc759186e61d434a72932be2752b2342741d1c877"
-    releasesEtag: W/"385edc6f954dd8809929b111b74cc96c0fde15a979d4ae5f7cd41cdde3611347"
+    repoEtag: W/"51a124ef5ba67b39a6e3f971901dc9bff60e31e704cf88eaf63731f64da5d77c"
+    releasesEtag: W/"199bae427b7629772d7715d66cef57297c061ad63c2f94af2d04ad821a1fe433"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

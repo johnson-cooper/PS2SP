@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-17T23:41:42Z'
   url: 'https://github.com/CosmicScale/TM2Toolkit/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-29T00:42:42.791Z'
+  lastSynchronized: '2026-11-30T00:17:50.176Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"10a446317d79e4f4cb4ae3aae612deacc43888dce69b4ac3e34e33512648ddb5"
-    releasesEtag: W/"b3337191785e79bd8cb17d2883d8b90a67253d71f5eea12ff8e9d5821e250662"
+    repoEtag: W/"cec06056f9b712a54536acbf30b41f0ee046acb15932a714bc9ab2470347c902"
+    releasesEtag: W/"b41d5cdc1c3236de9b4703f9f2110d8f0bd64a131487ddc906048e612c169c8c"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

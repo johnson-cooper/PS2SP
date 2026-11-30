@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-08T14:42:42Z'
   url: 'https://github.com/Radioo/pcsx2-reliquary/releases/tag/v0.0.4'
 activity:
-  lastSynchronized: '2026-11-29T00:41:25.270Z'
+  lastSynchronized: '2026-11-30T00:16:48.656Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e885bfc36a252c2bf83ae18f7f290bb835a7150fa4c26543800d51253311a7a2"
-    releasesEtag: W/"67ad2de8c46287835d9f732a8dbead7c36e2fcac389fe174ddbf8106261f7353"
+    repoEtag: W/"a189465c1f40104e6cb3be9ad09ce9c9ce48c7ded3f220eb4bac8196dfabdb33"
+    releasesEtag: W/"aa5f435e8aa4279cf0b849b982d33c521e04b49677aba2bd4a3959361eaf7594"
 discovery:
   method: 'fork-network:DiscoStarslayer/pcsx2-reliquary'
   confidence: 100

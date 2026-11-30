@@ -22,7 +22,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 458
-  forks: 41
+  forks: 42
   lastCommit: '2025-03-28T18:46:16Z'
 latestRelease:
   tag: latest
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/israpps/FreeMcBoot-Installer/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:27:02.184Z'
-  lastSynchronized: '2026-11-29T00:40:26.690Z'
+  lastSynchronized: '2026-11-30T00:15:59.670Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"60a0b9ebd7b00a41ef422c97b5be5b1d5b5196a58a9cc8555138741746a316db"
-    releasesEtag: W/"58bb1693462311a77d8746b70cd0039f56e13eef29ca8ac10642f9242e9565ea"
+    repoEtag: W/"b957f5d63fdf1009e133da08c82474ed30ae445142dbd0e9c742e0da11f97b68"
+    releasesEtag: W/"b00db560a2093b56ce5e13536865c0f5a84a8a33bfdf3dcea61639115a291644"
 discovery:
   method: curated
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T00:41:39.545Z'
+  lastSynchronized: '2026-11-30T00:16:59.858Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b0588b84afd9a1e2e6aa3705d2fd3480b94a4e54c6517fc9668b0489b1207cfc"
-    releasesEtag: '"e4f83005962070346b5f81341ab9c590385162a6a0b1e620a321d3c982d1ac5f"'
+    repoEtag: W/"793e72b0632d42b89a121ae682e009efd47f64ccf9f1cb4d83277bca28eee336"
+    releasesEtag: '"02689c3b310e796815229e95fa27aea9457d30d54fa2b12b64a1a92ec5af763f"'
 discovery:
   method: 'fork-network:ps2homebrew/PMAP'
   confidence: 95
