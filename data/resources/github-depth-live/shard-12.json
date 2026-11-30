@@ -3774,6 +3774,19 @@
         ]
       },
       {
+        "name": "johnson-cooper/PS2SP — branch: fix/discovery-transient-api",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/fix/discovery-transient-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "fix/discovery-transient-api"
+        ]
+      },
+      {
         "name": "johnson-cooper/vril-engine — branch: cypress_libpspmath",
         "url": "https://github.com/johnson-cooper/vril-engine/tree/cypress_libpspmath",
         "keywords": [
@@ -62952,6 +62965,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@feat/roadmap-round-2 — platform/ps2",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-round-2/platform/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-round-2",
+          "platform/ps2"
+        ]
+      },
+      {
         "name": "jrupinski/Open-PS2-Loader@master — labs/opltestiso/ee",
         "url": "https://github.com/jrupinski/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
         "keywords": [
@@ -105632,6 +105660,36 @@
           "ufodriverr/pcsx2",
           "master",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/demangler",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2/ps2/Iop",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2/ps2/Iop"
         ]
       },
       {

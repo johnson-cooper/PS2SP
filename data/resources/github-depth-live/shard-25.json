@@ -106360,6 +106360,66 @@
         ]
       },
       {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/fmt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/simpleini",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2-qt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2-qt"
+        ]
+      },
+      {
         "name": "usernamx42/AthenaEnv@main — modules/ds34usb",
         "url": "https://github.com/usernamx42/AthenaEnv/tree/main/modules/ds34usb",
         "keywords": [

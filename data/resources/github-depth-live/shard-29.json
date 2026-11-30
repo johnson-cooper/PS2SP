@@ -3995,6 +3995,19 @@
         ]
       },
       {
+        "name": "johnson-cooper/PS2SP — branch: codex/fix-external-discovery-ci",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/codex/fix-external-discovery-ci",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "codex/fix-external-discovery-ci"
+        ]
+      },
+      {
         "name": "johnson-cooper/ssb-decomp-re — branch: archive",
         "url": "https://github.com/johnson-cooper/ssb-decomp-re/tree/archive",
         "keywords": [
@@ -63059,6 +63072,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — port/save",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/save"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@rpm — examples",
         "url": "https://github.com/kebing1011/libsmb2/tree/rpm/examples",
         "keywords": [
@@ -106212,6 +106240,21 @@
           "Un1q32/Butterscotch",
           "x11-backend",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/soundtouch",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/soundtouch"
         ]
       },
       {

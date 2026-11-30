@@ -4372,6 +4372,19 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS — branch: feat/roadmap-round-3",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-round-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jrb00013/asmOS",
+          "feat/roadmap-round-3"
+        ]
+      },
+      {
         "name": "Jungsik-won/Poison-Pink-Korean-Translation — branch: main",
         "url": "https://github.com/Jungsik-won/Poison-Pink-Korean-Translation/tree/main",
         "keywords": [
@@ -62920,6 +62933,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — android/app",
+        "url": "https://github.com/KClough/ico-pc/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@dcerpc — lib",
         "url": "https://github.com/kebing1011/libsmb2/tree/dcerpc/lib",
         "keywords": [
@@ -105224,6 +105252,21 @@
           "Un1q32/Butterscotch",
           "pageless-textures",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/libchdr",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/libchdr"
         ]
       },
       {

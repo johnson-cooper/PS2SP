@@ -63507,6 +63507,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/save",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/save"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@share-enum — lib",
         "url": "https://github.com/kebing1011/libsmb2/tree/share-enum/lib",
         "keywords": [
@@ -105631,6 +105646,66 @@
           "Un1q32/Butterscotch",
           "devin/ios-port",
           "src/gles/ios"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/rapidyaml",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — tests/ctest",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — tools",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "tools"
         ]
       },
       {

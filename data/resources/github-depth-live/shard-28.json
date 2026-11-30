@@ -61704,6 +61704,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@main — tools",
+        "url": "https://github.com/jrb00013/asmOS/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "jrdnrs/ps2sdk@master — iop/dev9/extflash",
         "url": "https://github.com/jrdnrs/ps2sdk/tree/master/iop/dev9/extflash",
         "keywords": [
@@ -61971,6 +61986,36 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/common"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/audio",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/config",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/config"
         ]
       },
       {
@@ -104172,6 +104217,51 @@
           "ufogxl/libsmb2",
           "master",
           "examples"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/vulkan",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — updater",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "updater"
         ]
       },
       {

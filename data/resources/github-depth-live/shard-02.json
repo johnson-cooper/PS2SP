@@ -7934,6 +7934,19 @@
         ]
       },
       {
+        "name": "uponthythrone/pcsx2 — branch: soft-float-int-mine",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine"
+        ]
+      },
+      {
         "name": "ushiiwaka/ps2-packer — branch: master",
         "url": "https://github.com/ushiiwaka/ps2-packer/tree/master",
         "keywords": [
@@ -63325,6 +63338,36 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/data",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/data"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/game",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/game"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@endianness-tests — cmake/Modules",
         "url": "https://github.com/kebing1011/libsmb2/tree/endianness-tests/cmake/Modules",
         "keywords": [
@@ -105395,6 +105438,36 @@
           "ufodriverr/pcsx2",
           "master",
           "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/rapidjson",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/rcheevos",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/rcheevos"
         ]
       },
       {

@@ -64195,6 +64195,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — port/audio",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/audio"
+        ]
+      },
+      {
         "name": "ki999ki7890-cmyk/Open-PS2-Loader@master_old — modules/iopcore/cdvdman",
         "url": "https://github.com/ki999ki7890-cmyk/Open-PS2-Loader/tree/master_old/modules/iopcore/cdvdman",
         "keywords": [

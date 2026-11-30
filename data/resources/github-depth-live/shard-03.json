@@ -3657,6 +3657,19 @@
         ]
       },
       {
+        "name": "johnson-cooper/PS2SP — branch: claude/project-thread-3a0gjv",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/claude/project-thread-3a0gjv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "claude/project-thread-3a0gjv"
+        ]
+      },
+      {
         "name": "johnson-cooper/vril-engine — branch: cypress_acessibiltiy",
         "url": "https://github.com/johnson-cooper/vril-engine/tree/cypress_acessibiltiy",
         "keywords": [
@@ -3796,6 +3809,19 @@
           "branch",
           "repository",
           "kayibea/ps2-covers",
+          "main"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc — branch: main",
+        "url": "https://github.com/KClough/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KClough/ico-pc",
           "main"
         ]
       },
@@ -62780,6 +62806,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@feat/roadmap-round-3 — tools",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-round-3/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-round-3",
+          "tools"
+        ]
+      },
+      {
         "name": "jrdnrs/ps2sdk@master — ee/debug/samples",
         "url": "https://github.com/jrdnrs/ps2sdk/tree/master/ee/debug/samples",
         "keywords": [
@@ -63137,6 +63178,21 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/freetype"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/rhi",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/rhi"
         ]
       },
       {
@@ -104269,6 +104325,51 @@
           "Un1q32/Butterscotch",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tests/ctest/core/GS",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tests/ctest/core/GS"
         ]
       },
       {

@@ -24023,6 +24023,21 @@
         ]
       },
       {
+        "name": "CGB1979/OrbitPS2-Manager-LUNA-edition_x86@main — angular/src/app",
+        "url": "https://github.com/CGB1979/OrbitPS2-Manager-LUNA-edition_x86/tree/main/angular/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CGB1979/OrbitPS2-Manager-LUNA-edition_x86",
+          "main",
+          "angular/src/app"
+        ]
+      },
+      {
         "name": "chaoticgd/myMCpp@master — 3rdparty/Vulkan-Headers/tests",
         "url": "https://github.com/chaoticgd/myMCpp/tree/master/3rdparty/Vulkan-Headers/tests",
         "keywords": [
@@ -63127,6 +63142,51 @@
           "Kauan1936/tyra",
           "tyrav1-rocket_league",
           "src/unit_tests"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/platform",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/rhi",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/rhi"
         ]
       },
       {
@@ -105748,6 +105808,51 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/zydis",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/libzip",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/libzip"
         ]
       },
       {

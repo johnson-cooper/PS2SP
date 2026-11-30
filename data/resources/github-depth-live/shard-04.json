@@ -63296,6 +63296,66 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/ui",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/input",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/render/tools",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/test",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/test"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@endianness-tests — lib",
         "url": "https://github.com/kebing1011/libsmb2/tree/endianness-tests/lib",
         "keywords": [
@@ -105282,6 +105342,96 @@
           "unknowndonthacker/ps2-covers",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/libzip",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2/GS",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tests/ctest/core",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tests/ctest/core"
         ]
       },
       {

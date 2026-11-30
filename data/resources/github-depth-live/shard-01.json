@@ -1018,6 +1018,19 @@
         ]
       },
       {
+        "name": "CGB1979/OrbitPS2-Manager-LUNA-edition_x86 — branch: main",
+        "url": "https://github.com/CGB1979/OrbitPS2-Manager-LUNA-edition_x86/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CGB1979/OrbitPS2-Manager-LUNA-edition_x86",
+          "main"
+        ]
+      },
+      {
         "name": "chaoticgd/pcsx2 — branch: 0.9.8",
         "url": "https://github.com/chaoticgd/pcsx2/tree/0.9.8",
         "keywords": [
@@ -3602,6 +3615,19 @@
           "repository",
           "johnson-cooper/PS2SP",
           "catalog/deep-ps2-indexing"
+        ]
+      },
+      {
+        "name": "johnson-cooper/PS2SP — branch: claude/project-thread-2dh7zb",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/claude/project-thread-2dh7zb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "claude/project-thread-2dh7zb"
         ]
       },
       {
@@ -62922,6 +62948,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@feat/roadmap-implementation — platform/ps2",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-implementation/platform/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-implementation",
+          "platform/ps2"
+        ]
+      },
+      {
         "name": "jrdnrs/ps2sdk@master — iop/sio/mx4sio_bd_mini",
         "url": "https://github.com/jrdnrs/ps2sdk/tree/master/iop/sio/mx4sio_bd_mini",
         "keywords": [
@@ -63234,6 +63275,36 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — tools",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "tools"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/fmv",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/fmv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/fmv"
         ]
       },
       {
@@ -104524,6 +104595,21 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/fast_float",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/fast_float"
         ]
       },
       {

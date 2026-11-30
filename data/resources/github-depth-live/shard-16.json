@@ -61679,6 +61679,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@feat/roadmap-round-2 — tools",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-round-2/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-round-2",
+          "tools"
+        ]
+      },
+      {
         "name": "jrdnrs/ps2sdk@master — tools/ps2-irxgen",
         "url": "https://github.com/jrdnrs/ps2sdk/tree/master/tools/ps2-irxgen",
         "keywords": [
@@ -62023,6 +62038,21 @@
           "Kauan1936/tyra",
           "tyrav1-rocket_league",
           "src/samples"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/render",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/render"
         ]
       },
       {
@@ -105076,6 +105106,21 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules/freeram"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2-gsrunner",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2-gsrunner"
         ]
       },
       {

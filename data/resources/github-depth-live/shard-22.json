@@ -63428,6 +63428,51 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/input",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/input"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/render",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/render"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/shaders",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/shaders"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@dce-unfragment-ioctl — examples",
         "url": "https://github.com/kebing1011/libsmb2/tree/dce-unfragment-ioctl/examples",
         "keywords": [
@@ -105862,6 +105907,51 @@
           "ufodriverr/pcsx2",
           "master",
           "updater"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/lzma",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/rainterface",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tools",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tools"
         ]
       },
       {

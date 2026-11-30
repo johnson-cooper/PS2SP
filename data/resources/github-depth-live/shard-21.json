@@ -4138,6 +4138,19 @@
         ]
       },
       {
+        "name": "KClough/ico-pc — branch: linux-arm64",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KClough/ico-pc",
+          "linux-arm64"
+        ]
+      },
+      {
         "name": "KeenIIDX/mcp2-save-splitter — branch: psu_injection",
         "url": "https://github.com/KeenIIDX/mcp2-save-splitter/tree/psu_injection",
         "keywords": [
@@ -61366,6 +61379,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/shaders/test",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/shaders/test"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@dcerpc — cmake/Modules",
         "url": "https://github.com/kebing1011/libsmb2/tree/dcerpc/cmake/Modules",
         "keywords": [
@@ -104287,6 +104315,21 @@
           "Un1q32/Butterscotch",
           "devin/ios-port",
           "src/gles/android/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/ccc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/ccc"
         ]
       },
       {

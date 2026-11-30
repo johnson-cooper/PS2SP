@@ -65170,6 +65170,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — tools",
+        "url": "https://github.com/KClough/ico-pc/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@ioctl — cmake/Modules",
         "url": "https://github.com/kebing1011/libsmb2/tree/ioctl/cmake/Modules",
         "keywords": [
@@ -105553,6 +105568,36 @@
           "Un1q32/Butterscotch",
           "main",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/discord-rpc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/discord-rpc"
         ]
       },
       {

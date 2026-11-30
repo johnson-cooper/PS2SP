@@ -63574,6 +63574,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — port/config",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/config"
+        ]
+      },
+      {
         "name": "kebing1011/libsmb2@endianness-tests — examples",
         "url": "https://github.com/kebing1011/libsmb2/tree/endianness-tests/examples",
         "keywords": [
@@ -105564,6 +105579,96 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/freesurround",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2-qt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/fmt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/vixl",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — common",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "common"
         ]
       },
       {

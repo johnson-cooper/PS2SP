@@ -64814,6 +64814,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@linux-arm64 — port/shaders",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/shaders"
+        ]
+      },
+      {
         "name": "khant735/PS2-MultiScreen-Network-Test@develop — iop/macprobe",
         "url": "https://github.com/khant735/PS2-MultiScreen-Network-Test/tree/develop/iop/macprobe",
         "keywords": [
@@ -107700,6 +107715,66 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/winwil",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/googletest",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/googletest"
         ]
       },
       {

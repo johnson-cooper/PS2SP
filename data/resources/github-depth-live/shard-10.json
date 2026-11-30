@@ -105969,6 +105969,36 @@
         ]
       },
       {
+        "name": "uponthythrone/pcsx2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tests/ctest",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tests/ctest"
+        ]
+      },
+      {
         "name": "user18081972/parallel-gs@clut-forwarding — gs",
         "url": "https://github.com/user18081972/parallel-gs/tree/clut-forwarding/gs",
         "keywords": [

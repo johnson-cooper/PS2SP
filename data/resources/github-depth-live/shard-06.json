@@ -105061,6 +105061,36 @@
         ]
       },
       {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/ccc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tests/ctest/common",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "user18081972/parallel-gs@iir — analog",
         "url": "https://github.com/user18081972/parallel-gs/tree/iir/analog",
         "keywords": [

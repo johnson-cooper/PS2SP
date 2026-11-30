@@ -61930,6 +61930,21 @@
         ]
       },
       {
+        "name": "jrb00013/asmOS@feat/roadmap-implementation — tools",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-implementation/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-implementation",
+          "tools"
+        ]
+      },
+      {
         "name": "jrupinski/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/jrupinski/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -62242,6 +62257,51 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/fmv",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/fmv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/fmv"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/shaders/test",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/shaders/test"
         ]
       },
       {
@@ -105130,6 +105190,51 @@
           "Un1q32/Butterscotch",
           "pageless-textures-human",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/demangler",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/freesurround",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/freesurround"
         ]
       },
       {

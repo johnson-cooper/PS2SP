@@ -8116,6 +8116,19 @@
         ]
       },
       {
+        "name": "uponthythrone/pcsx2 — branch: master",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uponthythrone/pcsx2",
+          "master"
+        ]
+      },
+      {
         "name": "uyjulian/helloWorldPS2 — branch: poweroff_test",
         "url": "https://github.com/uyjulian/helloWorldPS2/tree/poweroff_test",
         "keywords": [
@@ -64087,6 +64100,21 @@
         ]
       },
       {
+        "name": "KClough/ico-pc@main — port/platform",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/platform"
+        ]
+      },
+      {
         "name": "kevin1018/libsmb2@builtin-ntlmssp — cmake/Modules",
         "url": "https://github.com/kevin1018/libsmb2/tree/builtin-ntlmssp/cmake/Modules",
         "keywords": [
@@ -105825,6 +105853,36 @@
           "ufodriverr/pcsx2",
           "master",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
         ]
       },
       {
