@@ -1,0 +1,16 @@
+{
+  "repository": "pedrohenrique505/relogio-esquisito",
+  "repositoryId": "1467912187",
+  "url": "https://github.com/pedrohenrique505/relogio-esquisito",
+  "description": "[WIP] Static recompilation of Ben 10: Protector of Earth (PS2) to a native Linux executable. No game assets included, bring your own disc.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-11-30T02:57:47.065Z",
+  "checkedAt": "2026-11-30T02:57:47.065Z"
+}
