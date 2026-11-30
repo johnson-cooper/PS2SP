@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 28
+  stars: 30
   forks: 3
   lastCommit: '2026-11-15T12:15:34Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-14T22:01:19Z'
   url: 'https://github.com/royilkom-alt/PS2Apple/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-11-29T08:49:30.310Z'
+  lastSynchronized: '2026-11-30T08:35:37.103Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5e7201df720d4070f4e45d3bc330165a484bacb95da8c83a78956502ca0b4286"
-    releasesEtag: W/"ec354d72ae64f34b96255ca0eb8760c2cd541ad002978994a0fca534045c1e4f"
+    repoEtag: W/"cabbc0667b55b2ba2342bc5d7756a18234c0aab60580f5e3c9b5ec1881f71c2d"
+    releasesEtag: W/"3da6cd86ac1fb7b7897875c0efcf6b915c14d22f751ebacfd3d128e19f6e5d1e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

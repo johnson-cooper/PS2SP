@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-13T12:54:19Z'
   url: 'https://github.com/codermert/playnite-ps2-store/releases/tag/v1.0.1-beta.2'
 activity:
-  lastSynchronized: '2026-11-29T08:49:18.265Z'
+  lastSynchronized: '2026-11-30T08:35:21.982Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9235df8034b6beb42cd681766f68a69bae30f59d5bd13f1db07b65f31079e41d"
-    releasesEtag: W/"a7e1460154442df6f39575f18e2d63011af909ba8b517e9d3da631b1a9e177a6"
+    repoEtag: W/"e3a79b46987c2361fa5cc9f38484e5ab05c3017ddc415658a0e8981a2eac86c2"
+    releasesEtag: W/"1a06a2fc82d391857bb04e6068b8f82bb9eb51724863ab2bb6222c621fa13137"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

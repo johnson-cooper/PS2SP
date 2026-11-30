@@ -25,19 +25,19 @@ repository:
   defaultBranch: downstream
   stars: 0
   forks: 0
-  lastCommit: '2026-11-16T09:46:16Z'
+  lastCommit: '2026-11-29T17:09:32Z'
 latestRelease:
-  tag: v0.1.7
-  name: v0.1.7
-  publishedAt: '2026-11-16T09:46:17Z'
-  url: 'https://github.com/QuentinJanuel/Gemmified-Butterscotch/releases/tag/v0.1.7'
+  tag: v0.1.8
+  name: v0.1.8
+  publishedAt: '2026-11-29T17:09:32Z'
+  url: 'https://github.com/QuentinJanuel/Gemmified-Butterscotch/releases/tag/v0.1.8'
 activity:
-  lastSynchronized: '2026-11-29T08:48:11.105Z'
+  lastSynchronized: '2026-11-30T08:33:55.489Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2126375ef01be184a3dba7dda0f2429690a34f51a85c83bc588c10596801dea2"
-    releasesEtag: W/"402851a9c8e0b9f0912723fa88167bcf6b9789345446422e425a5665a15b2be3"
+    repoEtag: W/"5b2a76382b55c0bee6d36d14dac0a65103c3014121dccc90c15140660e07b94f"
+    releasesEtag: W/"c4fdd9257eab33cc031f3beb528acdef1930216336146e44e94befd0283363cd"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

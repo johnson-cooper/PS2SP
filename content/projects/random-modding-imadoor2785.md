@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-01-19T06:42:18Z'
   url: 'https://github.com/ImaDoor2785/random-modding/releases/tag/0.2.6'
 activity:
-  lastSynchronized: '2026-11-29T08:49:53.954Z'
+  lastSynchronized: '2026-11-30T08:36:08.007Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a8e195aa3b6e69a35c57e24b50bc30c859b85a9e8df162e39cbaa0da642abd6"
-    releasesEtag: W/"6b50c0b0c96429e8a34e6e5ce8222080ece4d6a1d0e8064b6748d02d1168cc0f"
+    repoEtag: W/"4b8f74ac3ab22eb9231f44e2330e61effa6446cb91bca6496fdf98d34f5b2962"
+    releasesEtag: W/"31c0098ecb702f03b786bc5abcbe1659a53526242be5df78e7be70d9154e2214"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

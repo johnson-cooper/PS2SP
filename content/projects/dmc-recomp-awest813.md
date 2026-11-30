@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/awest813/DMC-Recomp/releases/tag/browser-runtime-e36d8ac'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-11-29T08:48:02.357Z'
+  lastSynchronized: '2026-11-30T08:33:44.714Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5655334c4b95a30f8d764f6335bfd5c9fbb6af621921c7d4ae7ef4ac186cf906"
-    releasesEtag: W/"be8e6b1bf2040333ad70b2d4ad1b5f8cbd876803703eccdcd3ac10175edf4320"
+    repoEtag: W/"c8fbb55a31f2fbf570e0368edced46e31eb0ebccdf933c7dbf0c12d2ef73c8c3"
+    releasesEtag: W/"28f1ed57ee849565d8b4a2c2a67e81fad36c57858a6e4cbc373ad2b5aed4c81f"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

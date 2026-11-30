@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-18T02:32:22Z'
   url: 'https://github.com/makaherpasswordlostmedia/Play-/releases/tag/0.1'
 activity:
-  lastSynchronized: '2026-11-29T08:49:14.677Z'
+  lastSynchronized: '2026-11-30T08:35:17.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d051010b81139fff01240c645d07f15b14338a9cf6344f38f68dd98e20888ced"
-    releasesEtag: W/"a6236c46cd0239507ede55d35256214a461a445b75fc65b096b47e613cea983f"
+    repoEtag: W/"07cba39e7be41bd2d84c5a33d787fb2bc065c2b89cb1e515029f5596a46209cc"
+    releasesEtag: W/"04778dd0b14980ea2164821b50c7cf0e58a16b6b5d1da6826a00e0ec777c8db5"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

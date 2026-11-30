@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T08:49:50.103Z'
+  lastSynchronized: '2026-11-30T08:36:02.750Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"36456b4bcb58ea5d7769896865154e6c293e905faa8699be4fe0adbd1fa86d39"
-    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
+    repoEtag: W/"2ded8483cff74cde723960b374310955234099f227e6da7ecdf94c30dbb5b5dd"
+    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
 discovery:
   method: 'fork-network:izzy2lost/PSX2'
   confidence: 100

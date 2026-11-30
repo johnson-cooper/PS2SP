@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T08:49:47.153Z'
+  lastSynchronized: '2026-11-30T08:35:58.809Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0928c18066124f9ef8120970297a3aef81256d5a2d962034738d5e93c4f9058d"
-    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
+    repoEtag: W/"7fc63b178407dbb305c944ab299107ed7305fe6c2e108b110dccca788eb528cf"
+    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
 discovery:
   method: 'fork-network:Kyllemn/PS2TVCRT'
   confidence: 95

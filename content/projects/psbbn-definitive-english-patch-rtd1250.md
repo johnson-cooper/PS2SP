@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T08:49:47.826Z'
+  lastSynchronized: '2026-11-30T08:35:59.798Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a09dfcc25b62664f6d48a5ecab78b514b93723670efb6df97945419d2903c106"
-    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
+    repoEtag: W/"3bc9642c0ac6e9a31ffe17b2df662a823fbafb8ad1269f2c4ccd7c81704b77b2"
+    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
 discovery:
   method: 'fork-network:CosmicScale/PSBBN-Definitive-Project'
   confidence: 95

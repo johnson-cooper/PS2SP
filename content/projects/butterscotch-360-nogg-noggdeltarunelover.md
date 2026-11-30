@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T08:47:54.753Z'
+  lastSynchronized: '2026-11-30T08:33:35.662Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f18165e8d778af714d89e535442904a2e977bd12763ef500e60ecb2b78ecba33"
-    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
+    repoEtag: W/"b7fa0c295d7f3f2cd824029fafce01ab24048dd139093b40fa01d83f210fccac"
+    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
 discovery:
   method: 'fork-network:ceilingtilefan/Butterscotch-360'
   confidence: 100

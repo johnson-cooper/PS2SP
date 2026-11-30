@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-05T02:24:01Z'
   url: 'https://github.com/ps2build/vcl/releases/tag/v2026.11.04'
 activity:
-  lastSynchronized: '2026-11-29T08:50:05.091Z'
+  lastSynchronized: '2026-11-30T08:36:22.326Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"04aebcd48edaab471745007815e913b3537b12958b21863f964f635625990372"
-    releasesEtag: W/"dd8c1827a8fe8b05e35f41961cbcc555a1de8257fb809cb254b1c3e17e94d269"
+    repoEtag: W/"cbe8df2c24e87567e8001dd57496413b3638b7049abfb755ac6d46e4e23d75ae"
+    releasesEtag: W/"e50f17501f582632351b9e91fc1ce6901372f5f64ac574fe186e815413d5b2a0"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

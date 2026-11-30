@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-21T04:57:33Z'
   url: 'https://github.com/LinuxJessi/Xenosaga2PythonExtractor/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-11-29T08:50:09.019Z'
+  lastSynchronized: '2026-11-30T08:36:27.215Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d5be883aeb7e9d6db7f0314838f888ef7b9e6367ce9e0dfd429e091aaffb3397"
-    releasesEtag: W/"3455987851f8796fd8abf31b2042f698068c15be1390f17d9c6e3b2ab4af8027"
+    repoEtag: W/"2cc24f72b125706b506c50486444b026e561d783191f3fde35523b924161bbf5"
+    releasesEtag: W/"93023c0f98befa4f6aa842480f19d090dbe8874782f8a32ea136fdf74fd5eade"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

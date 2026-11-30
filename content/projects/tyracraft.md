@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 178
+  stars: 179
   forks: 14
   lastCommit: '2026-05-18T14:03:14Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2024-08-17T15:56:52Z'
   url: 'https://github.com/Wellinator/tyracraft/releases/tag/v0.86.140'
 activity:
-  lastSynchronized: '2026-11-29T08:50:02.337Z'
+  lastSynchronized: '2026-11-30T08:36:18.692Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7f54882684e3ce1f563eb05bf55bc5cec252913d80d44302e6fc38e8391b11c"
-    releasesEtag: W/"8e00cffd97b0b0da2fda6e0c9bf54035de2f3e74d2a85f2e84a615fff7816d88"
+    repoEtag: W/"bb914d84f547066e77512e601ffadcbcdf073b7d648eae0b92dd30e186a10cf7"
+    releasesEtag: W/"1fb2a53a5a5f2e7a5479595a75558300189b6e58384b7afb3af570efaa2f5b51"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

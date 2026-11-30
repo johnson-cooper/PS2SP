@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T08:48:25.928Z'
+  lastSynchronized: '2026-11-30T08:34:14.546Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9d90ba1b28274701f5e3b4591defe4299ac7406d8fc7b2fe8fd77126be95c4c8"
-    releasesEtag: '"a09161c66c40e2ea65499af980625648f44beb88c5f337d1030976e41dc302ad"'
+    repoEtag: W/"699badc57dc39cf2373808a3f4041c82e683be931c172c9546a3620dc097fa45"
+    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
 discovery:
   method: 'fork-network:sp00nznet/linksawakening-portable'
   confidence: 100

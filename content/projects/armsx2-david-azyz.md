@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/david-azyz/ARMSX2/releases/tag/com.futebolmobile.ps2-v1.0.8-20261117-2340
 activity:
-  lastSynchronized: '2026-11-29T08:47:47.119Z'
+  lastSynchronized: '2026-11-30T08:33:25.366Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df62137ffa78385780fbb44cf622894fa0674de8efdca654359aefbc2b31508b"
-    releasesEtag: W/"112f590ce9a4c9d477bf6a85b4c49db0b4b5b3945172f5b28876a3f1c95fb8ad"
+    repoEtag: W/"030e7b749cc1b8e5a3d506dae855e21540a6fa77b9929581c742db05beb6ad88"
+    releasesEtag: W/"2c0ac05e0900b7851e516428be29abb695e42ec6dcef2401ff810bbab10f06b8"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-05-04T16:52:49Z'
   url: 'https://github.com/ktheticdev/nhddl-massconfig/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-11-29T08:48:32.347Z'
+  lastSynchronized: '2026-11-30T08:34:23.014Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cb30567dac17c2af2728e88fccf657707915941139d1ceb2a5cbdfa32c326062"
-    releasesEtag: W/"abaf0f160360448f88581ab838935cce5552a80005d19a3455dd1d7c760d6a7b"
+    repoEtag: W/"5beca5ca7c6651de6af577c4b86fd113248876754affab298e6330c6c0d8bf3d"
+    releasesEtag: W/"244e0e6ca901dc1687836fc6c606228800d96bfd951da81e7a42038d83714874"
 discovery:
   method: 'fork-network:pcm720/nhddl'
   confidence: 95

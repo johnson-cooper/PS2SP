@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-06T20:41:25Z'
   url: 'https://github.com/isztldav/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-29T08:49:04.413Z'
+  lastSynchronized: '2026-11-30T08:35:04.185Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"098c715f4366c051f917382d21864f73be8ad4d5ab201a36c232ee49f90ae128"
-    releasesEtag: W/"9e573bf48c851854c8dd05fe9c91f6acf9bd643a3b07f40ebac0666a4b8627fa"
+    repoEtag: W/"d0f6a797da07d37d8801b7b2cfd3c6e2a6fb493312b957e9210f1ea0f39584e2"
+    releasesEtag: W/"437522107d33c01981831b6ef6395e964bfb3b78b6edb0dd3b98e090aba76998"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

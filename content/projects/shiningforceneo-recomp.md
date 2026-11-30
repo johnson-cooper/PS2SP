@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
+  stars: 10
   forks: 1
   lastCommit: '2026-11-28T18:11:16Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Anyelou/ShiningForceNeo-Recomp/releases/tag/v1.0'
 activity:
   lastChecked: '2026-11-28T21:53:40.144Z'
-  lastSynchronized: '2026-11-29T08:49:58.724Z'
+  lastSynchronized: '2026-11-30T08:36:14.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd2afa8df7810d213453f3b66d97c982dd1dcc9cbfb70ef614c0aab0303c2f85"
-    releasesEtag: W/"6fe6135ef7f22df943c71fb3dec75c3fff474d7e8fd37599543ff3a04f33210d"
+    repoEtag: W/"d88c990d3d0fc2e2f556677bdf6b83f092f8f802a7ad7194c981a1e5f758d434"
+    releasesEtag: W/"35553060b749dd480b76688b64bf7cacfd2ccb89d305ed24f97e35cc86e43c91"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
