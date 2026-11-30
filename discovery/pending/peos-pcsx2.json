@@ -1,0 +1,16 @@
+{
+  "repository": "teddi201252/peos-pcsx2",
+  "repositoryId": "1477854906",
+  "url": "https://github.com/teddi201252/peos-pcsx2",
+  "description": "PCSX2 (the PlayStation 2 emulator) on PeOS: the port, Big Picture in a Starlight window, the recompilers under W^X. Work in progress.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-11-30T14:28:52.717Z",
+  "checkedAt": "2026-11-30T14:28:52.717Z"
+}
