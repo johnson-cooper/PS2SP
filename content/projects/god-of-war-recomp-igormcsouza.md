@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-02T22:59:47Z'
   url: 'https://github.com/igormcsouza/god-of-war-recomp/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-11-22T11:32:45.314Z'
+  lastSynchronized: '2026-12-01T11:51:55.344Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8965964b6a8efb30e0d098b46d702cba95f9b8a22b718a5fc8b189b21ead42fa"
-    releasesEtag: W/"3c84c3a5aab48f366159f9c00494bb19b91b64c6404666ca13d827608d3ce5fd"
+    repoEtag: W/"76c0254f0f733bf600aea4c484ad58ebcc4bdbbfe2bc2edbcb84bf45f3352d3b"
+    releasesEtag: W/"2f332523bbaecb82637e832f82532188cbb91102830432cd01d2f86006ea9adb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

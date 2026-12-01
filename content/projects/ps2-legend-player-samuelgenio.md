@@ -22,16 +22,19 @@ repository:
   defaultBranch: ps2-legend
   stars: 0
   forks: 0
-  lastCommit: '2026-11-27T00:45:30Z'
+  lastCommit: '2026-11-28T20:59:23Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T04:32:55.319Z'
+  lastSynchronized: '2026-12-01T11:53:23.249Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"378ff0cfc931722d0b3ed6a4e39aed8fafc08f76a43083b41e23cc8df9a56e92"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

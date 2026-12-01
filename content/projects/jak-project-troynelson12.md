@@ -15,7 +15,7 @@ license: ISC
 homepage: 'https://opengoal.dev'
 source:
   provider: github
-  repository: TROYNELSON12/jak-project
+  repository: TROYNELSON12/jak-project-hacks
   repositoryId: '996245405'
 repository:
   archived: false
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:32:53.761Z'
+  lastSynchronized: '2026-12-01T11:52:07.021Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8067d4344b56f9f5660b7fe0c9f5547c69850075cdd68ceeb215bb7924cde811"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"6b47d9bcc10fd0a147e760c682a003aff3e9312c647ffc9c1ac48befae0c59c1"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

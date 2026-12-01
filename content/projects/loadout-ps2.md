@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-20T06:28:36Z'
   url: 'https://github.com/IVazharov/loadout-ps2/releases/tag/v0.11.2'
 activity:
-  lastSynchronized: '2026-11-22T11:32:58.191Z'
+  lastSynchronized: '2026-12-01T11:52:13.254Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6ba24020c157fc738348c645ca0444c68a51774ce13acee3380416341abcc235"
-    releasesEtag: W/"ff65e75d7be722a99202ee752a234d49310465d8f73dc253993577cf42bb6c4c"
+    repoEtag: W/"7e99036d3d9e6e85388d180f71d719d1640786812024d13f7a71b92645cc4d87"
+    releasesEtag: W/"706f131834aeb1c04f53abb58966def0cf2c40e2d1b8dd4c329f56bd08373c9c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

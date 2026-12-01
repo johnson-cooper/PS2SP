@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:33:01.668Z'
+  lastSynchronized: '2026-12-01T11:52:17.916Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"de1a9ea8290ba9a13947fd79728aabf7c4f856091f6f1a62e4608b1dd0329204"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"bc6c4ec87e579ee2a7f7ec84c251882c8b3f0dbedb40eeaccf4748fd8c0b5803"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:Ben0mega/mymc'
   confidence: 100

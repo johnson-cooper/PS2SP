@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-09T20:13:01Z'
   url: 'https://github.com/thieffran88/Fantasminhas_PS2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-22T11:32:38.471Z'
+  lastSynchronized: '2026-12-01T11:51:46.220Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b33c8d3aa0b275a3f0a082657481764e2f984bde0a2b0596ae091e18a033b7e4"
-    releasesEtag: W/"c5dca627a1fe1fd91685b385302921a7f472e559e3a1aa11c7e8aeafbe0ad29a"
+    repoEtag: W/"3742247027c7aff427a55ebb7a28a2531e8ba48e4d6ec6ed5ef3e084202047ae"
+    releasesEtag: W/"305f7efb2df0d1c5e07553e02372f3049775e629765d53cb6962360f12d8320e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

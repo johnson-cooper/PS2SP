@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2021-07-22T12:27:18Z'
   url: 'https://github.com/danielb7390/OPL-Daily-Builds/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T11:33:18.461Z'
+  lastSynchronized: '2026-12-01T11:52:37.765Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0bd11c2bea4d2beeea3fffbe18ca77f83d4aa4722a65b966f6b802259425d89f"
-    releasesEtag: W/"390328c9d2f3f0a8f37a67a6f2d99eee5c1f483bfb1e9c73640a7b9240ea19f9"
+    repoEtag: W/"c3a8fac55e8e49aa49f2240dbb85a90551fa2f914a69514baaa164b6ab1e4a96"
+    releasesEtag: W/"c72da4571aca52ddcb3206f479a42b8a40b46371c86c9c1b5ac15df7a1a50da1"
 discovery:
   method: 'fork-network:Jay-Jay-OPL/OPL-Daily-Builds'
   confidence: 100

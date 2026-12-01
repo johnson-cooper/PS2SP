@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/ayaneros-eng/kinpachi-ps2-korean-patch/releases/tag/v267-r2
 activity:
-  lastSynchronized: '2026-11-22T11:32:55.071Z'
+  lastSynchronized: '2026-12-01T11:52:08.860Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8f96b62418047ec1209ef396d779ab78eacc63219f0af783e3b3a5c6d98b903"
-    releasesEtag: W/"7fd8acfd24663fc8ae6a73f827f191f66eb8d3fb35b6df207bc7ca1d1659b948"
+    repoEtag: W/"7fe4264b0384f3a65bad7faebd2dc509db8100f64d65a27dff179db784fc2398"
+    releasesEtag: W/"94a841da79d62192a31d578580698aef1989d3aadab34925316964c9e839d515"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

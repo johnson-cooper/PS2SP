@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:34:28.991Z'
+  lastSynchronized: '2026-12-01T11:54:17.601Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ca2abd55eb6b3f361ce9986b02c6837aec809df9a8b78abfc6d497d7424dde4"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"a0d86c2aab393287431d00862ad7cd3d18b2c48afaca8ec6dd2e171d2cc365b4"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:4gordi/udpbd-server'
   confidence: 95

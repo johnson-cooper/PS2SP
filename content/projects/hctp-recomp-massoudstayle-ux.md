@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:32:47.116Z'
+  lastSynchronized: '2026-12-01T11:51:58.012Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c07bcc6a03a4218976e4e17fb9ac01c8b36913c09212dc6358d7852d78f549f"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"385b7f2638791f8682c6c266bb98058b6eafba59c90e30121f1374168efeac5a"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:BigDaddyJRich/hctp-recomp'
   confidence: 100

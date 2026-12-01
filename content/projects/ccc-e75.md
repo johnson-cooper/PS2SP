@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-10-09T12:25:09Z'
   url: 'https://github.com/E75/ccc/releases/tag/v2.1'
 activity:
-  lastSynchronized: '2026-11-22T11:32:33.097Z'
+  lastSynchronized: '2026-12-01T11:51:37.946Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ff220a7db7153d4e359bfcb7274fac53d083ec262f90dc9911bc2dc112474e50"
-    releasesEtag: W/"e8660189f808b044ec39a572d7f474063a8a7a45d835c428cd4980664908680f"
+    repoEtag: W/"8eff91bbf1a8a67e836712c959ec9b6a5d462e3b202260d3bc26217a61267a1a"
+    releasesEtag: W/"e18e9958564a28d774c91d8fd5b44aa377f0b0fa80709b428f59376eb3385927"
 discovery:
   method: 'fork-network:chaoticgd/ccc'
   confidence: 95

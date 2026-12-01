@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-11-27T21:51:24Z'
   url: 'https://github.com/ElGuaman/god-hand-port/releases/tag/v0.1.5'
 activity:
-  lastSynchronized: '2026-11-27T22:57:23.095Z'
+  lastSynchronized: '2026-12-01T11:51:54.132Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"00c26825db62d0ea5ec38e113f144fbaab2d3d6c8296f98e16acbc58d14de4d4"
+    releasesEtag: W/"6b92f79e5f014b1333f2217f9626e3750714ff0bb9f36708ae69671b659f69b7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

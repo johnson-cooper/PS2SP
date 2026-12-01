@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2022-08-14T19:10:32Z'
   url: 'https://github.com/AKuHAK/wLaunchELF-history/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T11:34:31.171Z'
+  lastSynchronized: '2026-12-01T11:54:20.730Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"59d35ef61237c2ca1b6bbd417abe3272ed491ba31a10f3d25c5057a269d03eba"
-    releasesEtag: W/"b1cee59bfe0db7e179cdbf74e8530cf3eec8ac884814216ce101a6c6594bb4fb"
+    repoEtag: W/"060968b9ac24780dbe2b2205b5465c53e581c5866e53dc9f28653189f7169a56"
+    releasesEtag: W/"65392e51d226a616c5443fce6f1132264ac009a2b93aff6b48cecc73b7b49178"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/helworks/helengine-demo-disc/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-09-29T00:29:21.569Z'
-  lastSynchronized: '2026-11-22T11:32:48.419Z'
+  lastSynchronized: '2026-12-01T11:51:59.790Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ee923c53dbcd28c81cbd5ee9a9b081711ec7d7aba22e5ede755015f745ae912"
-    releasesEtag: W/"5c574fc4d015d44bce1ca2511791df641253acbf1c78173f2f1c026c9e581eee"
+    repoEtag: W/"63dacaa1a0dd1b877578e25c0edf03a032c96c407d735e46bbb0569c94afc09e"
+    releasesEtag: W/"59c00c6576fec1879bbe64f630e170ce4cff0b4258e38d86c990727c288aad6d"
 discovery:
   method: 'pending-promotion:github-related-owner'
   confidence: 85

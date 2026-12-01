@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T13:10:16.139Z'
+  lastSynchronized: '2026-12-01T11:53:31.918Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e41f8a2a6e160c2f117922dc240d185195eddf4b54d6f69990c6f4c329cea9ed"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:royilkom-alt/PS2Apple'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: royilkom-alt/PS2Apple
   source: royilkom-alt/PS2Apple
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

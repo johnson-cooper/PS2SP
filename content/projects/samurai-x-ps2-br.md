@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-16T01:09:36Z'
   url: 'https://github.com/GScNine/Samurai-X-PS2-BR/releases/tag/Patch'
 activity:
-  lastSynchronized: '2026-11-22T11:34:20.740Z'
+  lastSynchronized: '2026-12-01T11:54:06.619Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"46e7119b30b70e431f7807f303c410139512ac8422040d7a510eb1035ecbd736"
-    releasesEtag: W/"3a60392786e9a237150728adec1cfb3a22ce02c05c42e42f233711b458497d56"
+    repoEtag: W/"9d83fbdca77318e5fb34e1389435df286c01011d1772520550dcec75779f7b2e"
+    releasesEtag: W/"c4637b451bef8bd8f7c698c7a397471a3187cb87f666d01d3736e113197f8c11"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:34:28.020Z'
+  lastSynchronized: '2026-12-01T11:54:16.328Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5769faa33d449266a6447b129b4d2c3f8d0bb714514ef2b047d0b34debc78fe5"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"2e150843c6f3831b561c43dc560c78b1414570b8e2865bc42c358eb4104de11c"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:doctorspider42/tyraX'
   confidence: 100

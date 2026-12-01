@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:33:36.078Z'
+  lastSynchronized: '2026-12-01T11:53:00.395Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"50d1e4c9db57cec34040cdf111035e65b2266e3f68f7b27e70463978099654fc"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"1f914ec2a6322108a637d5764ca7de994fd8f7c5724a5a5b35da0d92c511e6a7"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:ps2homebrew/pfsshell'
   confidence: 95

@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/oMrRexD/xerabora-android/releases/tag/android-0.1.0-alpha.13-r92
 activity:
   lastChecked: '2026-09-29T00:33:24.960Z'
-  lastSynchronized: '2026-11-22T11:34:32.662Z'
+  lastSynchronized: '2026-12-01T11:54:22.776Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"44f3fa930ac4005dffc4e4937d0a2c22a85889331ce885aa294d98b272bca770"
-    releasesEtag: W/"f04aaeabe893ca584bbd338e4a5e7f0a48d895b90ecb778d8667b93df611f20e"
+    repoEtag: W/"cb2d8f674e11a169b1afe24f238b201f1d872ca7c70347d5753382e252de7a68"
+    releasesEtag: W/"fbabf1d7b6d4d4dd92dd70de473fc9c8dd4fd59f1cf70312a9e7537eff4c040e"
 discovery:
   method: github-maintained-fork
   confidence: 100

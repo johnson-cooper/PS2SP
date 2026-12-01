@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:32:37.553Z'
+  lastSynchronized: '2026-12-01T11:51:44.924Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cceaf9f69a12b71be83ccfa15c1b6102446b3acc9985cd388b390e539706bacd"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"950322119fc00524694ff13245c52007da88002ff88b8c0e8c273af681eb6b5d"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:DanielSant0s/Enceladus'
   confidence: 100

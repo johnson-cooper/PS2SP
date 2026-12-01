@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-06-14T00:43:56Z'
   url: 'https://github.com/israpps/AthenaEnv/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T11:32:28.273Z'
+  lastSynchronized: '2026-12-01T11:51:31.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"376164835022ef65d0ba72ed9feadae6d6fbc67ab3da0ed329b082e76ed3170a"
-    releasesEtag: W/"7a16af0f687791682bb99b913cef93e534543aa40eace8011cd22c36ddaa81c8"
+    repoEtag: W/"b1af95abea57f5b46ed833f17648d8cb3ff956ec584f1beeb274de657d8afe86"
+    releasesEtag: W/"59597a5c3a78d59104b5f760e27c192731d827ccdcca12a5f23eb51c07af0cec"
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

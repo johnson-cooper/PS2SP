@@ -15,7 +15,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: CamiloFerreira/opl-manager-linux
+  repository: Dotngnix/opl-manager-linux
   repositoryId: '1443354424'
   url: 'https://github.com/CamiloFerreira/opl-manager-linux'
 repository:
@@ -28,15 +28,15 @@ latestRelease:
   tag: v0.8.0
   name: OPL Manager 0.8.0
   publishedAt: '2026-11-06T14:09:43Z'
-  url: 'https://github.com/CamiloFerreira/opl-manager-linux/releases/tag/v0.8.0'
+  url: 'https://github.com/Dotngnix/opl-manager-linux/releases/tag/v0.8.0'
 activity:
   lastChecked: '2026-11-03T00:02:44.895Z'
-  lastSynchronized: '2026-11-22T11:33:19.844Z'
+  lastSynchronized: '2026-12-01T11:52:39.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"83c4a675eb338b699f044873bd942ea476ec0da9fe6e59c89c3620f15b394d8a"
-    releasesEtag: W/"d988b9075dae044da1e69b798054dc4c97e7aa2ae1bf278f6b5d5b8ceab7e569"
+    repoEtag: W/"6cb59983c7c99ea1aac253a67e9e25d803d92947a102f8daa0f5ea666c4c91a3"
+    releasesEtag: W/"fa33fc3c69c67acdfd8447bdadf392f004816052ae4bc92d7d0e91900321f964"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

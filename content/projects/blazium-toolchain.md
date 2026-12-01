@@ -22,20 +22,20 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 1
-  lastCommit: '2026-11-14T02:33:02Z'
+  lastCommit: '2026-11-28T05:30:23Z'
 latestRelease:
-  tag: v0.1.23
-  name: blazium-toolchain 0.1.23
-  publishedAt: '2026-11-02T22:40:06Z'
-  url: 'https://github.com/blazium-games/blazium-toolchain/releases/tag/v0.1.23'
+  tag: v0.1.24
+  name: blazium-toolchain 0.1.24
+  publishedAt: '2026-11-28T05:30:24Z'
+  url: 'https://github.com/blazium-games/blazium-toolchain/releases/tag/v0.1.24'
 activity:
   lastChecked: '2026-09-29T00:27:46.918Z'
-  lastSynchronized: '2026-11-22T11:32:30.190Z'
+  lastSynchronized: '2026-12-01T11:51:33.667Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"121b3ca893dd51fc8eaf56d85b6dde9682dac9ed62876f9ad84b6c787fd55c84"
-    releasesEtag: W/"500eec629794740a628f411ff9f287f0e50428c3684f321c521ab23c86672a77"
+    repoEtag: W/"40d87bbbef5473e0165e943ee1d23691e8e069e5b8623789931ec713045113b3"
+    releasesEtag: W/"e3e71e52053d36b36e46dce780b80d26b44dcfe8dabdcab870ef964805b127cb"
 discovery:
   method: github-search
   confidence: 100

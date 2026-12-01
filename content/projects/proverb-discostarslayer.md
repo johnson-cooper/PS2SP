@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T11:33:44.931Z'
+  lastSynchronized: '2026-12-01T11:53:15.956Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"33bdc5738f26b617c5867cccac48eb8173d41bca2e56b9a86b840d289da0a81c"
-    releasesEtag: '"b9425337d6a4d0a060d320bb652f68751ea6401e7f16b64e1b6c57830abfcf54"'
+    repoEtag: W/"b0f19f1664c18236eff5cdb934b8fa8d36fc7573fb584ea2b0d6b672a5cd4dde"
+    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/proverb'
   confidence: 95

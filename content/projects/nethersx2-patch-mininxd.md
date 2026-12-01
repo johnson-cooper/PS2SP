@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 1
-  lastCommit: '2026-11-22T05:59:44Z'
+  lastCommit: '2026-11-30T07:22:30Z'
 latestRelease:
   tag: f0c84e938-2.9.183-19112026
   name: f0c84e938-2.9.183-19112026
@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/mininxd/NetherSX2-patch/releases/tag/f0c84e938-2.9.183-19112026
 activity:
-  lastSynchronized: '2026-11-22T11:33:03.653Z'
+  lastSynchronized: '2026-12-01T11:52:20.395Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"072ffbf550592b83b9696c9441d0a67f6127f93089376ce5098f65a9290c53ff"
-    releasesEtag: W/"bb746f34440eae45a3f68ed3b99325723bf2905180461b8cf02ea32759ce5a84"
+    repoEtag: W/"6da2022e532d197dc098da63ea7a6b856a8a7ff2d9504514639244b534aef93a"
+    releasesEtag: W/"9377988e08664b53606d91674e03c51834f385f1f32f8abdaf10636697f67ea0"
 discovery:
   method: 'fork-network:Trixarian/NetherSX2-patch'
   confidence: 95
