@@ -24302,6 +24302,51 @@
         ]
       },
       {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@0.9.8 — plugins/CDVDisoEFP/src/Linux",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/0.9.8/plugins/CDVDisoEFP/src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "0.9.8",
+          "plugins/CDVDisoEFP/src/Linux"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@1.0 — fps2bios/loader",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/1.0/fps2bios/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "1.0",
+          "fps2bios/loader"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@1.0 — plugins/onepad",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/1.0/plugins/onepad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "1.0",
+          "plugins/onepad"
+        ]
+      },
+      {
         "name": "clagrisenti/jak-project-fork@feature/disable-log — game/tools",
         "url": "https://github.com/clagrisenti/jak-project-fork/tree/feature/disable-log/game/tools",
         "keywords": [
@@ -61001,6 +61046,141 @@
           "tools/asm-processor",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — labs/lwnbdsvr",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/bdmevent",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/ds34bt/ee",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — pc",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "pc"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/J",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/J",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-wdb5han",
+          "List/J"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-xodlm4q — List/H",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-xodlm4q/List/H",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-xodlm4q",
+          "List/H"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@main — List/J",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/main/List/J",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "main",
+          "List/J"
         ]
       },
       {

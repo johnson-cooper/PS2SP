@@ -6569,6 +6569,19 @@
         ]
       },
       {
+        "name": "rec19dantas/ARMSX2 — branch: master",
+        "url": "https://github.com/rec19dantas/ARMSX2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rec19dantas/ARMSX2",
+          "master"
+        ]
+      },
+      {
         "name": "redthing1/dds-decomp — branch: ariadne-reloc-closure-main",
         "url": "https://github.com/redthing1/dds-decomp/tree/ariadne-reloc-closure-main",
         "keywords": [
@@ -25754,6 +25767,36 @@
           "cjnowacek/jak-project",
           "master",
           "common/formatter"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@0.9.8 — plugins/CDVDiso/src/Linux",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/0.9.8/plugins/CDVDiso/src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "0.9.8",
+          "plugins/CDVDiso/src/Linux"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@1.0 — 3rdparty/portaudio",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/1.0/3rdparty/portaudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "1.0",
+          "3rdparty/portaudio"
         ]
       },
       {
@@ -64359,6 +64402,96 @@
           "johnson-cooper/ssb-decomp-re",
           "n_audio",
           "tools"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@readme — ee_core",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/readme/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "readme",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@readme — modules/network/SMSTCPIP",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/readme/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "readme",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@readme — pc/iso2opl",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/readme/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "readme",
+          "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/U",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/U",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-wdb5han",
+          "List/U"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-xodlm4q — List/W",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-xodlm4q/List/W",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-xodlm4q",
+          "List/W"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@main — List/U",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/main/List/U",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "main",
+          "List/U"
         ]
       },
       {

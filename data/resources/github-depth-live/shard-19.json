@@ -62641,6 +62641,36 @@
         ]
       },
       {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@readme — modules/hdd/xhdd",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/readme/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "readme",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
         "name": "JoKronk/jak-project-aoo-fix@master — game/graphics/opengl_renderer/loader",
         "url": "https://github.com/JoKronk/jak-project-aoo-fix/tree/master/game/graphics/opengl_renderer/loader",
         "keywords": [

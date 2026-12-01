@@ -1447,6 +1447,19 @@
         ]
       },
       {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2 — branch: flatpak-ci-fix-yay",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/flatpak-ci-fix-yay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "flatpak-ci-fix-yay"
+        ]
+      },
+      {
         "name": "Classic0306/Butterscotch — branch: uhhhh-whatever",
         "url": "https://github.com/Classic0306/Butterscotch/tree/uhhhh-whatever",
         "keywords": [
@@ -1535,6 +1548,19 @@
           "repository",
           "CollectingW/jak-project",
           "w/frame-limiter-tweaks"
+        ]
+      },
+      {
+        "name": "conor-sometimes/Lombyte — branch: main",
+        "url": "https://github.com/conor-sometimes/Lombyte/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "conor-sometimes/Lombyte",
+          "main"
         ]
       },
       {
@@ -25362,6 +25388,21 @@
           "cjnowacek/jak-project",
           "master",
           "common"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@0.9.8 — plugins/CDVDlinuz/Src/Linux",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/0.9.8/plugins/CDVDlinuz/Src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "0.9.8",
+          "plugins/CDVDlinuz/Src/Linux"
         ]
       },
       {
@@ -62625,6 +62666,51 @@
         ]
       },
       {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/Z",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/Z",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-wdb5han",
+          "List/Z"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-xodlm4q — List/X",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-xodlm4q/List/X",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "create-pull-request/patch-xodlm4q",
+          "List/X"
+        ]
+      },
+      {
+        "name": "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list@main — List/Z",
+        "url": "https://github.com/johnwoodcraig-png/Open-PS2-Loader-Compatibility-list/tree/main/List/Z",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "johnwoodcraig-png/Open-PS2-Loader-Compatibility-list",
+          "main",
+          "List/Z"
+        ]
+      },
+      {
         "name": "JoKronk/jak-project-aoo-fix@master — game/sound",
         "url": "https://github.com/JoKronk/jak-project-aoo-fix/tree/master/game/sound",
         "keywords": [
@@ -62637,6 +62723,21 @@
           "JoKronk/jak-project-aoo-fix",
           "master",
           "game/sound"
+        ]
+      },
+      {
+        "name": "JonathanDotCel/bootcard_igr@main — sd2psxman",
+        "url": "https://github.com/JonathanDotCel/bootcard_igr/tree/main/sd2psxman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JonathanDotCel/bootcard_igr",
+          "main",
+          "sd2psxman"
         ]
       },
       {

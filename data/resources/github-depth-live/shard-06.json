@@ -1148,6 +1148,19 @@
         ]
       },
       {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2 — branch: chd-cue",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/chd-cue",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "chd-cue"
+        ]
+      },
+      {
         "name": "cobaltgit/Butterscotch — branch: bz2-decompress-only",
         "url": "https://github.com/cobaltgit/Butterscotch/tree/bz2-decompress-only",
         "keywords": [
@@ -24545,6 +24558,21 @@
           "chudczan/ico-pc",
           "main",
           "docs/port"
+        ]
+      },
+      {
+        "name": "cla7aye15I4nd/opensource-PCSX2__pcsx2@0.9.8 — 3rdparty",
+        "url": "https://github.com/cla7aye15I4nd/opensource-PCSX2__pcsx2/tree/0.9.8/3rdparty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cla7aye15I4nd/opensource-PCSX2__pcsx2",
+          "0.9.8",
+          "3rdparty"
         ]
       },
       {
@@ -62117,6 +62145,36 @@
           "johnson-cooper/2004sp-ps2port",
           "x",
           "rom/cache/client"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@master — modules/debug/udptty-ingame",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "master",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "JohnVeness/Open-PS2-Loader@readme — modules/ds34usb",
+        "url": "https://github.com/JohnVeness/Open-PS2-Loader/tree/readme/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JohnVeness/Open-PS2-Loader",
+          "readme",
+          "modules/ds34usb"
         ]
       },
       {
