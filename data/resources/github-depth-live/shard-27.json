@@ -7258,6 +7258,19 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp — branch: main",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "soyjxck/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "SpiceDev/binutils-gdb — branch: binutils-2_29-branch",
         "url": "https://github.com/SpiceDev/binutils-gdb/tree/binutils-2_29-branch",
         "keywords": [
@@ -107482,6 +107495,21 @@
           "vagaanis3-cmd/pcsx2",
           "rc_0.9.6",
           "plugins/FWnull/Win32"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/null",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/null"
         ]
       },
       {

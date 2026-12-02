@@ -8194,6 +8194,19 @@
         ]
       },
       {
+        "name": "TheKingFireS/NetherSX2-patch — branch: test",
+        "url": "https://github.com/TheKingFireS/NetherSX2-patch/tree/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TheKingFireS/NetherSX2-patch",
+          "test"
+        ]
+      },
+      {
         "name": "TheLastRar/pcsx2 — branch: fstrict",
         "url": "https://github.com/TheLastRar/pcsx2/tree/fstrict",
         "keywords": [
@@ -95541,6 +95554,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@cps3_extract — include/sf33rd/Source/Game",
         "url": "https://github.com/sozud/sfiii-decomp/tree/cps3_extract/include/sf33rd/Source/Game",
         "keywords": [
@@ -107819,6 +107847,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/shaders/test",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/shaders/test"
         ]
       },
       {

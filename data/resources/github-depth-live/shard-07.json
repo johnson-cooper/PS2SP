@@ -95606,6 +95606,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "Sparkey333/jak-project@master — goal_src/user",
         "url": "https://github.com/Sparkey333/jak-project/tree/master/goal_src/user",
         "keywords": [
@@ -106649,6 +106664,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/fmv",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/fmv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/fmv"
         ]
       },
       {

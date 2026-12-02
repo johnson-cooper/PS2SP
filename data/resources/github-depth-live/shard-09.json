@@ -107521,6 +107521,51 @@
         ]
       },
       {
+        "name": "ValdiaKun/ico-pc@main — tools",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "tools"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/audio",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/render/tools",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/render/tools"
+        ]
+      },
+      {
         "name": "vampirecat35/pcsx2@master — 3rdparty/glad",
         "url": "https://github.com/vampirecat35/pcsx2/tree/master/3rdparty/glad",
         "keywords": [

@@ -94478,6 +94478,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@cps3_extract — tools/asm-differ",
         "url": "https://github.com/sozud/sfiii-decomp/tree/cps3_extract/tools/asm-differ",
         "keywords": [
@@ -107025,6 +107040,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/null",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/null"
         ]
       },
       {

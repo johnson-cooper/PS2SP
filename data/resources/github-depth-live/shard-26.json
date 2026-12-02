@@ -8402,6 +8402,19 @@
         ]
       },
       {
+        "name": "ValdiaKun/ico-pc — branch: vita/feasibility-audit",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project — branch: w/collide-j2",
         "url": "https://github.com/vbreuibvso/jak-project/tree/w/collide-j2",
         "keywords": [
@@ -108424,6 +108437,66 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/data",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/data"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/render/tools",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/rhi",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/shaders/test",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/shaders/test"
         ]
       },
       {

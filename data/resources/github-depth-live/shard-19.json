@@ -94809,6 +94809,36 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "soyjxck/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@main — include/sf33rd/Source/Game",
         "url": "https://github.com/sozud/sfiii-decomp/tree/main/include/sf33rd/Source/Game",
         "keywords": [

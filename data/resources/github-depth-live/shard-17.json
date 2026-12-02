@@ -8766,6 +8766,19 @@
         ]
       },
       {
+        "name": "yesimviolet/NetherSX2-patch — branch: main",
+        "url": "https://github.com/yesimviolet/NetherSX2-patch/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "yesimviolet/NetherSX2-patch",
+          "main"
+        ]
+      },
+      {
         "name": "Yotona/sly1 — branch: splat",
         "url": "https://github.com/Yotona/sly1/tree/splat",
         "keywords": [
@@ -108459,6 +108472,36 @@
           "vagaanis3-cmd/pcsx2",
           "rc_0.9.6",
           "fps2bios/kernel/iopload/dmacman"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/platform",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/shaders",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/shaders"
         ]
       },
       {

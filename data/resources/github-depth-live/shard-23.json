@@ -95274,6 +95274,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@main — tools",
         "url": "https://github.com/sozud/sfiii-decomp/tree/main/tools",
         "keywords": [
@@ -107578,6 +107593,51 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/save",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/save"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/config",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/config"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/game",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/game"
         ]
       },
       {

@@ -8662,6 +8662,19 @@
         ]
       },
       {
+        "name": "ValdiaKun/ico-pc — branch: main",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ValdiaKun/ico-pc",
+          "main"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project — branch: test2",
         "url": "https://github.com/vbreuibvso/jak-project/tree/test2",
         "keywords": [
@@ -96292,6 +96305,36 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "soyjxck/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@cps3_extract — src/anniversary/port",
         "url": "https://github.com/sozud/sfiii-decomp/tree/cps3_extract/src/anniversary/port",
         "keywords": [
@@ -107811,6 +107854,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/render",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/render"
         ]
       },
       {

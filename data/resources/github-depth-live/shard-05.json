@@ -93930,6 +93930,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@cps3_extract — tools",
         "url": "https://github.com/sozud/sfiii-decomp/tree/cps3_extract/tools",
         "keywords": [
@@ -105381,6 +105396,21 @@
           "vagaanis3-cmd/pcsx2",
           "misc_auto_blend",
           "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — android/app",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "android/app"
         ]
       },
       {

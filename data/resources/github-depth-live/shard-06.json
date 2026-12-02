@@ -94893,6 +94893,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@cps3_extract — include/cri/iop",
         "url": "https://github.com/sozud/sfiii-decomp/tree/cps3_extract/include/cri/iop",
         "keywords": [
@@ -106770,6 +106785,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "tools"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — android/app",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "android/app"
         ]
       },
       {

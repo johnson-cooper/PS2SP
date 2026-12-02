@@ -95987,6 +95987,51 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "soyjxck/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "soyjxck/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "Spaghetticode-Boon-Tobias/RETROLauncher@main — RETROLauncher/System/RetroarchPS2/Sony PlayStation 2/Neutrino",
         "url": "https://github.com/Spaghetticode-Boon-Tobias/RETROLauncher/tree/main/RETROLauncher/System/RetroarchPS2/Sony%20PlayStation%202/Neutrino",
         "keywords": [

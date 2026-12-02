@@ -7752,6 +7752,19 @@
         ]
       },
       {
+        "name": "TheKingFireS/NetherSX2-patch — branch: main",
+        "url": "https://github.com/TheKingFireS/NetherSX2-patch/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TheKingFireS/NetherSX2-patch",
+          "main"
+        ]
+      },
+      {
         "name": "TheLastRar/pcsx2 — branch: d3d12-preload-agility",
         "url": "https://github.com/TheLastRar/pcsx2/tree/d3d12-preload-agility",
         "keywords": [
@@ -108346,6 +108359,21 @@
           "vagaanis3-cmd/pcsx2",
           "sw-c-scanline-fix",
           "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/math",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/math",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/math"
         ]
       },
       {

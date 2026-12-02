@@ -96605,6 +96605,21 @@
         ]
       },
       {
+        "name": "soyjxck/PS2Recomp@main — android",
+        "url": "https://github.com/soyjxck/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soyjxck/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
         "name": "sozud/sfiii-decomp@main — include/sdk",
         "url": "https://github.com/sozud/sfiii-decomp/tree/main/include/sdk",
         "keywords": [
@@ -107398,6 +107413,51 @@
           "vagaanis3-cmd/pcsx2",
           "rc_0.9.6",
           "fps2bios/kernel/iopload/intrman"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@main — port/rhi",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "main",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/input",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/input"
+        ]
+      },
+      {
+        "name": "ValdiaKun/ico-pc@vita/feasibility-audit — port/ui",
+        "url": "https://github.com/ValdiaKun/ico-pc/tree/vita/feasibility-audit/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ValdiaKun/ico-pc",
+          "vita/feasibility-audit",
+          "port/ui"
         ]
       },
       {
