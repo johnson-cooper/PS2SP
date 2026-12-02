@@ -1,0 +1,16 @@
+{
+  "repository": "javierbule/aoe2-dc-recomp",
+  "repositoryId": "1481191065",
+  "url": "https://github.com/javierbule/aoe2-dc-recomp",
+  "description": "Static recompilation toolchain and Dreamcast compatibility layer (KallistiOS / PowerVR2 / AICA) for Age of Empires II: The Age of Kings (PS2). Requires original game assets.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-02T22:03:09.053Z",
+  "checkedAt": "2026-12-02T22:03:09.053Z"
+}
