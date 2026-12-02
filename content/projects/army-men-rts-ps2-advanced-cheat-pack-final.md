@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/TheWalkAlone/Army-Men-RTS_PS2_Advanced-Cheat_Pack_Final/releases/tag/army-men
 activity:
-  lastSynchronized: '2026-11-28T10:28:05.731Z'
+  lastSynchronized: '2026-12-02T10:53:49.978Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d58ba222b012bc73a21ad81c0217767191fbd511522544c5a6d0436456f8d243"
-    releasesEtag: W/"a168d2d330ef7de408ffca57ca780bec526ea1289065db2369f3be0471337981"
+    repoEtag: W/"549115e68a2a52df6e7ae13bcb5ace39c79f170ff0169bbccf7486ae3d3f9add"
+    releasesEtag: W/"6f712c618f2e87ef997d55014dfd8752701486ed337fc96d24855c340ac61156"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

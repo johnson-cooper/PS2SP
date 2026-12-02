@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-10-11T12:31:04Z'
   url: 'https://github.com/Clodmony/opengoal-coop/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-11-28T10:29:03.840Z'
+  lastSynchronized: '2026-12-02T10:55:18.649Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ca85654ca60181e35f5cb31f948acaebe4b0b9335b870a6a7e6c7f0d40239c04"
-    releasesEtag: W/"806bb57b72a6358291e6c6f8379523b4641b2d9e6c3470d503e4852091de0b00"
+    repoEtag: W/"8e0746dc9aebd20067334f7d824a08505a4bb300088e98744ff8a8b997db796b"
+    releasesEtag: W/"b98177b02926a6149bfc8f148bede9d55a290c36f2ac9f6576b71ccbc59e86f1"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

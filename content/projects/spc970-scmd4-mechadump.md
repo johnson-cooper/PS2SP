@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-07T03:55:04Z'
   url: 'https://github.com/Myriachan/spc970-scmd4-mechadump/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-11-28T10:30:18.163Z'
+  lastSynchronized: '2026-12-02T10:57:11.118Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc6b351259acad2499b128f6aaf26c89702ef41c0c418670247fb9c1d61837a4"
-    releasesEtag: W/"854c59e05da5be048539ec891c3d3ef549762c959656b33be2d102b98b471482"
+    repoEtag: W/"403a914dfdb76609adc0aeb353bdc47d8bd0cee1052983de21db8bb06ffabcb2"
+    releasesEtag: W/"9c6bc326fa87859d5808779a559a9f3cf9af09b0a9310ff31d3162c23347af0c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

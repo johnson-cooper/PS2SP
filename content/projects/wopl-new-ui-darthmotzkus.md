@@ -36,12 +36,12 @@ latestRelease:
   url: 'https://github.com/DarthMotzkus/wOPL-new-ui/releases/tag/v1.0'
 activity:
   lastChecked: '2026-09-29T00:33:20.217Z'
-  lastSynchronized: '2026-11-28T10:30:26.557Z'
+  lastSynchronized: '2026-12-02T10:57:25.237Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"653fa2d8009044f00a770a2fb4e739ffa93f2144a45980c2fccdf4381945559e"
-    releasesEtag: W/"856d541f0db16e974b3e62ee30b21e63080a0181f408e740752e7883a71f546e"
+    repoEtag: W/"6dc40ef2031cf0f3de775ac9f15df807071dc10b000760b752f3a98cc4dce61b"
+    releasesEtag: W/"4a27fab83120704d12d08ba875bc157c18dbcb029bccefa5b08ed7dd8c032d48"
 discovery:
   method: github-maintained-fork
   confidence: 100

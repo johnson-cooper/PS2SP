@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 132
+  stars: 140
   forks: 7
-  lastCommit: '2026-11-28T01:54:05Z'
+  lastCommit: '2026-11-30T21:33:59Z'
 latestRelease:
-  tag: v1.5
-  name: Half-Life 64 v1.5
-  publishedAt: '2026-11-23T18:48:41Z'
-  url: 'https://github.com/ToxyCola/Half-Life-Nintendo-64-Port/releases/tag/v1.5'
+  tag: v1.5.1
+  name: Half-Life 64 v1.5.1
+  publishedAt: '2026-11-30T21:32:21Z'
+  url: 'https://github.com/ToxyCola/Half-Life-Nintendo-64-Port/releases/tag/v1.5.1'
 activity:
   lastChecked: '2026-11-13T03:36:03.837Z'
-  lastSynchronized: '2026-11-28T10:28:33.419Z'
+  lastSynchronized: '2026-12-02T10:54:32.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f91669971d77b443b45ebfe168c9b902b9b05748df968878ce86e18d2af9c565"
-    releasesEtag: W/"89c63b265550837a20d032293c2e87c2e32f19a81a31af9fd0ba9c4ec6ddc5fe"
+    repoEtag: W/"bba134530b37fbeb90314f8f6b1a1cba9ab8e51effed3390c19cc6f28fdc7784"
+    releasesEtag: W/"1957afd3761a0f7d33c30a9d9d39913ec95a0cdc715acaf3c9a9048fcf0619e3"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

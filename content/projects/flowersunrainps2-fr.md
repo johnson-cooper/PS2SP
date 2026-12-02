@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/jabberwockyfool/FSRPS2-FR/releases/tag/V1.0'
 activity:
   lastChecked: '2026-10-30T16:14:43.736Z'
-  lastSynchronized: '2026-11-28T10:28:21.949Z'
+  lastSynchronized: '2026-12-02T10:54:15.213Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b6414d0d017267a0f8d6f210e92411968e3ec93c099fbb633e529da370b1bb9"
-    releasesEtag: W/"1b88a89a9238aa0ded4287fdd746b6d4b19104200c0a7370bbcb95cda0884882"
+    repoEtag: W/"fa77a2481ab2944263bb46aedbcb7f6f1fe1e39089ea5abb366dc298d55d4c7f"
+    releasesEtag: W/"f24f26dd881a8e4b0f3038330c0eaf1189743f0cd3a2cc50df13a6235628c7a9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

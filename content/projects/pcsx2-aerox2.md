@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-28T15:27:57Z'
   url: 'https://github.com/AeroX2/pcsx2/releases/tag/release-1.1.0'
 activity:
-  lastSynchronized: '2026-11-28T10:29:09.672Z'
+  lastSynchronized: '2026-12-02T10:55:26.691Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f227fd0a086a0a4cb28fdaf100156e8fdb596e7aafcd1821c64b29d4670a4f23"
-    releasesEtag: W/"cb57b8ce33eaf6ee20abf2d1057d2df26c5110e67234fe90ffb519433592c1b9"
+    repoEtag: W/"7f7dad367b646a1f212f67590da8c22215d4bc16c9269563e0a4dbdc69249404"
+    releasesEtag: W/"f204da91087d1724403493b734514861ee5cac5191ac8e8fe8ad6e57f5becda6"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

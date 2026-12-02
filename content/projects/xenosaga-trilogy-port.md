@@ -13,7 +13,7 @@ tags:
   - auto-discovered
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 40
   forks: 0
-  lastCommit: '2026-11-28T09:39:41Z'
+  lastCommit: '2026-12-01T14:06:15Z'
 latestRelease:
-  tag: v0.1.1
-  name: Xenosaga Trilogy Port 0.1.1
-  publishedAt: '2026-11-28T09:39:41Z'
-  url: 'https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.1'
+  tag: v0.1.6
+  name: Xenosaga Trilogy Port 0.1.6
+  publishedAt: '2026-12-01T14:06:15Z'
+  url: 'https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.6'
 activity:
-  lastSynchronized: '2026-11-28T10:30:27.549Z'
+  lastSynchronized: '2026-12-02T10:57:26.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7f7eb129d16a4931100576aa88fcfabfb0f0ce2efc379a2340e3d5851cc24175"
-    releasesEtag: W/"7b7b3d33746fe70beb7197629b509273179e6b03101c54fe638f756a889c2876"
+    repoEtag: W/"85f87da786ce11b318fc1babd35dbee5ccf8e8aee2d8d8616611c0815c8c595e"
+    releasesEtag: W/"31b50978776a362ee84ec42a356551551a39539614156c71d7df56e2a65a3175"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

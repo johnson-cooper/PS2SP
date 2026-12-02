@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 5
   forks: 0
-  lastCommit: '2026-11-28T12:38:18Z'
+  lastCommit: '2026-11-28T14:40:23Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T14:32:08.474Z'
+  lastSynchronized: '2026-12-02T10:53:57.730Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a2af4e0bd0f2e8ef2fd9a8049c0762fa4a5c32e66d7493aa6317bd9b75bf764b"
+    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
@@ -50,5 +53,4 @@ relationships:
   forkOf: ButterscotchRunner/Butterscotch
   source: ButterscotchRunner/Butterscotch
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

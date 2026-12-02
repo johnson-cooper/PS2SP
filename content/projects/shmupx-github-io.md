@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-09-15T01:28:28Z'
   url: 'https://github.com/shmupX/shmupX.github.io/releases/tag/v2026.9.14'
 activity:
-  lastSynchronized: '2026-11-28T10:30:14.983Z'
+  lastSynchronized: '2026-12-02T10:57:05.969Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"930d249012ac7df81514a745ae6b648ba224b3b2690fdbb3a63d80a79cfd9313"
-    releasesEtag: W/"2a09ff737410bdbdca60cfffa922558b036d628b7e30c1387e04a9a90c0d01bf"
+    repoEtag: W/"8aa9a42f345d768979eef564dfdf0c29fdcaf7df83ea2dd31d8f366c3dcc04e6"
+    releasesEtag: W/"e01651d5ba28ec4cc05443be8cf7b90b7451830d5fcf7e8323d8cf1d79ebbb5e"
 discovery:
   method: pending-recheck
   confidence: 95

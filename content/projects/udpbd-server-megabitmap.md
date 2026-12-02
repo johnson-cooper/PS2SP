@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-09-12T23:45:23Z'
   url: 'https://github.com/MegaBitmap/udpbd-server/releases/tag/win64-v1.1'
 activity:
-  lastSynchronized: '2026-11-28T10:30:22.346Z'
+  lastSynchronized: '2026-12-02T10:57:18.409Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e4f8fd2525e02fa8699882ea2110d207833170a445bd13865302b6994899eae"
-    releasesEtag: W/"d5b438cf79f7d960b9fd7ed8dae339a2a8670eac5f3dc04aa2ef2f0dd6948e51"
+    repoEtag: W/"a9a182604ad3122b2078f48487e4cb336eaa0d61915b5c1ad06e5bed7184a100"
+    releasesEtag: W/"eefc511f8726c6c52112aa3724fee19497851276ada757bcad8d0997d6b1d0f1"
 discovery:
   method: 'fork-network:israpps/udpbd-server'
   confidence: 95

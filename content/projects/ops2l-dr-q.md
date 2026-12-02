@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2016-12-29T20:02:56Z'
   url: 'https://github.com/Dr-Q/OPS2L/releases/tag/untagged-9466dde3aedcb2ad5b4d'
 activity:
-  lastSynchronized: '2026-11-28T10:29:08.536Z'
+  lastSynchronized: '2026-12-02T10:55:24.955Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41021b4d9cf282c3a3bea2fde82706a1b58e51d64695d9cec69d6b86c80c7a8d"
-    releasesEtag: W/"5c9e04b894cefa337e990c1bffad3663c94c582811d012a7a9732854b50945f9"
+    repoEtag: W/"45be1b423cb0995cff90bb165845acee737024a8bc50520befb8d72384041690"
+    releasesEtag: W/"75aba249b823c568571bb8ddbb347dcda58e19d274a37d12122805b4edc17ca5"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

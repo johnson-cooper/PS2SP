@@ -19,8 +19,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 301
-  forks: 9
+  stars: 303
+  forks: 10
   lastCommit: '2026-11-22T19:42:22Z'
 latestRelease:
   tag: v0.7
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-22T19:42:22Z'
   url: 'https://github.com/TamaribaEmu/OpenPS2BIOS/releases/tag/v0.7'
 activity:
-  lastSynchronized: '2026-11-28T10:29:04.830Z'
+  lastSynchronized: '2026-12-02T10:55:19.338Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6147b43b29a1d9a4297a0c3275dc590c481d4d464fe6eabec7eb053fb472896c"
-    releasesEtag: W/"e11ed1465c1ecd5364d2035dbb263ad3f25b83e21cf97c58f4761768a6c51155"
+    repoEtag: W/"be3eedb723a43773497726fc0cc2343830320695d2b2faf27d61271f21dc3d31"
+    releasesEtag: W/"f19d1cc185df2b7024928ac63e9fe3e8c5f8c2e5a3735ca48ad56ff1c434d14d"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

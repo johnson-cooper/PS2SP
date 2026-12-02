@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T10:28:28.981Z'
+  lastSynchronized: '2026-12-02T10:54:26.001Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0091a49e90089231998212129d076f8e6911d11ce8ea94c598b1ae54a3910d97"
-    releasesEtag: '"bb6301cf9e40a9c1db503dc44c6335caa9105b2a2507d3f082e602c8620dd267"'
+    repoEtag: W/"57c4e03201f722e8688ff9991cb36a4ecf928d5972399ddfd95162ddc28cb109"
+    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
 discovery:
   method: 'fork-network:NathanNeurotic/FreeMcTuna'
   confidence: 95
