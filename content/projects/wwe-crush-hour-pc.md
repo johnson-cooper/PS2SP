@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/KaikoClanworth1/wwe-crush-hour-pc/releases/tag/v0.0.1-alpha
 activity:
   lastChecked: '2026-10-23T06:28:59.434Z'
-  lastSynchronized: '2026-11-19T13:09:26.554Z'
+  lastSynchronized: '2026-12-03T13:28:51.773Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3ca4bf4ddd31e0799f8d0d3e3b87d3e11e2b58ab2ca996e3f29b685002d43e47"
-    releasesEtag: W/"2b593b41b597cb0450fffc817409556b7b02ca9f21a25f92bc372ed83400de23"
+    repoEtag: W/"a0eaf33c27d5292cbb9025398a76f52e4c301bc7a066c51d92b10299288c370b"
+    releasesEtag: W/"4ce2dc1e478d5a2b569a33682f5647988623c5e0e056842d657bc7ea6ea46c0a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

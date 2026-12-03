@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 4
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-02T07:39:26Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.2
+  name: v1.0.2
+  publishedAt: '2026-12-02T02:36:42Z'
+  url: 'https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp/releases/tag/v1.0.2'
 activity:
   lastChecked: '2026-11-21T08:46:04.198Z'
+  lastSynchronized: '2026-12-03T13:25:53.351Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"151b4d86fedf8da00e5881376fea5989647cf9647722d4e151756b5cfd053994"
+    releasesEtag: W/"86a7948ba3cdd892a9f81de25f6143bb9be9806cc1d4dda9ba98ddd66af23576"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -22,19 +22,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-17T06:08:03Z'
+  lastCommit: '2026-11-29T13:37:14Z'
 latestRelease:
-  tag: build-1183
-  name: Launchstation Build 1183 (6b6214c)
-  publishedAt: '2026-11-17T06:08:04Z'
-  url: 'https://github.com/Diegoprofeta/Launchstation/releases/tag/build-1183'
+  tag: build-1292
+  name: Launchstation Build 1292 (0efb383)
+  publishedAt: '2026-11-29T13:37:14Z'
+  url: 'https://github.com/Diegoprofeta/Launchstation/releases/tag/build-1292'
 activity:
-  lastSynchronized: '2026-11-19T13:07:30.741Z'
+  lastSynchronized: '2026-12-03T13:26:26.127Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"84373ec71c821382462d3e3c5791dc9a368ef96e7d377f8a41567be13b7fd468"
-    releasesEtag: W/"b32d567c58e12cd431bb04f5e6a8b5cb1d4fabbf1ba2374edc100b0082564b19"
+    repoEtag: W/"626ce096d911fb7f7e6df99ac004558ae1b77b218fa11baa22aa6d52012362ec"
+    releasesEtag: W/"064377d0b8991101428323b136234a7c9a6639852f492e246fa0f4303602737e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

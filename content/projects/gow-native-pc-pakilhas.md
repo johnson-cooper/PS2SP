@@ -29,19 +29,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-04T18:48:15Z'
+  lastCommit: '2026-12-01T07:48:14Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T13:07:15.210Z'
+  lastSynchronized: '2026-12-03T13:26:06.701Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a9eff9d0d553ac94e54c074269f5bbde8375bea932380be63a175492d3a68cf7"
-    releasesEtag: '"c0c458a23f97f1899cefc645c39e8be3a82be231c97070fce8b3880bc5f8fe53"'
+    repoEtag: W/"e830826d5bf5080e4b2dabffcff8c7b617765b6225484b3357ae3f3a8910eb99"
+    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
 discovery:
   method: 'fork-network:Vnnc1/gow-native-pc'
   confidence: 95

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-19T02:41:55Z'
   url: 'https://github.com/jimmyBizMobile/jellyfin-ps2/releases/tag/v2.0.0.0'
 activity:
-  lastSynchronized: '2026-11-19T13:07:28.944Z'
+  lastSynchronized: '2026-12-03T13:26:23.989Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3146b11720b3984a08859f5ade520eb156c8167fa70b1b37dcf595ae57a1d6d0"
-    releasesEtag: W/"657f2c1e74a8cc75a40c6b4262a979057ad9046469524d5621581d641b18ff67"
+    repoEtag: W/"a8e2a062e9a2a0b23d3d894a1191f8ea8aa2d9e941a0c0f26f58117770a8c47f"
+    releasesEtag: W/"b9276a7aa80b52e57c075f44016ef9df756afbe78ad744e061f28d24cdc9e66e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

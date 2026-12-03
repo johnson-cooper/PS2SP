@@ -26,8 +26,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 12
-  forks: 0
+  stars: 14
+  forks: 2
   lastCommit: '2026-11-16T15:07:48Z'
 latestRelease:
   tag: v1.1-nx
@@ -37,12 +37,12 @@ latestRelease:
     https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT/releases/tag/v1.1-nx
 activity:
   lastChecked: '2026-11-13T23:55:51.512Z'
-  lastSynchronized: '2026-11-19T13:09:10.318Z'
+  lastSynchronized: '2026-12-03T13:28:31.485Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a481e0f4b8a40716997b3143795e7732d139515600244b7dc9f7cd60a8ea84cc"
-    releasesEtag: W/"b6c26f5061fc716b502e63ee757c1d4a7445210bcf6f69f76d583d54b8743a3d"
+    repoEtag: W/"c042a96a15405dcfc6cdc8a8b76c5902c0738a13045d84fd29749212e658af85"
+    releasesEtag: W/"f801b615ee8e9f8925ad3fd9cdccab41a6bf327fe1d6ce88b9d55d309b04125d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

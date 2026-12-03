@@ -21,19 +21,19 @@ repository:
   defaultBranch: legacy
   stars: 1
   forks: 1
-  lastCommit: '2026-11-18T19:35:27Z'
+  lastCommit: '2026-12-01T14:50:45Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T13:07:48.584Z'
+  lastSynchronized: '2026-12-03T13:26:47.422Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9e29dbb29e10479bab940326b9912c2025588c3cf737d1150ac89f6bd3e03814"
-    releasesEtag: '"c0c458a23f97f1899cefc645c39e8be3a82be231c97070fce8b3880bc5f8fe53"'
+    repoEtag: W/"7315177c09f3e977b6fc479567358449719c909cad60810d143984a20dee3b32"
+    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

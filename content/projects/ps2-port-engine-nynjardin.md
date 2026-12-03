@@ -27,19 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-13T02:03:26Z'
+  lastCommit: '2026-12-01T23:16:27Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T13:08:39.299Z'
+  lastSynchronized: '2026-12-03T13:27:52.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28d806198a627ce1e5f23c4888428b15ce1d46c33cbea89cee7e26d091bae786"
-    releasesEtag: '"c0c458a23f97f1899cefc645c39e8be3a82be231c97070fce8b3880bc5f8fe53"'
+    repoEtag: W/"cbba1d63ddc72576e3f75ef21df06ac405fecf4a64b8cd5c9d0cc5b281253bf9"
+    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
 discovery:
   method: 'fork-network:danielgomesvieira2000/ps2-port-engine'
   confidence: 100

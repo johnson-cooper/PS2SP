@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 136
+  stars: 140
   forks: 12
   lastCommit: '2026-11-14T19:01:00Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-14T19:01:00Z'
   url: 'https://github.com/Luden02/OrbitPS2-Manager/releases/tag/v1.4.0'
 activity:
-  lastSynchronized: '2026-11-19T13:08:04.683Z'
+  lastSynchronized: '2026-12-03T13:27:09.683Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a206078bc2dcae19614e506d54579d1c11728e512b0a7875d974e9bdf9344d5d"
-    releasesEtag: W/"05ac75e2d5ecbdc98168731091acb639aa52b65c0aa1fac7a91e941f22073378"
+    repoEtag: W/"d710fbc589187af9976ec5ecd5b9f86f34e2005f6d5bdb06f438e99581ec65cd"
+    releasesEtag: W/"bc9b5a0a61fff8533bd910501222c2340eb1edd9e8065eb063dfce0b21567f00"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

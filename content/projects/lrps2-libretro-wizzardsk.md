@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-09-19T19:11:30Z'
   url: 'https://github.com/WizzardSK/lrps2-libretro/releases/tag/lrps2-bisect'
 activity:
-  lastSynchronized: '2026-11-19T13:07:37.127Z'
+  lastSynchronized: '2026-12-03T13:26:34.425Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5cb6faa874d0a9274c56282a174ec69f1baa01ad3dde13082fa1536f71091635"
-    releasesEtag: W/"2ead5ba047dd5a7d607148f7f20b02ed8042d85ac8acfd97b9fccee89e836453"
+    repoEtag: W/"b6ce1815129e0978e929cc579146bb40780f61bced0b8e22d5283982bdadcc49"
+    releasesEtag: W/"1e5b8799712fcc861550837be9402bfe30389f196fceb41260bd848fa97cfca0"
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 95

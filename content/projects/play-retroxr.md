@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-17T17:26:47Z'
   url: 'https://github.com/RetroXR/Play-/releases/tag/retroxr-play-libretro-v4'
 activity:
-  lastSynchronized: '2026-11-19T13:08:28.947Z'
+  lastSynchronized: '2026-12-03T13:27:39.648Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad91c1e019daf9bcf1140e568447d4042a5a3429558c5664e01736ca1fd5e0e0"
-    releasesEtag: W/"273c1b2ce28b726b955e3a1c028f7a0a64aaaa1cff0fa0b88dcdcabc70192ec1"
+    repoEtag: W/"7d9ac6fdceb9413115ba80eeb34dea5d8d8ce14da20e9a4b28b90a2222f64518"
+    releasesEtag: W/"09e6b86d7de720f91625d69770df13f0c3118c5015b98a19d92ab9b2534e0b56"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

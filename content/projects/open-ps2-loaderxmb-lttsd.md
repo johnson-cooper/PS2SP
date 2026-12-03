@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-06T02:55:58Z'
   url: 'https://github.com/lttsd/Open-PS2-Loaderxmb/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-19T13:08:00.933Z'
+  lastSynchronized: '2026-12-03T13:27:04.360Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"69fef9295916764291df58eaa6f56484141756890315fa8be92ffff9e3f8f29d"
-    releasesEtag: W/"e8ee12a515d94fe187c1179c041207af769c01da19094649b0d36fca690d1220"
+    repoEtag: W/"e9e6b3d83ecd2f5e6a8c8cfe07f6e447d5171e6201a97fe03ce237a14327053b"
+    releasesEtag: W/"f8593b49180041a499bd4187cad3f40868af63af25487ad7b36f81b3230c6b27"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

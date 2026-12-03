@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T13:07:02.472Z'
+  lastSynchronized: '2026-12-03T13:25:50.777Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8944e207ee1910b64778706d510bde4c6d89c4992d7bb5966115f1fad02fb26f"
-    releasesEtag: '"c0c458a23f97f1899cefc645c39e8be3a82be231c97070fce8b3880bc5f8fe53"'
+    repoEtag: W/"01426786306cd7f889b5ad390c1562bf10c13071debb0e95a48ef3f2478bafce"
+    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
 discovery:
   method: 'fork-network:NiV-L-A/CLPS2C-Compiler'
   confidence: 100

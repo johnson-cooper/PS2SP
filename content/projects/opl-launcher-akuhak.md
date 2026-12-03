@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2022-01-11T13:42:43Z'
   url: 'https://github.com/AKuHAK/OPL-Launcher/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-19T13:08:02.334Z'
+  lastSynchronized: '2026-12-03T13:27:06.696Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5b35d6e5c80d7d36cc612c9d9dd378642dcc68e57dcfe81a7139e3b388864eaa"
-    releasesEtag: W/"211bec210790f8f94418b4b816b28c8c570da18e05247c361d69af78878ec827"
+    repoEtag: W/"bac2856f621c14ae61841af6b30621f047e4950cf188d3a75c5856eede5a2653"
+    releasesEtag: W/"fcd997141745b28ea5729b3886a5be75ad88d3b8b85226fffc5adb2216edef95"
 discovery:
   method: 'fork-network:ps2homebrew/OPL-Launcher'
   confidence: 95

@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2026-11-17T01:13:36Z'
   url: 'https://github.com/Stayhye/SNESticleAurora/releases/tag/continuous'
 activity:
-  lastSynchronized: '2026-11-19T13:09:14.757Z'
+  lastSynchronized: '2026-12-03T13:28:37.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5ac08911bd3c9014879431ace5800f46f03de7afefa34500418b7ab00b267c69"
-    releasesEtag: W/"52aa3d560a95bb4f3a3bd70a87178be40d85418018a51b2de20a135835ac8b52"
+    repoEtag: W/"7bc045eb624190e95492e8a4b6edf75639160b195392fcab54421cb0901b79f3"
+    releasesEtag: W/"3148018c484bd67ee4669618f7408962d442e6228342dbdeb2256ee2eeb5420e"
 discovery:
   method: 'fork-network:itsveenee/SNESticleAurora'
   confidence: 100

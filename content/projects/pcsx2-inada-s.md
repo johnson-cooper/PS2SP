@@ -20,19 +20,19 @@ repository:
   defaultBranch: zdxsv-master
   stars: 2
   forks: 0
-  lastCommit: '2026-11-19T12:36:24Z'
+  lastCommit: '2026-12-02T08:00:57Z'
 latestRelease:
-  tag: zdxsv-1.0.4
-  name: zdxsv-1.0.4
-  publishedAt: '2026-11-17T10:43:37Z'
-  url: 'https://github.com/inada-s/pcsx2/releases/tag/zdxsv-1.0.4'
+  tag: zdxsv-1.1.7
+  name: zdxsv-1.1.7
+  publishedAt: '2026-11-29T11:52:54Z'
+  url: 'https://github.com/inada-s/pcsx2/releases/tag/zdxsv-1.1.7'
 activity:
-  lastSynchronized: '2026-11-19T13:08:10.983Z'
+  lastSynchronized: '2026-12-03T13:27:18.002Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b6d4aacf3741579d101634a835320ad85371a562914afda580cd1ba7667c8e36"
-    releasesEtag: W/"67efc6ffd5b6c7598a935e5ff68ec0f56c07f30481d7be04c16d404d54eecd8a"
+    repoEtag: W/"a55646cfc9257b418978341d4a23e0e225b69946695a71e96c74c23047affa36"
+    releasesEtag: W/"c07b71f00694db64646cc6ed6c25b3fd358da983b9119ba7767f8f1df53092dc"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

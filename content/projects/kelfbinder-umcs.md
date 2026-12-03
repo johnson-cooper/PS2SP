@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-04-07T03:12:06Z'
   url: 'https://github.com/NathanNeurotic/KELFbinder-UMCS/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-19T13:07:29.474Z'
+  lastSynchronized: '2026-12-03T13:26:24.744Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c62a8006b0d603167b28617a634da0c99744840d767599d829041629b9a8223"
-    releasesEtag: W/"889f1c7bf92038d84240e18efb1dee20615231d41d42781e0c218a489f46956e"
+    repoEtag: W/"05ce44eae3581bf11162e34cecdc93286464e8fc36ea76415ba2b5312ccf48b7"
+    releasesEtag: W/"51885f49d9ea95d47752b1f79ec4db76981e58422e91765b3d6bb7b1b8f500bc"
 discovery:
   method: curated-owner
   confidence: 100

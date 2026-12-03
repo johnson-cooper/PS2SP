@@ -24,7 +24,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 3
-  forks: 1
+  forks: 2
   lastCommit: '2026-11-09T20:31:55Z'
 latestRelease:
   tag: 1.0.3
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Hayden1204/ClassiClient/releases/tag/1.0.3'
 activity:
   lastChecked: '2026-11-09T00:05:01.022Z'
-  lastSynchronized: '2026-11-19T13:07:01.263Z'
+  lastSynchronized: '2026-12-03T13:25:49.492Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cf0b1a2c98ba79049cbfe858ead1a1dd59a9072505cf3a3568a614a632fd9111"
-    releasesEtag: W/"12db741145177d15c06ef5f250a824eb46de53a6dbea2d0bb398c3f98db681dc"
+    repoEtag: W/"7eac725f774a97f3792c2f9368d2d63a5ac18da797ecce1ac3e287ba9bb1c337"
+    releasesEtag: W/"f7c57a2bef17e0173f0c1c5e47ea4246eeefc5ac7bd20fbea93814ee09d9ceed"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

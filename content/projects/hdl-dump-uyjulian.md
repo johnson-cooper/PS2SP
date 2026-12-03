@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-11-24T00:56:54Z'
   url: 'https://github.com/uyjulian/hdl-dump/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-19T13:07:20.481Z'
+  lastSynchronized: '2026-12-03T13:26:13.480Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"75dab17442cf3e3198243eb5314662dc5188a4fa7a513166cf97a678d3a97bf4"
-    releasesEtag: W/"676eae496080225d490502666b7673afb2e120fb665b872e73239cd1a37be6b3"
+    repoEtag: W/"5f61746a598b8a087aef66a492aa699d32dfc968f49e9f623856ba24799ba957"
+    releasesEtag: W/"686c845afdbfb30b397a1de991f455140c57a032648c89c31704cbaffaf18df5"
 discovery:
   method: 'fork-network:ps2homebrew/hdl-dump'
   confidence: 100
