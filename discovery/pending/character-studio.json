@@ -1,0 +1,16 @@
+{
+  "repository": "LemonMantis5571/character-studio",
+  "repositoryId": "1482704490",
+  "url": "https://github.com/LemonMantis5571/character-studio",
+  "description": "Character images, scene-preserving style transfers, and consistent reference sets with two PS2-informed presets.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-03T21:50:01.848Z",
+  "checkedAt": "2026-12-03T21:50:01.848Z"
+}

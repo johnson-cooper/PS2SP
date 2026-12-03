@@ -1,0 +1,16 @@
+{
+  "repository": "LK-Kronic991/Haven-Call-of-the-King-Native-PC-Port-PS2Recomp-",
+  "repositoryId": "1482716172",
+  "url": "https://github.com/LK-Kronic991/Haven-Call-of-the-King-Native-PC-Port-PS2Recomp-",
+  "description": "Work-in-progress native Windows PC port of Haven: Call of the King (PS2) using static recompilation (PS2Recomp).",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-03T21:50:01.848Z",
+  "checkedAt": "2026-12-03T21:50:01.848Z"
+}
