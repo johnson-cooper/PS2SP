@@ -22472,6 +22472,21 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@master — 3rdparty/demangler",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/demangler"
+        ]
+      },
+      {
         "name": "CanC-Code/OPL-PS2-Enhancements@master — modules/network/SMSTCPIP",
         "url": "https://github.com/CanC-Code/OPL-PS2-Enhancements/tree/master/modules/network/SMSTCPIP",
         "keywords": [
@@ -51957,6 +51972,66 @@
           "horizonends/ps2sdk",
           "master",
           "iop/hdd/pfs-osd"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/cubeb",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/rcheevos",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — pcsx2-eerunner",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "pcsx2-eerunner"
         ]
       },
       {

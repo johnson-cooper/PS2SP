@@ -22245,6 +22245,36 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/winwil",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcTuna@Free-McTuna-OpenTuna-Installer-AIO — INSTALL/APPS",
         "url": "https://github.com/calos9999/FreeMcTuna/tree/Free-McTuna-OpenTuna-Installer-AIO/INSTALL/APPS",
         "keywords": [
@@ -49567,6 +49597,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@codex/matches-2026-10-15 — tools/loaders",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/codex/matches-2026-10-15/tools/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "codex/matches-2026-10-15",
+          "tools/loaders"
+        ]
+      },
+      {
         "name": "GustavoFurtad2/tyra@feat/angle-tests — tutorials/09-manual-mode",
         "url": "https://github.com/GustavoFurtad2/tyra/tree/feat/angle-tests/tutorials/09-manual-mode",
         "keywords": [
@@ -51394,6 +51439,66 @@
           "Houcin544/tyra",
           "master",
           "engine/src/renderer/core/gs"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/cubeb",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — pcsx2-eerunner",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/libretro",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — pcsx2",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "pcsx2"
         ]
       },
       {
@@ -93873,6 +93978,21 @@
         ]
       },
       {
+        "name": "snuri00/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/snuri00/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "snuri00/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
+        ]
+      },
+      {
         "name": "soaresden/ps2_drivers@main — samples/poweroff_sample",
         "url": "https://github.com/soaresden/ps2_drivers/tree/main/samples/poweroff_sample",
         "keywords": [
@@ -114149,7 +114269,7 @@
         ]
       },
       {
-        "name": "kauhat/bevy-playstation2@develop — submodule: svd2rust",
+        "name": "kauhat/bevy-playstation2@vibe-rerac — submodule: svd2rust",
         "url": "https://github.com/rust-embedded/svd2rust/",
         "keywords": [
           "PS2",
@@ -114160,7 +114280,10 @@
           "kauhat/bevy-playstation2",
           "develop",
           "svd2rust",
-          "https://github.com/rust-embedded/svd2rust/"
+          "https://github.com/rust-embedded/svd2rust/",
+          "arm",
+          "kauhat-patch-1",
+          "vibe-rerac"
         ]
       },
       {

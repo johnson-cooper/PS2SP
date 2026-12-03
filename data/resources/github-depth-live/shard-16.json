@@ -21816,6 +21816,21 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — tests/ctest/common",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "calos9999/Funtuna-Fork@main — FreeMcBoot",
         "url": "https://github.com/calos9999/Funtuna-Fork/tree/main/FreeMcBoot",
         "keywords": [
@@ -50576,6 +50591,156 @@
           "Houcin544/tyra",
           "master",
           "tutorials/05-animation"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/demangler",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/fast_float",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — pcsx2-eerunner",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — pcsx2/ps2/Iop",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/freesurround",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/plutosvg",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/rapidjson",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/simpleini",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — tests/ctest/core/gs",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "tests/ctest/core/gs"
         ]
       },
       {

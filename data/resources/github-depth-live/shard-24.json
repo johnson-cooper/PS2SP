@@ -52869,6 +52869,36 @@
         ]
       },
       {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/fmt",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
         "name": "HowlingWolfHWC/ps2sdk-ports@master — romfs",
         "url": "https://github.com/HowlingWolfHWC/ps2sdk-ports/tree/master/romfs",
         "keywords": [
@@ -110775,6 +110805,21 @@
           "Granite",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "WadeWinningWilson/dmc3-decomp@main — src/game",
+        "url": "https://github.com/WadeWinningWilson/dmc3-decomp/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WadeWinningWilson/dmc3-decomp",
+          "main",
+          "src/game"
         ]
       },
       {

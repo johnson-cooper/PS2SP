@@ -22417,6 +22417,51 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/fmt",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/rapidjson",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@master — installer/irx/source/secrsif",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/master/installer/irx/source/secrsif",
         "keywords": [
@@ -51004,6 +51049,21 @@
           "horizonends/Open-PS2-Loader",
           "pin-usb-irx-1751",
           "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/plutovg/examples",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/plutovg/examples"
         ]
       },
       {
@@ -108123,6 +108183,21 @@
         ]
       },
       {
+        "name": "WadeWinningWilson/dmc3-decomp@main — tools",
+        "url": "https://github.com/WadeWinningWilson/dmc3-decomp/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WadeWinningWilson/dmc3-decomp",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "warmenhoven/ps2@libretro — 3rdparty/glslang/glslang",
         "url": "https://github.com/warmenhoven/ps2/tree/libretro/3rdparty/glslang/glslang",
         "keywords": [
@@ -114906,6 +114981,21 @@
           "experiment/seven-mappers-vn210-jy-downclock",
           "experiment/seven-mappers-vn214-release-candidate",
           "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@vibe-rerac — submodule: vendor/rac1-decomp",
+        "url": "https://github.com/OpenRAC/rac1-decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "kauhat/bevy-playstation2",
+          "vibe-rerac",
+          "vendor/rac1-decomp",
+          "git@github.com:OpenRAC/rac1-decomp.git"
         ]
       },
       {

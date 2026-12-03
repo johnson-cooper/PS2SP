@@ -22107,6 +22107,51 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/cubeb",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/imgui",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
         "name": "calos9999/Funtuna-Fork@main — opentuna/launcher-keys-Funtuna",
         "url": "https://github.com/calos9999/Funtuna-Fork/tree/main/opentuna/launcher-keys-Funtuna",
         "keywords": [
@@ -52580,6 +52625,36 @@
           "Houcin544/tyra",
           "master",
           "template"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/fast_float",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — common",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "common"
         ]
       },
       {
@@ -109312,6 +109387,21 @@
         ]
       },
       {
+        "name": "Wesker89/Chronicle@master — tools/textpack",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/textpack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/textpack"
+        ]
+      },
+      {
         "name": "Wesleyjor6/Open-PS2-Loader@El_Patas/lang_czechlng-deleted-1446596645251 — modules/debug/ioptrap",
         "url": "https://github.com/Wesleyjor6/Open-PS2-Loader/tree/El_Patas/lang_czechlng-deleted-1446596645251/modules/debug/ioptrap",
         "keywords": [
@@ -114814,7 +114904,54 @@
         ]
       },
       {
-        "name": "asrafaha1-spec/ARMSX2ios@master — submodule: plutovg",
+        "name": "BrownNPC/MagicBetaClient@master — submodule: cmd/sobind",
+        "url": "https://github.com/solod-dev/sobind",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "BrownNPC/MagicBetaClient",
+          "master",
+          "cmd/sobind",
+          "https://github.com/solod-dev/sobind.git"
+        ]
+      },
+      {
+        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — submodule: ps2xRuntime/third_party/parallel-gs",
+        "url": "https://github.com/silentsudin/parallel-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "silentsudin/PS2Recomp",
+          "roadtrip",
+          "ps2xRuntime/third_party/parallel-gs",
+          "https://github.com/silentsudin/parallel-gs.git",
+          "catsandsoup/PS2Recomp",
+          "roadtrip-money-menu"
+        ]
+      },
+      {
+        "name": "ErikAndren/ps2sdk-ports@master — submodule: libtap",
+        "url": "https://github.com/ErikAndren/ps2sdk-ports/tree/master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "ErikAndren/ps2sdk-ports",
+          "master",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — submodule: plutovg",
         "url": "https://github.com/sammycage/plutovg",
         "keywords": [
           "PS2",
@@ -114897,54 +115034,10 @@
           "outbreak-vr",
           "outbreak-vr-frame",
           "asrafaha1-spec/ARMSX2ios",
-          "ios16-compat"
-        ]
-      },
-      {
-        "name": "BrownNPC/MagicBetaClient@master — submodule: cmd/sobind",
-        "url": "https://github.com/solod-dev/sobind",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "BrownNPC/MagicBetaClient",
-          "master",
-          "cmd/sobind",
-          "https://github.com/solod-dev/sobind.git"
-        ]
-      },
-      {
-        "name": "catsandsoup/PS2Recomp@roadtrip-money-menu — submodule: ps2xRuntime/third_party/parallel-gs",
-        "url": "https://github.com/silentsudin/parallel-gs",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "silentsudin/PS2Recomp",
-          "roadtrip",
-          "ps2xRuntime/third_party/parallel-gs",
-          "https://github.com/silentsudin/parallel-gs.git",
-          "catsandsoup/PS2Recomp",
-          "roadtrip-money-menu"
-        ]
-      },
-      {
-        "name": "ErikAndren/ps2sdk-ports@master — submodule: libtap",
-        "url": "https://github.com/ErikAndren/ps2sdk-ports/tree/master/libtap",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "ErikAndren/ps2sdk-ports",
-          "master",
-          "libtap",
-          "git://github.com/mlafeldt/libtap.git"
+          "ios16-compat",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "winarm64-lse"
         ]
       },
       {

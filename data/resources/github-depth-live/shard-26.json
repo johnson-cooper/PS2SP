@@ -22291,6 +22291,51 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — pcsx2/ps2/Iop",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
         "name": "CanC-Code/OPL-PS2-Enhancements@master — labs/opltestiso/iop/freeram",
         "url": "https://github.com/CanC-Code/OPL-PS2-Enhancements/tree/master/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -51413,6 +51458,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@master — tools",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "master",
+          "tools"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@devin/1785031749-fix-sound-stream — src/readini/example",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/devin/1785031749-fix-sound-stream/src/readini/example",
         "keywords": [
@@ -53315,6 +53375,36 @@
           "horizonends/ps2sdk",
           "master",
           "tools/ps2-irxgen"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/plutovg/examples",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/glad",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/glad"
         ]
       },
       {
@@ -109850,6 +109940,21 @@
         ]
       },
       {
+        "name": "WadeWinningWilson/dmc3-decomp@main — src/lib/sdk",
+        "url": "https://github.com/WadeWinningWilson/dmc3-decomp/tree/main/src/lib/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WadeWinningWilson/dmc3-decomp",
+          "main",
+          "src/lib/sdk"
+        ]
+      },
+      {
         "name": "wallmasterr/Fceumm-PS2coverflow@master — libcdvd/iop",
         "url": "https://github.com/wallmasterr/Fceumm-PS2coverflow/tree/master/libcdvd/iop",
         "keywords": [
@@ -110089,6 +110194,21 @@
           "Wellinator/tyra",
           "feature/disable-clipping-option",
           "template"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — port/src/gfx",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "port/src/gfx"
         ]
       },
       {

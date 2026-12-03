@@ -21900,6 +21900,36 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — pcsx2-gsrunner",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/libchdr",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@tests — installer_res/1964/INSTALL/APPS",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/tests/installer_res/1964/INSTALL/APPS",
         "keywords": [
@@ -51984,6 +52014,51 @@
           "horizonends/ps2sdk",
           "fix/usbd-mini-freeusbd",
           "iop/hdd/apa-bdm"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/googletest",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/plutosvg/examples"
         ]
       },
       {

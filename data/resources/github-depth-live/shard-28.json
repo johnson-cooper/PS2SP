@@ -21798,6 +21798,81 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/rcheevos",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/zydis",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — tests/ctest",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — tests/ctest/core/GS",
+        "url": "https://github.com/calclark/pcsx2/tree/master/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
         "name": "calos9999/Funtuna-Fork@main — opentuna/launcher-no-keys-Funtuna",
         "url": "https://github.com/calos9999/Funtuna-Fork/tree/main/opentuna/launcher-no-keys-Funtuna",
         "keywords": [
@@ -50806,6 +50881,36 @@
           "Houcin544/tyra",
           "master",
           "engine/src/loaders"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — common",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "common"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/rapidyaml",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/rapidyaml"
         ]
       },
       {
@@ -107800,6 +107905,38 @@
         ]
       },
       {
+        "name": "Wesker89/Chronicle@master — tools/m2c",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/m2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/m2c",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — tools/mwcc-debug",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/mwcc-debug"
+        ]
+      },
+      {
         "name": "Wesleyjor6/Open-PS2-Loader@master — modules/pademu/ds3bt",
         "url": "https://github.com/Wesleyjor6/Open-PS2-Loader/tree/master/modules/pademu/ds3bt",
         "keywords": [
@@ -113237,7 +113374,22 @@
         ]
       },
       {
-        "name": "Jeffiest/Chronicle@windows — submodule: tools/mwccps2-debugger",
+        "name": "uyjulian/helloWorldPS2@mongoose_test — submodule: mongoose",
+        "url": "https://github.com/cesanta/mongoose",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "uyjulian/helloWorldPS2",
+          "mongoose_test",
+          "mongoose",
+          "https://github.com/cesanta/mongoose.git"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — submodule: tools/mwccps2-debugger",
         "url": "https://github.com/Raikaru/mwccps2-debugger",
         "keywords": [
           "PS2",
@@ -113320,22 +113472,8 @@
           "soundtrack-ost-surround",
           "tools/textfit",
           "tools-textfit",
-          "windows"
-        ]
-      },
-      {
-        "name": "uyjulian/helloWorldPS2@mongoose_test — submodule: mongoose",
-        "url": "https://github.com/cesanta/mongoose",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "uyjulian/helloWorldPS2",
-          "mongoose_test",
-          "mongoose",
-          "https://github.com/cesanta/mongoose.git"
+          "windows",
+          "Wesker89/Chronicle"
         ]
       }
     ]

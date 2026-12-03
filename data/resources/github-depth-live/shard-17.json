@@ -7622,6 +7622,19 @@
         ]
       },
       {
+        "name": "snuri00/ps2-web-recomp — branch: main",
+        "url": "https://github.com/snuri00/ps2-web-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "snuri00/ps2-web-recomp",
+          "main"
+        ]
+      },
+      {
         "name": "so10way/pcsx2_patches — branch: Digital-Devil-Saga",
         "url": "https://github.com/so10way/pcsx2_patches/tree/Digital-Devil-Saga",
         "keywords": [
@@ -22758,6 +22771,21 @@
           "bulatorr/wLaunchELF_ISR",
           "dualsense-support",
           "loader"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/calclark/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "tests/ctest/core"
         ]
       },
       {
@@ -52617,6 +52645,36 @@
           "horizonends/ps2sdk",
           "master",
           "iop/hdd/apa"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/lzma",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/lzma"
         ]
       },
       {

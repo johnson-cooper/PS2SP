@@ -22904,6 +22904,51 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/soundtouch",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/ccc",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/vulkan",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@tests — installer/irx/source/secrsif",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/tests/installer/irx/source/secrsif",
         "keywords": [
@@ -50537,6 +50582,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@codex/matches-2026-10-15 — orig",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/codex/matches-2026-10-15/orig",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "codex/matches-2026-10-15",
+          "orig"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@main — ee_modules/ode/ode/doc",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/main/ee_modules/ode/ode/doc",
         "keywords": [
@@ -52049,6 +52109,81 @@
           "horizonends/ps2sdk",
           "master",
           "ee/libprofglue/samples"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/rainterface",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — tests/ctest/core/gs",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — common",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "common"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "platforms/android/app/src/main/cpp"
         ]
       },
       {

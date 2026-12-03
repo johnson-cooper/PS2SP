@@ -3007,6 +3007,19 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp — branch: master",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gustavocanepa/tt-decomp",
+          "master"
+        ]
+      },
+      {
         "name": "GustavoFurtad2/AthenaEnv — branch: main",
         "url": "https://github.com/GustavoFurtad2/AthenaEnv/tree/main",
         "keywords": [
@@ -22772,6 +22785,96 @@
           "bulatorr/wLaunchELF_ISR",
           "dualsense-support",
           "iop/hdl_info"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/fast_float",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/vulkan",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — updater",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "updater"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/libzip",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/soundtouch",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/soundtouch"
         ]
       },
       {
@@ -52729,6 +52832,81 @@
           "Houcin544/tyra",
           "master",
           "tutorials/01-hello"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/imgui",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/cpuinfo",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/libzip/lib",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/libzip/lib"
         ]
       },
       {

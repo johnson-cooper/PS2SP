@@ -21851,6 +21851,36 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — tests/ctest",
+        "url": "https://github.com/calclark/pcsx2/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@master — installer_res",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/master/installer_res",
         "keywords": [
@@ -50366,6 +50396,51 @@
           "horizonends/ps2sdk",
           "master",
           "iop/hdd/hdsk"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/winwil",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — pcsx2",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/rapidyaml",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/rapidyaml"
         ]
       },
       {
@@ -107756,6 +107831,21 @@
           "Wellinator/tyra",
           "feature/texture_wraping",
           "tutorials/02-sprite"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — tools/font",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/font"
         ]
       },
       {

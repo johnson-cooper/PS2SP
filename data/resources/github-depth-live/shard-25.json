@@ -2981,6 +2981,19 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp — branch: codex/matches-2026-10-15",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/codex/matches-2026-10-15",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gustavocanepa/tt-decomp",
+          "codex/matches-2026-10-15"
+        ]
+      },
+      {
         "name": "h4570/quake2-for-ps2 — branch: master",
         "url": "https://github.com/h4570/quake2-for-ps2/tree/master",
         "keywords": [
@@ -51428,6 +51441,96 @@
           "horizonends/ps2sdk",
           "master",
           "iop/dev9/aifdev9"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/libchdr",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/plutosvg",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/glad",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/rapidjson",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — pcsx2-driverdiag",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "pcsx2-driverdiag"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/imgui",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/imgui"
         ]
       },
       {
@@ -109991,6 +110094,23 @@
           "Wellinator/tyracraft",
           "master",
           "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — tools/mwccps2-debugger",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/mwccps2-debugger",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/mwccps2-debugger",
+          "gitlink",
+          "submodule"
         ]
       },
       {

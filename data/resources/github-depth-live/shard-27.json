@@ -3007,6 +3007,19 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp — branch: progress",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/progress",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gustavocanepa/tt-decomp",
+          "progress"
+        ]
+      },
+      {
         "name": "gymzatan/Digital-Devil-Saga-First-Person — branch: main",
         "url": "https://github.com/gymzatan/Digital-Devil-Saga-First-Person/tree/main",
         "keywords": [
@@ -22372,6 +22385,81 @@
           "bulatorr/wLaunchELF_ISR",
           "master",
           "loader"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/rainterface",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/winwil",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — pcsx2",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — updater",
+        "url": "https://github.com/calclark/pcsx2/tree/master/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "updater"
         ]
       },
       {
@@ -52790,6 +52878,36 @@
           "HotLoverGirl69/ps2-covers",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/plutosvg",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/winpixeventruntime"
         ]
       },
       {
@@ -114888,6 +115006,21 @@
           "experiment/seven-mappers-vn210-jy-downclock",
           "experiment/seven-mappers-vn214-release-candidate",
           "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@vibe-rerac — submodule: vendor/rerac",
+        "url": "https://github.com/re-rac/rerac",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "kauhat/bevy-playstation2",
+          "vibe-rerac",
+          "vendor/rerac",
+          "git@github.com:re-rac/rerac.git"
         ]
       },
       {

@@ -22984,6 +22984,21 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/libzip",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/libzip"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcTuna@Free-McTuna-OpenTuna-Installer-AIO — MANUAL INSTALL/OPENTUNA",
         "url": "https://github.com/calos9999/FreeMcTuna/tree/Free-McTuna-OpenTuna-Installer-AIO/MANUAL%20INSTALL/OPENTUNA",
         "keywords": [
@@ -53413,6 +53428,66 @@
           "horizonends/ps2sdk",
           "master",
           "ee/libcglue/samples"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/rapidjson",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/simpleini",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — pcsx2",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — pcsx2-driverdiag",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "pcsx2-driverdiag"
         ]
       },
       {
@@ -109350,6 +109425,21 @@
           "Wellinator/tyracraft",
           "gh-pages",
           "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — tools",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools"
         ]
       },
       {

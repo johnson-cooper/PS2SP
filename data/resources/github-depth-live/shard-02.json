@@ -22179,6 +22179,21 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/demangler",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/demangler"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@master — installer/irx/source/secrman",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/master/installer/irx/source/secrman",
         "keywords": [
@@ -49995,6 +50010,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@master — orig",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/master/orig",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "master",
+          "orig"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@main — ee_modules/ode/OPCODE",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/main/ee_modules/ode/OPCODE",
         "keywords": [
@@ -51614,6 +51644,36 @@
           "horizonends/ps2sdk",
           "master",
           "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/soundtouch",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/winwil",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/winwil"
         ]
       },
       {

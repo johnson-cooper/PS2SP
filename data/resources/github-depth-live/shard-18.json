@@ -22181,6 +22181,66 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/googletest",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — tests/ctest/core",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
         "name": "calos9999/Funtuna-Fork@main — opentuna/loader-old",
         "url": "https://github.com/calos9999/Funtuna-Fork/tree/main/opentuna/loader-old",
         "keywords": [
@@ -51518,6 +51578,156 @@
           "Houcin544/tyra",
           "master",
           "engine"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/plutovg",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/rapidyaml",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/vulkan",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/ccc",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/fmt",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/vixl",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/libchdr",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/libzip",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/libzip"
         ]
       },
       {
@@ -109146,6 +109356,21 @@
         ]
       },
       {
+        "name": "WadeWinningWilson/dmc3-decomp@main — include/game",
+        "url": "https://github.com/WadeWinningWilson/dmc3-decomp/tree/main/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WadeWinningWilson/dmc3-decomp",
+          "main",
+          "include/game"
+        ]
+      },
+      {
         "name": "wallmasterr/Fceumm-PS2coverflow@master — fceux-2.6.6/attic/cmake-stuff/cmake/native/debug",
         "url": "https://github.com/wallmasterr/Fceumm-PS2coverflow/tree/master/fceux-2.6.6/attic/cmake-stuff/cmake/native/debug",
         "keywords": [
@@ -109661,6 +109886,38 @@
           "Wellinator/tyra",
           "master",
           "tutorials/01-hello"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — scripts/port",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — tools/mwccgap",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/tools/mwccgap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "tools/mwccgap",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -115764,7 +116021,78 @@
         ]
       },
       {
-        "name": "Jeffiest/Chronicle@windows — submodule: tools/m2c",
+        "name": "tihmstar/sd2psx_firmware@feat/debug_usb — submodule: ext/ESP8266SdFat",
+        "url": "https://github.com/sd2psx/ESP8266SdFat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "sd2psXtd/firmware",
+          "0x7F-extended",
+          "ext/ESP8266SdFat",
+          "https://github.com/sd2psx/ESP8266SdFat.git",
+          "cleanup/after-1.2.1",
+          "feat/ComboActivation",
+          "feat/GUI-refactoring",
+          "feat/bigger_cards",
+          "feat/debug_usb",
+          "feat/dynamic_flash",
+          "feat/fix_CI",
+          "feat/game_name_scripts",
+          "feat/img_view",
+          "feat/mode_switching",
+          "feat/odesupport",
+          "feat/pmc_buttons",
+          "feat/pmcz_led",
+          "feat/ps1mmcereset",
+          "feat/ps1_refactor",
+          "feat/ps2_exploit_update",
+          "feat/ps2_exploit",
+          "feat/ps2_file_handling",
+          "feat/ps2/game_id_plus_history",
+          "feat/ps2/game_id_support",
+          "feat/ps2/history_tracking",
+          "feat/ps2/mx4sio_experiments",
+          "feat/ps2/text_game_name",
+          "feat/updatePicoSDK2-1-1",
+          "feat/usb_device",
+          "feat/version",
+          "fix/PS1/Initial_Message",
+          "fix/PS1/better_ACK",
+          "fix/PS2/historyFingerprint",
+          "fix/bigCardCorruption",
+          "fix/fix_idx_0",
+          "fix/max_channel",
+          "fix/ps1_cardswitch",
+          "fix/updates",
+          "inval-vmc-siz-err",
+          "keychange-accurate-param",
+          "main",
+          "merge/awaken1ing",
+          "ref/overall_cleanup",
+          "refactoring/ps1_mmce",
+          "release/v1.0",
+          "sc2ecc",
+          "uart-write",
+          "allkatran/firmware",
+          "dan69p/firmware",
+          "dmasterso/firmware",
+          "mathewbeall/firmware",
+          "arcade/no-second-reset",
+          "arcade/single-reset-boot",
+          "develop",
+          "feat/serial-inspect-commands",
+          "max-las/sd2psXtd-firmware",
+          "MayanKoyote/sd2psXtd-firmware",
+          "ogg1e/sd2psXtd-firmware",
+          "robhein/bbsan2k-sd2psx_firmware",
+          "tihmstar/sd2psx_firmware"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — submodule: tools/m2c",
         "url": "https://github.com/matt-kempster/m2c",
         "keywords": [
           "PS2",
@@ -116001,78 +116329,8 @@
           "soundtrack-ost-surround",
           "tools/textfit",
           "tools-textfit",
-          "windows"
-        ]
-      },
-      {
-        "name": "tihmstar/sd2psx_firmware@feat/debug_usb — submodule: ext/ESP8266SdFat",
-        "url": "https://github.com/sd2psx/ESP8266SdFat",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "sd2psXtd/firmware",
-          "0x7F-extended",
-          "ext/ESP8266SdFat",
-          "https://github.com/sd2psx/ESP8266SdFat.git",
-          "cleanup/after-1.2.1",
-          "feat/ComboActivation",
-          "feat/GUI-refactoring",
-          "feat/bigger_cards",
-          "feat/debug_usb",
-          "feat/dynamic_flash",
-          "feat/fix_CI",
-          "feat/game_name_scripts",
-          "feat/img_view",
-          "feat/mode_switching",
-          "feat/odesupport",
-          "feat/pmc_buttons",
-          "feat/pmcz_led",
-          "feat/ps1mmcereset",
-          "feat/ps1_refactor",
-          "feat/ps2_exploit_update",
-          "feat/ps2_exploit",
-          "feat/ps2_file_handling",
-          "feat/ps2/game_id_plus_history",
-          "feat/ps2/game_id_support",
-          "feat/ps2/history_tracking",
-          "feat/ps2/mx4sio_experiments",
-          "feat/ps2/text_game_name",
-          "feat/updatePicoSDK2-1-1",
-          "feat/usb_device",
-          "feat/version",
-          "fix/PS1/Initial_Message",
-          "fix/PS1/better_ACK",
-          "fix/PS2/historyFingerprint",
-          "fix/bigCardCorruption",
-          "fix/fix_idx_0",
-          "fix/max_channel",
-          "fix/ps1_cardswitch",
-          "fix/updates",
-          "inval-vmc-siz-err",
-          "keychange-accurate-param",
-          "main",
-          "merge/awaken1ing",
-          "ref/overall_cleanup",
-          "refactoring/ps1_mmce",
-          "release/v1.0",
-          "sc2ecc",
-          "uart-write",
-          "allkatran/firmware",
-          "dan69p/firmware",
-          "dmasterso/firmware",
-          "mathewbeall/firmware",
-          "arcade/no-second-reset",
-          "arcade/single-reset-boot",
-          "develop",
-          "feat/serial-inspect-commands",
-          "max-las/sd2psXtd-firmware",
-          "MayanKoyote/sd2psXtd-firmware",
-          "ogg1e/sd2psXtd-firmware",
-          "robhein/bbsan2k-sd2psx_firmware",
-          "tihmstar/sd2psx_firmware"
+          "windows",
+          "Wesker89/Chronicle"
         ]
       },
       {

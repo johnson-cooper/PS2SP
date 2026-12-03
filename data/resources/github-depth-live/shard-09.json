@@ -914,6 +914,19 @@
         ]
       },
       {
+        "name": "calclark/pcsx2 — branch: master",
+        "url": "https://github.com/calclark/pcsx2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "calclark/pcsx2",
+          "master"
+        ]
+      },
+      {
         "name": "carrdylan52/ChronicleTwo — branch: handoff/pr7-cleanup-20261006",
         "url": "https://github.com/carrdylan52/ChronicleTwo/tree/handoff/pr7-cleanup-20261006",
         "keywords": [
@@ -23187,6 +23200,66 @@
           "Buksa/libsmb2",
           "server-socket-test",
           "include/picow"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/discord-rpc",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/freesurround",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — tests/ctest/core/GS",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2/GS"
         ]
       },
       {
@@ -51895,6 +51968,66 @@
         ]
       },
       {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/rainterface",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/soundtouch",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/plutovg",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/vixl",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/vixl"
+        ]
+      },
+      {
         "name": "HowlingWolfHWC/Enceladus@unified-js-lua — modules/ds34usb/ee",
         "url": "https://github.com/HowlingWolfHWC/Enceladus/tree/unified-js-lua/modules/ds34usb/ee",
         "keywords": [
@@ -63320,6 +63453,21 @@
           "Kauan1936/tyra",
           "tyrav1-rocket_league",
           "src/unit_tests"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@kauhat-patch-1 — crates/ps2sdk-sys",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/kauhat-patch-1/crates/ps2sdk-sys",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kauhat/bevy-playstation2",
+          "kauhat-patch-1",
+          "crates/ps2sdk-sys"
         ]
       },
       {

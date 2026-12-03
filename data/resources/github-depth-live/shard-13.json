@@ -22911,6 +22911,51 @@
         ]
       },
       {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/lzma",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
         "name": "calos9999/FreeMcBoot-Installer@tests — installer/irx/source/mctools",
         "url": "https://github.com/calos9999/FreeMcBoot-Installer/tree/tests/installer/irx/source/mctools",
         "keywords": [
@@ -50690,6 +50735,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@codex/matches-2026-10-15 — tools",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/codex/matches-2026-10-15/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "codex/matches-2026-10-15",
+          "tools"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@devin/1785031749-fix-sound-stream — ee_modules/ode/ode/src",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/devin/1785031749-fix-sound-stream/ee_modules/ode/ode/src",
         "keywords": [
@@ -52202,6 +52262,21 @@
           "Houcin544/tyra",
           "master",
           "tutorials/06-audio"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/plutovg/examples",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/plutovg/examples"
         ]
       },
       {

@@ -3098,6 +3098,19 @@
         ]
       },
       {
+        "name": "howawesome64/ARMSX2 — branch: master",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "howawesome64/ARMSX2",
+          "master"
+        ]
+      },
+      {
         "name": "ianmicheal/quake2-for-ps2 — branch: master",
         "url": "https://github.com/ianmicheal/quake2-for-ps2/tree/master",
         "keywords": [
@@ -8425,6 +8438,19 @@
           "repository",
           "vpyr/pcsx2",
           "gs_pagemovedirty"
+        ]
+      },
+      {
+        "name": "WadeWinningWilson/dmc3-decomp — branch: main",
+        "url": "https://github.com/WadeWinningWilson/dmc3-decomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "WadeWinningWilson/dmc3-decomp",
+          "main"
         ]
       },
       {
@@ -21924,6 +21950,36 @@
           "bulatorr/wLaunchELF_ISR",
           "master",
           "iop/ps2host"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — common",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "common"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — pcsx2-qt",
+        "url": "https://github.com/calclark/pcsx2/tree/master/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "pcsx2-qt"
         ]
       },
       {
@@ -52496,6 +52552,96 @@
         ]
       },
       {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/ccc",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/zydis",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/cubeb",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/vulkan",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/lzma",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/lzma"
+        ]
+      },
+      {
         "name": "HowlingWolfHWC/ps2sdk-ports@master — libconfig",
         "url": "https://github.com/HowlingWolfHWC/ps2sdk-ports/tree/master/libconfig",
         "keywords": [
@@ -63695,6 +63841,36 @@
           "Kauan1936/tyra",
           "tyrav1-develop",
           "src/engine"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@arm — crates/ps2sdk-sys",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/arm/crates/ps2sdk-sys",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kauhat/bevy-playstation2",
+          "arm",
+          "crates/ps2sdk-sys"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@vibe-rerac — crates/ps2sdk-sys",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/vibe-rerac/crates/ps2sdk-sys",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kauhat/bevy-playstation2",
+          "vibe-rerac",
+          "crates/ps2sdk-sys"
         ]
       },
       {
@@ -95120,6 +95296,21 @@
           "smoonthsky/jak-project",
           "master",
           "goal_src/jak1/examples"
+        ]
+      },
+      {
+        "name": "snuri00/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/snuri00/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "snuri00/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
         ]
       },
       {

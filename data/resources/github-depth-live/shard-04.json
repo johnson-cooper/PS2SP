@@ -3787,6 +3787,19 @@
         ]
       },
       {
+        "name": "kauhat/bevy-playstation2 — branch: kauhat-patch-1",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/kauhat-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kauhat/bevy-playstation2",
+          "kauhat-patch-1"
+        ]
+      },
+      {
         "name": "KIexster/god-of-war-recomp — branch: claude/estado-vu1-nota",
         "url": "https://github.com/KIexster/god-of-war-recomp/tree/claude/estado-vu1-nota",
         "keywords": [
@@ -21632,6 +21645,51 @@
           "ButterscotchRunner/Butterscotch",
           "copilot/research-gml-reals-implementation",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/ccc",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/freesurround",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/lzma",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/lzma"
         ]
       },
       {
@@ -52097,6 +52155,51 @@
           "Houcin544/tyra",
           "master",
           "engine/inc/renderer/core/gs"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/googletest",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/rainterface",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/rainterface"
         ]
       },
       {
@@ -108989,6 +109092,21 @@
           "Wellinator/tyracraft",
           "feature/frustum-clipping",
           "inc/3libs/mazegen"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — port/src/tests",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "port/src/tests"
         ]
       },
       {

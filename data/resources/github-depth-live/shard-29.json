@@ -4177,6 +4177,32 @@
         ]
       },
       {
+        "name": "kauhat/bevy-playstation2 — branch: arm",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kauhat/bevy-playstation2",
+          "arm"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2 — branch: vibe-rerac",
+        "url": "https://github.com/kauhat/bevy-playstation2/tree/vibe-rerac",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kauhat/bevy-playstation2",
+          "vibe-rerac"
+        ]
+      },
+      {
         "name": "keyman9848/retronas — branch: main",
         "url": "https://github.com/keyman9848/retronas/tree/main",
         "keywords": [
@@ -22163,6 +22189,81 @@
           "Buksa/libsmb2",
           "test",
           "examples"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/libchdr",
+        "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "calclark/ignore-mailbox",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/calclark/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "calclark/pcsx2@master — tools",
+        "url": "https://github.com/calclark/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calclark/pcsx2",
+          "master",
+          "tools"
         ]
       },
       {
@@ -50261,6 +50362,21 @@
         ]
       },
       {
+        "name": "gustavocanepa/tt-decomp@master — tools/loaders",
+        "url": "https://github.com/gustavocanepa/tt-decomp/tree/master/tools/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gustavocanepa/tt-decomp",
+          "master",
+          "tools/loaders"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@devin/1785031749-fix-sound-stream — src/BearSSL/samples",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/devin/1785031749-fix-sound-stream/src/BearSSL/samples",
         "keywords": [
@@ -51837,6 +51953,81 @@
           "horizonends/ps2sdk",
           "master",
           "iop/hdd/apa-gpt"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/freesurround",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@master — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/master/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "master",
+          "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-dxc-fix — 3rdparty/libzip/lib",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-dxc-fix/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/demangler",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "howawesome64/ARMSX2@winarm64-lse — 3rdparty/libretro",
+        "url": "https://github.com/howawesome64/ARMSX2/tree/winarm64-lse/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "howawesome64/ARMSX2",
+          "winarm64-lse",
+          "3rdparty/libretro"
         ]
       },
       {
@@ -109373,6 +109564,21 @@
           "Wellinator/tyracraft",
           "gh-pages",
           "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "Wesker89/Chronicle@master — ps2",
+        "url": "https://github.com/Wesker89/Chronicle/tree/master/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wesker89/Chronicle",
+          "master",
+          "ps2"
         ]
       },
       {
