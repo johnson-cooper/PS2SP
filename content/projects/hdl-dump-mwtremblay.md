@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T17:52:34.437Z'
+  lastSynchronized: '2026-12-04T17:59:16.598Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78e1dfb9e9e33ac291d4fe4b8ee70c2081b2c87a868c58e860374ff78fd67538"
-    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
+    repoEtag: W/"a20e170008c8e42232cfba8d0611aab85c65df89eb712ecddc331f6f7c059a47"
+    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
 discovery:
   method: 'fork-network:ps2homebrew/hdl-dump'
   confidence: 100

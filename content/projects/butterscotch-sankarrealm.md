@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-23T17:12:57Z'
   url: 'https://github.com/SankarRealm/Butterscotch/releases/tag/0.1.9'
 activity:
-  lastSynchronized: '2026-11-29T17:52:14.392Z'
+  lastSynchronized: '2026-12-04T17:58:51.161Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"58ccf2b873355f1ac7ea054425c4bc1ac1930fe0b56e27eb63f2b23ed14058b1"
-    releasesEtag: W/"5db9f5ad15d4807115be1d0faec69b92f2bbebf048fb7b3d7cac10a3b780d407"
+    repoEtag: W/"6203f9e172e8723f4bf673c3b6e36fb2582fdc5276fc89a080ada29bebe90349"
+    releasesEtag: W/"ff4f58ba8d951b5e9fa6868aa5f0fec448fcf236aca49cb4d1d6050ac45e6e29"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

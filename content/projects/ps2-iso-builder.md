@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T02:10:12Z'
+  lastCommit: '2026-11-30T04:22:16Z'
 latestRelease:
   tag: v0.4.0
   name: PS2 ISO Builder v0.4.0 — patch-only ZIP manifests
   publishedAt: '2026-11-30T02:09:28Z'
   url: 'https://github.com/antdroidx/PS2-ISO-Builder/releases/tag/v0.4.0'
 activity:
-  lastSynchronized: '2026-11-30T02:57:47.065Z'
+  lastSynchronized: '2026-12-04T18:00:50.410Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d487b19c8dc9fe94762e11913266e6023c5d4b3da5923034959f1a56ec36eb8b"
+    releasesEtag: W/"02d1bdb9667e57300b28b3087001cbb970a2e6e2eab08e2d22c5f0fb8fef004c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: '2026-12-01T16:00:50Z'
   url: 'https://github.com/minhate/Lunar-GH/releases/tag/v0.1.3'
 activity:
-  lastSynchronized: '2026-12-02T22:03:09.053Z'
+  lastSynchronized: '2026-12-04T17:59:36.939Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"c409202029c513cb1765b787031f9a0e7afc117b32646ee10138d98797d9419f"
+    releasesEtag: W/"09e51b4200573b589e0c9f0d5304b59530efb0a61081975e90546a89ec5ed5f6"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T17:52:38.336Z'
+  lastSynchronized: '2026-12-04T17:59:20.974Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bb6ae7ac2432f6fa5ae0baeea44b611640a1b9f5014a7c86617df22a6a1eae25"
-    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
+    repoEtag: W/"b799d97e1ab34113df92d94a0caa4a58c7ca42a2a7dcc30f29e197496abc9bed"
+    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
 discovery:
   method: 'fork-network:igorseabra4/IndustrialPark'
   confidence: 100

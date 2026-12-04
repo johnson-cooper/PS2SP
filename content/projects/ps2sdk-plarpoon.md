@@ -19,7 +19,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: Plarpoon/ps2sdk
+  repository: plarpoon/ps2sdk
   repositoryId: '988297283'
 repository:
   archived: false
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T17:54:04.497Z'
+  lastSynchronized: '2026-12-04T18:01:13.837Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"91dd72cd9b668bb59a795a929306fe5881cbf5892e61221ae1dcbf8e344f343a"
-    releasesEtag: '"863fb613be1d6a7cdb5bd2d9b8eab4831559d8e066ca681748c3ce8394775d42"'
+    repoEtag: W/"b4a4d3fc9d3b6b6149e75dcac4a964b71ff771d134dc98f0ec56c2d0fc487752"
+    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
 discovery:
   method: 'fork-network:ps2dev/ps2sdk'
   confidence: 100
