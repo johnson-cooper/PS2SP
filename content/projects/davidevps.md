@@ -22,21 +22,21 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-11-02T14:39:28Z'
+  lastCommit: '2026-12-01T02:50:34Z'
 latestRelease:
-  tag: v1.3
-  name: PStore v1.3
-  publishedAt: '2026-10-31T16:09:15Z'
+  tag: v1.0
+  name: PStore2 v1.0
+  publishedAt: '2026-08-23T21:18:53Z'
   url: >-
-    https://github.com/davifernandobastosdeassiss-coder/DaviDevPS/releases/tag/v1.3
+    https://github.com/davifernandobastosdeassiss-coder/DaviDevPS/releases/tag/v1.0
 activity:
   lastChecked: '2026-09-29T00:27:00.988Z'
-  lastSynchronized: '2026-11-30T08:33:41.335Z'
+  lastSynchronized: '2026-12-04T08:38:00.766Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9accedc1f1dcc4a0edf7215449106f2c22da269410c4a7ee403705fad5ca9e3b"
-    releasesEtag: W/"6aa79d27f51e2ee87c62e29a558e1022ceb3d46281aff09fee73f4ce24933bd2"
+    repoEtag: W/"4c057eeebbc242a093989dfd4df45ab9729670c63ee50b5762fe68ba387c7686"
+    releasesEtag: W/"73291efd61590702cd64d552eaa367c876347f86c66dea3071c0f8641962aaca"
 discovery:
   method: github-search
   confidence: 100

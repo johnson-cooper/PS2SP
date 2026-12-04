@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-14T16:21:09Z'
   url: 'https://github.com/anxiousintrovert/Chronicle-Android/releases/tag/v0.10'
 activity:
-  lastSynchronized: '2026-11-30T08:33:40.205Z'
+  lastSynchronized: '2026-12-04T08:37:59.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a93ee459c460ece232b2d4cc9d37155c6f6a4c3e7189d7ef55a8ac9b84bb5c5"
-    releasesEtag: W/"c3089120f4d1c0fed68d99296b24f6436477a98e40f06dac613409c16865b17e"
+    repoEtag: W/"4381894124c9cdd5d05eac38f11b3b313c872a383275f25e725ccf62155c1e2e"
+    releasesEtag: W/"8fed3c7957839b449468ac3cc4a96ecf081787318e864a04dd79ce0309b27d60"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

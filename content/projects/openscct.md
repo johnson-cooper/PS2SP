@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-24T20:00:40Z'
   url: 'https://github.com/OpenSCCT/OpenSCCT/releases/tag/v0.8.168'
 activity:
-  lastSynchronized: '2026-11-30T08:34:43.065Z'
+  lastSynchronized: '2026-12-04T08:39:06.809Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb27edb3cb98ec38db1570a5c1d24c28620eb42737f268bd54cc3d2c2d644fa6"
-    releasesEtag: W/"67cf616246c25b7b218b090fdfa64a1ebde82940dc00a255e3c15a28658cef80"
+    repoEtag: W/"01a1aea57d589498941ce87ed7c916f2c8cf065161f10efd31ce86a22dc08b8d"
+    releasesEtag: W/"817248f4a17a13b8cfdc09e067d3d85f9f6c92989b009e3653219220a0ae5118"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

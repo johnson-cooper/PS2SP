@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-08-07T09:42:02Z'
   url: 'https://github.com/BKuzub/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-30T08:34:29.226Z'
+  lastSynchronized: '2026-12-04T08:38:52.985Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eaada12993d4c906d39372f6ac968606a4b08cbd3b96172b6b8fc8b033e5d48e"
-    releasesEtag: W/"5bebe83b95dc97c319dbf702c478f4e83eabe8a7d600e80391941bca5503dcb8"
+    repoEtag: W/"c2d7101977da5115b3c8af8bee7b5125928ca489eda29d2a402ed9c61dd50650"
+    releasesEtag: W/"fd278d8830bb1c9af278041d145ec98d77fba2b594c509dc192a08a8c288d283"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

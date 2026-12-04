@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: wOPL-base
   stars: 67
-  forks: 8
+  forks: 7
   lastCommit: '2026-09-24T17:12:09Z'
 latestRelease:
   tag: v1.1-351-20260514-082037-786-8742426
@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/ps2homebrew/wOPL/releases/tag/v1.1-351-20260514-082037-786-8742426
 activity:
   lastChecked: '2026-09-29T00:27:16.252Z'
-  lastSynchronized: '2026-11-30T08:36:26.008Z'
+  lastSynchronized: '2026-12-04T08:40:51.414Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80fbc6d6a3cafa89e50a39a08acd9c02e4b4aa6f68c653e9626462740d4d6054"
-    releasesEtag: W/"3ebb164093fcfb71a02c2e47fc385614d134a6928bc6024291ebedf4388e6073"
+    repoEtag: W/"149a3cbf73113ff821cfeef23f685cf5f228e55c2330754a2455aa02bbc9e76e"
+    releasesEtag: W/"75a86b0686486baf343ea2c861f664547f1f7aa3ad841bd78fbd7f7ec3616352"
 discovery:
   method: curated
   confidence: 100

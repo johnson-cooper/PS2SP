@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/otaviop0401mt/Monster-House-PS2-Patches/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-30T08:34:17.996Z'
+  lastSynchronized: '2026-12-04T08:38:41.570Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b1f08b17bf70c4acea34dd4c67e5eb5884a932506e486066ef2af430770b607f"
-    releasesEtag: W/"fa9f0f35b00cffe615bf0ac7165931d00156313cac1a9558ccf3a4f250e30ec7"
+    repoEtag: W/"78ef37827af2ad499541b00f6382e33bb57a8bca5b16cba4659f9ea834fb5212"
+    releasesEtag: W/"9e6c92d351bc8a16e339c15fb13ba6b8d5e0f4ec0a9cbe2e1ff18d86a6686478"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

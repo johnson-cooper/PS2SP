@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 60
+  stars: 61
   forks: 23
   lastCommit: '2026-11-17T11:19:16Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2client/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-09-29T00:27:10.402Z'
-  lastSynchronized: '2026-11-30T08:35:37.699Z'
+  lastSynchronized: '2026-12-04T08:40:03.521Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93301a536b84f6d362505034cde25f15ee60dcdd3e853584d276dc3d828aece9"
-    releasesEtag: W/"8a22e8c9343980bbd7f4f5a24e67d9cd3d4379bd554d532a4525e168bf04f838"
+    repoEtag: W/"1ef92745700cea3aaa773a954aafb7bba3570df663b24a011c3ce07a01178089"
+    releasesEtag: W/"d35d5fb4f4dbd3200400d1ebe423eb7e27653d2c59fbaa6eadd318b0c4c8c62b"
 discovery:
   method: curated
   confidence: 100

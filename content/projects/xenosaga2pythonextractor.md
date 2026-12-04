@@ -17,26 +17,26 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: LinuxJessi/Xenosaga2PythonExtractor
+  repository: JessiGodsibb/Xenosaga2PythonExtractor
   repositoryId: '1466150262'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-21T06:36:31Z'
+  lastCommit: '2026-12-01T16:08:23Z'
 latestRelease:
-  tag: v1.0.1
-  name: 'v1.0.1: easier on Windows'
-  publishedAt: '2026-11-21T04:57:33Z'
-  url: 'https://github.com/LinuxJessi/Xenosaga2PythonExtractor/releases/tag/v1.0.1'
+  tag: v1.1.0
+  name: 'v1.1.0 — translation editor, undub, large alphabets'
+  publishedAt: '2026-12-01T16:19:51Z'
+  url: 'https://github.com/JessiGodsibb/Xenosaga2PythonExtractor/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-30T08:36:27.215Z'
+  lastSynchronized: '2026-12-04T08:40:53.131Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2cc24f72b125706b506c50486444b026e561d783191f3fde35523b924161bbf5"
-    releasesEtag: W/"93023c0f98befa4f6aa842480f19d090dbe8874782f8a32ea136fdf74fd5eade"
+    repoEtag: W/"ddd6c807ad7407571ae227941966f0fcbdd5b0aa81dad6ff046b09b882c862a4"
+    releasesEtag: W/"0a64b80ee7a55cf8b8217c9ef48bd14e208ffee692b99b97bc75b21bb4d5ef06"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

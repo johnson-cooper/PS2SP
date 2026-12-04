@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T08:33:56.692Z'
+  lastSynchronized: '2026-12-04T08:38:20.608Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"389f26189fb19ce899203f4c9f2a8154bf7cc9d6d8adf2335bda5c8465be5a83"
-    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
+    repoEtag: W/"69f7692f4686b9b47b9030c6fcd5b8981b58ea4b9410712b1b040db3402a54e1"
+    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
 discovery:
   method: 'fork-network:Vnnc1/gow-native-pc'
   confidence: 95

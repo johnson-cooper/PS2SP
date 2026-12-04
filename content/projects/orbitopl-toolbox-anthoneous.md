@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T08:34:46.556Z'
+  lastSynchronized: '2026-12-04T08:39:10.384Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f39423f9086ba1624fbc0f5d180273638cb31f66da6e77043ee6349873cece0"
-    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
+    repoEtag: W/"da11551be5273fe73a66045a85e42340df204b8a7c4767794d2ea518b621d7f9"
+    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
 discovery:
   method: 'fork-network:Luden02/OrbitPS2-Manager'
   confidence: 95

@@ -21,7 +21,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 77
-  forks: 3
+  forks: 2
   lastCommit: '2025-10-15T04:31:31Z'
 latestRelease:
   tag: v1.0.0
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2023-12-19T04:17:18Z'
   url: 'https://github.com/israpps/BDMAssault/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-30T08:33:33.891Z'
+  lastSynchronized: '2026-12-04T08:37:53.751Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f25ed7f00d2e89c2d5d329939c82f8c248b0304f08c22d17c272011d8c339e8b"
-    releasesEtag: W/"a9b74c113e81498b97f68beb528ec1eba5f94dbec0c68bd233b78059c6a7e62c"
+    repoEtag: W/"876a4bd6b39ddf98cf02df408b6969004c63abeb349bc1ba47dbd61ff6da88fe"
+    releasesEtag: W/"682d3e9c94a849130c92085b3f3d3e883b5a641ffefd2b1fafd732104dbf6bad"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

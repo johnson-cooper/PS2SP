@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 10
+  stars: 14
   forks: 1
-  lastCommit: '2026-11-28T18:11:16Z'
+  lastCommit: '2026-12-02T15:43:45Z'
 latestRelease:
-  tag: v1.0
-  name: Shining Force Neo — PC version v1.0
-  publishedAt: '2026-11-28T15:59:19Z'
-  url: 'https://github.com/Anyelou/ShiningForceNeo-Recomp/releases/tag/v1.0'
+  tag: v1.01
+  name: 'Shining Force Neo — PC version v1.01 (21:9 ultrawide)'
+  publishedAt: '2026-12-02T15:43:45Z'
+  url: 'https://github.com/Anyelou/ShiningForceNeo-Recomp/releases/tag/v1.01'
 activity:
   lastChecked: '2026-11-28T21:53:40.144Z'
-  lastSynchronized: '2026-11-30T08:36:14.290Z'
+  lastSynchronized: '2026-12-04T08:40:39.727Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d88c990d3d0fc2e2f556677bdf6b83f092f8f802a7ad7194c981a1e5f758d434"
-    releasesEtag: W/"35553060b749dd480b76688b64bf7cacfd2ccb89d305ed24f97e35cc86e43c91"
+    repoEtag: W/"6988d2392a92b9ca2327d31549253e9e4a81b05af92032ae43ab48feb08c9e29"
+    releasesEtag: W/"d93f5e677612ce56fd97e6c66391c5fe2557d1fc777e206709bfebf5df2ff388"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

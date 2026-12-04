@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T08:33:53.759Z'
+  lastSynchronized: '2026-12-04T08:38:17.808Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4d22ecee6671bb6c4b32659c139ef8bf3c5f88ce5a7fb51d5980a5ea6c51fce6"
-    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
+    repoEtag: W/"a4aefb43eb478f5dbbeb851f9febb1907d1549a34d870cbca2489e86078cfc75"
+    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
 discovery:
   method: 'fork-network:TnA-Plastic/FreeMcBoot'
   confidence: 95

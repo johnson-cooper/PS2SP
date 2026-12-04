@@ -14,22 +14,25 @@ homepage: 'https://pcsx2.net'
 source:
   provider: github
   repository: atomikigai/pcsx2
-  repositoryId: '1443008850'
+  repositoryId: '1479563352'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-02T09:48:37Z'
+  lastCommit: '2026-12-03T11:53:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-02T15:20:22.952Z'
+  lastSynchronized: '2026-12-04T08:39:12.255Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5d75beca248d8a491327f6d9456e1d87c34c33297596beac3c2915a4ce0cea09"
+    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

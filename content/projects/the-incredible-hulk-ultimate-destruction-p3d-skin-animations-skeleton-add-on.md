@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/TheTurkishDude/The-Incredible-Hulk-Ultimate-Destruction-P3D-Skin-Animations-Skeleton-Add-On/releases/tag/Releases
 activity:
   lastChecked: '2026-10-18T06:36:07.983Z'
-  lastSynchronized: '2026-11-30T08:36:16.904Z'
+  lastSynchronized: '2026-12-04T08:40:42.371Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5c67a8c39b3d5436b66913fc5b28ad802d4625b65f68fd0472d28f201220080"
-    releasesEtag: W/"b7f142b73fcb2ae8de3d1bc48fc4fe6439e6ff6c3f71975a184c07574603be78"
+    repoEtag: W/"06a28dad3b90532f8ab510cf210e34049b328dea8781d83c8cf9291fa12ef876"
+    releasesEtag: W/"9edf32365378811d686233212099ae805638f711be48298e7b283281ebf4598c"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

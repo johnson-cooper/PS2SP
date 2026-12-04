@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T08:35:30.854Z'
+  lastSynchronized: '2026-12-04T08:39:56.933Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2a832d293b45375d5ffb8c2755cb49125c42767c61ea416419cd26b56d3385f8"
-    releasesEtag: '"db1237dfe1b5907793334342b8a48a46b6ddaab9ced38e089d0edf9af999adfe"'
+    repoEtag: W/"bf4f50f405a5f22a56a709b9a1cdfd538f0872032b35f40746ab1c1a9e30f212"
+    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
 discovery:
   method: 'fork-network:ps2max32/neutrino'
   confidence: 100
