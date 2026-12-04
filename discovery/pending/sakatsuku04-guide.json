@@ -1,0 +1,16 @@
+{
+  "repository": "ai-k-gh/sakatsuku04-guide",
+  "repositoryId": "1479416777",
+  "url": "https://github.com/ai-k-gh/sakatsuku04-guide",
+  "description": "PS2《Jリーグ プロサッカークラブをつくろう!'04》非官方開局攻略（香港書面粵語）。只限育成足球04／創造球會04。",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-04T11:17:25.694Z",
+  "checkedAt": "2026-12-04T11:17:25.694Z"
+}

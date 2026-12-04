@@ -1,0 +1,16 @@
+{
+  "repository": "openkumite/ok_tekken4_converter",
+  "repositoryId": "1482774100",
+  "url": "https://github.com/openkumite/ok_tekken4_converter",
+  "description": "Converts your own Tekken 4 disc (PlayStation 2, Europe or USA) into a pack for OpenKumite: fighters, arenas, motions, pictures and sounds",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-04T11:17:25.694Z",
+  "checkedAt": "2026-12-04T11:17:25.694Z"
+}

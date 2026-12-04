@@ -1,0 +1,16 @@
+{
+  "repository": "aaravgupta626/video-game-sales-eda",
+  "repositoryId": "1483387497",
+  "url": "https://github.com/aaravgupta626/video-game-sales-eda",
+  "description": "Video-game sales EDA (16,598 titles): peak year 2008, Action leads globally, Role-Playing leads in Japan, PS2 the top platform — with the original's broken breakdowns fixed and conclusions added.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-04T11:17:25.694Z",
+  "checkedAt": "2026-12-04T11:17:25.694Z"
+}
