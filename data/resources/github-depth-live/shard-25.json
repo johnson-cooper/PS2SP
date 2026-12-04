@@ -6608,6 +6608,19 @@
         ]
       },
       {
+        "name": "requeijaum/PS2-Memory-Card-Formatter — branch: master",
+        "url": "https://github.com/requeijaum/PS2-Memory-Card-Formatter/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "requeijaum/PS2-Memory-Card-Formatter",
+          "master"
+        ]
+      },
+      {
         "name": "retlAairtlA/tyracraft — branch: master",
         "url": "https://github.com/retlAairtlA/tyracraft/tree/master",
         "keywords": [
@@ -29177,6 +29190,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — templates/game",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/templates/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "templates/game"
         ]
       },
       {
@@ -68133,6 +68161,96 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_parallel",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_parallel",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_parallel"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xAnalyzer",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRecomp/tools",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRuntime",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003e14a8 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003e14a8/tools",
         "keywords": [
@@ -84044,6 +84162,36 @@
           "PowerBeef/discpress",
           "main",
           "db/facts"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/amiga",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/amiga"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/ps2",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/ps2"
         ]
       },
       {

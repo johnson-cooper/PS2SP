@@ -1369,6 +1369,19 @@
         ]
       },
       {
+        "name": "CZ2746isback/Open-PS2-Loader-lang — branch: patch-1",
+        "url": "https://github.com/CZ2746isback/Open-PS2-Loader-lang/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CZ2746isback/Open-PS2-Loader-lang",
+          "patch-1"
+        ]
+      },
+      {
         "name": "DanielSant0s/AthenaEnv — branch: dot3",
         "url": "https://github.com/DanielSant0s/AthenaEnv/tree/dot3",
         "keywords": [
@@ -2757,6 +2770,19 @@
           "repository",
           "gev200909-blip/Open-PS2-Loader",
           "master"
+        ]
+      },
+      {
+        "name": "gledson999/Open-PS2-Loader-lang — branch: patch-1",
+        "url": "https://github.com/gledson999/Open-PS2-Loader-lang/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gledson999/Open-PS2-Loader-lang",
+          "patch-1"
         ]
       },
       {
@@ -7424,6 +7450,19 @@
           "repository",
           "tc17/Fceumm-PS2",
           "master"
+        ]
+      },
+      {
+        "name": "theheroGAC/Open-PS2-Loader-lang — branch: theheroGAC-patch-1",
+        "url": "https://github.com/theheroGAC/Open-PS2-Loader-lang/tree/theheroGAC-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "theheroGAC/Open-PS2-Loader-lang",
+          "theheroGAC-patch-1"
         ]
       },
       {
@@ -28832,6 +28871,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — templates/game/port/runs",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/templates/game/port/runs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "templates/game/port/runs"
         ]
       },
       {
@@ -84320,6 +84374,21 @@
           "potentialtrouble/pcsx2",
           "update-base-translation",
           "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/switch",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/switch"
         ]
       },
       {

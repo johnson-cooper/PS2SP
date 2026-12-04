@@ -1382,6 +1382,19 @@
         ]
       },
       {
+        "name": "CZ2746isback/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/CZ2746isback/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CZ2746isback/Open-PS2-Loader-lang",
+          "main"
+        ]
+      },
+      {
         "name": "DANCEEVOLUTION-ARCADE/pcsx2 — branch: pad-guitarfreaks",
         "url": "https://github.com/DANCEEVOLUTION-ARCADE/pcsx2/tree/pad-guitarfreaks",
         "keywords": [
@@ -2653,6 +2666,19 @@
           "repository",
           "GeekRhapsody/OdysseyLauncher",
           "poc/streamed-layer-pool"
+        ]
+      },
+      {
+        "name": "gledson999/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/gledson999/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gledson999/Open-PS2-Loader-lang",
+          "main"
         ]
       },
       {
@@ -4291,6 +4317,19 @@
           "repository",
           "llesieur99/Lombyte",
           "decomp/get-state-table-word-return"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp — branch: feature/iop-emulator",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator"
         ]
       },
       {
@@ -29040,6 +29079,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — gpu/tools",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/gpu/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3",
+          "gpu/tools"
         ]
       },
       {
@@ -68176,6 +68230,36 @@
           "llesieur99/Lombyte",
           "overlay/rac1-gisement-batch3",
           "src/runtime/iop"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {

@@ -67054,6 +67054,51 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xAnalyzer",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRecomp/tools",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@tools/early-extern-sizes — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/tools/early-extern-sizes/tools",
         "keywords": [
@@ -82468,6 +82513,36 @@
           "PowerBeef/discpress",
           "main",
           "engine/libm"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/3ds",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/gba",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/gba"
         ]
       },
       {

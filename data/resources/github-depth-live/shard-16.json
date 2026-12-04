@@ -1850,6 +1850,19 @@
         ]
       },
       {
+        "name": "DDinghoya/Open-PS2-Loader-lang — branch: patch-3",
+        "url": "https://github.com/DDinghoya/Open-PS2-Loader-lang/tree/patch-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DDinghoya/Open-PS2-Loader-lang",
+          "patch-3"
+        ]
+      },
+      {
         "name": "DDinghoya/wLaunchELF_ISR — branch: backup1",
         "url": "https://github.com/DDinghoya/wLaunchELF_ISR/tree/backup1",
         "keywords": [
@@ -67170,6 +67183,21 @@
           "llesieur99/Lombyte",
           "overlay/rac1-gisement-batch3",
           "dumps"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xIOP/src/modules",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/src/modules"
         ]
       },
       {

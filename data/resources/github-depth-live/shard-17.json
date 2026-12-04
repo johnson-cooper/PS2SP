@@ -69093,6 +69093,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — android",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "android"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-0038e6d0 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-0038e6d0/tools",
         "keywords": [

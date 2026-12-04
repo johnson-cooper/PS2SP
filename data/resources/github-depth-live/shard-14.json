@@ -1798,6 +1798,19 @@
         ]
       },
       {
+        "name": "danielgomesvieira2000/ps2-port-engine — branch: master",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master"
+        ]
+      },
+      {
         "name": "DanielSant0s/gsKit — branch: fix-CI",
         "url": "https://github.com/DanielSant0s/gsKit/tree/fix-CI",
         "keywords": [
@@ -68550,6 +68563,21 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-00389920 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-00389920/tools",
         "keywords": [
@@ -83765,6 +83793,21 @@
           "PowerBeef/discpress",
           "dependabot/github_actions/actions-d9e5b18eda",
           "engine/libm"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/wiiu",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/wiiu"
         ]
       },
       {

@@ -68575,6 +68575,21 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@main — android",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@docs/compiler-blocked-forms — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/docs/compiler-blocked-forms/tools",
         "keywords": [
@@ -83623,6 +83638,36 @@
           "PowerBeef/discpress",
           "claude/push-changes-d7xuui",
           "engine/libdeflate"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/ps4",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/saturn",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/saturn"
         ]
       },
       {

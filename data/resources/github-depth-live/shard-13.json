@@ -2565,6 +2565,19 @@
         ]
       },
       {
+        "name": "Eddy0205/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/Eddy0205/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Eddy0205/Open-PS2-Loader-lang",
+          "main"
+        ]
+      },
+      {
         "name": "electroharmonix/Open-PS2-Loader — branch: patch-20",
         "url": "https://github.com/electroharmonix/Open-PS2-Loader/tree/patch-20",
         "keywords": [
@@ -29796,6 +29809,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — templates/game/port",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/templates/game/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "templates/game/port"
         ]
       },
       {
@@ -68752,6 +68780,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRecomp",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-00389468 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-00389468/tools",
         "keywords": [
@@ -83889,6 +83947,21 @@
           "PowerBeef/discpress",
           "dependabot/github_actions/actions-d9e5b18eda",
           "web"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/atari_st",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/atari_st"
         ]
       },
       {

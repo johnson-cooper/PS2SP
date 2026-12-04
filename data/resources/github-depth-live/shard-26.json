@@ -34019,6 +34019,21 @@
         ]
       },
       {
+        "name": "denzi-gh/crashwoc-decomp-ps2@main — src/sdk",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main",
+          "src/sdk"
+        ]
+      },
+      {
         "name": "Deofresh/ps2sdk@master — ee/network/tcpip/samples",
         "url": "https://github.com/Deofresh/ps2sdk/tree/master/ee/network/tcpip/samples",
         "keywords": [

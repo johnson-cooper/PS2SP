@@ -3410,6 +3410,19 @@
         ]
       },
       {
+        "name": "israpps/Open-PS2-Loader-lang — branch: OSDLNG",
+        "url": "https://github.com/israpps/Open-PS2-Loader-lang/tree/OSDLNG",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/Open-PS2-Loader-lang",
+          "OSDLNG"
+        ]
+      },
+      {
         "name": "israpps/opentuna-installer — branch: main",
         "url": "https://github.com/israpps/opentuna-installer/tree/main",
         "keywords": [
@@ -4564,6 +4577,19 @@
           "repository",
           "llesieur99/Lombyte",
           "recovered-names/save-card-state-machine"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp — branch: feature/performance-patch-1",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1"
         ]
       },
       {
@@ -69522,6 +69548,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — android/app",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "android/app"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@codex/triage-raw-instruction-classes — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/codex/triage-raw-instruction-classes/tools",
         "keywords": [
@@ -85464,6 +85520,21 @@
           "PowerBeef/discpress",
           "dependabot/github_actions/actions-d9e5b18eda",
           "docs/ios"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/n64",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/n64"
         ]
       },
       {

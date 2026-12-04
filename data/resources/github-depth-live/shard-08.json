@@ -1525,6 +1525,19 @@
         ]
       },
       {
+        "name": "danielgomesvieira2000/ps2-port-engine — branch: outbreak-0.5.3",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3"
+        ]
+      },
+      {
         "name": "DanielSant0s/AthenaEnv — branch: v5-rendering",
         "url": "https://github.com/DanielSant0s/AthenaEnv/tree/v5-rendering",
         "keywords": [
@@ -1886,6 +1899,19 @@
           "repository",
           "DeeEmm/libsmb2",
           "master"
+        ]
+      },
+      {
+        "name": "denzi-gh/crashwoc-decomp-ps2 — branch: main",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main"
         ]
       },
       {
@@ -4096,6 +4122,19 @@
           "repository",
           "jendo42/ps2toolchain-iop",
           "MJE-devel"
+        ]
+      },
+      {
+        "name": "Jimmylamz/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/Jimmylamz/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jimmylamz/Open-PS2-Loader-lang",
+          "main"
         ]
       },
       {
@@ -84830,6 +84869,21 @@
           "PowerBeef/discpress",
           "dependabot/github_actions/actions-d9e5b18eda",
           "app"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/xbox360",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/xbox360"
         ]
       },
       {

@@ -6192,6 +6192,19 @@
         ]
       },
       {
+        "name": "poyguylolz/ClassiCube — branch: master",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "poyguylolz/ClassiCube",
+          "master"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_20-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_20-branch",
         "keywords": [
@@ -84611,6 +84624,21 @@
           "PowerBeef/discpress",
           "main",
           "docs/ios"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — src/freetype",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/src/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "src/freetype"
         ]
       },
       {

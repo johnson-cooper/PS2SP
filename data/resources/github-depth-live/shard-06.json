@@ -67053,6 +67053,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/vita/module",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xIOP/src/modules",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@codex/cross-game-resource-map — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/codex/cross-game-resource-map/tools",
         "keywords": [
@@ -83274,6 +83304,21 @@
           "PowerBeef/discpress",
           "main",
           "docs/chd"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/ps3",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/ps3"
         ]
       },
       {

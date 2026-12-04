@@ -3917,6 +3917,19 @@
         ]
       },
       {
+        "name": "israpps/Open-PS2-Loader-lang — branch: patch-3",
+        "url": "https://github.com/israpps/Open-PS2-Loader-lang/tree/patch-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/Open-PS2-Loader-lang",
+          "patch-3"
+        ]
+      },
+      {
         "name": "israpps/opl-Title.cfg-maker — branch: 2.1.1",
         "url": "https://github.com/israpps/opl-Title.cfg-maker/tree/2.1.1",
         "keywords": [
@@ -68136,6 +68149,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — android/app",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "android/app"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-0038e730 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-0038e730/tools",
         "keywords": [
@@ -84877,6 +84920,21 @@
           "PowerBeef/discpress",
           "main",
           "engine"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/xbox",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/xbox"
         ]
       },
       {

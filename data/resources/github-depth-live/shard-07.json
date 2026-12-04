@@ -4710,6 +4710,19 @@
         ]
       },
       {
+        "name": "kuragehimekurara1/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/kuragehimekurara1/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kuragehimekurara1/Open-PS2-Loader-lang",
+          "main"
+        ]
+      },
+      {
         "name": "Laeeth/libsmb2 — branch: share-enum",
         "url": "https://github.com/Laeeth/libsmb2/tree/share-enum",
         "keywords": [
@@ -29769,6 +29782,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — templates/game",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/templates/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3",
+          "templates/game"
         ]
       },
       {
@@ -67973,6 +68001,21 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003adae0 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003adae0/tools",
         "keywords": [
@@ -83861,6 +83904,36 @@
           "PowerBeef/discpress",
           "main",
           "web"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — doc",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "doc"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc"
         ]
       },
       {

@@ -69052,6 +69052,21 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — android",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "android"
+        ]
+      },
+      {
         "name": "LLMWorkStudy/jak-project@bot/update-controller-db — game/sound",
         "url": "https://github.com/LLMWorkStudy/jak-project/tree/bot/update-controller-db/game/sound",
         "keywords": [
@@ -84403,6 +84418,21 @@
           "potentialtrouble/pcsx2",
           "update-base-translation",
           "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/android/app",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/android/app"
         ]
       },
       {

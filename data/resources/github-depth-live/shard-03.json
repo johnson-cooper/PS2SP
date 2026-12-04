@@ -1642,6 +1642,19 @@
         ]
       },
       {
+        "name": "DDinghoya/Open-PS2-Loader-lang — branch: patch-2",
+        "url": "https://github.com/DDinghoya/Open-PS2-Loader-lang/tree/patch-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DDinghoya/Open-PS2-Loader-lang",
+          "patch-2"
+        ]
+      },
+      {
         "name": "Deofresh/ps2sdk — branch: gh-pages",
         "url": "https://github.com/Deofresh/ps2sdk/tree/gh-pages",
         "keywords": [
@@ -3277,6 +3290,19 @@
           "repository",
           "israpps/Open-PS2-Loader",
           "TESTISO"
+        ]
+      },
+      {
+        "name": "israpps/Open-PS2-Loader-lang — branch: patch-1",
+        "url": "https://github.com/israpps/Open-PS2-Loader-lang/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/Open-PS2-Loader-lang",
+          "patch-1"
         ]
       },
       {
@@ -29172,6 +29198,36 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "updater"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — gpu",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/gpu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "gpu"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — templates/game/port",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/templates/game/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3",
+          "templates/game/port"
         ]
       },
       {
@@ -67820,6 +67876,51 @@
           "LKNSI/jak-project",
           "w/type-pass-2",
           "test"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xIOP",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
         ]
       },
       {

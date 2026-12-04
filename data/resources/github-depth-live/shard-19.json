@@ -32976,6 +32976,21 @@
         ]
       },
       {
+        "name": "denzi-gh/crashwoc-decomp-ps2@main — config/pal103/status/sdk",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/config/pal103/status/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main",
+          "config/pal103/status/sdk"
+        ]
+      },
+      {
         "name": "DerpyManMT/tyra-SOG@master — tutorials/08-skybox-debug",
         "url": "https://github.com/DerpyManMT/tyra-SOG/tree/master/tutorials/08-skybox-debug",
         "keywords": [
@@ -67636,6 +67651,81 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xRecomp/tools",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xStudio",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xTest",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003eb6b0 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003eb6b0/tools",
         "keywords": [
@@ -83196,6 +83286,51 @@
           "potentialtrouble/pcsx2",
           "ruining-ss-users-week",
           "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/32x",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/32x"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/nds",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/nds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/nds"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/psp",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/psp"
         ]
       },
       {

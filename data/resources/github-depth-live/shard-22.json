@@ -1317,6 +1317,19 @@
         ]
       },
       {
+        "name": "DDinghoya/Open-PS2-Loader-lang — branch: patch-1",
+        "url": "https://github.com/DDinghoya/Open-PS2-Loader-lang/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DDinghoya/Open-PS2-Loader-lang",
+          "patch-1"
+        ]
+      },
+      {
         "name": "DDinghoya/SMS — branch: master-1",
         "url": "https://github.com/DDinghoya/SMS/tree/master-1",
         "keywords": [
@@ -3004,6 +3017,19 @@
           "repository",
           "israpps/Open-PS2-Loader",
           "pr/3"
+        ]
+      },
+      {
+        "name": "israpps/Open-PS2-Loader-lang — branch: patch-2",
+        "url": "https://github.com/israpps/Open-PS2-Loader-lang/tree/patch-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/Open-PS2-Loader-lang",
+          "patch-2"
         ]
       },
       {
@@ -28488,6 +28514,21 @@
           "DANCEEVOLUTION-ARCADE/pcsx2",
           "pad-guitarfreaks",
           "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — templates/game/port/runs",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/templates/game/port/runs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3",
+          "templates/game/port/runs"
         ]
       },
       {
@@ -68281,6 +68322,51 @@
           "llesieur99/Lombyte",
           "overlay/rac1-gisement-batch3",
           "src/assembly"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xTest",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest"
         ]
       },
       {

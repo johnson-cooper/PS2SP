@@ -4476,6 +4476,19 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp — branch: fix/sif-register-syscalls",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls"
+        ]
+      },
+      {
         "name": "LLMWorkStudy/jak-project — branch: w/jak3-decomp15",
         "url": "https://github.com/LLMWorkStudy/jak-project/tree/w/jak3-decomp15",
         "keywords": [
@@ -8373,6 +8386,19 @@
           "repository",
           "vbreuibvso/jak-project",
           "w/overlord-stereo-dsync"
+        ]
+      },
+      {
+        "name": "Verokster/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/Verokster/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Verokster/Open-PS2-Loader-lang",
+          "main"
         ]
       },
       {
@@ -68840,6 +68866,36 @@
           "llesieur99/Lombyte",
           "overlay/rac1-gisement-batch2",
           "tools"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xRuntime",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — android/app",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "android/app"
         ]
       },
       {

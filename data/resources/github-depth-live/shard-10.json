@@ -29494,6 +29494,21 @@
         ]
       },
       {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — tools",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "tools"
+        ]
+      },
+      {
         "name": "danielnuld/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/iopcore/cdvdfsv",
         "url": "https://github.com/danielnuld/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/iopcore/cdvdfsv",
         "keywords": [
@@ -33845,6 +33860,21 @@
           "DEADLOKES/ps2sdk",
           "master",
           "iop/hdd/apa-bdm"
+        ]
+      },
+      {
+        "name": "denzi-gh/crashwoc-decomp-ps2@main — include/game",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main",
+          "include/game"
         ]
       },
       {
@@ -69143,6 +69173,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xIOP",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003e5f00 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003e5f00/tools",
         "keywords": [
@@ -84780,6 +84840,21 @@
           "PowerBeef/discpress",
           "main",
           "docs/chd/lab"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/gc",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/gc"
         ]
       },
       {

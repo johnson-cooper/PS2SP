@@ -7765,6 +7765,19 @@
         ]
       },
       {
+        "name": "theheroGAC/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/theheroGAC/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "theheroGAC/Open-PS2-Loader-lang",
+          "main"
+        ]
+      },
+      {
         "name": "TheKingFireS/NetherSX2-patch — branch: main",
         "url": "https://github.com/TheKingFireS/NetherSX2-patch/tree/main",
         "keywords": [
@@ -33586,6 +33599,21 @@
           "DEADLOKES/ps2sdk",
           "master",
           "iop/hdd/hdsk"
+        ]
+      },
+      {
+        "name": "denzi-gh/crashwoc-decomp-ps2@main — src/game",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main",
+          "src/game"
         ]
       },
       {
@@ -68331,6 +68359,21 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xRecomp",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003c9ae0 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003c9ae0/tools",
         "keywords": [
@@ -84348,6 +84391,21 @@
           "PowerBeef/discpress",
           "claude/push-changes-d7xuui",
           "engine/mame/src/tools"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/ps1",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/ps1"
         ]
       },
       {

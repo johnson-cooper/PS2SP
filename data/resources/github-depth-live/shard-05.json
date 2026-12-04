@@ -67957,6 +67957,51 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xRuntime/vita/module",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@codex/common-level-c — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/codex/common-level-c/tools",
         "keywords": [

@@ -29110,6 +29110,21 @@
         ]
       },
       {
+        "name": "danielgomesvieira2000/ps2-port-engine@master — host",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/master/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "master",
+          "host"
+        ]
+      },
+      {
         "name": "danielnuld/Open-PS2-Loader@feature/ps5-theme-sources — modules/ds34bt",
         "url": "https://github.com/danielnuld/Open-PS2-Loader/tree/feature/ps5-theme-sources/modules/ds34bt",
         "keywords": [
@@ -67802,6 +67817,51 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@feature/performance-patch-1 — ps2xIOP/src/modules",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xIOP",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — ps2xStudio",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "llesieur99/ratchet-uya-decomp@decomp/func-003e6680 — tools",
         "url": "https://github.com/llesieur99/ratchet-uya-decomp/tree/decomp/func-003e6680/tools",
         "keywords": [
@@ -84443,6 +84503,21 @@
           "potentialtrouble/pcsx2",
           "ruining-ss-users-week",
           "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/symbian",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/symbian"
         ]
       },
       {

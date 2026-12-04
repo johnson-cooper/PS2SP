@@ -1681,6 +1681,19 @@
         ]
       },
       {
+        "name": "DDinghoya/Open-PS2-Loader-lang — branch: main",
+        "url": "https://github.com/DDinghoya/Open-PS2-Loader-lang/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DDinghoya/Open-PS2-Loader-lang",
+          "main"
+        ]
+      },
+      {
         "name": "DeeEmm/libsmb2 — branch: rpm",
         "url": "https://github.com/DeeEmm/libsmb2/tree/rpm",
         "keywords": [
@@ -28590,6 +28603,21 @@
         ]
       },
       {
+        "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — host",
+        "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "danielgomesvieira2000/ps2-port-engine",
+          "outbreak-0.5.3",
+          "host"
+        ]
+      },
+      {
         "name": "danielnuld/Open-PS2-Loader@feature/ps5-theme-sources — modules/debug/udptty-ingame",
         "url": "https://github.com/danielnuld/Open-PS2-Loader/tree/feature/ps5-theme-sources/modules/debug/udptty-ingame",
         "keywords": [
@@ -32637,6 +32665,21 @@
           "deescript/SMS",
           "master",
           "iop/SMSSMB"
+        ]
+      },
+      {
+        "name": "denzi-gh/crashwoc-decomp-ps2@main — config/pal103/status/game",
+        "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/config/pal103/status/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "denzi-gh/crashwoc-decomp-ps2",
+          "main",
+          "config/pal103/status/game"
         ]
       },
       {
@@ -67103,6 +67146,36 @@
         ]
       },
       {
+        "name": "llesieur99/PS2Recomp@fix/sif-register-syscalls — android/app",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/fix/sif-register-syscalls/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "fix/sif-register-syscalls",
+          "android/app"
+        ]
+      },
+      {
+        "name": "llesieur99/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/llesieur99/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "llesieur99/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "LLMWorkStudy/jak-project@ci/flag-asm-diff — game",
         "url": "https://github.com/LLMWorkStudy/jak-project/tree/ci/flag-asm-diff/game",
         "keywords": [
@@ -82636,6 +82709,36 @@
           "potentialtrouble/pcsx2",
           "update-base-translation",
           "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/android",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/android"
+        ]
+      },
+      {
+        "name": "poyguylolz/ClassiCube@master — misc/wii",
+        "url": "https://github.com/poyguylolz/ClassiCube/tree/master/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "poyguylolz/ClassiCube",
+          "master",
+          "misc/wii"
         ]
       },
       {
