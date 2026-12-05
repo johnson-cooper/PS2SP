@@ -14,7 +14,7 @@ tags:
 features: []
 authors: []
 license: GPL-3.0
-homepage: null
+homepage: 'https://github.com/frankyfife/psmemoman/releases/latest'
 source:
   provider: github
   repository: frankyfife/psmemoman
@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
-  forks: 0
-  lastCommit: '2026-11-11T21:18:24Z'
+  stars: 4
+  forks: 1
+  lastCommit: '2026-12-02T18:26:44Z'
 latestRelease:
-  tag: v1.1.0
-  name: PSMemoMan 1.1.0
-  publishedAt: '2026-11-11T21:18:14Z'
-  url: 'https://github.com/frankyfife/psmemoman/releases/tag/v1.1.0'
+  tag: v1.1.2
+  name: PSMemoMan 1.1.2
+  publishedAt: '2026-12-02T18:27:53Z'
+  url: 'https://github.com/frankyfife/psmemoman/releases/tag/v1.1.2'
 activity:
-  lastSynchronized: '2026-11-30T00:17:33.654Z'
+  lastSynchronized: '2026-12-05T01:00:47.974Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e395c20b973daba4ac69f2f1e7c622d993e35ae7fd95f6c8b0cac15cccdb69b2"
-    releasesEtag: W/"06b6052be424e0bd2ca0fa7df750da51d0e03158a80d15683154d45bfdabdc84"
+    repoEtag: W/"42b2e0d31a54739bb1a24513c7fa32fec7e3713c8420b244b5feb2c787e47940"
+    releasesEtag: W/"7c1536d66c873d1c2289f2b814de8cc2f930069c7046ec5ac434e2c3970086fc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

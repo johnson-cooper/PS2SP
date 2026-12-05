@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T00:17:41.569Z'
+  lastSynchronized: '2026-12-05T01:00:57.679Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b7cbd3a6978176bdb003774f9a41a135bc99ccd32fa087725689eb5bf997f15a"
-    releasesEtag: '"02689c3b310e796815229e95fa27aea9457d30d54fa2b12b64a1a92ec5af763f"'
+    repoEtag: W/"8f28b5ca3b5ca0b55f987c49108836e74c82e902eb84118fa2a66e5c2726ecd1"
+    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
 discovery:
   method: 'fork-network:Ninjacornix/reo'
   confidence: 95

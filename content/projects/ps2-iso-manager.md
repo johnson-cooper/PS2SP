@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 0
-  lastCommit: '2026-11-27T18:13:13Z'
+  lastCommit: '2026-12-03T14:30:53Z'
 latestRelease:
-  tag: V2.1.1
-  name: PS2 ISO Manager v2.1.1
-  publishedAt: '2026-11-27T16:41:33Z'
-  url: 'https://github.com/ZonalRipper/PS2-ISO-Manager/releases/tag/V2.1.1'
+  tag: v2.2.1
+  name: PS2 ISO Manager v2.2.1
+  publishedAt: '2026-12-03T14:27:09Z'
+  url: 'https://github.com/ZonalRipper/PS2-ISO-Manager/releases/tag/v2.2.1'
 activity:
-  lastSynchronized: '2026-11-30T00:17:05.451Z'
+  lastSynchronized: '2026-12-05T01:00:11.956Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51a124ef5ba67b39a6e3f971901dc9bff60e31e704cf88eaf63731f64da5d77c"
-    releasesEtag: W/"199bae427b7629772d7715d66cef57297c061ad63c2f94af2d04ad821a1fe433"
+    repoEtag: W/"ae25874994f28abe5104807b5f1162ee867660c32db59f62804b078fdf23abd0"
+    releasesEtag: W/"67a437a33a87246a7a6427fff084b49c239e0e9a94318c3f135ac6e219fb2c7b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

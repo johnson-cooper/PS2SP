@@ -19,7 +19,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: Plarpoon/ps2dev
+  repository: plarpoon/ps2dev
   repositoryId: '988296805'
 repository:
   archived: false
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T00:17:16.209Z'
+  lastSynchronized: '2026-12-05T01:00:26.052Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"374a05bce0066beab69e8f623fcb9c2efb6ccf792450a281d1efd2a8f9ef0722"
-    releasesEtag: '"02689c3b310e796815229e95fa27aea9457d30d54fa2b12b64a1a92ec5af763f"'
+    repoEtag: W/"41bfe40b115b02080877ac4c9f39750f5b350b31d7beccbbb0c196f94c7871c9"
+    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

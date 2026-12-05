@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T00:17:07.234Z'
+  lastSynchronized: '2026-12-05T01:00:14.372Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ca51aab20fb242a93001ec3528309764bbac150d07ebbd8dacfcf927cba5f1d6"
-    releasesEtag: '"02689c3b310e796815229e95fa27aea9457d30d54fa2b12b64a1a92ec5af763f"'
+    repoEtag: W/"e4c616cada9639d70d611956ea5c5cf0c7f9f5f5da58694b631e9487853238c2"
+    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
 discovery:
   method: 'fork-network:exoteric33/ps2-native-recomp'
   confidence: 100

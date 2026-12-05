@@ -24,7 +24,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 29
-  forks: 1
+  forks: 0
   lastCommit: '2026-07-23T14:48:24Z'
 latestRelease:
   tag: v1.4.0
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Wellinator/PS2ME/releases/tag/v1.4.0'
 activity:
   lastChecked: '2026-09-29T00:27:13.094Z'
-  lastSynchronized: '2026-11-30T00:17:20.271Z'
+  lastSynchronized: '2026-12-05T01:00:31.300Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ae756ad576b60b15d2986d0e81848219a245c729a53357620274f09c5a99cb17"
-    releasesEtag: W/"e56057b02005282328e94d0e81e5fb921e1e2e5cb34ef4d6d242e4b870ec0061"
+    repoEtag: W/"f039ab72f9a1509556868abaa41f4d32b55e458963b12fb31ecac728de51bb74"
+    releasesEtag: W/"270bf3cf7fbcd4fbe743d578b3060e7ee998678b9583d2e7fb32634b2d1cd768"
 discovery:
   method: curated
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-10-23T06:27:35Z'
   url: 'https://github.com/belomaxorka/yaoplm/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-11-30T00:17:58.854Z'
+  lastSynchronized: '2026-12-05T01:01:20.015Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"76e885d7f4c16bfc5e7eda0b535288ac36f275d026cf3a94583992ee00b2e826"
-    releasesEtag: W/"2a40df48c0c9c64f4c228ee3b77bd0acc6f8b40f1cd56f15ce57044c89f73287"
+    repoEtag: W/"a067670cdcf9ccbe6a4f912155f0dc5b44a12b1d4de53a65d6165a05f833a03c"
+    releasesEtag: W/"40f60b3a4830239e8ee3b842660a40c91aca949400a880f1d600dda1b1ce425c"
 discovery:
   method: pending-recheck
   confidence: 100
