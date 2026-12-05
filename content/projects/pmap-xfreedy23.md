@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T18:00:39.852Z'
+  lastSynchronized: '2026-12-05T18:01:18.617Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"acfafaa00aff76e668ea07633fae034913ba54e20fefb9772c960ea02dab8d9b"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"9ce5332ce26e2ccec9cba93b0f6ee8707596723094d57725e17ccd61a54d0d6f"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:AKuHAK/PMAP'
   confidence: 95

@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-21T06:27:09Z'
+  lastCommit: '2026-12-05T14:40:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T18:00:52.554Z'
+  lastSynchronized: '2026-12-05T18:01:29.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be8709e695e716b16f0e4232eae3cfcfe18c6cb4285142d981bdf6b9fffa00fe"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"a6e275d92b22d055934cf02d873e0f1b8f2a9a833ad38a1afb6f8e65445390f9"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:exoteric33/ps2-native-recomp'
   confidence: 100

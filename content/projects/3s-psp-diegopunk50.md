@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T17:58:42.012Z'
+  lastSynchronized: '2026-12-05T17:59:32.142Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63a1999c7a488297fded23a0828088d4db5b3a280890e5c463fea1ca0063b630"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"dd8efdfe072cc31d0d0263fb75400c3fd59871863e2af57dc11032092386a342"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:demmis98/3s-psp'
   confidence: 95

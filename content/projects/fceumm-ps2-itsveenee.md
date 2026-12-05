@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T17:59:06.050Z'
+  lastSynchronized: '2026-12-05T17:59:51.695Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1d6cacad75e3028061af6b83a2b4fbe681ae440e53d3e3174c0e8676e0ce7af5"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"573633d49981270f3aa41e01ef3f72248a06a03aaba52ebcf24fe92dbbd12a2e"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:ps2homebrew/Fceumm-PS2'
   confidence: 100

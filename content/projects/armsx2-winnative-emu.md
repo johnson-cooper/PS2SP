@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-14T00:25:41Z'
   url: 'https://github.com/WinNative-Emu/ARMSX2/releases/tag/build-20261014-1c98c6c'
 activity:
-  lastSynchronized: '2026-12-04T17:58:48.073Z'
+  lastSynchronized: '2026-12-05T17:59:36.781Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28d3dcdaf0b3d394da0581ce1a38bee133813a4bbf37ea0cf7616deb71e6b9b7"
-    releasesEtag: W/"7699b50bfdc8c9ae819b3009d7b274f04b27a41ec8631e6b8f179c8d25fedc41"
+    repoEtag: W/"dfcbaa8b02de0a496234c1aeaf660048ea3a4887a89bb468f4857aa88a757dce"
+    releasesEtag: W/"f6fc3ddad9cd146385fda90d159485f78fd5115b0e6a8a77a7533aeec9edd6ee"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

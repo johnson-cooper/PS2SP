@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T11:11:27.926Z'
+  lastSynchronized: '2026-12-05T18:02:13.676Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f69089448ae91b54301128cb1986c7acd026e548abe98d135a9bd3f2471e8674"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:crow15669/STAR-Shadow-Tower-Abyss-Recomp'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: crow15669/STAR-Shadow-Tower-Abyss-Recomp
   source: crow15669/STAR-Shadow-Tower-Abyss-Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

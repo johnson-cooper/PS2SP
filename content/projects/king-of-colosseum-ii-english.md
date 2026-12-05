@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/kactusken/King-of-Colosseum-II-English/releases/tag/v0.2'
 activity:
   lastChecked: '2026-10-17T05:53:23.162Z'
-  lastSynchronized: '2026-12-04T17:59:31.904Z'
+  lastSynchronized: '2026-12-05T18:00:15.509Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98689e1f21c3e9ce0fad4258df8bb50381f69117ccc7bdacc5b3e84b30bdcc10"
-    releasesEtag: W/"5243977e47618ffa2ae0abd59810cedef131542c75c4c0636ebe7f4f7738ab9b"
+    repoEtag: W/"73edef56069ce6507388c2d440ab2d94ae62a573f11d5ec62adbd067d9f76573"
+    releasesEtag: W/"ad2baee565f17a14f1d9ea45995492c92ccc2c085b8d66aaf48b96b6c4b95089"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

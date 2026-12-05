@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T18:01:35.504Z'
+  lastSynchronized: '2026-12-05T18:02:07.672Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a5613733c57ada313d5e9079565a0add2bf762b4f50cc53c938c3ccd7309eae"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"d8e5b9ab5d9f1c5024e7a51c51e0ac086c0e47cb8b8661a738a1e4895501bcff"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:GDX-X/sd2psx-save-converter'
   confidence: 95

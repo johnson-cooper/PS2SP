@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/crimsondawnacademy-design/romtranslate-studio/releases/tag/v0.1.11
 activity:
   lastChecked: '2026-10-13T19:32:43.126Z'
-  lastSynchronized: '2026-12-04T18:01:33.877Z'
+  lastSynchronized: '2026-12-05T18:02:06.102Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cab751db889724e6a7069eb3c5ea2842e7910ec9226605f73b853244007c4f6e"
-    releasesEtag: W/"3df00ca8c187cdf82daf73b0afdd2e97d1a4889e1c31c85567253ed890265112"
+    repoEtag: W/"8d5ecae575739094e3848b19c7572cb6db13ac9b9c00790aad89ea2d38e2fd2e"
+    releasesEtag: W/"7ffebd5f4ec7351e3d42a2499497615de16cc501005fb6b48462ecc18b651ef5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

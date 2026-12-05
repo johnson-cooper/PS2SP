@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-12T03:08:55Z'
   url: 'https://github.com/RoadDawg1997/ARMSX2-NASCAR-EDITION/releases/tag/1.1.0'
 activity:
-  lastSynchronized: '2026-12-04T17:58:46.119Z'
+  lastSynchronized: '2026-12-05T17:59:35.087Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1621ed081874ed86a2ce048005f6f0a09b591902bbb2fce413ff6d6f314e54cb"
-    releasesEtag: W/"7ae0b5909e3829ee1b2a6473d844083423909ef5fe96ba172083f5e3897ecaf4"
+    repoEtag: W/"7f3fffbee492126c2ad3c539a71980b8da33095d5df869bb57bb95a53d91ac31"
+    releasesEtag: W/"df4ca215429fe625e82a04fa1d09971e09720028cbedd8ac1e5b27bc7e7dd325"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

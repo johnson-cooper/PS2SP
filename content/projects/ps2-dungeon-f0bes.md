@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T18:00:49.766Z'
+  lastSynchronized: '2026-12-05T18:01:27.382Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c128e243b9b815564a047a438539649dd1442f6778577a33120b93360c00fe4e"
-    releasesEtag: '"cda5587f3cbee9135330d75d4c7e2c8acfa123d92c4d38faddb085c7e302e2ed"'
+    repoEtag: W/"4cc9acbb18aec3fbdf2a6236b46c811da409873ef46c19c3a85fadf54f0e8c95"
+    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
 discovery:
   method: 'fork-network:DevECoisas/PS2_Dungeon'
   confidence: 100
