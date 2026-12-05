@@ -1,0 +1,16 @@
+{
+  "repository": "xan1242/GT3FreeCam",
+  "repositoryId": "1097164398",
+  "url": "https://github.com/xan1242/GT3FreeCam",
+  "description": "Free camera tool for Gran Turismo 3 via PCSX2",
+  "score": 85,
+  "evidence": [
+    "PS2-specific topic",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "archived",
+  "fork": null,
+  "discoveredAt": "2026-12-05T19:30:23.867Z",
+  "checkedAt": "2026-12-05T19:30:23.867Z"
+}
