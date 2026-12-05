@@ -84630,6 +84630,36 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — port/assets/world",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/assets/world",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "port/assets/world"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-3 — src",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-3/src",
         "keywords": [
@@ -101762,6 +101792,21 @@
           "tguillem/libsmb2",
           "happy-eyeball",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/stb/tools",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/stb/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/stb/tools"
         ]
       },
       {

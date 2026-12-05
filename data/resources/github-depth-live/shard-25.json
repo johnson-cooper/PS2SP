@@ -84492,6 +84492,36 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac2/ntsc/scripts",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac2/ntsc/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac2/ntsc/scripts"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac2/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac2/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac2/ntsc"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-1 — config",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-1/config",
         "keywords": [

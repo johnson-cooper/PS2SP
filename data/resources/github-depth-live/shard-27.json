@@ -84834,6 +84834,66 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac2/ntsc/ports/pal-functional",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac2/ntsc/ports/pal-functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac2/ntsc/ports/pal-functional"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac4",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac4"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — docs/port",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-2 — src/assembly",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-2/src/assembly",
         "keywords": [

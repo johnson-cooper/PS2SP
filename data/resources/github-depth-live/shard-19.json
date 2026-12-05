@@ -83341,6 +83341,66 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac3/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac3/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac3/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — port/assets/geometry",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/assets/geometry",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "port/assets/geometry"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/patches",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/patches"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/src",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/src"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-2 — dumps",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-2/dumps",
         "keywords": [

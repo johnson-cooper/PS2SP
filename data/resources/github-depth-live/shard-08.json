@@ -85057,6 +85057,81 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/src",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/src"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac4/ntsc/src/libm",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac4/ntsc/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac4/ntsc/src/libm"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac3/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac3/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac3/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/media",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/media",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/media"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-4 — config",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-4/config",
         "keywords": [

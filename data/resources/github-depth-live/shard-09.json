@@ -84892,6 +84892,51 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/dumps",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/dumps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/dumps"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — port/media",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/media",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "port/media"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/host",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/host"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-2 — src/sdk",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-2/src/sdk",
         "keywords": [

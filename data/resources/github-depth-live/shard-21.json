@@ -81943,6 +81943,36 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac4/ntsc/src/libgcc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac4/ntsc/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac4/ntsc/src/libgcc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/assets/sound",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/assets/sound",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/assets/sound"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-2 — patches/sce-991111b",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-2/patches/sce-991111b",
         "keywords": [

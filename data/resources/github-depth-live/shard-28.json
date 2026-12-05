@@ -83364,6 +83364,21 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/pal/nonmatching",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/pal/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/pal/nonmatching"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-1 — src/sdk",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-1/src/sdk",
         "keywords": [
@@ -99635,6 +99650,36 @@
           "tguillem/libsmb2",
           "fix-segfault-destroy",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/glm",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/glm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/glm"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/imgui/dirent",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/imgui/dirent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/imgui/dirent"
         ]
       },
       {

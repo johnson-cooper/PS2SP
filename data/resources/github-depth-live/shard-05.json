@@ -83128,6 +83128,96 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/src/assembly",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/src/assembly",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/src/assembly"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/tools",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/tools"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/pal/nonmatching",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/pal/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/pal/nonmatching"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/patches/ee-gcc-2.9-991111-01",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/patches/ee-gcc-2.9-991111-01",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/patches/ee-gcc-2.9-991111-01"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/extract",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/extract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/extract"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@decomp/dialogue-text — src/rendering/vu1",
         "url": "https://github.com/pezzadev/Lombyte/tree/decomp/dialogue-text/src/rendering/vu1",
         "keywords": [
@@ -99207,6 +99297,21 @@
           "thatsprettygood/PSBBN-Definitive-Project",
           "release-v3.00",
           "scripts/assets/neutrino/modules"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/stb",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/stb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/stb"
         ]
       },
       {

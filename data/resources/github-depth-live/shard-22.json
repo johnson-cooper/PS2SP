@@ -7323,6 +7323,19 @@
         ]
       },
       {
+        "name": "theclub654/ProjectCane — branch: master",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "theclub654/ProjectCane",
+          "master"
+        ]
+      },
+      {
         "name": "TheLastRar/pcsx2 — branch: D3D12-FreePending",
         "url": "https://github.com/TheLastRar/pcsx2/tree/D3D12-FreePending",
         "keywords": [
@@ -84579,6 +84592,21 @@
           "pepasjc/GameSync",
           "v055",
           "ps3"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/pal/src/libgcc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/pal/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/pal/src/libgcc"
         ]
       },
       {

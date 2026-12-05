@@ -84406,6 +84406,21 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/src/assembly",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/src/assembly",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/src/assembly"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-4 — src/world/loaders",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-4/src/world/loaders",
         "keywords": [
@@ -101438,6 +101453,21 @@
           "tguillem/libsmb2",
           "builtin-ntlmssp-gssapi-include-fix",
           "lib"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/stb/tests/oversample",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/stb/tests/oversample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/stb/tests/oversample"
         ]
       },
       {

@@ -69728,6 +69728,21 @@
         ]
       },
       {
+        "name": "luarpri/ScratchEverywhere-ps2@main — cmake/modules",
+        "url": "https://github.com/luarpri/ScratchEverywhere-ps2/tree/main/cmake/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "luarpri/ScratchEverywhere-ps2",
+          "main",
+          "cmake/modules"
+        ]
+      },
+      {
         "name": "lucasoliveirateles/ps2sdk@master — ee/font/samples",
         "url": "https://github.com/lucasoliveirateles/ps2sdk/tree/master/ee/font/samples",
         "keywords": [
@@ -83777,6 +83792,21 @@
           "pepperico/PS2Recomp",
           "main",
           "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac2/ntsc/ports/pal-functional",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac2/ntsc/ports/pal-functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac2/ntsc/ports/pal-functional"
         ]
       },
       {

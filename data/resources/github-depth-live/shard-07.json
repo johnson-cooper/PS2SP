@@ -6257,6 +6257,19 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC — branch: setup/windows-native",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native"
+        ]
+      },
+      {
         "name": "phy1um/pfsshell — branch: master",
         "url": "https://github.com/phy1um/pfsshell/tree/master",
         "keywords": [
@@ -83761,6 +83774,51 @@
           "pepasjc/GameSync",
           "v055",
           "server/tools"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc/config/overlays",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc/config/overlays",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc/config/overlays"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/pal",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/pal",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/pal"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac2/ntsc/src/libgcc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac2/ntsc/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac2/ntsc/src/libgcc"
         ]
       },
       {

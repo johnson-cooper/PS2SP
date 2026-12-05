@@ -84335,6 +84335,66 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/host",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/host"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/patches",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/patches"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac4/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac4/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac4/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac4/ntsc/src/libgcc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac4/ntsc/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac4/ntsc/src/libgcc"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@decomp/blackwater-hoverboard-host — patches/sce-991111b",
         "url": "https://github.com/pezzadev/Lombyte/tree/decomp/blackwater-hoverboard-host/patches/sce-991111b",
         "keywords": [

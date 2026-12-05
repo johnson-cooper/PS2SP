@@ -83939,6 +83939,66 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — docs/port",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/config/overlays",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/config/overlays",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/config/overlays"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac2",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac2"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac2/ntsc/host",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac2/ntsc/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac2/ntsc/host"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-1 — src/assembly",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-1/src/assembly",
         "keywords": [

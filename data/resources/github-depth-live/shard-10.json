@@ -85022,6 +85022,81 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — port/assets/disc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/assets/disc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "port/assets/disc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — port/assets/sound",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/assets/sound",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "port/assets/sound"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/assets/geometry",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/assets/geometry",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/assets/geometry"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/assets/world",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/assets/world",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/assets/world"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-3 — src/assembly",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-3/src/assembly",
         "keywords": [

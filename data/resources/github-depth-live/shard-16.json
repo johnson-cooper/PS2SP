@@ -83253,6 +83253,36 @@
         ]
       },
       {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/patches/ee-gcc-2.9-991111-01",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/patches/ee-gcc-2.9-991111-01",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/patches/ee-gcc-2.9-991111-01"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac3/ntsc/src/libgcc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac3/ntsc/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac3/ntsc/src/libgcc"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@compilierizer-batch-2 — src/assembly/sdk",
         "url": "https://github.com/pezzadev/Lombyte/tree/compilierizer-batch-2/src/assembly/sdk",
         "keywords": [
@@ -100364,6 +100394,21 @@
           "tguillem/libsmb2",
           "openssl-dependency",
           "lib"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/stb/tests/caveview",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/stb/tests/caveview",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/stb/tests/caveview"
         ]
       },
       {
