@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 6
   forks: 0
   lastCommit: '2026-11-13T02:06:58Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-12T10:06:23Z'
   url: 'https://github.com/iPSX2/iPSX2/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-23T09:06:14.015Z'
+  lastSynchronized: '2026-12-05T09:05:16.852Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc3dc3cb8e82784b40ed9999fc7cdf572139eddef7aae251329ef274d73c5b27"
-    releasesEtag: W/"627e21d7ab794963f1062fdd10fbe8ab1b75bd767037386c7389453e8a0dabc6"
+    repoEtag: W/"a3e160c45c73f14b4fdaf55d204144e132ec17297e54ed2717605e08491b9ebe"
+    releasesEtag: W/"a724a1f78869906fb204ebffc845322951634ce00ae996d599f6b186cb895850"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

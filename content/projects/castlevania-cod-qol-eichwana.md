@@ -26,19 +26,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-08T21:49:51Z'
+  lastCommit: '2026-11-23T20:10:39Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T09:05:50.530Z'
+  lastSynchronized: '2026-12-05T09:04:51.209Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f30f8af5beb945dc3a6a7bb0ead911d3bfaf45ec25d39af26ce665890d0db4b1"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"6a0c85220b809f83e41bbe9858a31cb42b7c6b900b1e5665bdddce4896439c8e"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'fork-network:fasipe/Castlevania-COD-QOL'
   confidence: 100

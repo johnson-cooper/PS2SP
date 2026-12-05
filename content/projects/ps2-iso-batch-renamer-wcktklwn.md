@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-06T06:19:42Z'
   url: 'https://github.com/wcktklwn/PS2-ISO-Batch-Renamer-/releases/tag/v4.1.0'
 activity:
-  lastSynchronized: '2026-11-23T09:07:38.521Z'
+  lastSynchronized: '2026-12-05T09:06:40.781Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a4bcca14d2bad386c8f77a01baab68b92c64ff7608f1dad7331860817a93a147"
-    releasesEtag: W/"f07c42bec2198b6493bcb4ad5f9ffa116d0f367141b48f8b98d2572936d3bda6"
+    repoEtag: W/"fb3931e0805f3f4e00b1775fa34058f471169b95c487c6c9b24aea77de30e8c5"
+    releasesEtag: W/"4b615cdfd19b4b1e09abe26dee7bcb8e2e291ed822414072c88b2e204c6015ae"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

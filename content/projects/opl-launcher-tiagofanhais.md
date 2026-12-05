@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T09:06:57.597Z'
+  lastSynchronized: '2026-12-05T09:06:00.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dd728b1979f442ec749e69f20e43e4603066cf6252973fbcb75fb3c8a5838e40"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"62a79a6e915f6bd2e0f97b540f02cf6f733b74828eaa3e3effcd0c5dff260b45"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'fork-network:ps2homebrew/OPL-Launcher'
   confidence: 95

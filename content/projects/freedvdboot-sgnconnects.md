@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T09:06:01.455Z'
+  lastSynchronized: '2026-12-05T09:05:03.516Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a729c08de5cc42e3389f7ff4756e4c62bc176129b6781144ec7f582770ba8e3b"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"600f3d22f9fb38a3f08acdc2f02f43c111d7145eb2addb3322e818fd512f442d"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'fork-network:CTurt/FreeDVDBoot'
   confidence: 100

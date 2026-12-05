@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-10-07T16:30:59Z'
   url: 'https://github.com/StevenMXZ/PSX2/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-11-23T09:08:08.971Z'
+  lastSynchronized: '2026-12-05T09:07:11.419Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e80213b8e4b2c52431f29cc7fbdfbf68968388ca4141ea5ae085983dc4688c7a"
-    releasesEtag: W/"a2b45fdfb3fa63ea7e496dd20d78ea25122cca20b266dd83eb5b0465bcdf282c"
+    repoEtag: W/"bc1a0e16449c0047ec458a28aab90bb562a9fcc19fab3b06c7c7f3c879fe61b4"
+    releasesEtag: W/"59c39a84fa85e39eb7d5223ab2acba01af65b3c2717e3b1d78fe173cce3ab29b"
 discovery:
   method: 'fork-network:izzy2lost/PSX2'
   confidence: 100

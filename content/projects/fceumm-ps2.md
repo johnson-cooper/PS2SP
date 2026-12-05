@@ -29,12 +29,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/Fceumm-PS2/releases/tag/v0.3.3'
 activity:
   lastChecked: '2026-09-29T00:27:01.302Z'
-  lastSynchronized: '2026-11-23T09:05:58.951Z'
+  lastSynchronized: '2026-12-05T09:05:00.655Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d911db6c9523016d86a0a9503ab2ebb55e96456d1b68e5f63cf478e9def86c78"
-    releasesEtag: W/"f546da2e5475e0dddb878674b869d4f6c6c727e4a5e255a6174abf754bd55efa"
+    repoEtag: W/"e181cf87da3336184ef61a6dcd6b9be62493107ba297e211fa880a89adbc7278"
+    releasesEtag: W/"47143b7a72a153534d818192426c825cb1fbb7f9235d3c7eaadb47380401c578"
 discovery:
   method: curated
   confidence: 100

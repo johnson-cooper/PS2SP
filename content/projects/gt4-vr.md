@@ -24,16 +24,16 @@ repository:
   lastCommit: '2026-11-17T18:40:03Z'
 latestRelease:
   tag: v0.3.2-beta-specii
-  name: GT4 Spec II VR 0.3.2-beta
+  name: Gran Turismo 4 Spec II VR 0.3.2-beta
   publishedAt: '2026-11-13T08:18:55Z'
   url: 'https://github.com/SgtBilko76/gt4-vr/releases/tag/v0.3.2-beta-specii'
 activity:
-  lastSynchronized: '2026-11-23T09:06:09.309Z'
+  lastSynchronized: '2026-12-05T09:05:12.431Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51ea5d9213b173405d5739798f9ebbfa2c035770e32a7e9efe3194f964cd3d4a"
-    releasesEtag: W/"3043f19d8b9183b4085d589015083ba2917eb41b49336fcb0a19cff7104f37a0"
+    repoEtag: W/"47c8ee93e6f531dd390bb3e127d74cd83265cdfd5b1ba9dd7002481072f59ed5"
+    releasesEtag: W/"9e9ea2da84d92bb3dffc41c7f6c0aaed0480a6ab3615746abfd471fc886170c0"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/Boobuh/PSBBN-Definitive-Project/releases/tag/bnupdate-ukr-v1.1.0
 activity:
-  lastSynchronized: '2026-11-23T09:08:05.237Z'
+  lastSynchronized: '2026-12-05T09:07:07.558Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cba44c9f6c3a931571c995a5fc6435407058d7ee3c056db0fd285d9f50411310"
-    releasesEtag: W/"3a37b8d75dab937d5c349795d06451cc19857dc04c06a04995045f5ddbfc4599"
+    repoEtag: W/"619e25b09e57553c3bf7518b179e0338e72a9c7731549e6e5033870a714ccdb9"
+    releasesEtag: W/"b2bccbd1c2fab076807950c00336ecf3f19c8f67b8fc844eba3ae905d3589149"
 discovery:
   method: 'fork-network:CosmicScale/PSBBN-Definitive-Project'
   confidence: 100

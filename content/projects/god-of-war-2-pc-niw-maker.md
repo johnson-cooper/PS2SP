@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-11-09T11:20:52Z'
   url: 'https://github.com/niw-maker/god-of-war-2-pc/releases/tag/v0.1.3-ia.2'
 activity:
-  lastSynchronized: '2026-11-23T09:06:07.431Z'
+  lastSynchronized: '2026-12-05T09:05:10.142Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e236edcadcab8628ebae867eaa0d3939024c4917ce7e31886c329fff5e0ee916"
-    releasesEtag: W/"9613a88ad7bb8bfb329db54fb6118ab6aac7a8c74d9fb2adcb328187f442fe6f"
+    repoEtag: W/"ef6cba3c70f4c2e6f05155c4f097434e8c615411066d0a8b240cc375aaa47238"
+    releasesEtag: W/"787340ad07bdb50c980ea47654bc7bad03517d26e1a1bbb41dc52c84f92ddc68"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

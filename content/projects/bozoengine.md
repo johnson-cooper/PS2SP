@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
-  forks: 0
-  lastCommit: '2026-11-23T00:07:57Z'
+  stars: 2
+  forks: 1
+  lastCommit: '2026-12-05T00:13:49Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.7.25
+  name: BozoEngine 0.7.25
+  publishedAt: '2026-12-05T00:15:25Z'
+  url: 'https://github.com/TheBozos/BozoEngine/releases/tag/v0.7.25'
 activity:
-  lastSynchronized: '2026-11-23T09:05:44.778Z'
+  lastSynchronized: '2026-12-05T09:04:46.073Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"04026f5875f31df4f2227d7f5310d1f38ecbf9d0d01dc4ded4afeda2c56b5d78"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"657c8c5d4322ebaed1ce15f53a789c2f0d4f10ea6338d1b5a33b18f18e203a28"
+    releasesEtag: W/"e47c688652b4190c6fae563209a43bc53a47c8575c75b18d820752ff50a2eed4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

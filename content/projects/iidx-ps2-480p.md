@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 40
+  stars: 41
   forks: 3
   lastCommit: '2026-10-18T14:52:29Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-18T05:43:43Z'
   url: 'https://github.com/blurtic2/iidx-ps2-480p/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-23T09:06:11.719Z'
+  lastSynchronized: '2026-12-05T09:05:14.689Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e0886e2ee1ed53f068e349a3bfc7bf87fcbe17007a988f4e200f20bb1f392de"
-    releasesEtag: W/"651f2945ffc2082c4c0779dfd4d03694e6eed6a915b553eda8b07c4678d1017f"
+    repoEtag: W/"3306d0244c99b1842fee8ee4ebb9ca2be14790a26e98a69f80415d150a4c35ea"
+    releasesEtag: W/"5e54f97c72839658570e58c7303bb15162a4e8b70603cb093fde604968f92754"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

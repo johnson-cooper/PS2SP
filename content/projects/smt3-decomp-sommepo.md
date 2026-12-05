@@ -23,19 +23,19 @@ repository:
   defaultBranch: maniax
   stars: 0
   forks: 0
-  lastCommit: '2026-11-14T17:32:56Z'
+  lastCommit: '2026-12-01T00:34:52Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T09:08:20.759Z'
+  lastSynchronized: '2026-12-05T09:07:22.934Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"36f918460e33915663cb3bf95758f4cd5d06c1407e47cb49d11f659467a3d120"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"7864ecff46e892fc65f2f64f70d55b9ef2a668301a65316a47978b4b418f3bb0"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

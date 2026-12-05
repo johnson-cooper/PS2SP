@@ -18,7 +18,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: Plarpoon/ChronicleTwo
+  repository: plarpoon/ChronicleTwo
   repositoryId: '1404423578'
   url: 'https://github.com/Plarpoon/ChronicleTwo'
 repository:
@@ -34,12 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-10-05T01:16:51.480Z'
-  lastSynchronized: '2026-11-23T09:05:52.777Z'
+  lastSynchronized: '2026-12-05T09:04:54.194Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"34e90212fbcba9bf604a2f4beb4ebab371a733bc2667ebbcd124a8f6ae6bfece"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"3ac52fb5adc2f7d742e4ace19099aadbc991c05d2e7cc229302780ff2e1f08dc"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

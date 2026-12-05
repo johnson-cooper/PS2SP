@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T10:57:18Z'
+  lastCommit: '2026-11-30T00:29:33Z'
 latestRelease:
   tag: v1.0
   name: v1.0 — PS2 纯文本完全汉化
   publishedAt: '2026-11-28T08:41:14Z'
   url: 'https://github.com/whitsats/chobits-ps2-zh/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-28T14:32:08.474Z'
+  lastSynchronized: '2026-12-05T09:04:52.689Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8e5cc0ba32c97681349265539e7dae20a701f6aa7f1fe0a69ed19f9346144c79"
+    releasesEtag: W/"e187a1c3aff8c8a07e49a33c7c86354902abf191f1c2ff93bd3bb69b7a377f8e"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

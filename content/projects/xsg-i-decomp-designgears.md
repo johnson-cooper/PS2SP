@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: pc-port
-  stars: 4
+  stars: 12
   forks: 0
-  lastCommit: '2026-11-23T03:54:28Z'
+  lastCommit: '2026-12-04T23:16:01Z'
 latestRelease:
-  tag: v0.1.11
-  name: v0.1.11
-  publishedAt: '2026-11-23T03:59:49Z'
-  url: 'https://github.com/designgears/xsg-i-decomp/releases/tag/v0.1.11'
+  tag: v0.1.46
+  name: v0.1.46
+  publishedAt: '2026-12-04T23:20:37Z'
+  url: 'https://github.com/designgears/xsg-i-decomp/releases/tag/v0.1.46'
 activity:
-  lastSynchronized: '2026-11-23T09:08:27.587Z'
+  lastSynchronized: '2026-12-05T09:07:29.888Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4b40913ef1dfd696987ed157a5d60217b9e104bf7a07acf9c99e1584d0160755"
-    releasesEtag: W/"0e1cd330cef4f0bf1a5ba801063b771e2df2d3eb2c1b41eb7d8a015a0e10de13"
+    repoEtag: W/"e01c582bf8962027f00e2c03a317cfdfa35197cdc93a66a5be3465ccd5b526b1"
+    releasesEtag: W/"a721ddef286932d5b8f40fa1686aaae7eb235787e49bcfa7774cd730d9cc01d3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

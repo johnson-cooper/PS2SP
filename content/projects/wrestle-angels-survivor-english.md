@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/kactusken/Wrestle-Angels-Survivor-English/releases/tag/v0.1
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-11-23T09:08:26.974Z'
+  lastSynchronized: '2026-12-05T09:07:29.321Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0d01fa2108e8170018b9116574f1c258c74f00708003e2130c64ffc98343c22"
-    releasesEtag: W/"cfcfa7e8d2d3a65b982602137ea96da23324f135da103a2a453bc9bda4ef4137"
+    repoEtag: W/"b3d897f28f3b0054d51f8fc4811fde12d367d5377d3eb1bdbfc67374ddc03740"
+    releasesEtag: W/"4b775bfc924d389ece376729706b301ea5de42978b8c00828c7151cd782b9d90"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

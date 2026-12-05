@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T09:06:54.173Z'
+  lastSynchronized: '2026-12-05T09:05:56.996Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9b8c58bdd9afc0f2841abe4d6a76cf72359d62f1d504d96b54aea424272ebbda"
-    releasesEtag: '"4b1936b832eb100b4d032ffeff0fab4b0b465a077892df76bb0807351967be69"'
+    repoEtag: W/"b15c4f7d979d2849e5cc3d8f72d5be5636d09f92bcd8ee11a4a466338e8e8130"
+    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
 discovery:
   method: 'fork-network:Gageformer/Open-Source-Pops'
   confidence: 100

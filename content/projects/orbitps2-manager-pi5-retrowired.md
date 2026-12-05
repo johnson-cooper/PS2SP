@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-09-02T00:17:06Z'
   url: 'https://github.com/RetroWired/OrbitPS2-Manager-Pi5/releases/tag/v1.3.1-pi5.1'
 activity:
-  lastSynchronized: '2026-11-23T09:06:59.282Z'
+  lastSynchronized: '2026-12-05T09:06:01.896Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"61b918c6bf32b5f1216469ab56b452f32f4a2b835751cfee717fdf25ceb317e4"
-    releasesEtag: W/"533c1568331c392a8da28191b8e954c7ff7ebf1c313d98279261ec3ed385f97f"
+    repoEtag: W/"3f42eeee2b941dc8ec5ea7e2c508fc3ed2ba14dc9cb08ba7b0a9aa64cabc32ff"
+    releasesEtag: W/"da004ba9072ce30d6b3514abdfc54d64b87c1604c94274d117c2f4d651cda7a8"
 discovery:
   method: 'fork-network:Luden02/OrbitPS2-Manager'
   confidence: 95
