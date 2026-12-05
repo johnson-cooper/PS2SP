@@ -4112,6 +4112,45 @@
         ]
       },
       {
+        "name": "KrahJohlito/binutils-gdb — branch: users/keiths/inline-func-bp-for-pedro",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/inline-func-bp-for-pedro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/inline-func-bp-for-pedro"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb — branch: users/qiyao/regcache-split-3",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/qiyao/regcache-split-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/binutils-gdb",
+          "users/qiyao/regcache-split-3"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb — branch: users/simark/autoconf-warnings",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/simark/autoconf-warnings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/binutils-gdb",
+          "users/simark/autoconf-warnings"
+        ]
+      },
+      {
         "name": "KrahJohlito/gcc — branch: iop-v12.1.0",
         "url": "https://github.com/KrahJohlito/gcc/tree/iop-v12.1.0",
         "keywords": [
@@ -4174,6 +4213,32 @@
           "repository",
           "KrahJohlito/newlib",
           "unlabeled-1.13.30"
+        ]
+      },
+      {
+        "name": "KrahJohlito/newlib — branch: unlabeled-1.133.2",
+        "url": "https://github.com/KrahJohlito/newlib/tree/unlabeled-1.133.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/newlib",
+          "unlabeled-1.133.2"
+        ]
+      },
+      {
+        "name": "KrahJohlito/newlib — branch: unlabeled-1.45.8",
+        "url": "https://github.com/KrahJohlito/newlib/tree/unlabeled-1.45.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/newlib",
+          "unlabeled-1.45.8"
         ]
       },
       {
@@ -65940,6 +66005,1491 @@
           "KrahJohlito/binutils-gdb",
           "FSF",
           "readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_6_0-branch — sim/ppc",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_6_0-branch/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_6_0-branch",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_6_5-branch — gdb/gdbserver",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_6_5-branch/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_6_5-branch",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_0-branch — bfd",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_0-branch/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_0-branch",
+          "bfd"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_0-branch — gdb/testsuite/gdb.hp/tools",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_0-branch/gdb/testsuite/gdb.hp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_0-branch",
+          "gdb/testsuite/gdb.hp/tools"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_2-branch — gdb/osf-share",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_2-branch/gdb/osf-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_2-branch",
+          "gdb/osf-share"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_2-branch — sim/arm",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_2-branch/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_2-branch",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_2-branch — sim/frv",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_2-branch/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_2-branch",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb_7_4-branch — gdb/config/djgpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb_7_4-branch/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb_7_4-branch",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@gdb-7.7-branch — ld",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/gdb-7.7-branch/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "gdb-7.7-branch",
+          "ld"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/indbr — ld/emulparams",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/indbr/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/indbr",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/indbr — libiberty",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/indbr/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/indbr",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/indbr — zlib/contrib/minizip",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/indbr/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/indbr",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/link_assignments — ld",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/link_assignments/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/link_assignments",
+          "ld"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/linux/applied — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/linux/applied/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/linux/applied",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/linux/applied — sim/or1k",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/linux/applied/sim/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/linux/applied",
+          "sim/or1k"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/linux/applied — sim/ppc",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/linux/applied/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/linux/applied",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/mmap/write — ld/emulparams",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/mmap/write/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/mmap/write",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/mmap/write — libiberty",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/mmap/write/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/mmap/write",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/mmap/write — zlib/contrib/minizip",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/mmap/write/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/mmap/write",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/old-lto-mixed — sim/arm",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/old-lto-mixed/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/old-lto-mixed",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/old-lto-mixed — sim/frv",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/old-lto-mixed/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/old-lto-mixed",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/output — gprof",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/output/gprof",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/output",
+          "gprof"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr17878 — gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr17878/gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr17878",
+          "gdb/testsuite/gdb.hp/gdb.objdbg/tools"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr17878 — ld/emulparams",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr17878/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr17878",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr17878 — libiberty",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr17878/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr17878",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr18599 — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr18599/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr18599",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr18599 — sim/ppc",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr18599/sim/ppc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr18599",
+          "sim/ppc"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19553/binutils-2_26-branch — sim/m32r",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19553/binutils-2_26-branch/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19553/binutils-2_26-branch",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19818 — binutils",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19818/binutils",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19818",
+          "binutils"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19818 — gdb/config/djgpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19818/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19818",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19818 — gdb/testsuite",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19818/gdb/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19818",
+          "gdb/testsuite"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19818 — zlib/contrib/blast",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19818/zlib/contrib/blast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19818",
+          "zlib/contrib/blast"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr19827/binutils-2_26-branch — ld/scripttempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr19827/binutils-2_26-branch/ld/scripttempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr19827/binutils-2_26-branch",
+          "ld/scripttempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr22032 — zlib/contrib/untgz",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr22032/zlib/contrib/untgz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr22032",
+          "zlib/contrib/untgz"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr22101 — intl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr22101/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr22101",
+          "intl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr22393/master — zlib/contrib/iostream3",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr22393/master/zlib/contrib/iostream3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr22393/master",
+          "zlib/contrib/iostream3"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr22393/relro — gas",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr22393/relro/gas",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr22393/relro",
+          "gas"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr25355/binutils-2_34-branch — elfcpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr25355/binutils-2_34-branch/elfcpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr25355/binutils-2_34-branch",
+          "elfcpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr25355/binutils-2_34-branch — gdb/guile",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr25355/binutils-2_34-branch/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr25355/binutils-2_34-branch",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/pr25355/binutils-2_34-branch — readline",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/pr25355/binutils-2_34-branch/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/pr25355/binutils-2_34-branch",
+          "readline"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/relocs — zlib/contrib/iostream3",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/relocs/zlib/contrib/iostream3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/relocs",
+          "zlib/contrib/iostream3"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/sharable — zlib/contrib/infback9",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/sharable/zlib/contrib/infback9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/sharable",
+          "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/sizeof — intl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/sizeof/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/sizeof",
+          "intl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/tls — gas/testsuite/gas/hppa",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/tls/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/tls",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/tls — gdb/gdbserver",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/tls/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/tls",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/hjl/tls — gold",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/hjl/tls/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/hjl/tls",
+          "gold"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ibm/binutils-2_24 — gas",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ibm/binutils-2_24/gas",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ibm/binutils-2_24",
+          "gas"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ibm/binutils-2_25 — gdb/testsuite/gdb.guile",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ibm/binutils-2_25/gdb/testsuite/gdb.guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ibm/binutils-2_25",
+          "gdb/testsuite/gdb.guile"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ibm/binutils-2_25 — ld/emultempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ibm/binutils-2_25/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ibm/binutils-2_25",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/keiths/c++compile-submit — bfd",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/c%2B%2Bcompile-submit/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/c++compile-submit",
+          "bfd"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/keiths/intelligent-breakpoint_re_set — zlib/contrib/iostream3",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/intelligent-breakpoint_re_set/zlib/contrib/iostream3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/intelligent-breakpoint_re_set",
+          "zlib/contrib/iostream3"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/keiths/template-completion — ld/emulparams",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/template-completion/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/template-completion",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/keiths/template-completion — libiberty",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/template-completion/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/template-completion",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/keiths/template-completion — zlib/contrib/minizip",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/keiths/template-completion/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/keiths/template-completion",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/binutils-2_25-branch — readline/examples",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/binutils-2_25-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/binutils-2_25-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/binutils-2_25-branch — readline/examples/rlfe",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/binutils-2_25-branch/readline/examples/rlfe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/binutils-2_25-branch",
+          "readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/binutils-2_27-branch — sim/m32r",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/binutils-2_27-branch/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/binutils-2_27-branch",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/binutils-2_28-branch — zlib/contrib/iostream3",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/binutils-2_28-branch/zlib/contrib/iostream3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/binutils-2_28-branch",
+          "zlib/contrib/iostream3"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/gdb-aarch64-ilp32 — ld/emultempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/gdb-aarch64-ilp32/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/gdb-aarch64-ilp32",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/linaro/gdb-aarch64-ilp32 — zlib/nintendods",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/linaro/gdb-aarch64-ilp32/zlib/nintendods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/linaro/gdb-aarch64-ilp32",
+          "zlib/nintendods"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/aarch64-mte-v1 — ld/scripttempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/aarch64-mte-v1/ld/scripttempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v1",
+          "ld/scripttempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/aarch64-mte-v2 — gnulib",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/gnulib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "gnulib"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/aarch64-mte-v2 — zlib/contrib/infback9",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/zlib/contrib/infback9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/test — elfcpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/test/elfcpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/test",
+          "elfcpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/test — gdb/guile",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/test/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/test",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/luisgpm/test — readline",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/luisgpm/test/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/luisgpm/test",
+          "readline"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mmetzger/fsgs — readline/readline/examples",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mmetzger/fsgs/readline/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mmetzger/fsgs",
+          "readline/readline/examples"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mmetzger/fsgs — readline/readline/examples/rlfe",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mmetzger/fsgs/readline/readline/examples/rlfe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mmetzger/fsgs",
+          "readline/readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mmetzger/record-goto-mi — elfcpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mmetzger/record-goto-mi/elfcpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mmetzger/record-goto-mi",
+          "elfcpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mmetzger/record-goto-mi — gdb/guile",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mmetzger/record-goto-mi/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mmetzger/record-goto-mi",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mmetzger/record-goto-mi — readline",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mmetzger/record-goto-mi/readline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mmetzger/record-goto-mi",
+          "readline"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/mwk/s390-relro-old — bfd",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/mwk/s390-relro-old/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/mwk/s390-relro-old",
+          "bfd"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/catch_exceptions — ld/emulparams",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/catch_exceptions/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/catch_exceptions",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/catch_exceptions — libiberty",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/catch_exceptions/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/catch_exceptions",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/catch_exceptions — zlib/contrib/minizip",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/catch_exceptions/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/catch_exceptions",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/cli-options — intl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/cli-options/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/cli-options",
+          "intl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/config.h — ld",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/config.h/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/config.h",
+          "ld"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/core-prstatus-rework — zlib/contrib/infback9",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/core-prstatus-rework/zlib/contrib/infback9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/core-prstatus-rework",
+          "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/fix-objc-tests — gprof",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/fix-objc-tests/gprof",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/fix-objc-tests",
+          "gprof"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/fix-var-update-for-registers — gas/testsuite/gas/hppa",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/fix-var-update-for-registers/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/fix-var-update-for-registers",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/fix-var-update-for-registers — gdb/gdbserver",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/fix-var-update-for-registers/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/fix-var-update-for-registers",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/fix-var-update-for-registers — gold",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/fix-var-update-for-registers/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/fix-var-update-for-registers",
+          "gold"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/gnulib-largefile — gdb/testsuite/gdb.perf",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/gnulib-largefile/gdb/testsuite/gdb.perf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/gnulib-largefile",
+          "gdb/testsuite/gdb.perf"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/interrupt-while-step-over — intl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/interrupt-while-step-over/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/interrupt-while-step-over",
+          "intl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/per_ui_repeat — sim/arm",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/per_ui_repeat/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/per_ui_repeat",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/per_ui_repeat — sim/frv",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/per_ui_repeat/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/per_ui_repeat",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/pr26199-busy-loop-target-events — ld",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/pr26199-busy-loop-target-events/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/pr26199-busy-loop-target-events",
+          "ld"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/runto_main — ld/emultempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/runto_main/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/runto_main",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/runto_main — zlib/nintendods",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/runto_main/zlib/nintendods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/runto_main",
+          "zlib/nintendods"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/palves/stat — bfd",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/palves/stat/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/palves/stat",
+          "bfd"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/pkoning/multi-target — bfd",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/pkoning/multi-target/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/pkoning/multi-target",
+          "bfd"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ppalka/readline-6.3-update — ld/scripttempl",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ppalka/readline-6.3-update/ld/scripttempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ppalka/readline-6.3-update",
+          "ld/scripttempl"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ppalka/readline-7.0-update — binutils",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ppalka/readline-7.0-update/binutils",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ppalka/readline-7.0-update",
+          "binutils"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ppalka/readline-7.0-update — gdb/config/djgpp",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ppalka/readline-7.0-update/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ppalka/readline-7.0-update",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ppalka/readline-7.0-update — gdb/testsuite",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ppalka/readline-7.0-update/gdb/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ppalka/readline-7.0-update",
+          "gdb/testsuite"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/ppalka/readline-7.0-update — zlib/contrib/blast",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/ppalka/readline-7.0-update/zlib/contrib/blast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/ppalka/readline-7.0-update",
+          "zlib/contrib/blast"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/qiyao/frame-unwind-unavailable-3 — gas/testsuite/gas/hppa",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/qiyao/frame-unwind-unavailable-3/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/qiyao/frame-unwind-unavailable-3",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/qiyao/frame-unwind-unavailable-3 — gdb/gdbserver",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/qiyao/frame-unwind-unavailable-3/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/qiyao/frame-unwind-unavailable-3",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "KrahJohlito/binutils-gdb@users/qiyao/frame-unwind-unavailable-3 — gold",
+        "url": "https://github.com/KrahJohlito/binutils-gdb/tree/users/qiyao/frame-unwind-unavailable-3/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KrahJohlito/binutils-gdb",
+          "users/qiyao/frame-unwind-unavailable-3",
+          "gold"
         ]
       },
       {
