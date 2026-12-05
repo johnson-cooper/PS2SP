@@ -1,0 +1,16 @@
+{
+  "repository": "BrutusBossNL/LegaiaReborn",
+  "repositoryId": "1479851430",
+  "url": "https://github.com/BrutusBossNL/LegaiaReborn",
+  "description": "Windows-first open-source launcher and native PS2 recompilation research for Legaia 2: Duel Saga. Bring your own game; no game files included.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-05T11:11:27.926Z",
+  "checkedAt": "2026-12-05T11:11:27.926Z"
+}
