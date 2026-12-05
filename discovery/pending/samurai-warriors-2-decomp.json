@@ -1,0 +1,16 @@
+{
+  "repository": "no-thanks-bro/samurai-warriors-2-decomp",
+  "repositoryId": "1480073518",
+  "url": "https://github.com/no-thanks-bro/samurai-warriors-2-decomp",
+  "description": "Work-in-progress matching decompilation of Samurai Warriors 2 (PS2, USA)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-05T02:40:27.130Z",
+  "checkedAt": "2026-12-05T02:40:27.130Z"
+}
