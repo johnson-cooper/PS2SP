@@ -940,6 +940,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/phong-tessellation",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/phong-tessellation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/phong-tessellation"
+        ]
+      },
+      {
         "name": "brunlx/OPL-Future---BETA — branch: main",
         "url": "https://github.com/brunlx/OPL-Future---BETA/tree/main",
         "keywords": [
@@ -21915,6 +21928,96 @@
           "bozothegeek/ps2",
           "libretroization",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/null",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/null"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/phong-tessellation — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/phong-tessellation/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/phong-tessellation",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/phong-tessellation — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/phong-tessellation/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/phong-tessellation",
+          "port/shaders/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/config",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/config"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/math",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/math",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/math"
         ]
       },
       {

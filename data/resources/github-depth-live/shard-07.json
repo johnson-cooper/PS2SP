@@ -1096,6 +1096,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/remastered-display",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/remastered-display"
+        ]
+      },
+      {
         "name": "Buksa/libsmb2 — branch: cmake-is-broken",
         "url": "https://github.com/Buksa/libsmb2/tree/cmake-is-broken",
         "keywords": [
@@ -22609,6 +22622,66 @@
           "brad-richardson/PS2Recomp",
           "feature/iop-emulator",
           "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/save",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/save"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/input",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/input"
         ]
       },
       {
@@ -73579,6 +73652,21 @@
           "mertito05/wLaunchELF",
           "master",
           "vmc_fs"
+        ]
+      },
+      {
+        "name": "MexrlDev/AudioC0rePS2@main — tools",
+        "url": "https://github.com/MexrlDev/AudioC0rePS2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MexrlDev/AudioC0rePS2",
+          "main",
+          "tools"
         ]
       },
       {

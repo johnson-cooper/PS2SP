@@ -4905,6 +4905,19 @@
         ]
       },
       {
+        "name": "MexrlDev/AudioC0rePS2 — branch: main",
+        "url": "https://github.com/MexrlDev/AudioC0rePS2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MexrlDev/AudioC0rePS2",
+          "main"
+        ]
+      },
+      {
         "name": "milouk/wLaunchELF_ISR — branch: patch-1",
         "url": "https://github.com/milouk/wLaunchELF_ISR/tree/patch-1",
         "keywords": [
@@ -21899,6 +21912,51 @@
           "brad-richardson/PS2Recomp",
           "ssx3",
           "tools/ssx3/offline-core"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/render/tools"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/config",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/config"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/shaders/test"
         ]
       },
       {

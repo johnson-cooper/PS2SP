@@ -862,6 +862,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/fix-console-log-directory",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory"
+        ]
+      },
+      {
         "name": "bringlive/pcsx2 — branch: master",
         "url": "https://github.com/bringlive/pcsx2/tree/master",
         "keywords": [
@@ -21827,6 +21840,81 @@
           "brad0/libsmb2",
           "master",
           "include/picow"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/shaders/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/shaders",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/shaders"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/null",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/null"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/render/tools"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/test"
         ]
       },
       {

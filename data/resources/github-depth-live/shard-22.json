@@ -719,6 +719,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/macos-arm64",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/macos-arm64"
+        ]
+      },
+      {
         "name": "bucanero/libsmb2 — branch: test",
         "url": "https://github.com/bucanero/libsmb2/tree/test",
         "keywords": [
@@ -21365,6 +21378,36 @@
           "brad-richardson/PS2Recomp",
           "ssx3",
           "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/shaders/test"
         ]
       },
       {

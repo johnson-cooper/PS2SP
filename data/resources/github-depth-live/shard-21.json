@@ -21670,6 +21670,96 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/config",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/config"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/input",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/input"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — android/app",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "android/app"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/audio",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/shaders",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/shaders"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/rhi"
+        ]
+      },
+      {
         "name": "brenoribeiroarco/AthenaEnv@main — iop_modules/ds34bt/iop",
         "url": "https://github.com/brenoribeiroarco/AthenaEnv/tree/main/iop_modules/ds34bt/iop",
         "keywords": [

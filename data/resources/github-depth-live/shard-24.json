@@ -22836,6 +22836,36 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/game",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/game"
+        ]
+      },
+      {
         "name": "brenoribeiroarco/AthenaEnv@main — ee_modules/ode",
         "url": "https://github.com/brenoribeiroarco/AthenaEnv/tree/main/ee_modules/ode",
         "keywords": [

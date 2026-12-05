@@ -849,6 +849,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/fix-cinematic-audio",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio"
+        ]
+      },
+      {
         "name": "BuechlerA/OpenCE-PS2 — branch: claude/ps2-halo-repo-cleanup-5c86b1",
         "url": "https://github.com/BuechlerA/OpenCE-PS2/tree/claude/ps2-halo-repo-cleanup-5c86b1",
         "keywords": [
@@ -22430,6 +22443,81 @@
           "brad-richardson/parallel-gs",
           "iir",
           "dump"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/audio",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/shaders",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/shaders"
         ]
       },
       {

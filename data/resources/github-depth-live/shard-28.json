@@ -21678,6 +21678,81 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/save",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/save"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/input",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
         "name": "bringlive/pcsx2@master — 3rdparty/glslang/glslang",
         "url": "https://github.com/bringlive/pcsx2/tree/master/3rdparty/glslang/glslang",
         "keywords": [

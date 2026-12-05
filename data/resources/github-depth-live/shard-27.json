@@ -1005,6 +1005,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: main",
+        "url": "https://github.com/braito4/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "main"
+        ]
+      },
+      {
         "name": "bucanero/libsmb2 — branch: ps2",
         "url": "https://github.com/bucanero/libsmb2/tree/ps2",
         "keywords": [
@@ -22237,6 +22250,96 @@
           "BRAGme/TomClancyModStudio",
           "master",
           "ps2/tcps2/games"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/render",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/render"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/config",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/config"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/data",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/data"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/rhi"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/game",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/game"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/phong-tessellation — port/math",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/phong-tessellation/port/math",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/phong-tessellation",
+          "port/math"
         ]
       },
       {

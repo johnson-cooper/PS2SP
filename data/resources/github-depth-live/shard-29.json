@@ -21919,6 +21919,81 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/game",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/game"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/audio",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/shaders/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/render/tools"
+        ]
+      },
+      {
         "name": "brhoom98x/ps2-covers@main — tools",
         "url": "https://github.com/brhoom98x/ps2-covers/tree/main/tools",
         "keywords": [

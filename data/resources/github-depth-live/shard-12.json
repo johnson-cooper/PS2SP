@@ -21784,6 +21784,66 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/shaders/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/shaders/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/data",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/data"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/test",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/test"
+        ]
+      },
+      {
         "name": "bringlive/pcsx2@master — 3rdparty/imgui/imgui",
         "url": "https://github.com/bringlive/pcsx2/tree/master/3rdparty/imgui/imgui",
         "keywords": [

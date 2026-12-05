@@ -1031,6 +1031,19 @@
         ]
       },
       {
+        "name": "braito4/ico-pc — branch: codex/fix-space-path-libchdr",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr"
+        ]
+      },
+      {
         "name": "bucanero/apollo-ps2 — branch: main",
         "url": "https://github.com/bucanero/apollo-ps2/tree/main",
         "keywords": [
@@ -22763,6 +22776,36 @@
           "brad0/libsmb2",
           "openbsd_errno",
           "examples/picow"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/shaders",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/shaders"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/phong-tessellation — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/phong-tessellation/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/phong-tessellation",
+          "port/render/tools"
         ]
       },
       {

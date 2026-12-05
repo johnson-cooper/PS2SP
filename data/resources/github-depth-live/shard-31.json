@@ -22691,6 +22691,51 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/data",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/data"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/audio",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/ui"
+        ]
+      },
+      {
         "name": "bringlive/pcsx2@master — pcsx2/Docs",
         "url": "https://github.com/bringlive/pcsx2/tree/master/pcsx2/Docs",
         "keywords": [

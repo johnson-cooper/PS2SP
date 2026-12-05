@@ -22289,6 +22289,111 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/test",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/test"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/game",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/game"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-console-log-directory — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-console-log-directory/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-console-log-directory",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/macos-arm64 — port/data",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/macos-arm64/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/macos-arm64",
+          "port/data"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/save",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/save"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/rhi",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/rhi"
+        ]
+      },
+      {
         "name": "brenoribeiroarco/AthenaEnv@main — ee_modules/loader",
         "url": "https://github.com/brenoribeiroarco/AthenaEnv/tree/main/ee_modules/loader",
         "keywords": [
