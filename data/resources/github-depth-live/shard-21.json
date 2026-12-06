@@ -94793,6 +94793,36 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp@main — android/app",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/debug_names",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/debug_names",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/debug_names"
+        ]
+      },
+      {
         "name": "sly547/Open-PS2-Loader@master — modules/network/smap-ingame",
         "url": "https://github.com/sly547/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
         "keywords": [

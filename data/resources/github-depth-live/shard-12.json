@@ -96358,6 +96358,51 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — android",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "android"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xStudio",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "sly547/Open-PS2-Loader@lwnbd_irx_fix — ee_core",
         "url": "https://github.com/sly547/Open-PS2-Loader/tree/lwnbd_irx_fix/ee_core",
         "keywords": [

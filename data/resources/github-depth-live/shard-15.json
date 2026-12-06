@@ -47379,6 +47379,21 @@
         ]
       },
       {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — src/game",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "src/game"
+        ]
+      },
+      {
         "name": "giovannygb/HDL-Batch-installer@main — translations/catalogs",
         "url": "https://github.com/giovannygb/HDL-Batch-installer/tree/main/translations/catalogs",
         "keywords": [
@@ -95873,6 +95888,36 @@
           "slimpuggamer/SimpleMediaSystem",
           "master",
           "iop/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {

@@ -7635,6 +7635,19 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp — branch: srwz",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SloppyWyn/PS2Recomp",
+          "srwz"
+        ]
+      },
+      {
         "name": "Smartkin/twinsanity-reversed — branch: tt-lab",
         "url": "https://github.com/Smartkin/twinsanity-reversed/tree/tt-lab",
         "keywords": [
@@ -97499,6 +97512,21 @@
           "slimpuggamer/SimpleMediaSystem",
           "latestSDKtest1",
           "iop/SMSCDVD"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — android/app",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "android/app"
         ]
       },
       {

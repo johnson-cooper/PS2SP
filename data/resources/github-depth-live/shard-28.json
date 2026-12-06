@@ -5971,6 +5971,19 @@
         ]
       },
       {
+        "name": "NotHavocc/Butterscotch — branch: main",
+        "url": "https://github.com/NotHavocc/Butterscotch/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NotHavocc/Butterscotch",
+          "main"
+        ]
+      },
+      {
         "name": "nuno6573/Beta9-Rcovery-Backup-Checkpoint — branch: BETA-9-0-release",
         "url": "https://github.com/nuno6573/Beta9-Rcovery-Backup-Checkpoint/tree/BETA-9-0-release",
         "keywords": [
@@ -46872,6 +46885,21 @@
           "gioan777/ps2sdk",
           "master",
           "iop/dev9/extflash"
+        ]
+      },
+      {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — native/math-tests",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "native/math-tests"
         ]
       },
       {
@@ -95772,6 +95800,21 @@
           "slimpuggamer/SimpleMediaSystem",
           "master",
           "docs"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/gs_cache",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/gs_cache"
         ]
       },
       {

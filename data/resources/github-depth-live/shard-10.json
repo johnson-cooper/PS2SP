@@ -48758,6 +48758,21 @@
         ]
       },
       {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — native/graphics-harness",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "native/graphics-harness"
+        ]
+      },
+      {
         "name": "glampert/quake2-ps2@main — src/tools/host",
         "url": "https://github.com/glampert/quake2-ps2/tree/main/src/tools/host",
         "keywords": [
@@ -97649,6 +97664,21 @@
           "slimpuggamer/SimpleMediaSystem",
           "latestSDKtest1",
           "iop/USBD"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/iop_spu2",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/iop_spu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/iop_spu2"
         ]
       },
       {

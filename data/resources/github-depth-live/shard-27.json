@@ -5646,6 +5646,19 @@
         ]
       },
       {
+        "name": "NotHavocc/Butterscotch — branch: pr-429",
+        "url": "https://github.com/NotHavocc/Butterscotch/tree/pr-429",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NotHavocc/Butterscotch",
+          "pr-429"
+        ]
+      },
+      {
         "name": "NozomiNetworks/libsmb2 — branch: small",
         "url": "https://github.com/NozomiNetworks/libsmb2/tree/small",
         "keywords": [
@@ -48730,6 +48743,21 @@
           "GhostCoder6969/wrench",
           "fix-docs-spelling",
           "thirdparty"
+        ]
+      },
+      {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — src/platform/native/graphics/ee",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/src/platform/native/graphics/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "src/platform/native/graphics/ee"
         ]
       },
       {
@@ -96926,6 +96954,36 @@
           "slimpuggamer/SimpleMediaSystem",
           "master",
           "iop/SMSMAP"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/gs_dbuff",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/gs_dbuff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/gs_dbuff"
         ]
       },
       {

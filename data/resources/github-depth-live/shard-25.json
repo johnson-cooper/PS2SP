@@ -2864,6 +2864,19 @@
         ]
       },
       {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows — branch: main",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main"
+        ]
+      },
+      {
         "name": "gogoasa-c/jak-project — branch: test2",
         "url": "https://github.com/gogoasa-c/jak-project/tree/test2",
         "keywords": [
@@ -47292,6 +47305,21 @@
           "gioan777/ps2sdk",
           "master",
           "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — native/tools",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/native/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "native/tools"
         ]
       },
       {
@@ -97082,6 +97110,21 @@
           "slimpuggamer/SimpleMediaSystem",
           "master",
           "iop/SMSDev9"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {

@@ -48090,6 +48090,21 @@
         ]
       },
       {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — include/game",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "include/game"
+        ]
+      },
+      {
         "name": "GitKrishna-source/Open-PS2-Loader@master — modules/network/httpclient",
         "url": "https://github.com/GitKrishna-source/Open-PS2-Loader/tree/master/modules/network/httpclient",
         "keywords": [

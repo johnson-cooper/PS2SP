@@ -97726,6 +97726,36 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xIOP",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "sly547/Open-PS2-Loader@lwnbd_irx_fix — labs/opltestiso/ee",
         "url": "https://github.com/sly547/Open-PS2-Loader/tree/lwnbd_irx_fix/labs/opltestiso/ee",
         "keywords": [

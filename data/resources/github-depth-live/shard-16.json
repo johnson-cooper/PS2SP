@@ -46846,6 +46846,21 @@
         ]
       },
       {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — native/audio-tests",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/native/audio-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "native/audio-tests"
+        ]
+      },
+      {
         "name": "GitKrishna-source/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/GitKrishna-source/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -95827,6 +95842,21 @@
           "sl1pkn07/ps2sdk-ports",
           "revert-3-master",
           "expat"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xRecomp",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xRecomp"
         ]
       },
       {

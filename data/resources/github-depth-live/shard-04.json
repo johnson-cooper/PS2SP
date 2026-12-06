@@ -96312,6 +96312,36 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xAnalyzer",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xRecomp/tools",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "sly547/Open-PS2-Loader@lwnbd_irx_fix — modules/network/SMSTCPIP",
         "url": "https://github.com/sly547/Open-PS2-Loader/tree/lwnbd_irx_fix/modules/network/SMSTCPIP",
         "keywords": [

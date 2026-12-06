@@ -94853,6 +94853,51 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp@main — android",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/stubsigs",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/stubsigs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/stubsigs"
+        ]
+      },
+      {
         "name": "sly547/Open-PS2-Loader@lwnbd_irx_fix — modules/iopcore/cdvdman",
         "url": "https://github.com/sly547/Open-PS2-Loader/tree/lwnbd_irx_fix/modules/iopcore/cdvdman",
         "keywords": [

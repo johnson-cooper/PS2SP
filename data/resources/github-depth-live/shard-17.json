@@ -1083,6 +1083,19 @@
         ]
       },
       {
+        "name": "CallMeAPhysicist99/Python-PS2-DNAS — branch: main",
+        "url": "https://github.com/CallMeAPhysicist99/Python-PS2-DNAS/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CallMeAPhysicist99/Python-PS2-DNAS",
+          "main"
+        ]
+      },
+      {
         "name": "carrdylan52/ChronicleTwo — branch: work/dc2-midday-m13-validated",
         "url": "https://github.com/carrdylan52/ChronicleTwo/tree/work/dc2-midday-m13-validated",
         "keywords": [
@@ -97854,6 +97867,51 @@
           "slimpuggamer/SimpleMediaSystem",
           "latestSDKtest1",
           "iop/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xTest/iop_sched",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xTest/iop_sched",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xTest/iop_sched"
         ]
       },
       {

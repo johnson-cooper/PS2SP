@@ -7830,6 +7830,19 @@
         ]
       },
       {
+        "name": "SloppyWyn/PS2Recomp — branch: main",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SloppyWyn/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "soaresden/pcsx2 — branch: 1.6.x",
         "url": "https://github.com/soaresden/pcsx2/tree/1.6.x",
         "keywords": [
@@ -48267,6 +48280,36 @@
           "gioan777/ps2sdk",
           "master",
           "ee/font/samples"
+        ]
+      },
+      {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — native",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "native"
+        ]
+      },
+      {
+        "name": "GioPixelGH/Crash-Twinsanity-Windows@main — tools",
+        "url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GioPixelGH/Crash-Twinsanity-Windows",
+          "main",
+          "tools"
         ]
       },
       {
@@ -96467,6 +96510,21 @@
           "slimpuggamer/SimpleMediaSystem",
           "latestSDKtest1",
           "iop/SMSSMB"
+        ]
+      },
+      {
+        "name": "SloppyWyn/PS2Recomp@srwz — ps2xIOP/src/modules",
+        "url": "https://github.com/SloppyWyn/PS2Recomp/tree/srwz/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SloppyWyn/PS2Recomp",
+          "srwz",
+          "ps2xIOP/src/modules"
         ]
       },
       {
