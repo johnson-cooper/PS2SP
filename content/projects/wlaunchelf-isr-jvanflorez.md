@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T18:02:21.146Z'
+  lastSynchronized: '2026-12-06T17:12:26.711Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fde2cec65bd11de1bad837ee9eff12d6d302b7368c4f195fb70f69a2912ef3fd"
-    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
+    repoEtag: W/"fbf5f575fa675448d74de7483e634e0ad9ef7af851b5bcb054bb60a0e951f348"
+    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
 discovery:
   method: 'fork-network:israpps/wLaunchELF_ISR'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-07-17T23:17:37Z'
   url: 'https://github.com/Zedb0T/jak-project/releases/tag/sm64jak-v0.0.6'
 activity:
-  lastSynchronized: '2026-12-05T18:00:12.534Z'
+  lastSynchronized: '2026-12-06T17:10:27.248Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"57c3ab8d008ad52027698ae61d14e7c5a1480ae3f36c44ac5dea777087d062b1"
-    releasesEtag: W/"4d405bed623d6b7d8210be8cab05ab804636d12c77d8429f9588a194ac2d489f"
+    repoEtag: W/"979173feedf16bd660d72384a0d07150e16e358c46411d74ac83a138bb743bb5"
+    releasesEtag: W/"8c237098ad5f4b77c0833463114718ef006eec344472ddf179b07dd2b2e810a1"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

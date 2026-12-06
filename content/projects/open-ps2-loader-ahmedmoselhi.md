@@ -35,12 +35,12 @@ latestRelease:
   url: >-
     https://github.com/ahmedmoselhi/Open-PS2-Loader/releases/tag/v1.2.0-Beta-1938-f36e568
 activity:
-  lastSynchronized: '2026-12-05T18:00:32.957Z'
+  lastSynchronized: '2026-12-06T17:10:45.834Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"71c35d5381e3a319c84829d635e509b2569401e27a394979c96b4bd67942142d"
-    releasesEtag: W/"de4e1d18a71253368e5f86cff43e54e4ebafe00ae2d29b3b5d2020b5b8090ed2"
+    repoEtag: W/"2fa2cf9896509381f72f6c138aa7d63b8c16d7478f3c77c8579509cd9a6846c1"
+    releasesEtag: W/"53da11340dbf01d440365069c44f97c99499538917fb310e25fa9245c1c03ee8"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

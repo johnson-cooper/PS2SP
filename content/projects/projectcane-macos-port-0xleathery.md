@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/0xLeathery/ProjectCane-MacOS-Port/releases/tag/v0.5.0-macos.2
 activity:
-  lastSynchronized: '2026-12-05T18:01:19.677Z'
+  lastSynchronized: '2026-12-06T17:11:28.801Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7a890d435bee4b20fb9ab3cf68afc2043b393dd410a7f466ca81ad2574e1301d"
-    releasesEtag: W/"6a5abc6254dd2c4d6b24f5685b3564a84c4f957f2d40b7d12082defdba8b12ac"
+    repoEtag: W/"297853c2acc133a7e7c4ead7aa98ace748c0492d16d3dba6107ed34000c70a4a"
+    releasesEtag: W/"de7e5f62747ee467121e2a23b6824031d6fec7563470230e90a99da32df255b2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

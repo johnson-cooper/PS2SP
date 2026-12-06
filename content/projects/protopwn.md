@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-08-24T22:10:00Z'
   url: 'https://github.com/pcm720/protopwn/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-12-05T18:01:20.134Z'
+  lastSynchronized: '2026-12-06T17:11:29.340Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4bcd6f24ef2674e66de3eacba340e0ff634e8a2a4aecf1824f211695df8e2d55"
-    releasesEtag: W/"1b301c894cdebc5ae8d7176c34eee2b9501f76c583b1fa872192da5b060869eb"
+    repoEtag: W/"d3793f52d9804cbc479784e4ac332b3d97c602e8ac2f71e9debe0018f60ab7b2"
+    releasesEtag: W/"f1ae8950ba001c0671b56764bce9a9eb17e9eacd9347856f5c46cb8fe7cf2a99"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

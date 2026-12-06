@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-05T13:18:42Z'
   url: 'https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.10'
 activity:
-  lastSynchronized: '2026-12-05T18:02:15.894Z'
+  lastSynchronized: '2026-12-06T17:12:21.173Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9b04bcef2a2eb862b3c24f788c4bcefc3e01b22ea7959cd90fef2822c328fa23"
-    releasesEtag: W/"dbfb999ab4f23bf24175120284bc22134ef8a5f87d2cef688f3c4e6661d8cafc"
+    repoEtag: W/"87dd9c43710749d485925577a3e027d27048480206ca994e0ebd4199dfbc3414"
+    releasesEtag: W/"89cff1789be247b1ea875f827df98e3fe640050f00028596a3eb9e3eb32c26f1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

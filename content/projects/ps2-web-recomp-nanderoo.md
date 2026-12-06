@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T18:01:35.659Z'
+  lastSynchronized: '2026-12-06T17:11:43.102Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"62deb6eff9e524d8018fcb49aba54ffad998f0d2bfe5ce348701d42f83110da8"
-    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
+    repoEtag: W/"e0f65cea9b98283ea06b22d21015c6c8d268e2a9d39a30ed5844d5e43e463990"
+    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
 discovery:
   method: 'fork-network:snuri00/ps2-web-recomp'
   confidence: 100

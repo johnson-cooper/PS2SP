@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-30T02:09:28Z'
   url: 'https://github.com/antdroidx/PS2-ISO-Builder/releases/tag/v0.4.0'
 activity:
-  lastSynchronized: '2026-12-05T18:01:27.932Z'
+  lastSynchronized: '2026-12-06T17:11:36.465Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"92d555646cd434cf01fc26dd7a123111a6fcd206b4e81c55d14642cc82ae3c16"
-    releasesEtag: W/"0a7f6bdb60010c0707fa948490c4d39fcf2fb61d1acb5cde938fdfe0a4a3e4fa"
+    repoEtag: W/"c034fc3b294c2f89a7aa5a1f50cb61faf9bdf58828785fcbc98e2fd5c00ea3af"
+    releasesEtag: W/"346aabce799467fd92224e2e4693277b292c805c7bf10589fd6856d0223519c8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

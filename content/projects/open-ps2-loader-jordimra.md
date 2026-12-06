@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T18:00:37.678Z'
+  lastSynchronized: '2026-12-06T17:10:50.267Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fd3fb111b53414102296905b1962510907f2f44253e8ca545df6cb14db164b4"
-    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
+    repoEtag: W/"3b8635dd127db2e78c49b682f2a47403b186e1c70061d6ec182a4ed5d8de1e5c"
+    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T18:01:57.947Z'
+  lastSynchronized: '2026-12-06T17:12:04.069Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2c9566ae707d23e5112bf3a43e1fce8497580bac17524e8b1ab52098ff0c5fe"
-    releasesEtag: '"f03dfb39481cdc6cd4267aa54afe50322c15356106ddf50ba73ceaa668b51268"'
+    repoEtag: W/"ab9695e3efb0a8dfdab9f81b49e2d6bed82c8567445dc18218760369138d43ad"
+    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
 discovery:
   method: 'fork-network:vdsvvd9999/PS2toXBOX99'
   confidence: 100

@@ -27,7 +27,7 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 0
-  lastCommit: '2026-11-29T16:31:07Z'
+  lastCommit: '2026-12-06T16:50:21Z'
 latestRelease:
   tag: '1.92'
   name: Version 1.92.0
@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/ExtCan/Blender-Halcyon-Engine/releases/tag/1.92'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
-  lastSynchronized: '2026-12-05T17:59:37.727Z'
+  lastSynchronized: '2026-12-06T17:09:51.301Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d9ec07f3509a4dac9a87fd04cdb5e48e58000981f89a766bc2102261761c0647"
-    releasesEtag: W/"84e511bbb5e30ca3683fb57cc3fb22cc3edfd067bcaa5a63dab2939b3c8e2122"
+    repoEtag: W/"0a70fc1ec5faa50203ac55a3ebc627c037258fc0c7ea4b0714e108c4edaf9cbd"
+    releasesEtag: W/"9e8edf422d04e6ec51b2672a325b67b8ee3bb80647f9bf8663ad9081fc3c5713"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

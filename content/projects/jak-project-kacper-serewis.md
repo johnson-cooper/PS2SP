@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-12-29T16:25:53Z'
   url: 'https://github.com/kacper-serewis/jak-project/releases/tag/v0.2.20'
 activity:
-  lastSynchronized: '2026-12-05T18:00:09.232Z'
+  lastSynchronized: '2026-12-06T17:10:24.417Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"636c90914a876da71c01e2f46756cd622154a12b2ae0b5d1aa74b8b373a0b167"
-    releasesEtag: W/"b4103a014d7880dc1d9372c211cc330e3368ddd9a3442b7e9db695206ffb5f51"
+    repoEtag: W/"44b4b4fe30a83cadf06ea41104e818930395aca5871b476f2817fc88e26c2710"
+    releasesEtag: W/"50469631cc1bb38df6b75fb7101db39a4be5e0aa4cc4456120c1c3c67d482d67"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

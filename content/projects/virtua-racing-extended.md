@@ -14,7 +14,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://continuearcade.com/virtua-racing-extended/'
 source:
   provider: github
   repository: ppeltriaux/virtua-racing-extended
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/ppeltriaux/virtua-racing-extended'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
-  forks: 0
-  lastCommit: null
+  defaultBranch: main
+  stars: 11
+  forks: 1
+  lastCommit: '2026-12-06T00:05:35Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.7
+  name: Virtua Racing Extended v0.7 (early release)
+  publishedAt: '2026-12-05T07:55:10Z'
+  url: 'https://github.com/ppeltriaux/virtua-racing-extended/releases/tag/v0.7'
 activity:
   lastChecked: '2026-12-06T01:15:11.752Z'
+  lastSynchronized: '2026-12-06T17:12:24.669Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e910b4ccf298f39765c53822189ccbf18ff0a8495b1edccbca1d6a0a905a1275"
+    releasesEtag: W/"630b5318a225fa22b4fa97d33ac2c66dc846f3a785da96fcd0819e5eccd4af90"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.
