@@ -20,20 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-26T20:51:58Z'
+  lastCommit: '2026-12-02T20:07:50Z'
 latestRelease:
-  tag: v2.9.198-reliquary-1.10.0
-  name: v2.9.198-reliquary-1.10.0
-  publishedAt: '2026-11-26T21:09:37Z'
-  url: >-
-    https://github.com/lemondrops/pcsx2-reliquary/releases/tag/v2.9.198-reliquary-1.10.0
+  tag: null
+  name: null
+  publishedAt: null
+  url: null
 activity:
-  lastSynchronized: '2026-11-26T23:55:17.405Z'
+  lastSynchronized: '2026-12-06T23:24:23.113Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14245322f66cb35299a7028c2717b628b145eefff48f566cca384af19cfe3a35"
-    releasesEtag: W/"1c8e3d9e43bee13dde050b778767b262d59c156ca333f57d789080560b101ae5"
+    repoEtag: W/"924d0cff95fbb9e2cdf70b5c12454ca5995477a79b423323e5e7fea648f74829"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:DiscoStarslayer/pcsx2-reliquary'
   confidence: 100

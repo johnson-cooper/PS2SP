@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 4
+  stars: 5
   forks: 0
-  lastCommit: '2026-11-08T04:31:06Z'
+  lastCommit: '2026-11-28T17:17:04Z'
 latestRelease:
-  tag: 2.9.1-fork.3
-  name: ARMSX2 2.9.1-fork.3
-  publishedAt: '2026-11-03T15:44:12Z'
-  url: 'https://github.com/ilyalissoboi/ARMSX2/releases/tag/2.9.1-fork.3'
+  tag: 2.9.7-fork.1
+  name: ARMSX2 2.9.7-fork.1
+  publishedAt: '2026-11-28T17:41:47Z'
+  url: 'https://github.com/ilyalissoboi/ARMSX2/releases/tag/2.9.7-fork.1'
 activity:
   lastChecked: '2026-10-20T05:18:56.651Z'
-  lastSynchronized: '2026-11-26T23:53:52.924Z'
+  lastSynchronized: '2026-12-06T23:22:55.115Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"24fda70f5e1ab19c4d2f1b6897105723d9192421d384d204d76ddc2f433ea114"
-    releasesEtag: W/"01742cfde3eab2363199cbf3c6c02aa63b0d5900daf161ddb8f97c8d61dfe77b"
+    repoEtag: W/"91959d5def6f3e82de96fc09133493b74203a4e8bf2eb41283e557cc0679170a"
+    releasesEtag: W/"f726e908d8c8cd1bb368704e16be14ad43e23d766c1b961d3d0bf959595224af"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

@@ -25,22 +25,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-26T12:40:17Z'
+  lastCommit: '2026-12-06T15:06:49Z'
 latestRelease:
-  tag: v0.2.0
-  name: 'RC Revenge Pro: Re-Amped v0.2.0'
-  publishedAt: '2026-11-26T12:24:56Z'
-  url: 'https://github.com/BTTFForever/rc-revenge-pro-re-amped/releases/tag/v0.2.0'
+  tag: v0.3.0
+  name: 'RC Revenge Pro: Re-Amped v0.3.0'
+  publishedAt: '2026-12-06T15:04:36Z'
+  url: 'https://github.com/BTTFForever/rc-revenge-pro-re-amped/releases/tag/v0.3.0'
 activity:
   lastChecked: '2026-11-26T13:10:16.139Z'
-  lastSynchronized: '2026-11-26T23:56:17.777Z'
+  lastSynchronized: '2026-12-06T23:25:26.734Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"89140d2111224e6b9caa1460ad40e616845c858d33fdb1d0370840f1f1938217"
-    releasesEtag: W/"9d629286e9d0dc6cd5d93fda5fa1b144f0a89036fd7836cc7f3a8f0d2caadfe8"
+    repoEtag: W/"c4c2400366a6bc18ab81f36c673e8080c0e361c3429a45321547b8d938e6e904"
+    releasesEtag: W/"afe25f928de6763c7d972c214f04d43946d6b98dd35b16a5b3fc6f855f90d69b"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

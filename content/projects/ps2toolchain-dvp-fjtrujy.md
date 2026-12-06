@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:56:04.497Z'
+  lastSynchronized: '2026-12-06T23:25:13.951Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5888c78c703f8da9b51f5dfd980161afa3b2f52bbb83ba00f9af64c6c254dab"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"4b29245ffb837b2cb5cc0d644754232a50f3eb4533ae6bb1c5af4ca98e8fca6a"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:ps2dev/ps2toolchain-dvp'
   confidence: 95

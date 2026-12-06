@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:55:24.348Z'
+  lastSynchronized: '2026-12-06T23:24:30.228Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"99b9e43b38522ebbca591f94b08bc5eaaee081ed80ee5007d1823569de069257"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"2f8ce966606cfbd438889aecb1c7193ca1489e3814c44abae4f24e3bb4452cd3"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:ReaverTeknoGods/Play-'
   confidence: 100

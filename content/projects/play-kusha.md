@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:55:27.400Z'
+  lastSynchronized: '2026-12-06T23:24:33.670Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f2764ad3c4dd0bf283ced7ceab7926d9b66801c442a50fe9e0daeaa3cae67d55"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"96074b7deddb42757f4eb62a4182996a1a6fc5780d2bf5bdf2c42fe127cfce07"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:kusha-dev-bot/Play-'
   confidence: 100

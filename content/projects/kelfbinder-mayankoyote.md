@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2024-06-06T18:12:27Z'
   url: 'https://github.com/MayanKoyote/KELFBinder/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T23:54:33.093Z'
+  lastSynchronized: '2026-12-06T23:23:39.275Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a1df51454dff713730c2a07da3cf3685e4529ef52e4d3cdb1d06d4e1270ea9d3"
-    releasesEtag: W/"6c4ea6a872737c481fac8607d6c6f24063bcf729e009060bc0127b0a871978b3"
+    repoEtag: W/"6edc67305aed0973d950d1bb1845e9fe8a72a20a5fe107d2e28c517c101b8768"
+    releasesEtag: W/"c7626bb8c63b89995dce97421aeb89c5ae700954eecf6d075cc4e6e7b1bee322"
 discovery:
   method: 'fork-network:israpps/KELFBinder'
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/retro-trans/Gundam-Climax-UC/releases/tag/v0.8.1'
 activity:
   lastChecked: '2026-11-12T08:50:51.748Z'
-  lastSynchronized: '2026-11-26T23:54:24.217Z'
+  lastSynchronized: '2026-12-06T23:23:29.264Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b3a95ee69cf3acf2249c64f716cd09cbf48f3dfa694a97a06efb0c2cd3a43051"
-    releasesEtag: W/"4c44917f5695de0865fb1eff9dc1bc5c9aa3a749ae15d6bb6a9bf8956336b5ab"
+    repoEtag: W/"aa2d4d8c2fd0a69c12627bb13c0f68b096598839ae24de3397d859d344895fcc"
+    releasesEtag: W/"b286139b859ff5b140a8a336bd643d40fe30600446adaf750001398117667a7e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

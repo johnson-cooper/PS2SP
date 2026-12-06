@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-23T14:39:54Z'
+  lastCommit: '2026-11-30T01:29:35Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:55:55.080Z'
+  lastSynchronized: '2026-12-06T23:25:04.356Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ec7db75bad0555127fe7d0b02dffa7f84d26f0a1e165092f27fd287131bf2bf"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"ca1ce4a30aece1e19d0ab193f48be861eb57b7fecf616cb99fc42926a5ccd829"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

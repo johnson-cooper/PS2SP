@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-26T08:32:56Z'
+  lastCommit: '2026-12-06T08:26:39Z'
 latestRelease:
-  tag: 2.9.7-mainui
-  name: 2.9.7 (MainUI)
-  publishedAt: '2026-11-26T08:29:55Z'
-  url: 'https://github.com/MainUI-Android/ARMSX2-mainui/releases/tag/2.9.7-mainui'
+  tag: 3.0.2-mainui
+  name: 3.0.2 (MainUI)
+  publishedAt: '2026-12-05T08:33:26Z'
+  url: 'https://github.com/MainUI-Android/ARMSX2-mainui/releases/tag/3.0.2-mainui'
 activity:
-  lastSynchronized: '2026-11-26T23:53:51.773Z'
+  lastSynchronized: '2026-12-06T23:22:53.505Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82b8e41a36f7b6cc3631dd05515154c30a955da62a18f70be525864f6bc21c76"
-    releasesEtag: W/"063db0e1e98e6568cc7d46faf0520cd5061b3b7aac2d1a016089a5308afa8903"
+    repoEtag: W/"f4476636f63575facfff128cbc7d0297a0a0da0f5ac6efd64b64545383ee577e"
+    releasesEtag: W/"24a6c707ae376967e052d2132ac12ed1ab3b2cbf80c53dfa9e5a3414801d78ac"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

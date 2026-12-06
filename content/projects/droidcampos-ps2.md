@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-16T03:52:54Z'
   url: 'https://github.com/leognoronha/DroidCampos-PS2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-26T23:54:07.434Z'
+  lastSynchronized: '2026-12-06T23:23:10.505Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"04ab3360f31fab55380fdd297671081c47e6fd9fa65d887d3b89acd1f239da18"
-    releasesEtag: W/"1d6bdaa13239a73ae3354ea12a86ee3bb16b7d1c764c3f257a68423e406652cf"
+    repoEtag: W/"5a543e9838367e582bd712aacb19dc445c0cf5ac26f436e87d64a88c546e09b9"
+    releasesEtag: W/"e28473a368fdeaf4f747e456e5bbe1c393b06fe78455e3efd621a95169fd42c3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 47
+  stars: 56
   forks: 0
-  lastCommit: '2026-10-25T02:07:52Z'
+  lastCommit: '2026-12-01T23:59:58Z'
 latestRelease:
   tag: v0.2.1-beta
   name: Precursor 0.2.1 beta
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/thebardockgames/Precursor/releases/tag/v0.2.1-beta'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-11-26T23:55:32.312Z'
+  lastSynchronized: '2026-12-06T23:24:41.030Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e9b6a037b5732cd09bdc69e65bec1a8889a3feba136ca4aab667e0bf66ba2d82"
-    releasesEtag: W/"e2ed72efe93f476263deb0dcc70134c700147b7e00f04994ab4e821c7b9167fc"
+    repoEtag: W/"f2b571b70bdffbd214b1ce278ee609ecf722eee2f4dee3e50a71b0fe2cc5ee26"
+    releasesEtag: W/"a862eecc1602c3a3ab4e7875bf0b34330e6f7d768a6c1b399f5a3899c40f528c"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80

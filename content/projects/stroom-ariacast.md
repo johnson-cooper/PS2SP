@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T19:30:23.867Z'
+  lastSynchronized: '2026-12-06T23:25:31.685Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"35c2458580c0a6a59801ef5221516e33858b7c6aaaf6f1468253a348e34c0cc6"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:somemisopaste/Stroom'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: somemisopaste/Stroom
   source: somemisopaste/Stroom
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

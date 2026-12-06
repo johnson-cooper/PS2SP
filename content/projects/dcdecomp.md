@@ -18,7 +18,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: Plarpoon/Chronicle
+  repository: plarpoon/Chronicle
   repositoryId: '990912200'
   url: 'https://github.com/Plarpoon/DCDecomp'
 repository:
@@ -34,12 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-10-01T03:27:44.437Z'
-  lastSynchronized: '2026-11-26T23:54:02.499Z'
+  lastSynchronized: '2026-12-06T23:23:04.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9404c0c82419c6d2a172cdbd87ddde384685f56719db9941ea7fe2237ee27c5c"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"42596f20c944c93d6276681751f08e5e5bddcbd9476a9791ee6e3a41bf1f81e2"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

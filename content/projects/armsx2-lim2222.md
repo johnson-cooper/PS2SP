@@ -13,26 +13,26 @@ license: GPL-3.0
 homepage: 'https://armsx2.net/'
 source:
   provider: github
-  repository: lim2222/ARMSX2
+  repository: lim2222/ARMSX2_taiko
   repositoryId: '1420344860'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-15T07:51:04Z'
+  lastCommit: '2026-12-02T10:19:56Z'
 latestRelease:
-  tag: TaikoV1.0
-  name: ARMSX2 Taiko 2.8.3+taiko1.0
-  publishedAt: '2026-10-15T07:51:04Z'
-  url: 'https://github.com/lim2222/ARMSX2/releases/tag/TaikoV1.0'
+  tag: TaikoV1.1
+  name: ARMSX2_3.0.Taiko1.1
+  publishedAt: '2026-12-02T10:19:56Z'
+  url: 'https://github.com/lim2222/ARMSX2_taiko/releases/tag/TaikoV1.1'
 activity:
-  lastSynchronized: '2026-11-26T23:53:51.120Z'
+  lastSynchronized: '2026-12-06T23:22:52.218Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41a6ce2711fac83f0a751e608d9440189efd113e7ee7204779c5991c6632e5fb"
-    releasesEtag: W/"51b8a29b5daae0e62b9b6ad34a7fd8413bc71c995888a43ba9e6a5e6531db3c3"
+    repoEtag: W/"604029e8ba690f8794a984bdcf9ee2479b9a9752ebd8047b66d7944cbc90badb"
+    releasesEtag: W/"01853b3c9fbda3462a63de01110f10b30f6bf3a59d7d969d2c9da2034338669b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

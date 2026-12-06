@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-17T12:10:09Z'
   url: 'https://github.com/429Enjoyer/pcsx2-3d-ripper/releases/tag/v2.8.2'
 activity:
-  lastSynchronized: '2026-11-26T23:55:08.603Z'
+  lastSynchronized: '2026-12-06T23:24:15.249Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4206d750c4ca907043dfd5523a67e0ed6f6dd1b177c282dc3547e33a89eff3b7"
-    releasesEtag: W/"3d284633accc085b836f665c23ee920c311b424777e45708eef57efed050fa88"
+    repoEtag: W/"59c795a2986461ef443ae512d557e6988f05806032fba2db38e29986b62b6faf"
+    releasesEtag: W/"a0567b13f68acc465a11f950b3067660f003267e89ac99044625b542e9e93956"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

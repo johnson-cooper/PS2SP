@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-13T13:55:10Z'
   url: 'https://github.com/ItZFerret/open-splashdown/releases/tag/v0.1-test1'
 activity:
-  lastSynchronized: '2026-11-26T23:54:59.184Z'
+  lastSynchronized: '2026-12-06T23:24:06.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18390f2cd3c3ed6c53979ce750a3ca3d88939cf0c58cef3694be2e159694ceb6"
-    releasesEtag: W/"e2f0dfd42efe8b640b4993069fb8adaef2125346bfc3125ccb6c0f93b98ef476"
+    repoEtag: W/"b88563780d1e6ccb52e540e0bd8f0d469ae79dacde317853a0b24c68dc0d56a9"
+    releasesEtag: W/"2e503bad17ce648e2b581c3e0a4ba56e5a861b7ef9fc63a614d51e92e03b06fa"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 136
+  stars: 138
   forks: 11
   lastCommit: '2026-10-29T13:39:51Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/DiscoStarslayer/pcsx2-reliquary/releases/tag/v1.10.0-reliquary
 activity:
-  lastSynchronized: '2026-11-26T23:55:16.781Z'
+  lastSynchronized: '2026-12-06T23:24:22.556Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c293d57c4b94b03ed8d480f88fb69d6af240500f6be0b5cd86d0a9b219b40c2"
-    releasesEtag: W/"398e35f934610c2f8cd89a1e72b1b5bcf4fb1f5734d9e1e00b738dbadc9e3c97"
+    repoEtag: W/"63127b3a2df017dd4aa275d4dceca619046b8beccbf143114ff4bcdf338ef7e5"
+    releasesEtag: W/"1a19da48eb4043153808536e24ac70744fbbbe0a67f524cd0928b5ee5dc3630b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

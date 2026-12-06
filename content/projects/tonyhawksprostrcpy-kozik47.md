@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:56:27.432Z'
+  lastSynchronized: '2026-12-06T23:25:35.430Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e962f88f59b61e018502d86031e43bebe31d7c7856f8c0a93d9b35cc850b244e"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"5301b7e0fd17f350d718ef6c2fb81c62b356e2fd1f8f6fee4e1cba6e1e9138d2"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'fork-network:grimdoomer/TonyHawksProStrcpy'
   confidence: 95

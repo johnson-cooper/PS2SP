@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2022-10-05T18:21:47Z'
   url: 'https://github.com/ahmedmoselhi/PFS-BatchKit-Manager/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-11-26T23:55:22.774Z'
+  lastSynchronized: '2026-12-06T23:24:28.752Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fba0aeab617b38107b7c9da91cf3541b1248906d12760f478fb51d54d23e4272"
-    releasesEtag: W/"0cc6b01635ef25b7e4ee7baffbc9dae98278c3f23663e3075caa42ab00d2ac1e"
+    repoEtag: W/"da0be475e539c96c0974da6ea36acd28f8e83570d7bf3e76fc8468a128379ac5"
+    releasesEtag: W/"ca3c6121eda30c38d19b8a3263e63635482fdd2ee1debf8f8cac0e74e02e0adc"
 discovery:
   method: 'fork-network:GDX-X/PFS-BatchKit-Manager'
   confidence: 95

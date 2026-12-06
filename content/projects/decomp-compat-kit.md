@@ -15,26 +15,26 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: LinuxJessi/decomp-compat-kit
+  repository: JessiGodsibb/decomp-compat-kit
   repositoryId: '1386578127'
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 1
-  lastCommit: '2026-11-21T07:09:24Z'
+  lastCommit: '2026-12-02T02:38:40Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T23:54:02.962Z'
+  lastSynchronized: '2026-12-06T23:23:05.885Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e14016e3e25660f3fa824402dbe63378683bbb182137f88da2587fac47c475e"
-    releasesEtag: '"38251304133231cd81a0aff9f6f46a1ed6d7bdf0b0fe929f842024adff31e335"'
+    repoEtag: W/"6c979962b229bbb8ffbacbdd0a3f419e9665c88ecd4224005dfb7977955d0b0d"
+    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/neighbor-bear/Play-/releases/tag/%E6%B5%8B%E8%AF%95%E7%89%88
 activity:
-  lastSynchronized: '2026-11-26T23:55:28.423Z'
+  lastSynchronized: '2026-12-06T23:24:35.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"64cc687c54f954abe5a73f3d5d4b48ecdc8bb097c30b7c30eb73548adba7e0cb"
-    releasesEtag: W/"7566cdeda58c2c923bf2d5c70c3564294591295fa91add200650eeb88489cd53"
+    repoEtag: W/"aaa6840ecfdb41fa3a428545e54461e7921cb06ac6230eee45c7d747a63a38da"
+    releasesEtag: W/"e387d72d31c82a817d76cffdf4560f8b045b0b817dd291ab9edb24d0c431166e"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

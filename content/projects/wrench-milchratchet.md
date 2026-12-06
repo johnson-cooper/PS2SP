@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2023-04-23T07:34:05Z'
   url: 'https://github.com/MilchRatchet/wrench/releases/tag/unstable'
 activity:
-  lastSynchronized: '2026-11-26T23:56:38.872Z'
+  lastSynchronized: '2026-12-06T23:25:47.168Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6f400eb8080daf49c2b46d186b984e15cab6200d75aeecad7f3d5023ff0499ac"
-    releasesEtag: W/"751fa2f33a9f83099ed9fabc52494a8269947dd062b8c5a7a98402f9e9f79200"
+    repoEtag: W/"75d6e6e1827dd12806a37b2ad6375493735e5d7b2ce0e069d590c63735c0b49f"
+    releasesEtag: W/"67a10724e5345103ea8c460809a85f5226f126f2831c990330bd88b049d3b718"
 discovery:
   method: 'fork-network:chaoticgd/wrench'
   confidence: 95

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2022-01-02T22:46:10Z'
   url: 'https://github.com/Jay-Jay-OPL/OPL-Daily-Builds/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T23:55:02.039Z'
+  lastSynchronized: '2026-12-06T23:24:08.850Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fed35e4b0a99829240db8555ecdde9d291a54ac3b404522f93d83765e6797d6"
-    releasesEtag: W/"2fa84655f685ee70a0db78ab3dccc455109bb8732a7291ddd6116be628582a83"
+    repoEtag: W/"1211c0fba9dad1f91ef27da16ef2f822280346ab82a878235b7d9bbd69d5b031"
+    releasesEtag: W/"a173ee7bec05506331ed8da6ba6973dba0d33b69e6cc5cc3a81aa45fad43204c"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

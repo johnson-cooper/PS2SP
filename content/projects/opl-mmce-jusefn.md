@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-02-27T08:32:55Z'
   url: 'https://github.com/jusefn/opl-mmce/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T23:55:03.733Z'
+  lastSynchronized: '2026-12-06T23:24:10.524Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ec8350cb6082b23f18348e5f1bfafe935064544780f5b778edd9a36eb451badc"
-    releasesEtag: W/"3630395ea345513620201bc1101f91a94f4dd27f81e7076fd3ed63363017a72a"
+    repoEtag: W/"90990445466d2ac706c0b1124ae75d8292328bd7402d68838bac851354fa5666"
+    releasesEtag: W/"d50506114f7fb0af36f80c2bcc606e97772b0b420189828b393c5b7935f86b07"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100
