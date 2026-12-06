@@ -49577,6 +49577,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native/audio-tests",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native/audio-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native/audio-tests"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/hdd/xhdd",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
         "keywords": [
@@ -69846,6 +69861,21 @@
           "M4tth4ck333/ps2",
           "libretroization",
           "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "M5Devs/OpenROM@l10n_main — gui/linux",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/linux"
         ]
       },
       {

@@ -68599,6 +68599,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — gui/linux/flutter",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/linux/flutter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/linux/flutter"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/d3d12memalloc",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/d3d12memalloc",
         "keywords": [
@@ -78282,6 +78297,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "create-pull-request/patch-xodlm4q",
           "List/B"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/render",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/render"
         ]
       },
       {

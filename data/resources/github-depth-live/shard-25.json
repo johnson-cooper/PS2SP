@@ -50104,6 +50104,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — ee_core",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/ee_core",
         "keywords": [
@@ -71007,6 +71022,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@main — packaging/chocolatey/tools",
+        "url": "https://github.com/M5Devs/OpenROM/tree/main/packaging/chocolatey/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "main",
+          "packaging/chocolatey/tools"
+        ]
+      },
+      {
         "name": "m5stack/libsmb2@master — cmake/Modules",
         "url": "https://github.com/m5stack/libsmb2/tree/master/cmake/Modules",
         "keywords": [
@@ -80713,6 +80743,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/T"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/shaders",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/shaders"
         ]
       },
       {

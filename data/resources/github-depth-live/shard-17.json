@@ -51335,6 +51335,36 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — include/game",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "include/game"
+        ]
+      },
+      {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — tools",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "hacan359/xerabora@main — android",
         "url": "https://github.com/hacan359/xerabora/tree/main/android",
         "keywords": [

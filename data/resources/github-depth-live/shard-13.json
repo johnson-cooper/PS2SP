@@ -51064,6 +51064,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native/tools",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native/tools"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — labs/smblab",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/labs/smblab",
         "keywords": [

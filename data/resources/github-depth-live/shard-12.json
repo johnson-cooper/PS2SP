@@ -50599,6 +50599,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native/math-tests/tools",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native/math-tests/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native/math-tests/tools"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
         "keywords": [
@@ -80259,6 +80274,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/S"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/null",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/null"
         ]
       },
       {

@@ -71686,6 +71686,36 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — gui/windows",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/windows"
+        ]
+      },
+      {
+        "name": "M5Devs/OpenROM@l10n_main — packaging/chocolatey/tools",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/packaging/chocolatey/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "packaging/chocolatey/tools"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/rainterface",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/rainterface",
         "keywords": [

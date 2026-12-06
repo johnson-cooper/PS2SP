@@ -79946,6 +79946,36 @@
         ]
       },
       {
+        "name": "nuknes/ico-pc@main — port/input",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/ui",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/ui"
+        ]
+      },
+      {
         "name": "NULL0B/ps2sdk@master — ee/erl/samples",
         "url": "https://github.com/NULL0B/ps2sdk/tree/master/ee/erl/samples",
         "keywords": [

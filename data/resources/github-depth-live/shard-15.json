@@ -49860,6 +49860,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — src/platform/native/graphics/gs",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/src/platform/native/graphics/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "src/platform/native/graphics/gs"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/debug/udptty-ingame",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
         "keywords": [
@@ -79817,6 +79832,36 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/B"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/config",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/config"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/game",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/game"
         ]
       },
       {

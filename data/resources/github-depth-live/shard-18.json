@@ -5997,6 +5997,19 @@
         ]
       },
       {
+        "name": "nuknes/ico-pc — branch: main",
+        "url": "https://github.com/nuknes/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "nuknes/ico-pc",
+          "main"
+        ]
+      },
+      {
         "name": "nuno6573/Beta9-Rcovery-Backup-Checkpoint — branch: BETA-8-3",
         "url": "https://github.com/nuno6573/Beta9-Rcovery-Backup-Checkpoint/tree/BETA-8-3",
         "keywords": [
@@ -80113,6 +80126,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/Q"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/rhi",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/rhi"
         ]
       },
       {

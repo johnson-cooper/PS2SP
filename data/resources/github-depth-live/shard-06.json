@@ -69655,6 +69655,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — gui/windows/runner",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/windows/runner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/windows/runner"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/googletest/googlemock",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/googletest/googlemock",
         "keywords": [
@@ -79635,6 +79650,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/U"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — tools",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "tools"
         ]
       },
       {

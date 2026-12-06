@@ -4645,6 +4645,19 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM — branch: l10n_main",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "M5Devs/OpenROM",
+          "l10n_main"
+        ]
+      },
+      {
         "name": "macifyer/retronas — branch: main",
         "url": "https://github.com/macifyer/retronas/tree/main",
         "keywords": [
@@ -79939,6 +79952,36 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/L"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/audio",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/audio"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/render/tools",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/render/tools"
         ]
       },
       {

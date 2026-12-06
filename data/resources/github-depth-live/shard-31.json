@@ -50935,6 +50935,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — src/platform/native/graphics/ee",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/src/platform/native/graphics/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "src/platform/native/graphics/ee"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
         "keywords": [
@@ -71288,6 +71303,21 @@
           "lutfenbualanidoldurun/Open-PS2-Loader",
           "v1.1.z",
           "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "M5Devs/OpenROM@l10n_main — gui/linux/runner",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/linux/runner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/linux/runner"
         ]
       },
       {

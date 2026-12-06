@@ -50573,6 +50573,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — src/game",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "src/game"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/iopcore/cdvdfsv",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/iopcore/cdvdfsv",
         "keywords": [

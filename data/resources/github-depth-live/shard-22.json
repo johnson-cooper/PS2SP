@@ -50235,6 +50235,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native/graphics-harness",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native/graphics-harness"
+        ]
+      },
+      {
         "name": "hafis0058-art/pcsx2@0.9.8 — plugins/CDVDiso/src",
         "url": "https://github.com/hafis0058-art/pcsx2/tree/0.9.8/plugins/CDVDiso/src",
         "keywords": [
@@ -70546,6 +70561,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — core/lib/src/plugin",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/core/lib/src/plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "core/lib/src/plugin"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — pcsx2/GS",
         "url": "https://github.com/mabaro/pcsx2/tree/master/pcsx2/GS",
         "keywords": [
@@ -80574,6 +80604,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/E"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/fmv",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/fmv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/fmv"
         ]
       },
       {

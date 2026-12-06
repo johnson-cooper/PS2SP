@@ -72172,6 +72172,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@main — core/lib/src/plugin",
+        "url": "https://github.com/M5Devs/OpenROM/tree/main/core/lib/src/plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "main",
+          "core/lib/src/plugin"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [

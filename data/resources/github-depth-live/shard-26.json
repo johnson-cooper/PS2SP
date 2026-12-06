@@ -81122,6 +81122,21 @@
         ]
       },
       {
+        "name": "nuknes/ico-pc@main — port/platform",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/platform"
+        ]
+      },
+      {
         "name": "NULL0B/ps2sdk@master — ee/rpc/hdd",
         "url": "https://github.com/NULL0B/ps2sdk/tree/master/ee/rpc/hdd",
         "keywords": [

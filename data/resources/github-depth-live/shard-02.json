@@ -50285,6 +50285,21 @@
         ]
       },
       {
+        "name": "HAB3X/Crash-Twinsanity-Mac@main — native/movie-tests",
+        "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac/tree/main/native/movie-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HAB3X/Crash-Twinsanity-Mac",
+          "main",
+          "native/movie-tests"
+        ]
+      },
+      {
         "name": "hacan359/Open-PS2-Loader@master — modules/ds34bt/iop",
         "url": "https://github.com/hacan359/Open-PS2-Loader/tree/master/modules/ds34bt/iop",
         "keywords": [
@@ -70547,6 +70562,21 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — gui/windows/flutter",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui/windows/flutter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui/windows/flutter"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/demangler",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/demangler",
         "keywords": [
@@ -79448,6 +79478,21 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/A"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/shaders/test",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/shaders/test"
         ]
       },
       {

@@ -70259,6 +70259,36 @@
         ]
       },
       {
+        "name": "M5Devs/OpenROM@l10n_main — gui",
+        "url": "https://github.com/M5Devs/OpenROM/tree/l10n_main/gui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "l10n_main",
+          "gui"
+        ]
+      },
+      {
+        "name": "M5Devs/OpenROM@main — gui/lib/screens/tools",
+        "url": "https://github.com/M5Devs/OpenROM/tree/main/gui/lib/screens/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "M5Devs/OpenROM",
+          "main",
+          "gui/lib/screens/tools"
+        ]
+      },
+      {
         "name": "mabaro/pcsx2@master — 3rdparty/libchdr",
         "url": "https://github.com/mabaro/pcsx2/tree/master/3rdparty/libchdr",
         "keywords": [
@@ -80378,6 +80408,36 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/X"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/data",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/data"
+        ]
+      },
+      {
+        "name": "nuknes/ico-pc@main — port/test",
+        "url": "https://github.com/nuknes/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nuknes/ico-pc",
+          "main",
+          "port/test"
         ]
       },
       {
