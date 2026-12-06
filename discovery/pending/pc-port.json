@@ -1,0 +1,17 @@
+{
+  "repository": "engineer948/PC-PORT",
+  "repositoryId": "1478927798",
+  "url": "https://github.com/engineer948/PC-PORT",
+  "description": null,
+  "score": 75,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "prerelease-only",
+  "fork": null,
+  "discoveredAt": "2026-12-06T09:29:15.213Z",
+  "checkedAt": "2026-12-06T09:29:15.213Z"
+}

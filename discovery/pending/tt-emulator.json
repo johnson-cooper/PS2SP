@@ -1,0 +1,17 @@
+{
+  "repository": "TT-Emulator/TT-Emulator",
+  "repositoryId": "1474550806",
+  "url": "https://github.com/TT-Emulator/TT-Emulator",
+  "description": "Portable Windows multi-system emulator front-end on libretro: 26 platform tabs, 29 systems, unified saves/rewind/input/disc tools. Internal name: RetroTool.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "README explicitly mentions PlayStation 2",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "released-active",
+  "fork": null,
+  "discoveredAt": "2026-12-06T09:29:15.213Z",
+  "checkedAt": "2026-12-06T09:29:15.213Z"
+}
