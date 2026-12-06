@@ -3982,6 +3982,19 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo — branch: port/wave/port3-K2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K2"
+        ]
+      },
+      {
         "name": "jendo42/ps2toolchain-ee — branch: devel",
         "url": "https://github.com/jendo42/ps2toolchain-ee/tree/devel",
         "keywords": [
@@ -5669,6 +5682,19 @@
           "repository",
           "paradajz/Stroom",
           "master"
+        ]
+      },
+      {
+        "name": "pareidolico/eod-recomp — branch: main",
+        "url": "https://github.com/pareidolico/eod-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "pareidolico/eod-recomp",
+          "main"
         ]
       },
       {
@@ -61246,6 +61272,21 @@
         ]
       },
       {
+        "name": "jclass/ico-pc@main — port/render/tools",
+        "url": "https://github.com/jclass/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jclass/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
         "name": "jcmoore1977/ps2eth@master — common",
         "url": "https://github.com/jcmoore1977/ps2eth/tree/master/common",
         "keywords": [
@@ -62422,6 +62463,145 @@
           "Jeffiest/Chronicle",
           "tools/textfit",
           "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@feature/aerial-map-2026-10-15 — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/feature/aerial-map-2026-10-15/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "feature/aerial-map-2026-10-15",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@master — tools/dc2data",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/master/tools/dc2data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "master",
+          "tools/dc2data"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/dylan-w4-adoption-2026-10-12 — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/dylan-w4-adoption-2026-10-12/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/dylan-w4-adoption-2026-10-12",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — docs/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/docs/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "docs/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/master-sync-2026-10-11 — docs/checkpoints/2026-10-11",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/master-sync-2026-10-11/docs/checkpoints/2026-10-11",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/master-sync-2026-10-11",
+          "docs/checkpoints/2026-10-11"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-50b24b7f-dylan-integration-2026-10-13 — docs/port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-50b24b7f-dylan-integration-2026-10-13/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-50b24b7f-dylan-integration-2026-10-13",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K3 — port/src/gfx",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K3/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K3",
+          "port/src/gfx"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K3 — tools/m2c",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K3/tools/m2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K3",
+          "tools/m2c",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R2 — tools/mwccgap",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R2/tools/mwccgap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R2",
+          "tools/mwccgap",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -69562,6 +69742,21 @@
           "LucyMaber/Open-PS2-Loader",
           "master",
           "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "Luden02/OrbitPS2-Manager@feat/luna-artwork — angular/src/app",
+        "url": "https://github.com/Luden02/OrbitPS2-Manager/tree/feat/luna-artwork/angular/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Luden02/OrbitPS2-Manager",
+          "feat/luna-artwork",
+          "angular/src/app"
         ]
       },
       {
@@ -81718,6 +81913,21 @@
           "parbzip/FreeMcBoot-Installer1",
           "master",
           "installer_res/1965/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "pareidolico/eod-recomp@main — runtime/iop",
+        "url": "https://github.com/pareidolico/eod-recomp/tree/main/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pareidolico/eod-recomp",
+          "main",
+          "runtime/iop"
         ]
       },
       {
@@ -116059,7 +116269,78 @@
         ]
       },
       {
-        "name": "drkm9743/ChronicleTwo@master — submodule: tools/kazarov",
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/beetle-pce-fast",
+        "url": "https://github.com/itsveenee/beetle-pce-fast-libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "1247847495/gba-anyi",
+          "dev",
+          "src/third_party/beetle-pce-fast",
+          "https://github.com/itsveenee/beetle-pce-fast-libretro.git",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
+          "Stayhye/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/quicknes",
+        "url": "https://github.com/itsveenee/QuickNES_Core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "1247847495/gba-anyi",
+          "dev",
+          "src/third_party/quicknes",
+          "https://github.com/itsveenee/QuickNES_Core.git",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
+          "Stayhye/SNESticleAurora",
+          "SumavisionQ5/SNESticleRevive",
+          "with_picodrive",
+          "without_picodrive",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-sync — submodule: tools/kazarov",
         "url": "https://github.com/TheMoonPeople/Kazarov",
         "keywords": [
           "PS2",
@@ -116164,78 +116445,20 @@
           "feat/native-aerial-dungeon-map",
           "feat/text-wipe",
           "feat/texture-overrides",
-          "drkm9743/ChronicleTwo"
-        ]
-      },
-      {
-        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/beetle-pce-fast",
-        "url": "https://github.com/itsveenee/beetle-pce-fast-libretro",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "1247847495/gba-anyi",
-          "dev",
-          "src/third_party/beetle-pce-fast",
-          "https://github.com/itsveenee/beetle-pce-fast-libretro.git",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
-          "Stayhye/SNESticleAurora",
-          "experiment/quicknes-vn145-219-249",
-          "experiment/quicknes-vn156-35-209",
-          "experiment/seven-mappers-vn172-ps2",
-          "experiment/seven-mappers-vn179-mmc5-exram",
-          "experiment/seven-mappers-vn199-558-video",
-          "experiment/seven-mappers-vn202-jy-chr-guard",
-          "experiment/seven-mappers-vn204-jy-chr-protect",
-          "experiment/seven-mappers-vn205-jy-chr-bank-write",
-          "experiment/seven-mappers-vn206-jyasic-chr",
-          "experiment/seven-mappers-vn207-register-accuracy",
-          "experiment/seven-mappers-vn208-558-mirrors",
-          "experiment/seven-mappers-vn209-jy-softreset",
-          "experiment/seven-mappers-vn210-jy-downclock",
-          "experiment/seven-mappers-vn214-release-candidate",
-          "experiment/seven-mappers-vn216-consolidated"
-        ]
-      },
-      {
-        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/quicknes",
-        "url": "https://github.com/itsveenee/QuickNES_Core",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "1247847495/gba-anyi",
-          "dev",
-          "src/third_party/quicknes",
-          "https://github.com/itsveenee/QuickNES_Core.git",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
-          "Stayhye/SNESticleAurora",
-          "SumavisionQ5/SNESticleRevive",
-          "with_picodrive",
-          "without_picodrive",
-          "experiment/quicknes-vn145-219-249",
-          "experiment/quicknes-vn156-35-209",
-          "experiment/seven-mappers-vn172-ps2",
-          "experiment/seven-mappers-vn179-mmc5-exram",
-          "experiment/seven-mappers-vn199-558-video",
-          "experiment/seven-mappers-vn202-jy-chr-guard",
-          "experiment/seven-mappers-vn204-jy-chr-protect",
-          "experiment/seven-mappers-vn205-jy-chr-bank-write",
-          "experiment/seven-mappers-vn206-jyasic-chr",
-          "experiment/seven-mappers-vn207-register-accuracy",
-          "experiment/seven-mappers-vn208-558-mirrors",
-          "experiment/seven-mappers-vn209-jy-softreset",
-          "experiment/seven-mappers-vn210-jy-downclock",
-          "experiment/seven-mappers-vn214-release-candidate",
-          "experiment/seven-mappers-vn216-consolidated"
+          "drkm9743/ChronicleTwo",
+          "Jeffiest/ChronicleTwo",
+          "ccr-51a2aedb-0fb7jy",
+          "feat/itemicons3d",
+          "feature/aerial-map-2026-10-15",
+          "port/checkpoint-2026-10-11-cutscene",
+          "port/data-setup-iso",
+          "port/dylan-w4-adoption-2026-10-12",
+          "port/inventory-screen-2026-10-13",
+          "port/master-sync-2026-10-11",
+          "port/upstream-50b24b7f-dylan-integration-2026-10-13",
+          "port/upstream-1553ee88-playtest-2026-10-11",
+          "port/upstream-first-2026-10-11",
+          "port/upstream-sync"
         ]
       },
       {

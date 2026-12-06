@@ -4151,6 +4151,45 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo — branch: port/wave/port2-p3",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p3"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo — branch: port/wave/port3-G1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-G1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-G1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo — branch: port/wave/port3-K5",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K5"
+        ]
+      },
+      {
         "name": "jevinskie/ps2-packer — branch: master",
         "url": "https://github.com/jevinskie/ps2-packer/tree/master",
         "keywords": [
@@ -4928,6 +4967,19 @@
           "repository",
           "lucasonline0/opl-linux-toolbox",
           "main"
+        ]
+      },
+      {
+        "name": "Luden02/OrbitPS2-Manager — branch: chore/redumper-version-pin",
+        "url": "https://github.com/Luden02/OrbitPS2-Manager/tree/chore/redumper-version-pin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Luden02/OrbitPS2-Manager",
+          "chore/redumper-version-pin"
         ]
       },
       {
@@ -62355,6 +62407,192 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo@claude/dark-cloud-2-engine-yr3rlk — port/src/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/claude/dark-cloud-2-engine-yr3rlk/port/src/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "claude/dark-cloud-2-engine-yr3rlk",
+          "port/src/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@feature/aerial-map-2026-10-15 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/feature/aerial-map-2026-10-15/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "feature/aerial-map-2026-10-15",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/data-setup-iso — tools/kazarov",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/data-setup-iso/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/data-setup-iso",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/dylan-w4-adoption-2026-10-12 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/dylan-w4-adoption-2026-10-12/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/dylan-w4-adoption-2026-10-12",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — docs/port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/master-sync-2026-10-11 — docs/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/master-sync-2026-10-11/docs/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/master-sync-2026-10-11",
+          "docs/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-1553ee88-playtest-2026-10-11 — port/src/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-1553ee88-playtest-2026-10-11/port/src/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-1553ee88-playtest-2026-10-11",
+          "port/src/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port-pr18 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port-pr18/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port-pr18",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port2-p2 — tools/m2c",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p2/tools/m2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p2",
+          "tools/m2c",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K4 — tools/m2c",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K4/tools/m2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K4",
+          "tools/m2c",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R1 — port/src/gfx",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R1/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R1",
+          "port/src/gfx"
+        ]
+      },
+      {
         "name": "jendo42/ps2link@master — iop",
         "url": "https://github.com/jendo42/ps2link/tree/master/iop",
         "keywords": [
@@ -63989,6 +64227,51 @@
           "kolomeets80/jak-project",
           "master",
           "goalc"
+        ]
+      },
+      {
+        "name": "Komasia/ProjectCane-QOL-Features-@master — Libraries/include/stb/tests",
+        "url": "https://github.com/Komasia/ProjectCane-QOL-Features-/tree/master/Libraries/include/stb/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Komasia/ProjectCane-QOL-Features-",
+          "master",
+          "Libraries/include/stb/tests"
+        ]
+      },
+      {
+        "name": "Komasia/ProjectCane-QOL-Features-@master — packaging/linux",
+        "url": "https://github.com/Komasia/ProjectCane-QOL-Features-/tree/master/packaging/linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Komasia/ProjectCane-QOL-Features-",
+          "master",
+          "packaging/linux"
+        ]
+      },
+      {
+        "name": "Komasia/ProjectCane-QOL-Features-@retail-accuracy — Libraries/include/stb/tests/caveview",
+        "url": "https://github.com/Komasia/ProjectCane-QOL-Features-/tree/retail-accuracy/Libraries/include/stb/tests/caveview",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Komasia/ProjectCane-QOL-Features-",
+          "retail-accuracy",
+          "Libraries/include/stb/tests/caveview"
         ]
       },
       {
@@ -74613,6 +74896,36 @@
           "morenoruiz/ps2sdk-ports",
           "revert-3-master",
           "madplay/ee/src"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xTest/gs_cache",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
         ]
       },
       {
@@ -117462,78 +117775,7 @@
         ]
       },
       {
-        "name": "tihmstar/sd2psx_firmware@feat/debug_usb — submodule: ext/ESP8266SdFat",
-        "url": "https://github.com/sd2psx/ESP8266SdFat",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "sd2psXtd/firmware",
-          "0x7F-extended",
-          "ext/ESP8266SdFat",
-          "https://github.com/sd2psx/ESP8266SdFat.git",
-          "cleanup/after-1.2.1",
-          "feat/ComboActivation",
-          "feat/GUI-refactoring",
-          "feat/bigger_cards",
-          "feat/debug_usb",
-          "feat/dynamic_flash",
-          "feat/fix_CI",
-          "feat/game_name_scripts",
-          "feat/img_view",
-          "feat/mode_switching",
-          "feat/odesupport",
-          "feat/pmc_buttons",
-          "feat/pmcz_led",
-          "feat/ps1mmcereset",
-          "feat/ps1_refactor",
-          "feat/ps2_exploit_update",
-          "feat/ps2_exploit",
-          "feat/ps2_file_handling",
-          "feat/ps2/game_id_plus_history",
-          "feat/ps2/game_id_support",
-          "feat/ps2/history_tracking",
-          "feat/ps2/mx4sio_experiments",
-          "feat/ps2/text_game_name",
-          "feat/updatePicoSDK2-1-1",
-          "feat/usb_device",
-          "feat/version",
-          "fix/PS1/Initial_Message",
-          "fix/PS1/better_ACK",
-          "fix/PS2/historyFingerprint",
-          "fix/bigCardCorruption",
-          "fix/fix_idx_0",
-          "fix/max_channel",
-          "fix/ps1_cardswitch",
-          "fix/updates",
-          "inval-vmc-siz-err",
-          "keychange-accurate-param",
-          "main",
-          "merge/awaken1ing",
-          "ref/overall_cleanup",
-          "refactoring/ps1_mmce",
-          "release/v1.0",
-          "sc2ecc",
-          "uart-write",
-          "allkatran/firmware",
-          "dan69p/firmware",
-          "dmasterso/firmware",
-          "mathewbeall/firmware",
-          "arcade/no-second-reset",
-          "arcade/single-reset-boot",
-          "develop",
-          "feat/serial-inspect-commands",
-          "max-las/sd2psXtd-firmware",
-          "MayanKoyote/sd2psXtd-firmware",
-          "ogg1e/sd2psXtd-firmware",
-          "robhein/bbsan2k-sd2psx_firmware",
-          "tihmstar/sd2psx_firmware"
-        ]
-      },
-      {
-        "name": "Wesker89/Chronicle@master — submodule: tools/m2c",
+        "name": "Jeffiest/ChronicleTwo@port/wave/port-pr18 — submodule: tools/m2c",
         "url": "https://github.com/matt-kempster/m2c",
         "keywords": [
           "PS2",
@@ -117771,7 +118013,106 @@
           "tools/textfit",
           "tools-textfit",
           "windows",
-          "Wesker89/Chronicle"
+          "Wesker89/Chronicle",
+          "Jeffiest/ChronicleTwo",
+          "clean/final-sweep-merged",
+          "clean/half1-merged",
+          "port/crew",
+          "port/dc1-sync",
+          "port/wave/port2-p1",
+          "port/wave/port2-p2",
+          "port/wave/port2-p3",
+          "port/wave/port3-B1",
+          "port/wave/port3-G1",
+          "port/wave/port3-G2",
+          "port/wave/port3-K1",
+          "port/wave/port3-K2",
+          "port/wave/port3-K3",
+          "port/wave/port3-K4",
+          "port/wave/port3-K5",
+          "port/wave/port3-K6",
+          "port/wave/port3-K7",
+          "port/wave/port3-L1",
+          "port/wave/port3-R1",
+          "port/wave/port3-R2",
+          "port/wave/port3-R3",
+          "port/wave/port3-R4",
+          "port/wave/port3-R5",
+          "port/wave/port3-R6",
+          "port/wave/port3-R7",
+          "port/wave/port3-T2",
+          "port/wave/port-pr18"
+        ]
+      },
+      {
+        "name": "tihmstar/sd2psx_firmware@feat/debug_usb — submodule: ext/ESP8266SdFat",
+        "url": "https://github.com/sd2psx/ESP8266SdFat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "sd2psXtd/firmware",
+          "0x7F-extended",
+          "ext/ESP8266SdFat",
+          "https://github.com/sd2psx/ESP8266SdFat.git",
+          "cleanup/after-1.2.1",
+          "feat/ComboActivation",
+          "feat/GUI-refactoring",
+          "feat/bigger_cards",
+          "feat/debug_usb",
+          "feat/dynamic_flash",
+          "feat/fix_CI",
+          "feat/game_name_scripts",
+          "feat/img_view",
+          "feat/mode_switching",
+          "feat/odesupport",
+          "feat/pmc_buttons",
+          "feat/pmcz_led",
+          "feat/ps1mmcereset",
+          "feat/ps1_refactor",
+          "feat/ps2_exploit_update",
+          "feat/ps2_exploit",
+          "feat/ps2_file_handling",
+          "feat/ps2/game_id_plus_history",
+          "feat/ps2/game_id_support",
+          "feat/ps2/history_tracking",
+          "feat/ps2/mx4sio_experiments",
+          "feat/ps2/text_game_name",
+          "feat/updatePicoSDK2-1-1",
+          "feat/usb_device",
+          "feat/version",
+          "fix/PS1/Initial_Message",
+          "fix/PS1/better_ACK",
+          "fix/PS2/historyFingerprint",
+          "fix/bigCardCorruption",
+          "fix/fix_idx_0",
+          "fix/max_channel",
+          "fix/ps1_cardswitch",
+          "fix/updates",
+          "inval-vmc-siz-err",
+          "keychange-accurate-param",
+          "main",
+          "merge/awaken1ing",
+          "ref/overall_cleanup",
+          "refactoring/ps1_mmce",
+          "release/v1.0",
+          "sc2ecc",
+          "uart-write",
+          "allkatran/firmware",
+          "dan69p/firmware",
+          "dmasterso/firmware",
+          "mathewbeall/firmware",
+          "arcade/no-second-reset",
+          "arcade/single-reset-boot",
+          "develop",
+          "feat/serial-inspect-commands",
+          "max-las/sd2psXtd-firmware",
+          "MayanKoyote/sd2psXtd-firmware",
+          "ogg1e/sd2psXtd-firmware",
+          "robhein/bbsan2k-sd2psx_firmware",
+          "tihmstar/sd2psx_firmware"
         ]
       },
       {

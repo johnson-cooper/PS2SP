@@ -63555,6 +63555,36 @@
         ]
       },
       {
+        "name": "jclass/ico-pc@main — port/render",
+        "url": "https://github.com/jclass/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jclass/ico-pc",
+          "main",
+          "port/render"
+        ]
+      },
+      {
+        "name": "jclass/ico-pc@main — port/shaders",
+        "url": "https://github.com/jclass/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jclass/ico-pc",
+          "main",
+          "port/shaders"
+        ]
+      },
+      {
         "name": "jcmoore1977/ps2sdk-ports@master — libmad",
         "url": "https://github.com/jcmoore1977/ps2sdk-ports/tree/master/libmad",
         "keywords": [
@@ -64714,6 +64744,66 @@
           "Jeffiest/Chronicle",
           "windows",
           "scripts/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-first-2026-10-11 — port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-first-2026-10-11/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-first-2026-10-11",
+          "port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K1 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K1/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K1",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-L1 — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-L1/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-L1",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R1 — port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R1/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R1",
+          "port"
         ]
       },
       {
@@ -75984,6 +76074,66 @@
           "MrCroft/tyra",
           "master",
           "demo"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xIOP/src/modules",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/performance-patch-1 — ps2xIOP",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/performance-patch-1 — ps2xRecomp/tools",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/performance-patch-1/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/performance-patch-1 — ps2xStudio",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/performance-patch-1/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xStudio"
         ]
       },
       {

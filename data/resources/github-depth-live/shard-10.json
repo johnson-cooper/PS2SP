@@ -63738,6 +63738,310 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo@ccr-51a2aedb-0fb7jy — tools/dc2data",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/ccr-51a2aedb-0fb7jy/tools/dc2data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "ccr-51a2aedb-0fb7jy",
+          "tools/dc2data"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@claude/dark-cloud-2-engine-yr3rlk — docs/port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/claude/dark-cloud-2-engine-yr3rlk/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "claude/dark-cloud-2-engine-yr3rlk",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@claude/dark-cloud-2-engine-yr3rlk — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/claude/dark-cloud-2-engine-yr3rlk/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "claude/dark-cloud-2-engine-yr3rlk",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@claude/prompt-generator-tool-wnmfyq — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/claude/prompt-generator-tool-wnmfyq/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "claude/prompt-generator-tool-wnmfyq",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@feat/itemicons3d — tools/dc2data",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/feat/itemicons3d/tools/dc2data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "feat/itemicons3d",
+          "tools/dc2data"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@master — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/master/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "master",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@master — tools/kazarov",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/master/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "master",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — port/src/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/port/src/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "port/src/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-1553ee88-playtest-2026-10-11 — docs/port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-1553ee88-playtest-2026-10-11/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-1553ee88-playtest-2026-10-11",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-1553ee88-playtest-2026-10-11 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-1553ee88-playtest-2026-10-11/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-1553ee88-playtest-2026-10-11",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-first-2026-10-11 — docs/checkpoints/2026-10-11-ranged-attack",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-first-2026-10-11/docs/checkpoints/2026-10-11-ranged-attack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-first-2026-10-11",
+          "docs/checkpoints/2026-10-11-ranged-attack"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-sync — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-sync/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-sync",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port2-p1 — port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p1/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p1",
+          "port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port2-p2 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p2/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p2",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K2 — port/src/gfx",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K2/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K2",
+          "port/src/gfx"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K3 — tools/weaken",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K3/tools/weaken",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K3",
+          "tools/weaken"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K4 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K4/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K4",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K7 — port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K7/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K7",
+          "port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R1 — tools/mwccgap",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R1/tools/mwccgap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R1",
+          "tools/mwccgap",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R2 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R2/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R2",
+          "tools"
+        ]
+      },
+      {
         "name": "jendo42/ps2sdk-ports@cmake_hyperlink — romfs/tools/genromfs",
         "url": "https://github.com/jendo42/ps2sdk-ports/tree/cmake_hyperlink/romfs/tools/genromfs",
         "keywords": [
@@ -75980,6 +76284,36 @@
           "mrcodechef/libsmb2",
           "share-enum",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xStudio",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {
