@@ -20,16 +20,19 @@ repository:
   defaultBranch: rollback
   stars: 1
   forks: 0
-  lastCommit: '2026-11-24T07:39:23Z'
+  lastCommit: '2026-12-02T17:44:16Z'
 latestRelease:
-  tag: v0.3.2
-  name: Mawarunco v0.3.2
-  publishedAt: '2026-11-24T07:39:25Z'
-  url: 'https://github.com/rmikorow/mawarunco/releases/tag/v0.3.2'
+  tag: v0.5.7
+  name: Mawarunco v0.5.7
+  publishedAt: '2026-12-02T17:44:25Z'
+  url: 'https://github.com/rmikorow/mawarunco/releases/tag/v0.5.7'
 activity:
-  lastSynchronized: '2026-11-25T10:29:56.665Z'
+  lastSynchronized: '2026-12-06T07:33:45.253Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d6834c9a85f87ea3f8cd2a730b0d3fb93ad778e52681002ba5bf969412341c39"
+    releasesEtag: W/"9ae0c296fa71084132237d3e2f6bd8123471af81b74be14f2bc58a52f2a897a4"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95
@@ -45,5 +48,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

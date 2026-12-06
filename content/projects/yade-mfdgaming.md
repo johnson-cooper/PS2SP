@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 75
-  forks: 5
+  stars: 76
+  forks: 4
   lastCommit: '2026-09-23T23:13:16Z'
 latestRelease:
   tag: v1.0.7
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-03-06T07:36:20Z'
   url: 'https://github.com/MFDGaming/YADE/releases/tag/v1.0.7'
 activity:
-  lastSynchronized: '2026-11-13T08:00:41.671Z'
+  lastSynchronized: '2026-12-06T07:35:27.529Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98458c26ed0bf83ae15c016b18a450a7cbc854f71c0a191f37bd2f52ab97fcd9"
-    releasesEtag: W/"56e7d9d61e9f86e082edcb7f879954c242d813a9e00487e3728889ab6002c1d1"
+    repoEtag: W/"70ade7889215b4f046545fa3ccbf37ac8172a0e2d62849d68aa7329765207c00"
+    releasesEtag: W/"f353021d1589010628d50aac698a518df0a49442ea070a0f8893b5c0fbb96049"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

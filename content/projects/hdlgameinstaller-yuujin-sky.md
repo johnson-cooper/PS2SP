@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T07:58:31.883Z'
+  lastSynchronized: '2026-12-06T07:33:28.607Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1bcf2c70743cd974816c974e309b5bfa243b13b9f82f342740493511ab8ff48e"
-    releasesEtag: '"ea309585b6b8442e7810a76617111cc17158ad521089cd847cf67a401c489fcb"'
+    repoEtag: W/"9e871f2867460d051cc1c7be9dc2631f8d7b9f60cc8ae244fff111f003c47095"
+    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
 discovery:
   method: 'fork-network:ps2homebrew/HDLGameInstaller'
   confidence: 95

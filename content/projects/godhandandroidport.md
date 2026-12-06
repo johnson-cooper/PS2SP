@@ -19,28 +19,28 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: owaissseeee/GodHandAndroidPort
+  repository: owaissseeee/godhand-android-port
   repositoryId: '1433592999'
   url: 'https://github.com/owaissseeee/GodHandAndroidPort'
 repository:
   archived: false
   defaultBranch: master
-  stars: 16
-  forks: 3
-  lastCommit: '2026-11-05T10:38:09Z'
+  stars: 33
+  forks: 4
+  lastCommit: '2026-11-27T22:44:01Z'
 latestRelease:
-  tag: Beta
-  name: GodHandAndroid v1.0.0
-  publishedAt: '2026-10-25T20:28:59Z'
-  url: 'https://github.com/owaissseeee/GodHandAndroidPort/releases/tag/Beta'
+  tag: v2.3
+  name: GodHandAndroid - v2.3
+  publishedAt: '2026-11-27T22:14:41Z'
+  url: 'https://github.com/owaissseeee/godhand-android-port/releases/tag/v2.3'
 activity:
   lastChecked: '2026-10-25T21:14:42.242Z'
-  lastSynchronized: '2026-11-13T07:58:29.495Z'
+  lastSynchronized: '2026-12-06T07:33:26.121Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8e1694e108bb9618ca32822454737fb67655e341909f54214dbb40f83dd76ecb"
-    releasesEtag: W/"5eb3d338eec1174752df65cb3eaa2dda05e82ac9cb236e05357be8980b2f69fc"
+    repoEtag: W/"97cc12f05bb4ad2dc69b064e5742e5241cb1bf7796b7c802e703f13c703d9b0a"
+    releasesEtag: W/"1c0c055a00e156f822af041c24dbdc89b3c28fa1ffe204eb2103a7fee5054b18"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -24,20 +24,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-12T21:27:23Z'
+  lastCommit: '2026-11-30T20:02:25Z'
 latestRelease:
-  tag: v0.4.0
-  name: Version 0.4.0
-  publishedAt: '2026-11-12T21:27:37Z'
-  url: 'https://github.com/Knaidev/nfsu-archipelago/releases/tag/v0.4.0'
+  tag: v0.5.0
+  name: Version 0.5.0
+  publishedAt: '2026-11-30T20:02:28Z'
+  url: 'https://github.com/Knaidev/nfsu-archipelago/releases/tag/v0.5.0'
 activity:
   lastChecked: '2026-11-12T22:52:52.287Z'
-  lastSynchronized: '2026-11-13T07:58:58.049Z'
+  lastSynchronized: '2026-12-06T07:33:51.944Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98defdb667311b7bdc270bfb619efda016ef49df948801f2a8e03c9de7b7aaf5"
-    releasesEtag: W/"135df9b9f87206099227ad0a5977b8267dd82de6321afc8d4a7be370183d2a2b"
+    repoEtag: W/"cd0b0ac29f9822be9a808dcc7e46dc295550978cb04b7e1af24c93a4a18e25dc"
+    releasesEtag: W/"f3ef60ce1f00d9d62c579beb53b0818e4981eaaaa4cf8498ead6eb202cf5e0ec"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

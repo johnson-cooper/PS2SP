@@ -18,22 +18,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 25
-  forks: 9
-  lastCommit: '2026-11-13T01:50:56Z'
+  stars: 28
+  forks: 11
+  lastCommit: '2026-12-01T20:44:22Z'
 latestRelease:
-  tag: v3.0.0-rev3
-  name: Simple-Media-System v3.0.0-rev3
-  publishedAt: '2026-11-12T20:04:05Z'
+  tag: v3.0.0-rev4
+  name: Simple-Media-System v3.0.0-rev4
+  publishedAt: '2026-11-25T16:51:28Z'
   url: >-
-    https://github.com/NathanNeurotic/Simple-Media-System/releases/tag/v3.0.0-rev3
+    https://github.com/NathanNeurotic/Simple-Media-System/releases/tag/v3.0.0-rev4
 activity:
-  lastSynchronized: '2026-11-13T08:00:32.199Z'
+  lastSynchronized: '2026-12-06T07:35:18.387Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c973a1971ca112f7877c200006e5e5e712b87c101a4f83c461bc821562e3958c"
-    releasesEtag: W/"9d824190f0263f3610ee8c26a55d06676dbd4449702a7651eaf6b48e5d25ce54"
+    repoEtag: W/"c3ea5ee8d1bcbfb4eea1df2c04b0faab7a702cf5f9d63ac3761f20cda67b0017"
+    releasesEtag: W/"6318527905b8fd5613d47f72fc843fdb99fa04c5481681040315044a5a3a0a81"
 discovery:
   method: curated-owner
   confidence: 100

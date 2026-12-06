@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T11:35:27.480Z'
+  lastSynchronized: '2026-12-06T07:35:23.069Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6e05f0270cceec0a781f03a432f36c6b2bd3445e4fe5943870bde1628e3cb8e1"
+    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
 discovery:
   method: 'fork-network:yanm1103/War_of_the_Monsters_recomp'
   confidence: 95
@@ -50,5 +53,4 @@ relationships:
   forkOf: yanm1103/War_of_the_Monsters_recomp
   source: yanm1103/War_of_the_Monsters_recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

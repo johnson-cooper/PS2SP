@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-12-12T17:26:53Z'
   url: 'https://github.com/pcm720/nhddl-psu/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-13T07:59:00.550Z'
+  lastSynchronized: '2026-12-06T07:33:54.010Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18fed85ffc677307a7c8078722ae2afc49fc7ae8a0b427ec4efda42aa890e2b1"
-    releasesEtag: W/"314a49baee44fa638d3be65eee78496388bd406e3f1c7297c7e652ad2b84762d"
+    repoEtag: W/"9af6fd9209534f0211a6e004dad6c164198e048e965b39690faffd50e9582e61"
+    releasesEtag: W/"c51f5b7126212450dfdab3577b5ae3726e0e3909030e65d67f103d0f7612e053"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

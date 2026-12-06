@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2025-02-22T13:53:02Z'
+  lastCommit: '2026-12-01T00:41:50Z'
 latestRelease:
-  tag: popstarter
-  name: MMCE Driver for POPStarter
-  publishedAt: '2025-02-07T17:21:45Z'
-  url: 'https://github.com/israpps/mmceman/releases/tag/popstarter'
+  tag: latest
+  name: Latest mmceman IRX driver
+  publishedAt: '2026-12-01T00:41:52Z'
+  url: 'https://github.com/israpps/mmceman/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-13T07:58:50.713Z'
+  lastSynchronized: '2026-12-06T07:33:45.884Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"366ba4bc8f0c0c18595598bef5533f4075f4b03c796e81a5a36979fb119f2f47"
-    releasesEtag: W/"1ba4a9dbe3243f464009c311fcc2a7b2f824728801ae68c1dc025c6f0c343a91"
+    repoEtag: W/"19f96caf258926e58fd839469ca17ccfb194f35d57c4606ad718c8ee48abc9d0"
+    releasesEtag: W/"3e8d48b00d684bac964c8681b99e9ea7baef86545a589b597dd87ac13b6daf43"
 discovery:
   method: 'fork-network:ps2-mmce/mmceman'
   confidence: 100

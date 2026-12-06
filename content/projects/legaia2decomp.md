@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 7
   forks: 0
-  lastCommit: '2026-11-12T22:01:36Z'
+  lastCommit: '2026-11-28T12:09:56Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T07:58:44.385Z'
+  lastSynchronized: '2026-12-06T07:33:39.588Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41da0f43e3a4aa0edd576d2b3a6a41190a4fa7fe8e295da224ff37c65020ba02"
-    releasesEtag: '"ea309585b6b8442e7810a76617111cc17158ad521089cd847cf67a401c489fcb"'
+    repoEtag: W/"0707f7762e4893e796ce28b17983387defb30cfa70de4f1419be25b6df8107c5"
+    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

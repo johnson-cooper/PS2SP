@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
-  forks: 0
-  lastCommit: '2026-11-10T18:58:54Z'
+  stars: 13
+  forks: 1
+  lastCommit: '2026-11-15T18:47:43Z'
 latestRelease:
-  tag: v1.0.16
-  name: AETHER AR 1.0.16
-  publishedAt: '2026-11-10T18:58:58Z'
-  url: 'https://github.com/AETHER-AR/aether-ar/releases/tag/v1.0.16'
+  tag: v1.0.17
+  name: AETHER AR 1.0.17
+  publishedAt: '2026-11-15T18:47:46Z'
+  url: 'https://github.com/AETHER-AR/aether-ar/releases/tag/v1.0.17'
 activity:
-  lastSynchronized: '2026-11-13T07:58:02.058Z'
+  lastSynchronized: '2026-12-06T07:32:57.783Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7efee6014fddc18a742fb9d7a8daf849b9d74748bfc4031d9100dee63ca44d5f"
-    releasesEtag: W/"aa7568917de9eae033516736ec21648686e7eae8da8f7539f36a4c8b88a6da65"
+    repoEtag: W/"31160313ddef1b1452afc3d287fa54dfa1fe6d82b34572f02726a0d9aa66efed"
+    releasesEtag: W/"5fe6a5679a8eed58c1e85589c17b1cd97991047de7466800d9d8c341de3449bb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

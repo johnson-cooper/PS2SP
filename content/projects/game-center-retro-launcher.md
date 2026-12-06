@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 1
-  lastCommit: '2026-11-03T10:13:56Z'
+  lastCommit: '2026-12-01T15:46:28Z'
 latestRelease:
-  tag: v0.2.0
-  name: Game Center 0.2.0
-  publishedAt: '2026-09-29T02:25:06Z'
-  url: 'https://github.com/2ez4gcx/game-center-retro-launcher/releases/tag/v0.2.0'
+  tag: v0.5.0
+  name: v0.5.0
+  publishedAt: '2026-11-30T09:46:09Z'
+  url: 'https://github.com/2ez4gcx/game-center-retro-launcher/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-11-13T07:58:25.977Z'
+  lastSynchronized: '2026-12-06T07:33:21.659Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"907fe4fdd8555118fade3f068e98270f8a38fed0b5391b7e4a28899b58d1dd83"
-    releasesEtag: W/"79730d41251b61f932d257858ad4846ccdc5a429a5da2ec5d8d180dc5ba6171f"
+    repoEtag: W/"50e3bd269e4517589691cdbe69c7e20741e3eca1b9197c99314f6da38a6ee738"
+    releasesEtag: W/"8139a79d7b03d081bb830ca0e9b4ea6e04f14ea0e4b06426bf99fc136b6eff2b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

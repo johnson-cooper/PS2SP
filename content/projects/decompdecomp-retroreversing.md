@@ -23,21 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 7
-  forks: 0
-  lastCommit: '2026-11-13T01:27:18Z'
+  stars: 14
+  forks: 4
+  lastCommit: '2026-12-06T01:04:58Z'
 latestRelease:
-  tag: v1.0.9-rr.2
-  name: decompdecomp v1.0.9-rr.2 — RetroReversing fork
-  publishedAt: '2026-11-08T17:10:55Z'
-  url: 'https://github.com/RetroReversing/decompdecomp/releases/tag/v1.0.9-rr.2'
+  tag: v1.0.14-rr.1
+  name: null
+  publishedAt: '2026-11-26T16:08:06Z'
+  url: 'https://github.com/RetroReversing/decompdecomp/releases/tag/v1.0.14-rr.1'
 activity:
-  lastSynchronized: '2026-11-13T07:58:16.517Z'
+  lastSynchronized: '2026-12-06T07:33:12.613Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a39971f9a25f786aa96c5f2d32d4e5d2613deb67097408150cbd6699174a468"
-    releasesEtag: W/"9f2d2fca89f69f3786e65612bd4f650594d3a2454e1968fb3b4d1c1179717d9f"
+    repoEtag: W/"81cfe8d14e78ed5b1e8796a13a3641fe1b5a465ec153467dd7033e8ae883d8de"
+    releasesEtag: W/"1aa9aaaaff96e5515b8edac906b8f646d26f38c3f761ad5141076da0f7315dd2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

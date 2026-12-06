@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Sploters/Lombyte/releases/tag/toolchain-src'
 activity:
   lastChecked: '2026-10-14T14:03:13.565Z'
-  lastSynchronized: '2026-11-13T07:58:50.092Z'
+  lastSynchronized: '2026-12-06T07:33:44.653Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6e5c685cfeaa75160a00dc3b9fca0b552f7e589020fab971e7b685a328f527be"
-    releasesEtag: W/"4f7390550006f1bb61c166a221c1f11784e86cdf23099167b415c08de3a0aade"
+    repoEtag: W/"1948349bbb837cd44787b881a7258456df9cbb1e8d6c3c462e256b07ef90dca4"
+    releasesEtag: W/"6171ca9e6354ea99c92eaf2dea314b7cfe8c303436e3619157bf637ccd5e6b71"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

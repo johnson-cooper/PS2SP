@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/HamzaElgabry/PS2-emulator-texture-convertor--to-work-on-nethersx2/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-13T07:59:47.021Z'
+  lastSynchronized: '2026-12-06T07:34:37.400Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0abb881433d6c6ab1f63b305f281d6d0bca67b9166cebe9a03f12f96bdc8030b"
-    releasesEtag: W/"3ee5b421b060ee943ffc90abbdad46acf15d24bca4549038c1c17313f7e9252c"
+    repoEtag: W/"bed3f7e65a3c23a7ffd8d59c8abf3d4ee89980da6aea07cac51f86dd22d20f74"
+    releasesEtag: W/"7428e7b411ab075b8f625e8316737aff60664db8c23da1ab19345098c057f106"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

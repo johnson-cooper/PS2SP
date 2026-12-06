@@ -23,22 +23,25 @@ homepage: null
 source:
   provider: github
   repository: Drummas/gow-native-pc
-  repositoryId: '1456957205'
+  repositoryId: '1459432198'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-13T19:58:32Z'
+  lastCommit: '2026-11-17T15:39:24Z'
 latestRelease:
-  tag: v1.0.0
-  name: Initial release
-  publishedAt: '2026-11-13T19:58:32Z'
-  url: 'https://github.com/Drummas/gow-native-pc/releases/tag/v1.0.0'
+  tag: v0.7.2
+  name: v0.7.2
+  publishedAt: '2026-11-17T15:39:24Z'
+  url: 'https://github.com/Drummas/gow-native-pc/releases/tag/v0.7.2'
 activity:
-  lastSynchronized: '2026-11-13T23:55:51.512Z'
+  lastSynchronized: '2026-12-06T07:33:26.669Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"db1afbabf01c0e2e216dce7812b332f5ae4d5c871cd3cb27229df8b7ed569b2e"
+    releasesEtag: W/"98c7a7a71e510a5a11061a248a46bf27836b9fae2c3537d606685145706ef006"
 discovery:
   method: 'fork-network:Vnnc1/gow-native-pc'
   confidence: 95
@@ -55,5 +58,4 @@ relationships:
   forkOf: Vnnc1/gow-native-pc
   source: Vnnc1/gow-native-pc
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

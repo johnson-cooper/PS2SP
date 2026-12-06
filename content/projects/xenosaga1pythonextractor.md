@@ -17,28 +17,26 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: LinuxJessi/Xenosaga1PythonExtractor
+  repository: JessiGodsibb/Xenosaga1PythonExtractor
   repositoryId: '1294237602'
 repository:
   archived: false
   defaultBranch: main
   stars: 3
   forks: 1
-  lastCommit: '2026-11-04T02:46:55Z'
+  lastCommit: '2026-12-01T16:08:18Z'
 latestRelease:
-  tag: v1.2.1
-  name: >-
-    v1.2.1 — movies on a black bar, overlay strings and battle font in the
-    bundles
-  publishedAt: '2026-10-15T17:29:36Z'
-  url: 'https://github.com/LinuxJessi/Xenosaga1PythonExtractor/releases/tag/v1.2.1'
+  tag: v1.4.0
+  name: 'v1.4.0 — see a line in the game, models that move'
+  publishedAt: '2026-12-01T16:26:00Z'
+  url: 'https://github.com/JessiGodsibb/Xenosaga1PythonExtractor/releases/tag/v1.4.0'
 activity:
-  lastSynchronized: '2026-11-13T08:00:40.288Z'
+  lastSynchronized: '2026-12-06T07:35:26.485Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b95338af5bb5fa4435bf4d6fc0ed62c981e4b91c393706201453551271925aa3"
-    releasesEtag: W/"082dd45f02ff6520b3d7cac03d0eb53c4755f217d96f643194e9cc93ca284579"
+    repoEtag: W/"08d586fa1a81165c27201149c8d644778269ae03a40d090490f1dafd8c2a723d"
+    releasesEtag: W/"ed570ae47e59817de308be53b75020cca4b215e66f095a5dc3b87b4caaa84613"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

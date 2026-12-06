@@ -37,12 +37,12 @@ latestRelease:
   url: >-
     https://github.com/Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo/releases/tag/continuous
 activity:
-  lastSynchronized: '2026-11-13T08:00:34.062Z'
+  lastSynchronized: '2026-12-06T07:35:20.027Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"65ae52747623cb24791033ea048b52b1bf9ca5572a2bea60a292df757098ed6f"
-    releasesEtag: W/"31f5b45f51cfe744ceab02d0832284c5720e52e0e2d4225997838ea3980c54fa"
+    repoEtag: W/"a1d4d8fbe0e3d3b26a24945356c36a45e80fd05ac6d6e1625d462e369efb93be"
+    releasesEtag: W/"1f95db46167262047dbc1a5c693d3fa301ad1ebd12f9dbcc0d394d99fad8d8eb"
 discovery:
   method: 'fork-network:itsveenee/SNESticleAurora'
   confidence: 100

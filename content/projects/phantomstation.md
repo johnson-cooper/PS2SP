@@ -12,7 +12,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-2.0
 homepage: null
 source:
   provider: github
@@ -24,20 +24,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-10T13:27:08Z'
+  lastCommit: '2026-12-04T20:12:52Z'
 latestRelease:
-  tag: v1.0.8
-  name: PhantomStation 1.0.8 — version de test
-  publishedAt: '2026-11-09T17:59:52Z'
-  url: 'https://github.com/NovalysDev/PhantomStation/releases/tag/v1.0.8'
+  tag: v1.0.10
+  name: PhantomStation 1.0.10 — Test release / Version de test
+  publishedAt: '2026-11-27T11:12:16Z'
+  url: 'https://github.com/NovalysDev/PhantomStation/releases/tag/v1.0.10'
 activity:
   lastChecked: '2026-11-02T15:20:22.952Z'
-  lastSynchronized: '2026-11-13T07:59:33.945Z'
+  lastSynchronized: '2026-12-06T07:34:24.559Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ebc414e420a8a198d0739191f49f42cd0c2b2d0bc6f9a0f9f5e272453e7dc089"
-    releasesEtag: W/"9057a5fa0e0539dd23401ced3c9e3a17b830fa6e17adb7920e306c16241c0de9"
+    repoEtag: W/"6d5e53400185f11c0a3154af568535090396f35dc198c0c8e40a4785978a3a6c"
+    releasesEtag: W/"0c418502d757fcc73e98351f55dbb7caa77ce63750aa8ce935f365e27ff5cbb3"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

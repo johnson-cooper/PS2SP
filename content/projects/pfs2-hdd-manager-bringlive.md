@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T20:55:22.739Z'
+  lastSynchronized: '2026-12-06T07:34:24.048Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"57ca2a15b2be69d90722b346938495e7993a61f4340c5908fc565ad37eed6a65"
+    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
 discovery:
   method: 'fork-network:GDX-X/PFS2-HDD-Manager'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: GDX-X/PFS2-HDD-Manager
   source: GDX-X/PFS2-HDD-Manager
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
