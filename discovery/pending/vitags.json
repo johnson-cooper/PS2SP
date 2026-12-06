@@ -1,0 +1,16 @@
+{
+  "repository": "Shrxmy/vitaGS",
+  "repositoryId": "1486035385",
+  "url": "https://github.com/Shrxmy/vitaGS",
+  "description": "Direct hardware-accelerated PlayStation 2 Graphics Synthesizer (sceGxm) + ARMv7 NEON VU runtime for PS Vita",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-06T18:16:32.202Z",
+  "checkedAt": "2026-12-06T18:16:32.202Z"
+}

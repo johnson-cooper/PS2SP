@@ -1,0 +1,16 @@
+{
+  "repository": "Shrxmy/recomp-trace",
+  "repositoryId": "1486001751",
+  "url": "https://github.com/Shrxmy/recomp-trace",
+  "description": "Hybrid trace-guided static recompilation bridge & cold-path fallback runtime for retro consoles (PS2, GameCube/Wii)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-06T18:16:32.202Z",
+  "checkedAt": "2026-12-06T18:16:32.202Z"
+}

@@ -1,16 +1,16 @@
 {
-  "repository": "the-chiic/ps2",
-  "repositoryId": "1475514906",
-  "url": "https://github.com/the-chiic/ps2",
-  "description": null,
-  "score": 85,
+  "repository": "Tape-Out/ps2",
+  "repositoryId": "1360075905",
+  "url": "https://github.com/Tape-Out/ps2",
+  "description": "PS/2 keyboard and mouse interface",
+  "score": 80,
   "evidence": [
-    "repository name explicitly identifies PS2",
-    "README explicitly mentions PlayStation 2"
+    "PS2-specific topic",
+    "repository name explicitly identifies PS2"
   ],
   "origin": "incremental:ps2 in:name,description",
-  "maturity": "active-wip",
+  "maturity": "active-unreleased",
   "fork": null,
-  "discoveredAt": "2026-11-28T14:32:08.474Z",
-  "checkedAt": "2026-11-28T14:32:08.474Z"
+  "discoveredAt": "2026-12-06T18:16:32.202Z",
+  "checkedAt": "2026-12-06T18:16:32.202Z"
 }
