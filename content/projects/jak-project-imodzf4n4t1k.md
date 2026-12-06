@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T00:58:58.609Z'
+  lastSynchronized: '2026-12-06T00:05:09.348Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41052fe892e4994c0167b9d16ccfaeb9b18b2770d30cdc63fc0f958d95103ccc"
-    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
+    repoEtag: W/"609515b1d02e9bc73f7173c6241cfe793651fe106f026e6da54a9d01f33839d5"
+    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

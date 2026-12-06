@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-08-15T23:08:45Z'
   url: 'https://github.com/GDX-X/Universal-PS-X-Serial-ID/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-12-05T01:01:13.710Z'
+  lastSynchronized: '2026-12-06T00:07:26.755Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc9d01d129247f1c16a8c6c2a825772e3e87b01ca856f5f9e78c2f81011e49c7"
-    releasesEtag: W/"adcd4d5efb5910ccffe51d9e094eb3d5e786ab0d140caa38bba59afb52761653"
+    repoEtag: W/"0fccdddfd106294ef03b923f614cdb71e7367d132a8592cb3c503f532778b2d9"
+    releasesEtag: W/"9e5090d41c3176e99c3cb0b9b7d5403e00ee0fca21d4705ebff9b187d5b91c1e"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

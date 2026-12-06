@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T01:01:07.936Z'
+  lastSynchronized: '2026-12-06T00:07:21.097Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d766cd7f6b9c55e0be50387ff7afb86917b82c13a1f25540d15670c59a58b690"
-    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
+    repoEtag: W/"5acd2e3e0662a776d7deaff31aa6345b7482dbfbd8359268a0a20f6942475f16"
+    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
 discovery:
   method: 'fork-network:developersu/Tihwin'
   confidence: 95

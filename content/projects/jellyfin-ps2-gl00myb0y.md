@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T00:59:03.333Z'
+  lastSynchronized: '2026-12-06T00:05:14.486Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d38b3d9e46c0235bb32ace2e59e4a4b2118212e56831271f58528aa9cac5ea0e"
-    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
+    repoEtag: W/"732689db4ab5c04a40e3797f0c2880c5b9b93b8bf7edaf1ac688b3db61609b4c"
+    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
 discovery:
   method: 'fork-network:jimmyBizMobile/jellyfin-ps2'
   confidence: 100

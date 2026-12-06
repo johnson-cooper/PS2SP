@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/moistman42069/RatchetAndClank-Quest-VR/releases/tag/v0.1.26
 activity:
   lastChecked: '2026-11-02T06:50:33.516Z'
-  lastSynchronized: '2026-12-05T01:00:55.942Z'
+  lastSynchronized: '2026-12-06T00:07:08.764Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"00475f168413956d76d5d25d2a6cdc090b697ec1b28be588cade6a0bab76f0b3"
-    releasesEtag: W/"d51d4d4013cc980b6140438885a4aa6bd725dff3dff19192f14db8b0910c2871"
+    repoEtag: W/"6d04565257a2c58a4f14c2163d5461b42b23049b4e676acbe19f9f645f12cf52"
+    releasesEtag: W/"e863ce5a2c4ec038eed54ff50ef7098c86da8f23b18d7206fc3a52eeaa257109"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

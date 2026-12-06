@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure/releases/tag/0.5.0
 activity:
-  lastSynchronized: '2026-12-05T01:00:57.106Z'
+  lastSynchronized: '2026-12-06T00:07:10.272Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"01e833a36d67ab9979eb837debaac6a85f988d244a3de3729c9f053d7f116756"
-    releasesEtag: W/"19ebe6b333125a8763c73dff50fb3ece4e0a248401f8713a0218483b3c206bab"
+    repoEtag: W/"bc65ea980ae9079665353a0943456b894e3099345687f637d4dabc754ee35c68"
+    releasesEtag: W/"9a7da9ca6d274405d7188cedd824d843e87c0317ada16c84fbafeb21a90fe360"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

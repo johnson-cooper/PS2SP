@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-09T21:20:03Z'
   url: 'https://github.com/WizzardSK/armsx2-libretro/releases/tag/android-test'
 activity:
-  lastSynchronized: '2026-12-05T00:58:27.122Z'
+  lastSynchronized: '2026-12-06T00:04:36.137Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"884d04877e4d14d7b946c84169a71f44ebc3274f5355b9a59a97a8fa1ae54193"
-    releasesEtag: W/"3c953993c6d2fd5bc6ddb4b6bad3f567bb12e3f76f1bec984561559a8803924c"
+    repoEtag: W/"beaf03174359fc22d35289b36f7ec6ab58b4fc4bd2b8730aff47c18b57d42372"
+    releasesEtag: W/"46013ad8cf79d28f5262d5f3161af908034aaadd29d071b321d7b3bf22f9c832"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

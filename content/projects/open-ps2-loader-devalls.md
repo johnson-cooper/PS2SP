@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-06-04T16:32:19Z'
   url: 'https://github.com/devalls/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-05T00:59:22.723Z'
+  lastSynchronized: '2026-12-06T00:05:34.737Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ff53953fddd37c3ad7939696760f2ebd6b53b4f12aa80c182b93a979bd132165"
-    releasesEtag: W/"872efd3e1dd70505de5f30ea073e619c88d39679c5c59d666dc861de2f486a33"
+    repoEtag: W/"e2347dc0000c8d647c8e14fb6d139ba0f4177d2686dd3acf0b9ec3f72d54550b"
+    releasesEtag: W/"0dfcee492619178aad44779cc9c4e99420d556205633a4bb7af5cf24fe9115f0"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

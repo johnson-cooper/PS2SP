@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T00:59:04.427Z'
+  lastSynchronized: '2026-12-06T00:05:15.721Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4be251d981ca63d27fe872b5f4bc116e8323d0b98d3c012c4d3476465a10a42f"
-    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
+    repoEtag: W/"738f251b5d6aee4ffcd7dfb6dc211ed97cc50499c27c6c02a5e4838cba2d04b5"
+    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
 discovery:
   method: 'fork-network:ps2homebrew/LbFn'
   confidence: 95

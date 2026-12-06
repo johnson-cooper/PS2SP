@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T01:00:51.983Z'
+  lastSynchronized: '2026-12-06T00:07:04.469Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd08686c8effe183005d4bb9f83b864ca8df70a73ee7605ddddf896b42dc63c2"
-    releasesEtag: '"67b6e5e0a155a5651a525da95633e1f03709f41b7ff5a2fd60420ff10cac562d"'
+    repoEtag: W/"4129f84dbb54b8b41d52914a7bf1f0c170d8004db4c24235f2c6b4615e694ec8"
+    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
 discovery:
   method: 'fork-network:saildot4k/R3CONFIGURATOR'
   confidence: 100

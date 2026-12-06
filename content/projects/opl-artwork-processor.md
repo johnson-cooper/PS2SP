@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-03-14T23:03:18Z'
   url: 'https://github.com/Badzolini/opl-artwork-processor/releases/tag/2025-03-14'
 activity:
-  lastSynchronized: '2026-12-05T00:59:31.881Z'
+  lastSynchronized: '2026-12-06T00:05:44.249Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b62e0d1ed7fd88af7e00689b28b4508af9dd972449cc005e25e48d0768cf29e3"
-    releasesEtag: W/"e63319ad2d1d421084698a3e5d1ecc718bae56e35817da5a3a1ce3488a78743c"
+    repoEtag: W/"221a178611c083b45b43ae8f9c5efa74313ab55f7abc16439993958dc068ab15"
+    releasesEtag: W/"591e5f619a44d0bab07b8b6a22a18882f965fc9722b01138c9e4fa00eb632a13"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100
