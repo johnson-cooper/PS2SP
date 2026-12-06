@@ -1,0 +1,16 @@
+{
+  "repository": "otavix010/tekken-5-pc",
+  "repositoryId": "1468773235",
+  "url": "https://github.com/otavix010/tekken-5-pc",
+  "description": "Port nativo do Tekken 5 (PS2) para PC, gerado a partir da sua ISO",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-06T01:15:11.752Z",
+  "checkedAt": "2026-12-06T01:15:11.752Z"
+}

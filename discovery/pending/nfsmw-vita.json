@@ -1,0 +1,16 @@
+{
+  "repository": "WarrodSequen/nfsmw-vita",
+  "repositoryId": "1169608903",
+  "url": "https://github.com/WarrodSequen/nfsmw-vita",
+  "description": "Play Need for Speed: Most Wanted (PS2 Black Edition) on PS Vita with this unofficial port—bring your own legal game copy.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"ps2 port\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-06T01:15:11.752Z",
+  "checkedAt": "2026-12-06T01:15:11.752Z"
+}
