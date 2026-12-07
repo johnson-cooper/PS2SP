@@ -1,0 +1,16 @@
+{
+  "repository": "saildot4k/ps2modchiptutorials",
+  "repositoryId": "933441645",
+  "url": "https://github.com/saildot4k/ps2modchiptutorials",
+  "description": "PS2 Modchip Tutorials",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-07T00:39:59.201Z",
+  "checkedAt": "2026-12-07T00:39:59.201Z"
+}
