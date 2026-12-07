@@ -5100,6 +5100,19 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp — branch: dot/continue-dds-20261030",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/continue-dds-20261030",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "dot/continue-dds-20261030"
+        ]
+      },
+      {
         "name": "memecode/libsmb2 — branch: master",
         "url": "https://github.com/memecode/libsmb2/tree/master",
         "keywords": [
@@ -13316,6 +13329,21 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/mcemu",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/mcemu"
+        ]
+      },
+      {
         "name": "adlt3ch/FreeMcBoot-Installer@master — installer_res/1964/INSTALL/APPS",
         "url": "https://github.com/adlt3ch/FreeMcBoot-Installer/tree/master/installer_res/1964/INSTALL/APPS",
         "keywords": [
@@ -16615,6 +16643,36 @@
           "ALIBASIM2006518/Open-PS2-Loader",
           "v1.1.z",
           "modules/mcemu"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
         ]
       },
       {
@@ -74416,6 +74474,36 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds-followup-20261029 — src/dds1/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-followup-20261029/src/dds1/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-followup-20261029",
+          "src/dds1/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds1-prompt-20261029 — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds1-prompt-20261029/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds1-prompt-20261029",
+          "src/dds2/game"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@fix/production-exact-report — docs",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/fix/production-exact-report/docs",
         "keywords": [
@@ -74491,6 +74579,21 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@pim/dds2-atlas-glyph-20261022-0839 — docs/compiler-evidence/scalar-alias",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/dds2-atlas-glyph-20261022-0839/docs/compiler-evidence/scalar-alias",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "pim/dds2-atlas-glyph-20261022-0839",
+          "docs/compiler-evidence/scalar-alias"
+        ]
+      },
+      {
         "name": "mehrab-shafae/myMCpp@master — 3rdparty/glm/test",
         "url": "https://github.com/mehrab-shafae/myMCpp/tree/master/3rdparty/glm/test",
         "keywords": [
@@ -74548,6 +74651,21 @@
           "meisei4/ps2gl",
           "pvc_no_lights",
           "examples/nehe/lesson03"
+        ]
+      },
+      {
+        "name": "MerchantISO/Open-PS2-Loader@master — pc/genvmc",
+        "url": "https://github.com/MerchantISO/Open-PS2-Loader/tree/master/pc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MerchantISO/Open-PS2-Loader",
+          "master",
+          "pc/genvmc"
         ]
       },
       {
@@ -117787,7 +117905,38 @@
         ]
       },
       {
-        "name": "allkern/iris@iop-cached — submodule: deps/implot",
+        "name": "belek666/ps2sdk-ports@xz — submodule: xz",
+        "url": "https://git.tukaani.org/xz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "belek666/ps2sdk-ports",
+          "xz",
+          "xz",
+          "https://git.tukaani.org/xz.git"
+        ]
+      },
+      {
+        "name": "meisei4/raylib4PlayStation2@test_branch — submodule: ps2gl",
+        "url": "https://github.com/ps2dev/ps2gl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "meisei4/raylib4PlayStation2",
+          "main",
+          "ps2gl",
+          "https://github.com/ps2dev/ps2gl.git",
+          "test_branch"
+        ]
+      },
+      {
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/implot",
         "url": "https://github.com/epezent/implot",
         "keywords": [
           "PS2",
@@ -117817,38 +117966,8 @@
           "zay448345045/iris-emu",
           "vu-cached",
           "Ziemas/eegs",
-          "iop-thread-display"
-        ]
-      },
-      {
-        "name": "belek666/ps2sdk-ports@xz — submodule: xz",
-        "url": "https://git.tukaani.org/xz",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "belek666/ps2sdk-ports",
-          "xz",
-          "xz",
-          "https://git.tukaani.org/xz.git"
-        ]
-      },
-      {
-        "name": "meisei4/raylib4PlayStation2@test_branch — submodule: ps2gl",
-        "url": "https://github.com/ps2dev/ps2gl",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "meisei4/raylib4PlayStation2",
-          "main",
-          "ps2gl",
-          "https://github.com/ps2dev/ps2gl.git",
-          "test_branch"
+          "iop-thread-display",
+          "mengualp/iris_ps2_emu"
         ]
       },
       {

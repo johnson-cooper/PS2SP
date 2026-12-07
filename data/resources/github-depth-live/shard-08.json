@@ -706,6 +706,19 @@
         ]
       },
       {
+        "name": "alksdesu/Open-PS2-Loader — branch: master",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "alksdesu/Open-PS2-Loader",
+          "master"
+        ]
+      },
+      {
         "name": "allkatran/PSBBN-Definitive-English-Patch — branch: main",
         "url": "https://github.com/allkatran/PSBBN-Definitive-English-Patch/tree/main",
         "keywords": [
@@ -5162,6 +5175,19 @@
           "repository",
           "MegaBitmap/UDPBD-for-XEBP",
           "oldversion-2.5.1.0"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp — branch: pim/dds1-atlas-glyph-20261022-0845",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/dds1-atlas-glyph-20261022-0845",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "pim/dds1-atlas-glyph-20261022-0845"
         ]
       },
       {
@@ -13631,6 +13657,51 @@
           "adeyholar/pcsx2",
           "master",
           "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/iopcore/resetspu",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/iopcore/imgdrv",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/iopcore/resetspu",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/resetspu"
         ]
       },
       {
@@ -74955,6 +75026,21 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/linkage-pr654-verification-20261021 — tools",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/linkage-pr654-verification-20261021/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/linkage-pr654-verification-20261021",
+          "tools"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@dot/verified-dds-matches-20261009 — src/dds1/game",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/verified-dds-matches-20261009/src/dds1/game",
         "keywords": [
@@ -74982,6 +75068,51 @@
           "Megami-Decomps/dds-decomp",
           "kib/message-option-diagnostic-20261009",
           "src/dds1/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@pim/dds2-atlas-glyph-20261022-0839 — docs",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/dds2-atlas-glyph-20261022-0839/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "pim/dds2-atlas-glyph-20261022-0839",
+          "docs"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@sdf-conform — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/sdf-conform/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "sdf-conform",
+          "src/dds2/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@smt3-names — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/smt3-names/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "smt3-names",
+          "src/dds2/game"
         ]
       },
       {
@@ -75027,6 +75158,36 @@
           "meisei4/ps2gl",
           "pvc_no_lights",
           "examples/nehe/lesson05"
+        ]
+      },
+      {
+        "name": "MerchantISO/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/MerchantISO/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MerchantISO/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/bdmevent",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "modules/bdmevent"
         ]
       },
       {
@@ -118229,37 +118390,6 @@
         ]
       },
       {
-        "name": "allkern/iris@iop-cached — submodule: deps/asmjit",
-        "url": "https://github.com/asmjit/asmjit",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "allkern/iris",
-          "iop-cached",
-          "deps/asmjit",
-          "https://github.com/asmjit/asmjit",
-          "master",
-          "FelipeGamingYT/iris-backup",
-          "ioncodes/iris",
-          "KornelHajto/iris",
-          "lazymaster101/iris",
-          "ee-jit",
-          "Link4Electronics/iris",
-          "mingcc5240/iris",
-          "momo-AUX1/iris",
-          "Mrlinkwii/iris",
-          "Xphalnos/iris",
-          "LLVM-CI",
-          "zay448345045/iris-emu",
-          "vu-cached",
-          "Ziemas/eegs",
-          "iop-thread-display"
-        ]
-      },
-      {
         "name": "BrownNPC/MagicBetaClient@master — submodule: external/ogg",
         "url": "https://github.com/libsdl-org/ogg",
         "keywords": [
@@ -118317,6 +118447,38 @@
           "gui-touchups",
           "isofile",
           "model_viewer_cleanup"
+        ]
+      },
+      {
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/asmjit",
+        "url": "https://github.com/asmjit/asmjit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "allkern/iris",
+          "iop-cached",
+          "deps/asmjit",
+          "https://github.com/asmjit/asmjit",
+          "master",
+          "FelipeGamingYT/iris-backup",
+          "ioncodes/iris",
+          "KornelHajto/iris",
+          "lazymaster101/iris",
+          "ee-jit",
+          "Link4Electronics/iris",
+          "mingcc5240/iris",
+          "momo-AUX1/iris",
+          "Mrlinkwii/iris",
+          "Xphalnos/iris",
+          "LLVM-CI",
+          "zay448345045/iris-emu",
+          "vu-cached",
+          "Ziemas/eegs",
+          "iop-thread-display",
+          "mengualp/iris_ps2_emu"
         ]
       },
       {

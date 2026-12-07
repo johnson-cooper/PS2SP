@@ -5100,6 +5100,19 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp — branch: dot/linkage-pr654-verification-20261021",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/linkage-pr654-verification-20261021",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "dot/linkage-pr654-verification-20261021"
+        ]
+      },
+      {
         "name": "MFDGaming/YADE — branch: main-old",
         "url": "https://github.com/MFDGaming/YADE/tree/main-old",
         "keywords": [
@@ -12899,6 +12912,51 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/debug/ioptrap",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/debug/ioptrap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/debug/ioptrap"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@master — modules/hdd/xhdd",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "master",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/iopcore/udnl",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/udnl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/udnl"
+        ]
+      },
+      {
         "name": "adlt3ch/ps2@libretroization — pcsx2/GS/parallel-gs",
         "url": "https://github.com/adlt3ch/ps2/tree/libretroization/pcsx2/GS/parallel-gs",
         "keywords": [
@@ -16273,6 +16331,51 @@
           "alexandreaugustodemoura0-crypto/Open-PS2-Loader",
           "master_old",
           "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/network/SMSTCPIP",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — pc/opl2iso",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/network/SMSTCPIP",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/SMSTCPIP"
         ]
       },
       {
@@ -73880,6 +73983,36 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/continue-dds-20261030 — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/continue-dds-20261030/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/continue-dds-20261030",
+          "src/dds2/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/linkage-pr654-verification-20261021 — docs/compiler-evidence/scalar-alias",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/linkage-pr654-verification-20261021/docs/compiler-evidence/scalar-alias",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/linkage-pr654-verification-20261021",
+          "docs/compiler-evidence/scalar-alias"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@kib/bill-dispatch-frontier-20261006 — src/dds1/game",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/kib/bill-dispatch-frontier-20261006/src/dds1/game",
         "keywords": [
@@ -73907,6 +74040,51 @@
           "meisei4/ps2gl",
           "experimentation_only",
           "examples/nehe/lesson03"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@fix-issue-404 — lib",
+        "url": "https://github.com/memecode/libsmb2/tree/fix-issue-404/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "fix-issue-404",
+          "lib"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@master — examples",
+        "url": "https://github.com/memecode/libsmb2/tree/master/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "master",
+          "examples"
+        ]
+      },
+      {
+        "name": "mengualp/iris_ps2_emu@master — src/iop",
+        "url": "https://github.com/mengualp/iris_ps2_emu/tree/master/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mengualp/iris_ps2_emu",
+          "master",
+          "src/iop"
         ]
       },
       {

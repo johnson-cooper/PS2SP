@@ -4918,6 +4918,32 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp — branch: sdf-conform",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/sdf-conform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "sdf-conform"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp — branch: smt3-names",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/smt3-names",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "smt3-names"
+        ]
+      },
+      {
         "name": "mengualp/iris_ps2_emu — branch: master",
         "url": "https://github.com/mengualp/iris_ps2_emu/tree/master",
         "keywords": [
@@ -13114,6 +13140,66 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/iopcore/cdvdman",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/ds34usb/iop",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/iopcore/cdvdman",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
         "name": "adlt3ch/FreeMcBoot-Installer@master — mbr",
         "url": "https://github.com/adlt3ch/FreeMcBoot-Installer/tree/master/mbr",
         "keywords": [
@@ -16613,6 +16699,111 @@
         ]
       },
       {
+        "name": "AlexKail/Open-PS2-Loader@master — ee_core",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/isofs",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/network/nbns",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/network/nbns",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/nbns"
+        ]
+      },
+      {
         "name": "ALIBASIM2006518/Open-PS2-Loader@main — modules/network/httpclient",
         "url": "https://github.com/ALIBASIM2006518/Open-PS2-Loader/tree/main/modules/network/httpclient",
         "keywords": [
@@ -16670,6 +16861,21 @@
           "alinanonymous/sly1",
           "main",
           "scripts"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — modules/ds34bt/ee",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/ee"
         ]
       },
       {
@@ -73039,6 +73245,36 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds-action-sequence-20261029 — src/dds1/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-action-sequence-20261029/src/dds1/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-action-sequence-20261029",
+          "src/dds1/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/tangent-owner-proof-20261020 — docs",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/tangent-owner-proof-20261020/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/tangent-owner-proof-20261020",
+          "docs"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@kib/billboard-single-validate-20261006 — tools",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/kib/billboard-single-validate-20261006/tools",
         "keywords": [
@@ -73188,6 +73424,21 @@
           "MeowBoy326/tyra-engine",
           "master",
           "tutorials/03-minecraft"
+        ]
+      },
+      {
+        "name": "MerchantISO/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/MerchantISO/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MerchantISO/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
         ]
       },
       {
@@ -115918,7 +116169,95 @@
         ]
       },
       {
-        "name": "BrownNPC/MagicBetaClient@master — submodule: vendored/SDL",
+        "name": "ItsPepperpot/IndustrialPark@master — submodule: RenderWareFile",
+        "url": "https://github.com/igorseabra4/RenderWareFile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "ayaz345/IndustrialPark",
+          "master",
+          "RenderWareFile",
+          "https://github.com/igorseabra4/RenderWareFile",
+          "colinthomas5/IndustrialPark",
+          "Cyb3RGER/IndustrialPark",
+          "IP_as_lib_for_ap",
+          "escape209/IndustrialPark",
+          "cleanup",
+          "HDBSD/IndustrialPark",
+          "igorseabra4/IndustrialPark",
+          "53-texture-export",
+          "59-enemy-simp-plat-flags",
+          "60-backface-culling",
+          "61-change-open-shortcut",
+          "73-vertex-colors",
+          "79-moving-assets-with-gizmo",
+          "anti-aliasing",
+          "github-action-build-fix",
+          "merge",
+          "progress-bar-fix",
+          "randomizer-update",
+          "shell-extensions",
+          "sndi-fix",
+          "vertex-color-toggle",
+          "joeyballentine/IndustrialPark",
+          "transparency-fix",
+          "transparent-exporting-fix",
+          "Muzzarino/IndustrialPark",
+          "patch-1",
+          "Redberd36/IndustrialPark",
+          "seilc/IndustrialPark",
+          "no-rw3-export-fix",
+          "Suprnova/IndustrialPark",
+          "hotfix/default-game-on-import",
+          "main",
+          "taco106/IndustrialPark",
+          "archive-refactor",
+          "select-lkit",
+          "selection-outline",
+          "selection-outline-v2",
+          "utility-toolbar",
+          "utility-toolbar-v2",
+          "ItsPepperpot/IndustrialPark"
+        ]
+      },
+      {
+        "name": "kauhat/bevy-playstation2@vibe-rerac — submodule: svd2rust",
+        "url": "https://github.com/rust-embedded/svd2rust/",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "kauhat/bevy-playstation2",
+          "develop",
+          "svd2rust",
+          "https://github.com/rust-embedded/svd2rust/",
+          "arm",
+          "kauhat-patch-1",
+          "vibe-rerac"
+        ]
+      },
+      {
+        "name": "leap0x7b/Butterscotch@jit — submodule: vendor/sljit",
+        "url": "https://github.com/zherczeg/sljit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "leap0x7b/Butterscotch",
+          "jit",
+          "vendor/sljit",
+          "https://github.com/zherczeg/sljit"
+        ]
+      },
+      {
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/SDL",
         "url": "https://github.com/libsdl-org/SDL",
         "keywords": [
           "PS2",
@@ -116028,95 +116367,8 @@
           "MoPanda106/pcsx2_p2io_android",
           "p2io_android",
           "BrownNPC/MagicBetaClient",
-          "vendored/SDL"
-        ]
-      },
-      {
-        "name": "ItsPepperpot/IndustrialPark@master — submodule: RenderWareFile",
-        "url": "https://github.com/igorseabra4/RenderWareFile",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "ayaz345/IndustrialPark",
-          "master",
-          "RenderWareFile",
-          "https://github.com/igorseabra4/RenderWareFile",
-          "colinthomas5/IndustrialPark",
-          "Cyb3RGER/IndustrialPark",
-          "IP_as_lib_for_ap",
-          "escape209/IndustrialPark",
-          "cleanup",
-          "HDBSD/IndustrialPark",
-          "igorseabra4/IndustrialPark",
-          "53-texture-export",
-          "59-enemy-simp-plat-flags",
-          "60-backface-culling",
-          "61-change-open-shortcut",
-          "73-vertex-colors",
-          "79-moving-assets-with-gizmo",
-          "anti-aliasing",
-          "github-action-build-fix",
-          "merge",
-          "progress-bar-fix",
-          "randomizer-update",
-          "shell-extensions",
-          "sndi-fix",
-          "vertex-color-toggle",
-          "joeyballentine/IndustrialPark",
-          "transparency-fix",
-          "transparent-exporting-fix",
-          "Muzzarino/IndustrialPark",
-          "patch-1",
-          "Redberd36/IndustrialPark",
-          "seilc/IndustrialPark",
-          "no-rw3-export-fix",
-          "Suprnova/IndustrialPark",
-          "hotfix/default-game-on-import",
-          "main",
-          "taco106/IndustrialPark",
-          "archive-refactor",
-          "select-lkit",
-          "selection-outline",
-          "selection-outline-v2",
-          "utility-toolbar",
-          "utility-toolbar-v2",
-          "ItsPepperpot/IndustrialPark"
-        ]
-      },
-      {
-        "name": "kauhat/bevy-playstation2@vibe-rerac — submodule: svd2rust",
-        "url": "https://github.com/rust-embedded/svd2rust/",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "kauhat/bevy-playstation2",
-          "develop",
-          "svd2rust",
-          "https://github.com/rust-embedded/svd2rust/",
-          "arm",
-          "kauhat-patch-1",
-          "vibe-rerac"
-        ]
-      },
-      {
-        "name": "leap0x7b/Butterscotch@jit — submodule: vendor/sljit",
-        "url": "https://github.com/zherczeg/sljit",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "leap0x7b/Butterscotch",
-          "jit",
-          "vendor/sljit",
-          "https://github.com/zherczeg/sljit"
+          "vendored/SDL",
+          "mengualp/iris_ps2_emu"
         ]
       },
       {

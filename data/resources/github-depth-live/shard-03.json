@@ -4671,6 +4671,19 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp — branch: dot/match-dds-followup-20261029",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-followup-20261029",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-followup-20261029"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp — branch: kib/alpha-marker-diagnostic-20261009",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/kib/alpha-marker-diagnostic-20261009",
         "keywords": [
@@ -12869,6 +12882,36 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/network/SMSTCPIP",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
         "name": "adrianfilip8-maker/sly1@main — src",
         "url": "https://github.com/adrianfilip8-maker/sly1/tree/main/src",
         "keywords": [
@@ -16091,6 +16134,66 @@
           "AlexeyNielandPedroza/jak2thelegendoftheprecursor-project",
           "master",
           "tools"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/bdmevent",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/mcemu",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/mcemu",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/mcemu"
         ]
       },
       {
@@ -73574,6 +73677,36 @@
         ]
       },
       {
+        "name": "memecode/libsmb2@all-fixes — cmake/Modules",
+        "url": "https://github.com/memecode/libsmb2/tree/all-fixes/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "all-fixes",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@windows-socket-fix — examples",
+        "url": "https://github.com/memecode/libsmb2/tree/windows-socket-fix/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "windows-socket-fix",
+          "examples"
+        ]
+      },
+      {
         "name": "michaelizatt/PSBBN-Definitive-English-Patch@main — games",
         "url": "https://github.com/michaelizatt/PSBBN-Definitive-English-Patch/tree/main/games",
         "keywords": [
@@ -73586,6 +73719,51 @@
           "michaelizatt/PSBBN-Definitive-English-Patch",
           "main",
           "games"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — ee_core",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/isofs",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/network/httpclient",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "modules/network/httpclient"
         ]
       },
       {

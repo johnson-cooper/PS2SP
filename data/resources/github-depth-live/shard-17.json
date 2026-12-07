@@ -5217,6 +5217,19 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp — branch: decomp/largest-functions-20261011",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/decomp/largest-functions-20261011",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "decomp/largest-functions-20261011"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp — branch: update-readme-callout",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/update-readme-callout",
         "keywords": [
@@ -13534,6 +13547,81 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — labs/smblab",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — labs/genvmclab",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/ds34usb",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34usb"
+        ]
+      },
+      {
         "name": "adlt3ch/FreeMcBoot-Installer@master — installer/irx/source/mctools",
         "url": "https://github.com/adlt3ch/FreeMcBoot-Installer/tree/master/installer/irx/source/mctools",
         "keywords": [
@@ -16553,6 +16641,36 @@
         ]
       },
       {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/ds34usb/ee",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/ds34usb/ee",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
         "name": "ALIBASIM2006518/Open-PS2-Loader@copilot/create-vr-learning-environment — modules/ds34usb/iop",
         "url": "https://github.com/ALIBASIM2006518/Open-PS2-Loader/tree/copilot/create-vr-learning-environment/modules/ds34usb/iop",
         "keywords": [
@@ -16655,6 +16773,21 @@
           "ALIBASIM2006518/Open-PS2-Loader",
           "v1.1.z",
           "labs/smblab"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — pc/opl2iso",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "pc/opl2iso"
         ]
       },
       {
@@ -74587,6 +74720,51 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds-action-sequence-20261029 — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-action-sequence-20261029/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-action-sequence-20261029",
+          "src/dds2/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds2-staff-20261029 — docs",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds2-staff-20261029/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds2-staff-20261029",
+          "docs"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds2-staff-20261029 — docs/compiler-evidence/scalar-alias",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds2-staff-20261029/docs/compiler-evidence/scalar-alias",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds2-staff-20261029",
+          "docs/compiler-evidence/scalar-alias"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@kib/bill-dispatch-frontier-20261006 — research/kib-bill-dispatch-20261006",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/kib/bill-dispatch-frontier-20261006/research/kib-bill-dispatch-20261006",
         "keywords": [
@@ -74599,6 +74777,21 @@
           "Megami-Decomps/dds-decomp",
           "kib/bill-dispatch-frontier-20261006",
           "research/kib-bill-dispatch-20261006"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@main — src/dds2/sdk",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/main/src/dds2/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "main",
+          "src/dds2/sdk"
         ]
       },
       {
@@ -74719,6 +74912,36 @@
           "meisei4/raylib4PlayStation2",
           "main",
           "samples/shapes/cube"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@all-fixes — examples",
+        "url": "https://github.com/memecode/libsmb2/tree/all-fixes/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "all-fixes",
+          "examples"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@windows-socket-fix — include/picow",
+        "url": "https://github.com/memecode/libsmb2/tree/windows-socket-fix/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "windows-socket-fix",
+          "include/picow"
         ]
       },
       {

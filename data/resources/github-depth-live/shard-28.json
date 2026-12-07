@@ -173,6 +173,19 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader — branch: gh-pages",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/gh-pages",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "gh-pages"
+        ]
+      },
+      {
         "name": "afedchin/libsmb2 — branch: rpm",
         "url": "https://github.com/afedchin/libsmb2/tree/rpm",
         "keywords": [
@@ -5084,6 +5097,19 @@
           "repository",
           "MegaBitmap/UDPBD-for-XEBP",
           "test-25-3-23"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp — branch: dot/tangent-owner-proof-20261020",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/tangent-owner-proof-20261020",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Megami-Decomps/dds-decomp",
+          "dot/tangent-owner-proof-20261020"
         ]
       },
       {
@@ -13087,6 +13113,51 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/network/smbinit",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/smbinit"
+        ]
+      },
+      {
         "name": "adlt3ch/ps2@libretroization — 3rdparty/libpng",
         "url": "https://github.com/adlt3ch/ps2/tree/libretroization/3rdparty/libpng",
         "keywords": [
@@ -16397,6 +16468,21 @@
         ]
       },
       {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/ds34bt",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt"
+        ]
+      },
+      {
         "name": "ALIBASIM2006518/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — pc/genvmc",
         "url": "https://github.com/ALIBASIM2006518/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/pc/genvmc",
         "keywords": [
@@ -16439,6 +16525,21 @@
           "ALIBASIM2006518/Open-PS2-Loader",
           "master",
           "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — modules/ds34bt/iop",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/iop"
         ]
       },
       {
@@ -73185,6 +73286,36 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds2-staff-20261029 — src/dds1/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds2-staff-20261029/src/dds1/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds2-staff-20261029",
+          "src/dds1/game"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/tangent-owner-proof-20261020 — docs/compiler-evidence/scalar-alias",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/tangent-owner-proof-20261020/docs/compiler-evidence/scalar-alias",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/tangent-owner-proof-20261020",
+          "docs/compiler-evidence/scalar-alias"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@kib/billboard-pair-validate-20261006 — src/dds2/game",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/kib/billboard-pair-validate-20261006/src/dds2/game",
         "keywords": [
@@ -73200,6 +73331,21 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@main — src/dds1/sdk",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/main/src/dds1/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "main",
+          "src/dds1/sdk"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@pim/automap-owner-validation-20261007-31c25952 — docs",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/automap-owner-validation-20261007-31c25952/docs",
         "keywords": [
@@ -73212,6 +73358,36 @@
           "Megami-Decomps/dds-decomp",
           "pim/automap-owner-validation-20261007-31c25952",
           "docs"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@pim/dds1-atlas-glyph-20261022-0845 — tools",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/dds1-atlas-glyph-20261022-0845/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "pim/dds1-atlas-glyph-20261022-0845",
+          "tools"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@pim/dds2-atlas-glyph-20261022-0839 — src/dds2/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/pim/dds2-atlas-glyph-20261022-0839/src/dds2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "pim/dds2-atlas-glyph-20261022-0839",
+          "src/dds2/game"
         ]
       },
       {
@@ -73242,6 +73418,21 @@
           "meisei4/raylib4PlayStation2",
           "main",
           "samples"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — labs/opltestiso",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/labs/opltestiso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso"
         ]
       },
       {

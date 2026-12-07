@@ -13110,6 +13110,66 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/network/httpclient",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/network/httpclient",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/httpclient"
+        ]
+      },
+      {
         "name": "adlt3ch/FreeMcBoot-Installer@master — installer/irx/source/secrsif",
         "url": "https://github.com/adlt3ch/FreeMcBoot-Installer/tree/master/installer/irx/source/secrsif",
         "keywords": [
@@ -16532,6 +16592,36 @@
         ]
       },
       {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@master — modules/iopcore/cdvdman",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/master/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
         "name": "alextrevisan/OSD-XMB@main — bin/APPS/neutrino",
         "url": "https://github.com/alextrevisan/OSD-XMB/tree/main/bin/APPS/neutrino",
         "keywords": [
@@ -16694,6 +16784,21 @@
           "ALIBASIM2006518/Open-PS2-Loader",
           "master_old",
           "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
         ]
       },
       {
@@ -74383,6 +74488,21 @@
         ]
       },
       {
+        "name": "Megami-Decomps/dds-decomp@dot/continue-dds-20261030 — src/dds1/game",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/continue-dds-20261030/src/dds1/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/continue-dds-20261030",
+          "src/dds1/game"
+        ]
+      },
+      {
         "name": "Megami-Decomps/dds-decomp@dot/game-progress-headline — tools",
         "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/game-progress-headline/tools",
         "keywords": [
@@ -74395,6 +74515,36 @@
           "Megami-Decomps/dds-decomp",
           "dot/game-progress-headline",
           "tools"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds-action-sequence-20261029 — tools",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-action-sequence-20261029/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-action-sequence-20261029",
+          "tools"
+        ]
+      },
+      {
+        "name": "Megami-Decomps/dds-decomp@dot/match-dds-followup-20261029 — docs",
+        "url": "https://github.com/Megami-Decomps/dds-decomp/tree/dot/match-dds-followup-20261029/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Megami-Decomps/dds-decomp",
+          "dot/match-dds-followup-20261029",
+          "docs"
         ]
       },
       {
@@ -74533,6 +74683,21 @@
         ]
       },
       {
+        "name": "memecode/libsmb2@windows-socket-fix — lib",
+        "url": "https://github.com/memecode/libsmb2/tree/windows-socket-fix/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "windows-socket-fix",
+          "lib"
+        ]
+      },
+      {
         "name": "MeowBoy326/tyra-engine@master — demo/inc/states/game",
         "url": "https://github.com/MeowBoy326/tyra-engine/tree/master/demo/inc/states/game",
         "keywords": [
@@ -74578,6 +74743,21 @@
         ]
       },
       {
+        "name": "MerchantISO/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/MerchantISO/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MerchantISO/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
         "name": "mercwithamouse/sly1@main — tools",
         "url": "https://github.com/mercwithamouse/sly1/tree/main/tools",
         "keywords": [
@@ -74590,6 +74770,21 @@
           "mercwithamouse/sly1",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/ds34bt",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt"
         ]
       },
       {
@@ -116566,6 +116761,38 @@
         ]
       },
       {
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/incbin",
+        "url": "https://github.com/graphitemaster/incbin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "allkern/iris",
+          "master",
+          "deps/incbin",
+          "https://github.com/graphitemaster/incbin",
+          "FelipeGamingYT/iris-backup",
+          "ioncodes/iris",
+          "JordanTheToaster/iris",
+          "incbin",
+          "KornelHajto/iris",
+          "lazymaster101/iris",
+          "ee-jit",
+          "iop-cached",
+          "Link4Electronics/iris",
+          "mingcc5240/iris",
+          "momo-AUX1/iris",
+          "Mrlinkwii/iris",
+          "Randomuser8219/iris",
+          "torchesburn/iris",
+          "zay448345045/iris-emu",
+          "vu-cached",
+          "mengualp/iris_ps2_emu"
+        ]
+      },
+      {
         "name": "MoPanda106/pcsx2_p2io_android@p2io_android — submodule: 3rdparty/libzip/libzip",
         "url": "https://github.com/nih-at/libzip",
         "keywords": [
@@ -116739,37 +116966,6 @@
           "revert-3-master",
           "libtap",
           "git://github.com/mlafeldt/libtap.git"
-        ]
-      },
-      {
-        "name": "zay448345045/iris-emu@vu-cached — submodule: deps/incbin",
-        "url": "https://github.com/graphitemaster/incbin",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "allkern/iris",
-          "master",
-          "deps/incbin",
-          "https://github.com/graphitemaster/incbin",
-          "FelipeGamingYT/iris-backup",
-          "ioncodes/iris",
-          "JordanTheToaster/iris",
-          "incbin",
-          "KornelHajto/iris",
-          "lazymaster101/iris",
-          "ee-jit",
-          "iop-cached",
-          "Link4Electronics/iris",
-          "mingcc5240/iris",
-          "momo-AUX1/iris",
-          "Mrlinkwii/iris",
-          "Randomuser8219/iris",
-          "torchesburn/iris",
-          "zay448345045/iris-emu",
-          "vu-cached"
         ]
       }
     ]

@@ -12770,6 +12770,96 @@
         ]
       },
       {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/debug/udptty-ingame",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "adikoloadikbaba/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "adikoloadikbaba/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/debug/udptty-ingame",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "Adityak67/Open-PS2-Loader@v1.1.z — modules/network/smap-ingame",
+        "url": "https://github.com/Adityak67/Open-PS2-Loader/tree/v1.1.z/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Adityak67/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
         "name": "adlt3ch/FreeMcBoot-Installer@master — mbr/EELOAD",
         "url": "https://github.com/adlt3ch/FreeMcBoot-Installer/tree/master/mbr/EELOAD",
         "keywords": [
@@ -16085,6 +16175,36 @@
         ]
       },
       {
+        "name": "AlexKail/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/vmc/genvmc",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/vmc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "AlexKail/Open-PS2-Loader@v1.1.z — modules/vmc/genvmc",
+        "url": "https://github.com/AlexKail/Open-PS2-Loader/tree/v1.1.z/modules/vmc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AlexKail/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/vmc/genvmc"
+        ]
+      },
+      {
         "name": "ALIBASIM2006518/Open-PS2-Loader@main — labs/lwnbdsvr",
         "url": "https://github.com/ALIBASIM2006518/Open-PS2-Loader/tree/main/labs/lwnbdsvr",
         "keywords": [
@@ -16217,6 +16337,36 @@
           "alinanonymous/sly1",
           "main",
           "include/sdk"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — modules/network/SMSTCPIP",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "alksdesu/Open-PS2-Loader@master — pc/genvmc",
+        "url": "https://github.com/alksdesu/Open-PS2-Loader/tree/master/pc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alksdesu/Open-PS2-Loader",
+          "master",
+          "pc/genvmc"
         ]
       },
       {
@@ -73817,6 +73967,51 @@
         ]
       },
       {
+        "name": "memecode/libsmb2@cmake-fixes — examples",
+        "url": "https://github.com/memecode/libsmb2/tree/cmake-fixes/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "cmake-fixes",
+          "examples"
+        ]
+      },
+      {
+        "name": "memecode/libsmb2@windows-socket-fix — tests",
+        "url": "https://github.com/memecode/libsmb2/tree/windows-socket-fix/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "memecode/libsmb2",
+          "windows-socket-fix",
+          "tests"
+        ]
+      },
+      {
+        "name": "MerchantISO/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/MerchantISO/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MerchantISO/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
         "name": "MerchantISO/TonyHawksProStrcpy@main — Playstation 2/Tony Hawk's Pro Skater 4",
         "url": "https://github.com/MerchantISO/TonyHawksProStrcpy/tree/main/Playstation%202/Tony%20Hawk's%20Pro%20Skater%204",
         "keywords": [
@@ -73829,6 +74024,21 @@
           "MerchantISO/TonyHawksProStrcpy",
           "main",
           "Playstation 2/Tony Hawk's Pro Skater 4"
+        ]
+      },
+      {
+        "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MicroChipTecnology/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdfsv"
         ]
       },
       {
@@ -115279,22 +115489,7 @@
         ]
       },
       {
-        "name": "rickgaiser/ps2sdk-ports@move-libc-to-newlib — submodule: libtap",
-        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/move-libc-to-newlib/libtap",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "rickgaiser/ps2sdk-ports",
-          "move-libc-to-newlib",
-          "libtap",
-          "git://github.com/mlafeldt/libtap.git"
-        ]
-      },
-      {
-        "name": "Sinan-Karakaya/DQ8-Recompiled@main — submodule: thirdparty/imgui",
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/imgui",
         "url": "https://github.com/ocornut/imgui",
         "keywords": [
           "PS2",
@@ -115390,7 +115585,23 @@
           "feat/frame-rate-and-ee-perf",
           "fix/gcc-build",
           "fix/libcxx-includes",
-          "main"
+          "main",
+          "mengualp/iris_ps2_emu"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2sdk-ports@move-libc-to-newlib — submodule: libtap",
+        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/move-libc-to-newlib/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "rickgaiser/ps2sdk-ports",
+          "move-libc-to-newlib",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
         ]
       },
       {
