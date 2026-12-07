@@ -1,0 +1,16 @@
+{
+  "repository": "rhemfur/psg1-recomp",
+  "repositoryId": "1487712721",
+  "url": "https://github.com/rhemfur/psg1-recomp",
+  "description": "Native PC port of Phantasy Star Generation:1 (PS2, SLPM-62362) via PS2Recomp static recompilation. Work in progress, help wanted.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-07T23:18:12.764Z",
+  "checkedAt": "2026-12-07T23:18:12.764Z"
+}
