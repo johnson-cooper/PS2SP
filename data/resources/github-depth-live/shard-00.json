@@ -927,6 +927,19 @@
         ]
       },
       {
+        "name": "calos9999/Open-PS2-Loader — branch: master",
+        "url": "https://github.com/calos9999/Open-PS2-Loader/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "calos9999/Open-PS2-Loader",
+          "master"
+        ]
+      },
+      {
         "name": "carrdylan52/ChronicleTwo — branch: pr/floor-info-monsters",
         "url": "https://github.com/carrdylan52/ChronicleTwo/tree/pr/floor-info-monsters",
         "keywords": [
@@ -1262,6 +1275,19 @@
           "repository",
           "CosmicScale/psbbn-art-database",
           "main"
+        ]
+      },
+      {
+        "name": "crisukbot/Open-PS2-Loader — branch: master",
+        "url": "https://github.com/crisukbot/Open-PS2-Loader/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "crisukbot/Open-PS2-Loader",
+          "master"
         ]
       },
       {
@@ -16510,6 +16536,36 @@
         ]
       },
       {
+        "name": "allkatran/Open-PS2-Loader@master — modules/bdmevent",
+        "url": "https://github.com/allkatran/Open-PS2-Loader/tree/master/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "allkatran/Open-PS2-Loader",
+          "master",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "allkatran/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/allkatran/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "allkatran/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
         "name": "allkern/iris@master — src/gs",
         "url": "https://github.com/allkern/iris/tree/master/src/gs",
         "keywords": [
@@ -16747,6 +16803,36 @@
           "andercard0/pcsx2",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "AndersonVarchar/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/AndersonVarchar/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AndersonVarchar/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "AndersonVarchar/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/AndersonVarchar/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AndersonVarchar/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
         ]
       },
       {
@@ -18955,6 +19041,81 @@
         ]
       },
       {
+        "name": "Ashkan1987/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/Ashkan1987/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ashkan1987/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "Ashkan1987/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/Ashkan1987/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ashkan1987/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "Ashkank01/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/Ashkank01/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ashkank01/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "Ashkank01/Open-PS2-Loader@master — modules/network/SMSUTILS",
+        "url": "https://github.com/Ashkank01/Open-PS2-Loader/tree/master/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ashkank01/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "ashrafmaroc/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/debug/udptty-ingame",
+        "url": "https://github.com/ashrafmaroc/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ashrafmaroc/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
         "name": "asrafaha1-spec/ARMSX2ios@ios16-compat — pcsx2-driverdiag",
         "url": "https://github.com/asrafaha1-spec/ARMSX2ios/tree/ios16-compat/pcsx2-driverdiag",
         "keywords": [
@@ -19496,6 +19657,51 @@
           "Avertere7/tyra",
           "gcc-9",
           "src/engine/include/loaders"
+        ]
+      },
+      {
+        "name": "awaken1ng/Open-PS2-Loader@master — labs/opltestiso/iop",
+        "url": "https://github.com/awaken1ng/Open-PS2-Loader/tree/master/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "awaken1ng/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
+        "name": "awaken1ng/Open-PS2-Loader@udpbd — labs/lwnbdsvr",
+        "url": "https://github.com/awaken1ng/Open-PS2-Loader/tree/udpbd/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "awaken1ng/Open-PS2-Loader",
+          "udpbd",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "awaken1ng/Open-PS2-Loader@udpbd — modules/ds34bt/ee",
+        "url": "https://github.com/awaken1ng/Open-PS2-Loader/tree/udpbd/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "awaken1ng/Open-PS2-Loader",
+          "udpbd",
+          "modules/ds34bt/ee"
         ]
       },
       {
@@ -21659,6 +21865,51 @@
         ]
       },
       {
+        "name": "bluewemes/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/bluewemes/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bluewemes/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "bluewemes/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/bluewemes/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bluewemes/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "bluewemes/Open-PS2-Loader@v1.1.z — modules/isofs",
+        "url": "https://github.com/bluewemes/Open-PS2-Loader/tree/v1.1.z/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bluewemes/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/isofs"
+        ]
+      },
+      {
         "name": "bmdhacks/EmuCoreX@main — app/src/main/cpp/pcsx2/3rdparty/googletest",
         "url": "https://github.com/bmdhacks/EmuCoreX/tree/main/app/src/main/cpp/pcsx2/3rdparty/googletest",
         "keywords": [
@@ -22306,6 +22557,66 @@
         ]
       },
       {
+        "name": "bulatorr/Open-PS2-Loader@bt-dualsense — modules/iopcore/imgdrv",
+        "url": "https://github.com/bulatorr/Open-PS2-Loader/tree/bt-dualsense/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bulatorr/Open-PS2-Loader",
+          "bt-dualsense",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "bulatorr/Open-PS2-Loader@bt-dualsense — modules/network/SMSUTILS",
+        "url": "https://github.com/bulatorr/Open-PS2-Loader/tree/bt-dualsense/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bulatorr/Open-PS2-Loader",
+          "bt-dualsense",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "bulatorr/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/bulatorr/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bulatorr/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "bulatorr/Open-PS2-Loader@master — modules/network/SMSTCPIP",
+        "url": "https://github.com/bulatorr/Open-PS2-Loader/tree/master/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bulatorr/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
         "name": "bulatorr/wLaunchELF_ISR@dualsense-support — iop/oldlibs/libcdvd/example",
         "url": "https://github.com/bulatorr/wLaunchELF_ISR/tree/dualsense-support/iop/oldlibs/libcdvd/example",
         "keywords": [
@@ -22408,6 +22719,21 @@
           "calos9999/Funtuna-Fork",
           "main",
           "logos & others"
+        ]
+      },
+      {
+        "name": "calos9999/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/calos9999/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "calos9999/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
         ]
       },
       {
@@ -23346,6 +23672,36 @@
           "celophi/so3-decomp",
           "master",
           "tools/so3/assets"
+        ]
+      },
+      {
+        "name": "Cereal-Killa/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/Cereal-Killa/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Cereal-Killa/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "Cereal-Killa/Open-PS2-Loader@master — modules/network/SMSUTILS",
+        "url": "https://github.com/Cereal-Killa/Open-PS2-Loader/tree/master/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Cereal-Killa/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSUTILS"
         ]
       },
       {
@@ -26691,6 +27047,36 @@
         ]
       },
       {
+        "name": "CosmicScale/Open-PS2-Loader-Retro-GEM@main — labs/lwnbdsvr",
+        "url": "https://github.com/CosmicScale/Open-PS2-Loader-Retro-GEM/tree/main/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CosmicScale/Open-PS2-Loader-Retro-GEM",
+          "main",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "CosmicScale/Open-PS2-Loader-Retro-GEM@main — modules/ds34bt/ee",
+        "url": "https://github.com/CosmicScale/Open-PS2-Loader-Retro-GEM/tree/main/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CosmicScale/Open-PS2-Loader-Retro-GEM",
+          "main",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
         "name": "CosmicScale/PSBBN-Definitive-Project@PSBBN-Definitive-Project-v3.0 — scripts/assets/neutrino/modules",
         "url": "https://github.com/CosmicScale/PSBBN-Definitive-Project/tree/PSBBN-Definitive-Project-v3.0/scripts/assets/neutrino/modules",
         "keywords": [
@@ -26977,6 +27363,21 @@
           "CristobalPenaloza/Open-PS2-Loader",
           "master",
           "modules/pademu/hidusb"
+        ]
+      },
+      {
+        "name": "crisukbot/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/crisukbot/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "crisukbot/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
         ]
       },
       {
@@ -29052,6 +29453,21 @@
         ]
       },
       {
+        "name": "CZ2746isback/Open-PS2-Loader@master — labs/opltestiso/iop",
+        "url": "https://github.com/CZ2746isback/Open-PS2-Loader/tree/master/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CZ2746isback/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
         "name": "czhang0227/libsmb2@dcerpc — examples",
         "url": "https://github.com/czhang0227/libsmb2/tree/dcerpc/examples",
         "keywords": [
@@ -29079,6 +29495,81 @@
           "czhang0227/libsmb2",
           "ps2ips",
           "lib"
+        ]
+      },
+      {
+        "name": "daf0x/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daf0x/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "daf0x/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daf0x/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "daf0x/Open-PS2-Loader@optimize-ingame-atad-driver — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/daf0x/Open-PS2-Loader/tree/optimize-ingame-atad-driver/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daf0x/Open-PS2-Loader",
+          "optimize-ingame-atad-driver",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "daf0x/Open-PS2-Loader@optimize-ingame-atad-driver — modules/ds34usb/iop",
+        "url": "https://github.com/daf0x/Open-PS2-Loader/tree/optimize-ingame-atad-driver/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daf0x/Open-PS2-Loader",
+          "optimize-ingame-atad-driver",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "daf0x/Open-PS2-Loader@optimize-ingame-atad-driver — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/daf0x/Open-PS2-Loader/tree/optimize-ingame-atad-driver/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daf0x/Open-PS2-Loader",
+          "optimize-ingame-atad-driver",
+          "modules/iopcore/patches/f2techioppatch"
         ]
       },
       {
