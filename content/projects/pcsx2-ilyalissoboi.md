@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-11T02:01:12Z'
+  lastCommit: '2026-11-30T16:18:04Z'
 latestRelease:
-  tag: v2.9.147-sc1
-  name: 'PCSX2 v2.9.147-sc1 (shader chain, memory card sync)'
-  publishedAt: '2026-10-28T16:00:30Z'
-  url: 'https://github.com/ilyalissoboi/pcsx2/releases/tag/v2.9.147-sc1'
+  tag: v2.9.200-sc3
+  name: 'PCSX2 v2.9.200-sc3 (shader chain, memory card sync)'
+  publishedAt: '2026-11-30T15:59:53Z'
+  url: 'https://github.com/ilyalissoboi/pcsx2/releases/tag/v2.9.200-sc3'
 activity:
-  lastSynchronized: '2026-11-23T21:26:40.397Z'
+  lastSynchronized: '2026-12-07T21:55:51.519Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c3b1e01acf6dfd6686f9df635bd4f03af0bb3e9828c080b14e92ada286c4a03"
-    releasesEtag: W/"e97a91d2c9de42598dc89d77cf1f0659118d534f67a90ab5035889455670e416"
+    repoEtag: W/"a8230f0fb08b0c031e5a50e0479ab6de069d12c2cb9b43076502cd0561ee9766"
+    releasesEtag: W/"064a74cde4650810d4a0b0d14c79e158bb959023395f9360404b2517e9a775a5"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

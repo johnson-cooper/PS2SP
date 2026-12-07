@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 26
-  forks: 6
+  stars: 27
+  forks: 7
   lastCommit: '2026-11-10T13:49:48Z'
 latestRelease:
   tag: 1.1.1
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Nenkai/GTPS2ModelTool/releases/tag/1.1.1'
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-11-23T21:25:45.493Z'
+  lastSynchronized: '2026-12-07T21:54:55.382Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"612b08cc64ba3c7524c17517da0893cbb3caa79938e3101e9d69ee59c22c8a85"
-    releasesEtag: W/"443585b09e4b39dbc5beb864d40b3b08cc9f6f6d820ccd23799810912636757b"
+    repoEtag: W/"9d2bbfdc68c8d700516ff98c86a930b2d45a9ad7d28a2cf21efa2aff6e2a86fa"
+    releasesEtag: W/"e3cb1fed80b74a2d7a51f422e93f031c008b5aaee61f7f9ab8683ad23f08055e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

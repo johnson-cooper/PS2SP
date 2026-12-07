@@ -27,16 +27,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-24T01:28:25Z'
+  lastCommit: '2026-12-06T03:01:53Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T04:59:15.384Z'
+  lastSynchronized: '2026-12-07T21:57:14.719Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9eca1213dc53cd4700fe21e94f982f88ae86ec5e1dd6cafe1fa023b046ca233b"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -54,5 +57,4 @@ relationships:
   forkOf: ReyFxck/SNESticleRevive
   source: ReyFxck/SNESticleRevive
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

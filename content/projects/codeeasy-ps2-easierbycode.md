@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T21:25:24.035Z'
+  lastSynchronized: '2026-12-07T21:54:34.076Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"29ce7d124024a32a0d98cd0b9ad3f3e92b5e5c6aa4a68f00de7f8c004d57812e"
-    releasesEtag: '"6e65b14bdb08620358be0d4901cc82f759a4b9eab636320fe66bc13ccedb04ad"'
+    repoEtag: W/"1636ecd574764987e4fdc0ee3396f1ff0e0f82e6ebb4778c460abf3bf966ef27"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'fork-network:DanielAbrante/codeeasy-ps2'
   confidence: 95

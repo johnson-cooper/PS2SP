@@ -23,16 +23,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T17:34:56Z'
+  lastCommit: '2026-12-01T19:38:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T21:53:40.144Z'
+  lastSynchronized: '2026-12-07T21:57:29.329Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"fec7d9e09f975c4d0a519b909e70613a816524bccdcb9363bf845a2a135ede74"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: OpokXeno/xsg-iii-decomp
   source: OpokXeno/xsg-iii-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

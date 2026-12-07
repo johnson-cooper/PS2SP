@@ -38,12 +38,12 @@ latestRelease:
     https://github.com/Tzeentchnet/God-Hand-Rearmed-AppleSilicon/releases/tag/v0.6.9.1-apple-silicon.1
 activity:
   lastChecked: '2026-11-20T10:30:42.731Z'
-  lastSynchronized: '2026-11-23T21:25:41.423Z'
+  lastSynchronized: '2026-12-07T21:54:50.822Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"73dfd456d70a69f5335fb2b22922961ef0c46f507499b79a25ce36ccacaea335"
-    releasesEtag: W/"6ff7d642f9de8474f239a313928afd280c032a7effc2affe51cbd0e18141716a"
+    repoEtag: W/"a980b9104f31199c0b88dfa7a99e5d40b0ac999996d15c13f6b40268df1b7e65"
+    releasesEtag: W/"0735922ea3cb6e5ef78addb222ad2b9d4660c9a7c5d8e3d11e0c4ef3ed6c98f4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

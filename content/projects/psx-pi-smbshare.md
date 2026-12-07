@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 486
+  stars: 487
   forks: 36
   lastCommit: '2024-06-08T15:42:05Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2020-07-17T21:14:26Z'
   url: 'https://github.com/toolboc/psx-pi-smbshare/releases/tag/v1.9'
 activity:
-  lastSynchronized: '2026-11-23T21:27:45.997Z'
+  lastSynchronized: '2026-12-07T21:56:59.630Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7473a53f3054c00c3b04778d982b674f5125aa7896ac432a584de9d047220c1d"
-    releasesEtag: W/"10abd4fe68eb7fa7d0d01ddf680d3f0f69f3ed36aa95ffdb5821662b342abd77"
+    repoEtag: W/"0f52ef32c6621586f980a1eff674354872a2ad681085ca9bfc174754f1e2f073"
+    releasesEtag: W/"8376d7136a85c6c15c2ae03990b6e706c646367d7d7f8a58b733bb12d6042967"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

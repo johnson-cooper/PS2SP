@@ -20,25 +20,25 @@ homepage: null
 source:
   provider: github
   repository: PS2HomeDeveloper/ps2dev
-  repositoryId: '1346007533'
+  repositoryId: '1472138066'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-31T06:52:15Z'
+  lastCommit: '2026-10-14T14:20:05Z'
 latestRelease:
-  tag: toolchain-only
-  name: toolchain-only
-  publishedAt: '2026-10-31T06:52:15Z'
-  url: 'https://github.com/PS2HomeDeveloper/ps2dev/releases/tag/toolchain-only'
+  tag: null
+  name: null
+  publishedAt: null
+  url: null
 activity:
-  lastSynchronized: '2026-10-31T21:35:53.320Z'
+  lastSynchronized: '2026-12-07T21:56:35.935Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dd4a7e116f6e62a1fd976086f06807836b6da5de1a0de4bb0edf118c386a5527"
-    releasesEtag: W/"58b6539c9b512ef2f67e5439901fac9eff0c26964deebeed17d7f62a95b46e5b"
+    repoEtag: W/"ce8dee561a27e92382d9f88dfe7c6ff04fe8b45dafde8b7b7164c207c209b96b"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

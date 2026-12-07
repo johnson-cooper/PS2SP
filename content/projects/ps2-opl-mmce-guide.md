@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-11T13:14:43Z'
   url: 'https://github.com/Darksideno1/PS2-OPL-MMCE-Guide/releases/tag/backup-v1.0.0'
 activity:
-  lastSynchronized: '2026-11-23T21:27:11.047Z'
+  lastSynchronized: '2026-12-07T21:56:23.772Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f5110e40136f3146ed345a193a24bf2abb0cb21d05f074c0d73e002300c1b7a5"
-    releasesEtag: W/"5cfbb73027b36ba9e1700c14fcdcba2b122e292efdbc3b57adb7c8bbec83f233"
+    repoEtag: W/"2d750b18dc9f74bf381b1b2c27676eb667a260bb87579d47afe7d0f26e1551b7"
+    releasesEtag: W/"d9ca52e9a995d613c56ee306aa74d816b6c883d8603be9ba431e34df0d28f466"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-21T08:26:49Z'
   url: 'https://github.com/devin-thomas/guilty-gear-x/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-23T21:25:46.021Z'
+  lastSynchronized: '2026-12-07T21:54:55.988Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6514db0db31e92be7cf4e7104820c8cd3b69608ff50f855921c3d5955fbe5ab8"
-    releasesEtag: W/"8885ab5d682b55bad76b532fa64aa132363110bfee095b3d1485689725353821"
+    repoEtag: W/"b172d442e25b8009416dd27ca00bb183f983c2876d8536fe1a8f67ee83fd44f2"
+    releasesEtag: W/"60bc2a633cc53c588f5d13a4cfc72476bd84d1aaddfd2d87df5ac5f58b009097"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

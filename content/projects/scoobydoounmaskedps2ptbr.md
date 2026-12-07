@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-09-17T01:00:20Z'
   url: 'https://github.com/refresh50/ScoobyDooUnmaskedPS2PTBR/releases/tag/2.0'
 activity:
-  lastSynchronized: '2026-11-23T21:27:56.106Z'
+  lastSynchronized: '2026-12-07T21:57:10.984Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4962c96de87e03beb58fb42f0cd440bcd547b98642fbbb5c49165ad0b2274da7"
-    releasesEtag: W/"e9efb0479cabfa1ff842b08b6f302abdba98917f43bc30cdcdc656814cf1bb11"
+    repoEtag: W/"253c98c886ec6460c5ec955a6429d417bb5ffdb71754bab12679adb918fa0a80"
+    releasesEtag: W/"db4b45ef7b36198bc456232f7ed4142f9ddd333b2352eecd9f301f9e8bdd3d6f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2023-07-20T01:53:27Z'
   url: 'https://github.com/obiot/Pang-ps2/releases/tag/20060112'
 activity:
-  lastSynchronized: '2026-11-23T21:26:33.065Z'
+  lastSynchronized: '2026-12-07T21:55:43.703Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"542144f0fa23bce249e9fd3d99c4b1b88704b36de229b081786b324fd4923b3b"
-    releasesEtag: W/"9e8f138ba68108ab2d0f495c251b39ca82981a69fb0ce74c802949a59d808732"
+    repoEtag: W/"ddcfafb22029e42a21c2408e875a95f98f4182f1652eb2ba6e114f197deedd08"
+    releasesEtag: W/"adcdd763ff703eb9a31ab33032f4d81b8b0d4d1f2ec6909f7d7d73f93239673a"
 discovery:
   method: pending-recheck
   confidence: 100

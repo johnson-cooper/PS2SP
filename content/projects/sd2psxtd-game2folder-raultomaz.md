@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T21:27:57.230Z'
+  lastSynchronized: '2026-12-07T21:57:12.260Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"16af409c917841f9eb3f00feb800432d96206e33461d76535605db5a3ed8b63d"
-    releasesEtag: '"6e65b14bdb08620358be0d4901cc82f759a4b9eab636320fe66bc13ccedb04ad"'
+    repoEtag: W/"3b0b78bf275aa076c867f2c165b800402cf7013b70a4b8fb321b27a551c22a08"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'fork-network:lucaslealdev/sd2psXtd-game2folder'
   confidence: 95

@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 37
+  stars: 38
   forks: 3
   lastCommit: '2023-06-02T10:29:41Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2023-06-02T10:29:41Z'
   url: 'https://github.com/DanielSant0s/melonDS-PS2/releases/tag/PS2Alpha0.3'
 activity:
-  lastSynchronized: '2026-11-23T21:26:06.879Z'
+  lastSynchronized: '2026-12-07T21:55:16.475Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2b1952cba309b30c662a30da4c2b94882eceda99d3f2254c475f7e00b68f77d"
-    releasesEtag: W/"27cb47b1baf9f20169c38df693f449497e86a83b41cfa463cba51c92e7bf7a16"
+    repoEtag: W/"fdcf95bf11795d60653daf22667a73c10a9785b8f53d377e56138025d35fcd2e"
+    releasesEtag: W/"9b4a8ab856fc6f600cf22680ae9aea9024b45b983e3d1e3d8106ab6ba4ba6e43"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

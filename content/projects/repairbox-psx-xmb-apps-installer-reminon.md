@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T21:27:51.766Z'
+  lastSynchronized: '2026-12-07T21:57:05.501Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8f676d116da603bee3f8cdf5e975883cbf625a6316393fce7f437cbb6fea2009"
-    releasesEtag: '"6e65b14bdb08620358be0d4901cc82f759a4b9eab636320fe66bc13ccedb04ad"'
+    repoEtag: W/"4b58201a39de0f5168e7620fd47c2953f336fd6843695423fdd49d275cdef30d"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'fork-network:DanielFergisz/RepairBox-PSX-XMB-Apps-Installer'
   confidence: 100

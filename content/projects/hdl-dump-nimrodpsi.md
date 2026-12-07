@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2021-06-27T18:43:47Z'
   url: 'https://github.com/NimrodPSI/hdl-dump/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-23T21:25:49.891Z'
+  lastSynchronized: '2026-12-07T21:54:59.505Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"59804857cc9a26a9c6525c0b431bb0cb9a73ef1c96051b842d31f224fa4e094d"
-    releasesEtag: W/"553615b0da29c06b0b3980a3bfd131404f5967a9db38eb693fc3cc3acfe959d9"
+    repoEtag: W/"f2d3c32dafc68d46a7dbe05a9fa7ea2ad2cae2ddf39342a3cff425905bcf98c5"
+    releasesEtag: W/"a1687e9f3f76e02265c13e0557044a7b88febe36db1dde76bbe90137d6904d9b"
 discovery:
   method: 'fork-network:ps2homebrew/hdl-dump'
   confidence: 100

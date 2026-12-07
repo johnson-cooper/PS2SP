@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-23T16:24:31Z'
+  lastCommit: '2026-11-26T19:14:14Z'
 latestRelease:
   tag: v0.3.0
   name: Ridge Racer V VR 0.3.0
   publishedAt: '2026-11-23T16:24:31Z'
   url: 'https://github.com/SgtBilko76/ridgeracer5-vr/releases/tag/v0.3.0'
 activity:
-  lastSynchronized: '2026-11-24T01:20:59.707Z'
+  lastSynchronized: '2026-12-07T21:57:08.017Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6b9fa0149675147b6ea1d1e281c0613765319eca1eddeaa941c75c081dbad886"
+    releasesEtag: W/"9c9a95bb966894407d7ca82732746af7afaac93d5d4146aed703ed993df99106"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

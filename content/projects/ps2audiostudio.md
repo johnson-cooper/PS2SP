@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-20T20:40:10Z'
   url: 'https://github.com/DarthKrayt333/PS2AudioStudio/releases/tag/v1.0.2'
 activity:
-  lastSynchronized: '2026-11-23T21:27:21.299Z'
+  lastSynchronized: '2026-12-07T21:56:34.146Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5ce8cfe399773356bbc6f3f8785c26cf898999e02352fd192525108d8a50ccf4"
-    releasesEtag: W/"10316f84b79a0de00cb1f42ba4f028bf363d3447100c65772d182634fc4c5338"
+    repoEtag: W/"514d919aff1281fce6f3f239f7c9b390e3afe1727d1540811ba0f1555a868e4c"
+    releasesEtag: W/"606d4e8295d6d2449cab77131d56c1464ddcf4bd05b61cc8ada4d984ce07e618"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

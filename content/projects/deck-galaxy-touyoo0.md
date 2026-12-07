@@ -23,21 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-23T19:57:11Z'
+  lastCommit: '2026-12-07T21:25:06Z'
 latestRelease:
-  tag: v0.12.6
-  name: 0.12.6
-  publishedAt: '2026-11-23T19:58:00Z'
-  url: 'https://github.com/touyoo0/deck-galaxy/releases/tag/v0.12.6'
+  tag: v0.15.4
+  name: v0.15.4
+  publishedAt: '2026-12-07T21:19:55Z'
+  url: 'https://github.com/touyoo0/deck-galaxy/releases/tag/v0.15.4'
 activity:
-  lastSynchronized: '2026-11-23T21:25:26.011Z'
+  lastSynchronized: '2026-12-07T21:54:36.089Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bea258b0cd005b763ace60967fc047210b180918d2c4ba360615a481221715b6"
-    releasesEtag: W/"fdca8ec3de265f454cec2fab6c4c6593d4deb86ce33c3353b1f9c4a786b9d447"
+    repoEtag: W/"5c0900d08b349f25b6854506149abf59510825f0d64958b48d36ab081d3fd84e"
+    releasesEtag: W/"c22b0ba723a01063c1b3a35d9e71a746ff7e9abbf5c9330d1139436100cdac3c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

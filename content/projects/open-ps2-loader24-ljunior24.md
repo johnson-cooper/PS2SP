@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-01-13T19:51:59Z'
   url: 'https://github.com/ljunior24/Open-PS2-Loader24/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-23T21:26:27.930Z'
+  lastSynchronized: '2026-12-07T21:55:37.189Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"147f72b5fa09cdf43a0725f42518d07d572e0bae2f256188c042c29804769bec"
-    releasesEtag: W/"17b7957b26dd4fff8ff27fe75f4f09976ed43a7a288e5c5a814f3c0f2ad58b6c"
+    repoEtag: W/"6925b82ab77886add48589422957e3b64d6e53daf4c746cac626fd97878d2567"
+    releasesEtag: W/"64a42c271c990cac267b0a5b8b82c727c69cf0dac72d84d6839ae6d5d6aa02e8"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

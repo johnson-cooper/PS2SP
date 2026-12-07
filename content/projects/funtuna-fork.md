@@ -18,7 +18,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 166
-  forks: 15
+  forks: 14
   lastCommit: '2026-04-22T13:53:26Z'
 latestRelease:
   tag: latest
@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/israpps/Funtuna-Fork/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:27:02.458Z'
-  lastSynchronized: '2026-11-23T21:25:37.635Z'
+  lastSynchronized: '2026-12-07T21:54:47.278Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6512f14d06517c52c713464d9bef5022fa29eb1d9d06e94a3ede7210f1b214f"
-    releasesEtag: W/"cabe927afbb2b14463c576cc6f7b512e0bbc1be841b1e4470cad44c629fc1d7d"
+    repoEtag: W/"da66dc50683a7d0b2ca503e713a3fc927ac47f18548ac30347ff34383b57fc15"
+    releasesEtag: W/"7ec6855c688945923ddf2f0dedf44c5186929193cbbd648a474d73e30723e728"
 discovery:
   method: github-search
   confidence: 95

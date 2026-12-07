@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/damon-daemon/nobunaga-soutenroku-puk-english/releases/tag/v0.9.1
 activity:
   lastChecked: '2026-10-20T19:35:24.428Z'
-  lastSynchronized: '2026-11-23T21:26:15.824Z'
+  lastSynchronized: '2026-12-07T21:55:26.355Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19e661bb43b56bbdd6b9f08f8d1e94991db81116e4058ff69c19a0ca22308b2b"
-    releasesEtag: W/"8ffb90c91b535b9f89cbb4c278917f5fd5cfa30c04757444db031ebd1ffaeffa"
+    repoEtag: W/"245f19ba375346f2a1e1122b82b4641b6387be7fa86372bda3077bd20322d3c1"
+    releasesEtag: W/"a2d3607f66ce9d6c9504c1ae042b74345110377bfff9b11fa1735ef9ebafe903"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

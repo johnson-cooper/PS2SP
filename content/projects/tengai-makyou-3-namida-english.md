@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -22,19 +22,24 @@ source:
   url: 'https://github.com/second-save/tengai-makyou-3-namida-english'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-26T04:43:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0
+  name: English Translation v1.0
+  publishedAt: '2026-11-26T03:07:28Z'
+  url: >-
+    https://github.com/second-save/tengai-makyou-3-namida-english/releases/tag/v1.0
 activity:
   lastChecked: '2026-11-26T03:07:38.081Z'
+  lastSynchronized: '2026-12-07T21:57:17.014Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6cdebe23f5bf5583be01f06b0455fb16281ab8a6e7aeb500fac9ac44e35e23ce"
+    releasesEtag: W/"c880670d8b5866b2d34cdd3eb820bd8d5d5cc885fc28f0d401ec0dcacfd4994a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

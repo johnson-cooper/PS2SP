@@ -16,7 +16,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: starredjaco/ps2-web-recomp
+  repository: dizthebot/ps2-web-recomp
   repositoryId: '1443751919'
 repository:
   archived: false
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T21:27:18.987Z'
+  lastSynchronized: '2026-12-07T21:56:31.802Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bf8df1b84ecd6abf9f47056590b4d59fe5cdeae3910d522802b69e582fee986d"
-    releasesEtag: '"6e65b14bdb08620358be0d4901cc82f759a4b9eab636320fe66bc13ccedb04ad"'
+    repoEtag: W/"391cd9ad92bf5b5989b3f42e83ac2d24e1b42c6a058cb267d4cf58997880a0fd"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-31T14:57:59Z'
   url: 'https://github.com/saboten731/iidx-ps2-480p-legacy/releases/tag/v1.21'
 activity:
-  lastSynchronized: '2026-11-23T21:25:51.754Z'
+  lastSynchronized: '2026-12-07T21:55:01.150Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ae4925b82334cdd19b7670355a212b4732c575002854b1a53e936c64c20eb7ea"
-    releasesEtag: W/"2ea51b0f8348500ad4c6061fe684600283f14482673985acf861f96a28f1abf5"
+    repoEtag: W/"b6cd7840b1e0e62fbb9bf167420c21a6253073371764c8815487153e3398c5ae"
+    releasesEtag: W/"e5d07dd04206014e7dd3f27f4d9d56912298ec93a3796a993e12ae6462479404"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

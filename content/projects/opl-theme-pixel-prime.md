@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 54
+  stars: 56
   forks: 1
   lastCommit: '2026-06-27T15:23:30Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/releases/tag/v1.3'
 activity:
   lastChecked: '2026-09-29T00:27:27.083Z'
-  lastSynchronized: '2026-11-23T21:26:30.692Z'
+  lastSynchronized: '2026-12-07T21:55:40.875Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ecbc3e3211331f7538f07f976677b26f478bf6801c534c5b2b5d9538f6157fc0"
-    releasesEtag: W/"433a41eb547761a528ba3583ec17bec94e71d6b1578e6acfd101ecb4df18202b"
+    repoEtag: W/"b6ba350caff1fc3d8e36733e7e04ffb237b96568d62f9362b68c489d3a008f0b"
+    releasesEtag: W/"b0506339ee89177e1461f5997e361fffc0e0bed2fb352269a9061784fc3a4fb9"
 discovery:
   method: github-search
   confidence: 100

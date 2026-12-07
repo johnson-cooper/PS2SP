@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T21:27:57.816Z'
+  lastSynchronized: '2026-12-07T21:57:12.917Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a550410ae86fa6973ea7c520c07b85c0bce53824680bf3a21a83d6a37633489"
-    releasesEtag: '"6e65b14bdb08620358be0d4901cc82f759a4b9eab636320fe66bc13ccedb04ad"'
+    repoEtag: W/"f125b50017d2d238627b9efb6b7728f00fde9b430e7470d590532261af5faad7"
+    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
 discovery:
   method: 'fork-network:ps2homebrew/SMS'
   confidence: 100
