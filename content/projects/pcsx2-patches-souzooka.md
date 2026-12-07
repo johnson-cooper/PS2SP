@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-04-13T01:34:37Z'
   url: 'https://github.com/Souzooka/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-04T08:39:30.327Z'
+  lastSynchronized: '2026-12-07T08:13:44.603Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ad6da9e15ccdc3bff44be6d186674f908620f05483fd304aa4e5265293ccb96"
-    releasesEtag: W/"09d84f03f4b2c63e0365f47ea0a6eaca61e1e27d18e127d8f8a0c0acab9e65c6"
+    repoEtag: W/"fc64b8636c23fb3f9020201a24b91dc80aea783f10475dac03a670d157a07ce4"
+    releasesEtag: W/"059440d2e851721d97915d46ee0f4b176d641d300ceff648e9d45372c11b44ac"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

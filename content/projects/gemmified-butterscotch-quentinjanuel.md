@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-11-29T17:09:32Z'
   url: 'https://github.com/QuentinJanuel/Gemmified-Butterscotch/releases/tag/v0.1.8'
 activity:
-  lastSynchronized: '2026-12-04T08:38:19.482Z'
+  lastSynchronized: '2026-12-07T08:12:15.281Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe5f6e79cd65dcab7d2701ff871d83bd4a549555111e9422db8898b55a0a48ac"
-    releasesEtag: W/"81152a605ad705a8d092684e60e2bc33a2a24c98d5523804f82dc35146acc7b9"
+    repoEtag: W/"0ab4622ebd6b4e36d2a916f1b36e90f436363f8ef4784a173dc29a5498c616b7"
+    releasesEtag: W/"272bf8d8631681bf3b742c7e747a36d620214cdb2591d7bdab5099965cd63d87"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

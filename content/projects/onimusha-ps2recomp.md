@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/FaresAl-jaar/onimusha-ps2recomp/releases/tag/latest'
 activity:
   lastChecked: '2026-11-25T01:05:51.309Z'
-  lastSynchronized: '2026-12-04T08:38:51.628Z'
+  lastSynchronized: '2026-12-07T08:12:54.566Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6a3ea394e2ba866d784794e38e2e900f037c22ce0bfed8cdfe22040818960d7"
-    releasesEtag: W/"72cfbd8d89219f164229506f88c5e7d4b94fdedf108a1339647fd700314d4d24"
+    repoEtag: W/"aec95672e0a0db123d25eeccd3f90f52735e5525a5af4892ad01eba20ab39c2d"
+    releasesEtag: W/"3e9793344c619baf8f661ef26020455d5cbf7b5bae828beaeaf216d3ed9a4886"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

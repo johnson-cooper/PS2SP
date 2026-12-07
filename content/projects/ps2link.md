@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2link/releases/tag/RenameMe'
 activity:
   lastChecked: '2026-09-29T00:27:12.819Z'
-  lastSynchronized: '2026-12-04T08:40:08.806Z'
+  lastSynchronized: '2026-12-07T08:14:38.951Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8e6c9c4a9b492aae1f4bfe5d8e379a6a9e7d2f7ed861937df0b0dd715796d829"
-    releasesEtag: W/"71e7fa264cd2d65842bb917fe63a0da0692639a18e6b55b7e9b07963a32ae04f"
+    repoEtag: W/"aff29594846ebca615135ccaa3c4d1c3292967a400718d74ca16a9ca97e4e2aa"
+    releasesEtag: W/"a0f0654367617464489ea06a5d3f3ce901efae511bb6fa2814079a4c88aecb87"
 discovery:
   method: curated
   confidence: 100

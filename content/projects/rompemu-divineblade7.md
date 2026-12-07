@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T08:40:35.141Z'
+  lastSynchronized: '2026-12-07T08:15:17.193Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f006fd15709f83d5bafd1249dc1704fcaeafffb463a06d070cdfc6bbbd7d3c26"
-    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
+    repoEtag: W/"d030447af43c1a04e8e8592f910917be9a1d17f4d1381bc92efb97aeca3d00b2"
+    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
 discovery:
   method: 'fork-network:RompEmu/RomP'
   confidence: 95

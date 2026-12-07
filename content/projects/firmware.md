@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 248
   forks: 24
-  lastCommit: '2026-11-30T12:56:41Z'
+  lastCommit: '2026-12-06T20:24:54Z'
 latestRelease:
   tag: 1.5.2
   name: 1.5.2
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/sd2psXtd/firmware/releases/tag/1.5.2'
 activity:
   lastChecked: '2026-10-01T03:27:44.437Z'
-  lastSynchronized: '2026-12-04T08:38:09.470Z'
+  lastSynchronized: '2026-12-07T08:12:08.201Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dfda05a10b9960aefae89ff1fdc56a81687d0ab4c05e19e989a342399d95c5c1"
-    releasesEtag: W/"369d60bde7965da23b1bcd7149210cddf690908344337d1f5362a0bd0a840bd4"
+    repoEtag: W/"37139630bb1cc026cc8a08171d96936123a272b2358c55838c464fc4fd7e6346"
+    releasesEtag: W/"d89c6db0de2a1a2d833c50fd48444271985263002af6400479f180c0a2d834fb"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80

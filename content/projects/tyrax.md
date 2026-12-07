@@ -20,7 +20,7 @@ repository:
   defaultBranch: main
   stars: 20
   forks: 4
-  lastCommit: '2026-11-30T21:12:09Z'
+  lastCommit: '2026-12-06T17:37:54Z'
 latestRelease:
   tag: v2.16.0
   name: TyraX 2.16.0
@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/doctorspider42/tyraX/releases/tag/v2.16.0'
 activity:
   lastChecked: '2026-09-29T00:27:52.254Z'
-  lastSynchronized: '2026-12-04T08:40:44.947Z'
+  lastSynchronized: '2026-12-07T08:15:30.736Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b967399f976a9e9f815167c4780cd069605f71712e936e4ed242b062a8049279"
-    releasesEtag: W/"379290af4961fd8c6432f74cd32b195506a7d5107201233097f43bf803bbeb6a"
+    repoEtag: W/"0713b51433c42c45c95b95cac7f05bac5f73745c8f99919664dfa295b787c9f1"
+    releasesEtag: W/"e400d049c85813807696019f1d77c80f9abd1d57fecb64f55083b371353d6ab0"
 discovery:
   method: github-search
   confidence: 100

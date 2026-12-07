@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T08:40:48.175Z'
+  lastSynchronized: '2026-12-07T08:15:35.328Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0137790883e84ca8b749a6a45f0fc051ddbb49dcaf89bd381068b1faaeee1ad"
-    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
+    repoEtag: W/"18fe6f6999885d9e29a90f4b6e3a728c1f729b58acb51de8408ab20c5c0513e9"
+    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
 discovery:
   method: 'fork-network:glampert/vclpp'
   confidence: 95

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-25T23:33:44Z'
   url: 'https://github.com/HayatoG/ARMSX2-NX/releases/tag/v1.2.0-nvk'
 activity:
-  lastSynchronized: '2026-12-04T08:37:48.411Z'
+  lastSynchronized: '2026-12-07T08:11:42.768Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"77a340db73538d8b9c3e310e1a9dc6d163cceb99ea256305808fc66372ceef29"
-    releasesEtag: W/"2aff9c9ee16c32de9e3c2741cb2f95eb4df5c347d40fd27b8263f59075e18903"
+    repoEtag: W/"c60b9782018d2ab8082eb4e76084f3e6031ec8ed20a8a21e5ebbd9f1b0d07194"
+    releasesEtag: W/"b42e6f5dbe20a8d139cff9fc91b6ed373ca75d835039ab05c21b3ae7eef1d12a"
 discovery:
   method: 'fork-network:PalindromicBreadLoaf/ARMSX2-NX'
   confidence: 95

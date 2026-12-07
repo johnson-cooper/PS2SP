@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/sgassner/pcsx2-phone-buzzers/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-10-30T16:14:43.736Z'
-  lastSynchronized: '2026-12-04T08:39:32.075Z'
+  lastSynchronized: '2026-12-07T08:13:47.096Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df2c846d5f413e9d2fa2d0a441ef079e9269b920f04c726e410c239e73d3cbb9"
-    releasesEtag: W/"ec6587d1115b39b4f25cb6b0b76678d7d74942bb07d18e98c6d4b695820511a3"
+    repoEtag: W/"6f5e65e41f733210e83909e4fd129eef36bc58dc7ad7e03e26f69c09aaa4a2b9"
+    releasesEtag: W/"a38786fa8cdf92c0a24334139d04270c81620c2cb9e929a71af9313a6e255e97"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

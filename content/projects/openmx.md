@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 19
+  stars: 20
   forks: 1
-  lastCommit: '2026-12-04T08:24:17Z'
+  lastCommit: '2026-12-07T08:11:22Z'
 latestRelease:
-  tag: v0.21.0
-  name: openMX 0.21.0
-  publishedAt: '2026-12-03T22:16:27Z'
-  url: 'https://github.com/FIZL0/openmx/releases/tag/v0.21.0'
+  tag: v0.26.0
+  name: openMX 0.26.0
+  publishedAt: '2026-12-07T02:04:39Z'
+  url: 'https://github.com/FIZL0/openmx/releases/tag/v0.26.0'
 activity:
   lastChecked: '2026-10-28T19:07:21.883Z'
-  lastSynchronized: '2026-12-04T08:39:05.076Z'
+  lastSynchronized: '2026-12-07T08:13:12.824Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b24c92e939a226d6040f0ddab29317d6d5cacd1952ce06cdf2056f991a8c9813"
-    releasesEtag: W/"8015777d2a9dc666d62be45e673467185e03b2e0bd3f38d181d2a5c0041a227f"
+    repoEtag: W/"4ba8b4f67f54579c362c55e7588ad3af84f70c593799f577718dcced2cba12bd"
+    releasesEtag: W/"95c8f848d9a465d820afac4aa27e816663c611701e1fb8f2f4f99d9de3cb033f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

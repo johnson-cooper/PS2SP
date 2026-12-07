@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T08:40:31.537Z'
+  lastSynchronized: '2026-12-07T08:15:12.228Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cb0341c43216b19b280c7525e25333d28535d40bfaa4adbb5458e42a3036d376"
-    releasesEtag: '"2f198a6f1ce99fdf5a4c4cd9e08b363d1cf8f883a0c7df43967677fda277659f"'
+    repoEtag: W/"03c38095e186ebcdc84470f7a017e1f82fe45fb3b285c496af24e8331822c982"
+    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
 discovery:
   method: 'fork-network:ps2dev/pthread-embedded'
   confidence: 95

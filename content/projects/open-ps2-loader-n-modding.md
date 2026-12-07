@@ -34,9 +34,12 @@ latestRelease:
   publishedAt: '2026-12-05T23:21:45Z'
   url: 'https://github.com/N-Modding/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-06T01:15:11.752Z'
+  lastSynchronized: '2026-12-07T08:13:04.283Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9bc2a76fa0959452b59004c4e2da48a5435f9248bae52b929fa10f10374a0554"
+    releasesEtag: W/"8e9acf2013d8f2067ed1474b809e3db1a2a543038306a9e0d05c8523a95ba359"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -55,5 +58,4 @@ relationships:
   forkOf: ps2homebrew/Open-PS2-Loader
   source: ps2homebrew/Open-PS2-Loader
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-04T06:30:34Z'
   url: 'https://github.com/joarley/ps2-psx-router/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-04T11:17:25.694Z'
+  lastSynchronized: '2026-12-07T08:14:26.772Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"38eec08316efb0dc0ec7cb70817e810daafe85b96f2ca0a2f320238aff34ef64"
+    releasesEtag: W/"27e4cd2a2426f2515297832edd12b90c2ec06ff0a3740b76737632d5538bf8bf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

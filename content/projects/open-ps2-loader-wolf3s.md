@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-05-03T10:22:51Z'
   url: 'https://github.com/Wolf3s/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-04T08:39:03.864Z'
+  lastSynchronized: '2026-12-07T08:13:11.494Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f99e075a9c737b178e81e36818dc20eb8867145408a95ebb91bc11da4e592651"
-    releasesEtag: W/"9d8eff501808d9dfe2530caa04b8d288a2d1c26e0f82c9ccc6e43da65c8a53d7"
+    repoEtag: W/"aada53b0cea07b53ebf06abfedf5748a5c53803424422e7396147e206a101541"
+    releasesEtag: W/"695483ed0737977a1fe4ffee7e86551d83b6f2ffd096446e544f9618854edebc"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100
