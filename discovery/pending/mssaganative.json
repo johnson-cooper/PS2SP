@@ -1,0 +1,16 @@
+{
+  "repository": "Spamroach/MSSagaNative",
+  "repositoryId": "1486473336",
+  "url": "https://github.com/Spamroach/MSSagaNative",
+  "description": "Experimental Windows native port of MS Saga: A New Dawn. Source only. Requires your own US PS2 disc image.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-07T08:57:59.144Z",
+  "checkedAt": "2026-12-07T08:57:59.144Z"
+}
