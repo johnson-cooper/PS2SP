@@ -36118,6 +36118,66 @@
         ]
       },
       {
+        "name": "disc-kuraudo/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/disc-kuraudo/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "disc-kuraudo/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "disc-kuraudo/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/disc-kuraudo/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "disc-kuraudo/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "disc-kuraudo/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/disc-kuraudo/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "disc-kuraudo/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "disc-kuraudo/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/disc-kuraudo/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "disc-kuraudo/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
         "name": "DiscoStarslayer/parallel-gs@feature/vesa-arcade — gs",
         "url": "https://github.com/DiscoStarslayer/parallel-gs/tree/feature/vesa-arcade/gs",
         "keywords": [
@@ -36915,6 +36975,96 @@
         ]
       },
       {
+        "name": "djfsts/Open-PS2-Loader@main — labs/genvmclab",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/main/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "main",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "djfsts/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "djfsts/Open-PS2-Loader@master — pc",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/master/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "master",
+          "pc"
+        ]
+      },
+      {
+        "name": "djfsts/Open-PS2-Loader@master_old — labs/lwnbdsvr",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/master_old/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "master_old",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "djfsts/Open-PS2-Loader@v1.1.z — labs/lwnbdsvr",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/v1.1.z/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "djfsts/Open-PS2-Loader@v1.1.z — modules/iopcore/eesync",
+        "url": "https://github.com/djfsts/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/eesync",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "djfsts/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/eesync"
+        ]
+      },
+      {
         "name": "dmasterso/firmware@main — ext",
         "url": "https://github.com/dmasterso/firmware/tree/main/ext",
         "keywords": [
@@ -37621,6 +37771,66 @@
           "DocMAX/ps2",
           "fix-cso-crash",
           "3rdparty/zlib/examples"
+        ]
+      },
+      {
+        "name": "DoctorrCryptoo/Open-PS2-Loader@master — labs/smblab",
+        "url": "https://github.com/DoctorrCryptoo/Open-PS2-Loader/tree/master/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DoctorrCryptoo/Open-PS2-Loader",
+          "master",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "DoctorrCryptoo/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/DoctorrCryptoo/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DoctorrCryptoo/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "DoctorrCryptoo/Open-PS2-Loader@master — modules/pademu",
+        "url": "https://github.com/DoctorrCryptoo/Open-PS2-Loader/tree/master/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DoctorrCryptoo/Open-PS2-Loader",
+          "master",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "DoctorrCryptoo/Open-PS2-Loader@master — pc/opl2iso",
+        "url": "https://github.com/DoctorrCryptoo/Open-PS2-Loader/tree/master/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DoctorrCryptoo/Open-PS2-Loader",
+          "master",
+          "pc/opl2iso"
         ]
       },
       {
@@ -41389,6 +41599,21 @@
         ]
       },
       {
+        "name": "duvanDAG/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/duvanDAG/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "duvanDAG/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
+        ]
+      },
+      {
         "name": "Duy-Thanh/binutils-gdb@arc-20081103-branch — ld/scripttempl",
         "url": "https://github.com/Duy-Thanh/binutils-gdb/tree/arc-20081103-branch/ld/scripttempl",
         "keywords": [
@@ -44948,6 +45173,66 @@
         ]
       },
       {
+        "name": "emolr/Open-PS2-Loader@master — labs/smblab",
+        "url": "https://github.com/emolr/Open-PS2-Loader/tree/master/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emolr/Open-PS2-Loader",
+          "master",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "emolr/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/emolr/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emolr/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "emolr/Open-PS2-Loader@master — modules/pademu",
+        "url": "https://github.com/emolr/Open-PS2-Loader/tree/master/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emolr/Open-PS2-Loader",
+          "master",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "emolr/Open-PS2-Loader@master — pc/opl2iso",
+        "url": "https://github.com/emolr/Open-PS2-Loader/tree/master/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emolr/Open-PS2-Loader",
+          "master",
+          "pc/opl2iso"
+        ]
+      },
+      {
         "name": "emtee40/FreeMcBoot-Installer@EE_SIO — 1966/irx/source/mctools",
         "url": "https://github.com/emtee40/FreeMcBoot-Installer/tree/EE_SIO/1966/irx/source/mctools",
         "keywords": [
@@ -45005,6 +45290,156 @@
           "emtee40/FreeMcBoot-Installer",
           "ps2link",
           "1965/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master — modules/iopcore/cdvdman",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master_old — modules/debug/ps2link",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master_old/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master_old",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master_old — modules/ds34bt/iop",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master_old/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master_old",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master_old — modules/ds34usb/ee",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master_old/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master_old",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@master_old — modules/vmc/genvmc",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/master_old/modules/vmc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "master_old",
+          "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@v1.1.z — modules/mcemu",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/v1.1.z/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "emtee40/Open-PS2-Loader@v1.1.z — pc",
+        "url": "https://github.com/emtee40/Open-PS2-Loader/tree/v1.1.z/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emtee40/Open-PS2-Loader",
+          "v1.1.z",
+          "pc"
         ]
       },
       {
@@ -46615,6 +47050,81 @@
         ]
       },
       {
+        "name": "fczuardi/Open-PS2-Loader@main-with-1333-reverted — labs/opltestiso/iop",
+        "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/main-with-1333-reverted/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fczuardi/Open-PS2-Loader",
+          "main-with-1333-reverted",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
+        "name": "fczuardi/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fczuardi/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "fczuardi/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fczuardi/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "fczuardi/Open-PS2-Loader@master — modules/iopcore/cdvdman",
+        "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/master/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fczuardi/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "fczuardi/Open-PS2-Loader@master — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/master/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fczuardi/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
         "name": "feanored/tyra@master — tutorials/06-audio",
         "url": "https://github.com/feanored/tyra/tree/master/tutorials/06-audio",
         "keywords": [
@@ -46702,6 +47212,201 @@
           "feiyunwill/tyra",
           "master",
           "tutorials/04-de_dust2"
+        ]
+      },
+      {
+        "name": "felipe13yt/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/felipe13yt/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "felipe13yt/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "felipe13yt/Open-PS2-Loader@master — pc",
+        "url": "https://github.com/felipe13yt/Open-PS2-Loader/tree/master/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "felipe13yt/Open-PS2-Loader",
+          "master",
+          "pc"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@master — modules/ds34bt",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@master — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/master/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@master — modules/network/httpclient",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/master/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "master",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — labs/smblab",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/pademu",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — pc/opl2iso",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@revert-1276-fixExit — modules/network/smbinit",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/revert-1276-fixExit/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "revert-1276-fixExit",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@v1.1.z — labs/smblab",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/v1.1.z/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fengfrw/Open-PS2-Loader@v1.1.z — modules/pademu",
+        "url": "https://github.com/fengfrw/Open-PS2-Loader/tree/v1.1.z/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fengfrw/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/pademu"
         ]
       },
       {
@@ -47875,6 +48580,66 @@
         ]
       },
       {
+        "name": "Florin9doi/Open-PS2-Loader@patch1.5 — labs/smblab",
+        "url": "https://github.com/Florin9doi/Open-PS2-Loader/tree/patch1.5/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Florin9doi/Open-PS2-Loader",
+          "patch1.5",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "Florin9doi/Open-PS2-Loader@patch1.5 — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/Florin9doi/Open-PS2-Loader/tree/patch1.5/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Florin9doi/Open-PS2-Loader",
+          "patch1.5",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "Florin9doi/Open-PS2-Loader@patch1.5 — modules/pademu",
+        "url": "https://github.com/Florin9doi/Open-PS2-Loader/tree/patch1.5/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Florin9doi/Open-PS2-Loader",
+          "patch1.5",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "Florin9doi/Open-PS2-Loader@patch1.5 — pc/opl2iso",
+        "url": "https://github.com/Florin9doi/Open-PS2-Loader/tree/patch1.5/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Florin9doi/Open-PS2-Loader",
+          "patch1.5",
+          "pc/opl2iso"
+        ]
+      },
+      {
         "name": "Florin9doi/ps2sdk@master — iop/hdd",
         "url": "https://github.com/Florin9doi/ps2sdk/tree/master/iop/hdd",
         "keywords": [
@@ -48685,6 +49450,66 @@
           "freebytego/tyra",
           "master",
           "tutorials/06-audio"
+        ]
+      },
+      {
+        "name": "freefare716-gif/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/hdd/xhdd",
+        "url": "https://github.com/freefare716-gif/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "freefare716-gif/Open-PS2-Loader",
+          "copilot/apply-missing-labels-and-comments",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "freefare716-gif/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/freefare716-gif/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "freefare716-gif/Open-PS2-Loader",
+          "copilot/apply-missing-labels-and-comments",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "freefare716-gif/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/network/SMSUTILS",
+        "url": "https://github.com/freefare716-gif/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "freefare716-gif/Open-PS2-Loader",
+          "copilot/apply-missing-labels-and-comments",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "freefare716-gif/Open-PS2-Loader@v1.1.z — labs/genvmclab",
+        "url": "https://github.com/freefare716-gif/Open-PS2-Loader/tree/v1.1.z/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "freefare716-gif/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/genvmclab"
         ]
       },
       {
@@ -49604,6 +50429,66 @@
           "thirdparty/libzip",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "gioan777/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gioan777/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "gioan777/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gioan777/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "gioan777/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gioan777/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "gioan777/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gioan777/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
         ]
       },
       {
@@ -50942,6 +51827,96 @@
         ]
       },
       {
+        "name": "Gory111/Open-PS2-Loader@master — modules/ds34bt/ee",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/master/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "Gory111/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/hdd/xhdd",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "Gory111/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "Gory111/Open-PS2-Loader@revert-1149-stopUsingFioFunctions — modules/network/SMSUTILS",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "revert-1149-stopUsingFioFunctions",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "Gory111/Open-PS2-Loader@v1.1.z — modules/network/lwnbdsvr",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/v1.1.z/modules/network/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "Gory111/Open-PS2-Loader@v1.1.z — modules/network/smbinit",
+        "url": "https://github.com/Gory111/Open-PS2-Loader/tree/v1.1.z/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gory111/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/smbinit"
+        ]
+      },
+      {
         "name": "gphiz/Open-PS2-Loader@master — modules/bdmevent",
         "url": "https://github.com/gphiz/Open-PS2-Loader/tree/master/modules/bdmevent",
         "keywords": [
@@ -52034,6 +53009,66 @@
           "GustavoFurtad2/tyra",
           "tests",
           "demo"
+        ]
+      },
+      {
+        "name": "gw2/Open-PS2-Loader-SMB2-Test@master — modules/debug/ps2link",
+        "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gw2/Open-PS2-Loader-SMB2-Test",
+          "master",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "gw2/Open-PS2-Loader-SMB2-Test@master — modules/ds34bt/iop",
+        "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gw2/Open-PS2-Loader-SMB2-Test",
+          "master",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "gw2/Open-PS2-Loader-SMB2-Test@master — modules/ds34usb/ee",
+        "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gw2/Open-PS2-Loader-SMB2-Test",
+          "master",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "gw2/Open-PS2-Loader-SMB2-Test@master — modules/vmc/genvmc",
+        "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/modules/vmc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gw2/Open-PS2-Loader-SMB2-Test",
+          "master",
+          "modules/vmc/genvmc"
         ]
       },
       {
