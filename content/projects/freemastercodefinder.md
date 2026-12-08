@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2023-08-01T16:01:43Z'
   url: 'https://github.com/israpps/FreeMastercodeFinder/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-20T20:20:00.026Z'
+  lastSynchronized: '2026-12-08T20:28:00.027Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ba792a44887bdee254c9e32b3e1a16b7e0772985ef47622ab9073d6550313c5"
-    releasesEtag: W/"d9dac1a7423902aa6de4565d3c92773c623e4a29836691c29045a27036677f83"
+    repoEtag: W/"87964aadbd7391f1f5ccde55a48637aaeb98ca833f3c7b951c1001f136b4420a"
+    releasesEtag: W/"0d462777936c38eb5ac7caa503fe475912c1e37507aee1ecad47170abc3c73d8"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

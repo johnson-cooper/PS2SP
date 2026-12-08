@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-29T18:37:29Z'
   url: 'https://github.com/gecm0/POUM/releases/tag/v0.2.4'
 activity:
-  lastSynchronized: '2026-11-20T20:21:16.305Z'
+  lastSynchronized: '2026-12-08T20:29:28.740Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"449c960a6a66a228ca6bb81958014c2768e036b9039baf34485740e3986c5db5"
-    releasesEtag: W/"f9452a94ffea73980e59ef6eadeecc6130580776eb49fb8be7f053ab371afb8c"
+    repoEtag: W/"9ab91d0030b0f1fb3ab04da119190cb01b0ade28482e4fc545b5d507bb81d0bb"
+    releasesEtag: W/"80678df5d32985ff5241def48009a7b833e67c94be6055fefd554d90284741d3"
 discovery:
   method: pending-recheck
   confidence: 100

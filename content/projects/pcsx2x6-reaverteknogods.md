@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-05T16:24:04Z'
   url: 'https://github.com/ReaverTeknoGods/pcsx2x6/releases/tag/pcsx2x6-windows'
 activity:
-  lastSynchronized: '2026-11-20T20:21:07.286Z'
+  lastSynchronized: '2026-12-08T20:29:13.252Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"75c9c5222d0ad8f7a1db93c37dbe7126d79e935dd6abbef8c099e67cca1233f5"
-    releasesEtag: W/"d43ccd03b98616d4bef812cd369f82241ac2aaf14993bd6dfa12ec2866cf4d87"
+    repoEtag: W/"2376c632ccedb0ef8985df777662a04b4f9da698269504f682ba58bb3dceb42b"
+    releasesEtag: W/"6420076f9cabe47672924369c32421feb2131e468df4a143d48c365f8e3a8c2e"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

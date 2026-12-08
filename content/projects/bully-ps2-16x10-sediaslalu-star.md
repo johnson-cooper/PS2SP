@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-20T20:19:41.143Z'
+  lastSynchronized: '2026-12-08T20:27:39.517Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2a326a817c771f017b3e6865e204b19e396025c3de5b48067cd2082575d4ad3"
-    releasesEtag: '"f2bc2d03e7a08ccfa28f077e7aa68a03aa4d9440a837b8c34d76f4505f5cf9e8"'
+    repoEtag: W/"9faa533fd3174ccd9fdf6d3ce2fa1c820312f017b1f7d4bc7c35b31bdf49186e"
+    releasesEtag: '"0ada47f80aff7c3f1789d41f265300531f06b35cff0bf3d9b9612929353e2647"'
 discovery:
   method: 'fork-network:MatthewBlenk/bully-ps2-16x10'
   confidence: 100

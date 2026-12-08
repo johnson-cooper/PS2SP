@@ -22,22 +22,22 @@ source:
   repositoryId: '1254564538'
 repository:
   archived: false
-  defaultBranch: libretroization
+  defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-18T19:29:38Z'
+  lastCommit: '2026-12-07T12:49:40Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-20T20:21:23.540Z'
+  lastSynchronized: '2026-12-08T20:29:37.174Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"116bfc6275d6e40c6c33c3ce14a157f9f70144143785b58a72f644a001fe529c"
-    releasesEtag: '"f2bc2d03e7a08ccfa28f077e7aa68a03aa4d9440a837b8c34d76f4505f5cf9e8"'
+    repoEtag: W/"11e39ed2fe819ee7e9d62670b4030d243e57f5768f7a18ee78bdb841a7a68323"
+    releasesEtag: '"0ada47f80aff7c3f1789d41f265300531f06b35cff0bf3d9b9612929353e2647"'
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 100

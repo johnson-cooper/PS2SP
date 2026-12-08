@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Ajspeed12/EA-NASCAR-Asset-Toolkit/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-07T23:01:36.469Z'
-  lastSynchronized: '2026-11-20T20:19:55.525Z'
+  lastSynchronized: '2026-12-08T20:27:55.031Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"828ae136defebf46193d0f4d0570e4a1863640ebc63d8fccf6d0748ac4c8b647"
-    releasesEtag: W/"ecf45aa103dd6568be4fb5c37e3161c3bd3520c16ae3a1b76ba4e84843e97515"
+    repoEtag: W/"29d853ae55fdc897ff24ea192e74c6dcfeda9cbcf9c4eb494bf0f56a944ebc56"
+    releasesEtag: W/"ecdc6a3c8ed84fbc4bf8727524b55609d386d86f01af9b9eaf19b3fd4e124440"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

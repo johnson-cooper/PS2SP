@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 417
+  stars: 428
   forks: 12
-  lastCommit: '2026-11-15T00:14:50Z'
+  lastCommit: '2026-11-24T17:25:35Z'
 latestRelease:
-  tag: 1.7.6x
-  name: 1.7.6x
-  publishedAt: '2026-11-15T00:14:51Z'
-  url: 'https://github.com/DKWDRV/DKWDRV/releases/tag/1.7.6x'
+  tag: 1.7.6z
+  name: 1.7.6z
+  publishedAt: '2026-11-24T17:25:36Z'
+  url: 'https://github.com/DKWDRV/DKWDRV/releases/tag/1.7.6z'
 activity:
-  lastSynchronized: '2026-11-20T20:19:52.650Z'
+  lastSynchronized: '2026-12-08T20:27:52.159Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"97a564f585f0af692c2dcbdf1fb08659088669a7013f6134745c4bd9d3e1d281"
-    releasesEtag: W/"180058d97970b69f256a4ee97e294d7803d7c52d8d3039ae8e71260c85c44fc1"
+    repoEtag: W/"b0b7a3a6540f1281de5e7607b0b049930e2ee16c3e075cbfeebbd84dd2e0f85f"
+    releasesEtag: W/"e058ba4bf66ba573e05d398766a792a602f4067bdc80af2fc59a4e7b3913c433"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

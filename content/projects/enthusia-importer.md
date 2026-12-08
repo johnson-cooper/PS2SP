@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-25T03:40:25Z'
   url: 'https://github.com/ravenDS/enthusia-importer/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-11-20T20:19:56.140Z'
+  lastSynchronized: '2026-12-08T20:27:55.717Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63d4379fbad83a7f215bf12b1bd4ef306cafcf040ad4df070bb4347e1e7cfd34"
-    releasesEtag: W/"a785f243215a43bf2e74f855f6f78259541a8945b1b4afaced6544a6b140b30d"
+    repoEtag: W/"7375e34edc7e920fdde56627c18c6226c0be5423954d4cdc824a7fcfbb7dc774"
+    releasesEtag: W/"eca8f055a5f035de52310c1de75a5870163a0d547a9f9451732ec0a2615d6a97"
 discovery:
   method: 'incremental:topic:playstation2'
   confidence: 100

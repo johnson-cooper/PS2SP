@@ -24,7 +24,7 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-08T23:23:16Z'
+  lastCommit: '2026-12-01T20:32:15Z'
 latestRelease:
   tag: v1.0.0
   name: Buzz Party 1.0.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/nivobi/buzz-party/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-09T00:05:01.022Z'
-  lastSynchronized: '2026-11-20T20:19:46.693Z'
+  lastSynchronized: '2026-12-08T20:27:45.447Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28f77f96eda09f2dc95e918f913051b50e73e075c3446543f237aad26ad40bad"
-    releasesEtag: W/"d051826556f64aa75050bea4ed9e174b61be1a7e4260f657e61a179ea57a29da"
+    repoEtag: W/"91bb8fa725790b54d0eb7f38f27cb21713f9ad1a13b305bb0092eb91f2d57893"
+    releasesEtag: W/"c22dd0c9093eaa70887a092e4e878b959ef39ec07c84d927bb40ad42bdfbaffb"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-05T12:07:12Z'
   url: 'https://github.com/retro-trans/Sunrise-Eiyuutan-2/releases/tag/v0.8.0'
 activity:
-  lastSynchronized: '2026-11-20T20:22:01.614Z'
+  lastSynchronized: '2026-12-08T20:30:20.887Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7fba443952c0450b2341a8f4af09cde4dc18f1e5356190a08c0ee07f11b6192b"
-    releasesEtag: W/"9d6632793440000c2d2c3ffbab1d396df78d01ab1117be253aa32961d5bb0cd7"
+    repoEtag: W/"973cd436bea8e5c08f1c1726e5f91cd5dd378e49425406b38a11040922cd6e7a"
+    releasesEtag: W/"40296d31ab0f190c68a4db37a9e47866c633fb369fd1f6954850f5f927085aae"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

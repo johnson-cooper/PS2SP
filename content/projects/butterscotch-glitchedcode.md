@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 1
   lastCommit: '2026-11-01T22:45:07Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-20T20:19:44.582Z'
+  lastSynchronized: '2026-12-08T20:27:42.966Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0b2a0e67bfecca92a701bd16b74a3a73913159b0f268cb2b39ab852117821a4f"
-    releasesEtag: '"f2bc2d03e7a08ccfa28f077e7aa68a03aa4d9440a837b8c34d76f4505f5cf9e8"'
+    repoEtag: W/"eccd1ba643099b9e025898b4a86c3c3ec230964a714eb0ffbb81f52f6f8431d8"
+    releasesEtag: '"0ada47f80aff7c3f1789d41f265300531f06b35cff0bf3d9b9612929353e2647"'
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

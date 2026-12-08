@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-24T05:38:42Z'
   url: 'https://github.com/Rider-UwU-Black/R2Engine/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-11-20T20:21:52.302Z'
+  lastSynchronized: '2026-12-08T20:30:09.249Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5c6a4606b98a6558e377bde3a1f41d1a484fd640563fe5e66e0b3fc0efc29962"
-    releasesEtag: W/"d849b7acf4d0c5cdd532b2106a21de8d0b055c52034372b3867a6fb30dbbcbd7"
+    repoEtag: W/"1b1a97af742000cb0830723a8a8fa73efc37a2f468d7da14fdfca4ac1d98bb1e"
+    releasesEtag: W/"5305fee7deee705d2060d5d7a115ca93eba35a8157628b4791fdd9feb2ff74d0"
 discovery:
   method: pending-recheck
   confidence: 100

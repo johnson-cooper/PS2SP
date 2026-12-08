@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/95xrb/ascendancy'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-08T16:44:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.2.2
+  name: Ascendancy Console Engine v0.2.2 pentru Windows x64
+  publishedAt: '2026-12-08T16:27:20Z'
+  url: 'https://github.com/95xrb/ascendancy/releases/tag/v0.2.2'
 activity:
   lastChecked: '2026-12-07T23:18:12.764Z'
+  lastSynchronized: '2026-12-08T20:27:35.911Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"03f569eeed82f22e0f406a9db55904927b53bfe11dbb4099bdc101379e88f573"
+    releasesEtag: W/"a656c2063ea87b92b3efa9274d6d4603cc34ef6c1dc907ac82e96edcff2293f3"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-20T20:22:02.187Z'
+  lastSynchronized: '2026-12-08T20:30:21.525Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4756748b77a086d9619921556f633700d62986be798bf9c63a03dc6075d9cda6"
-    releasesEtag: '"f2bc2d03e7a08ccfa28f077e7aa68a03aa4d9440a837b8c34d76f4505f5cf9e8"'
+    repoEtag: W/"b85c625ee59773a7d410a2606616df553ff65e34ec5cb1ff54b349643ba8258b"
+    releasesEtag: '"0ada47f80aff7c3f1789d41f265300531f06b35cff0bf3d9b9612929353e2647"'
 discovery:
   method: 'fork-network:Aegyptiacus11/TabStationToo'
   confidence: 100

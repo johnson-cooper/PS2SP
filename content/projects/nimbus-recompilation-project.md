@@ -24,23 +24,23 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 31
+  stars: 51
   forks: 0
-  lastCommit: '2026-11-20T17:59:12Z'
+  lastCommit: '2026-12-08T04:23:28Z'
 latestRelease:
-  tag: alpha-2.2.2
-  name: TNRP Alpha 2.2.2
-  publishedAt: '2026-11-20T17:21:40Z'
+  tag: alpha-2.4.1
+  name: TNRP Alpha 2.4.1 (Windows)
+  publishedAt: '2026-12-01T23:35:43Z'
   url: >-
-    https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2.2
+    https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.4.1
 activity:
   lastChecked: '2026-11-10T01:45:54.437Z'
-  lastSynchronized: '2026-11-20T20:20:31.959Z'
+  lastSynchronized: '2026-12-08T20:28:35.212Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"57926d3766642ddc97e1254ea6b1fd8cdf6a1edb8c9550403aaf0c8d3aa09cc4"
-    releasesEtag: W/"cc7fedf278f09d80544e7cf1fcab8ff1f20ef4286c38c371afd88fc69cbaec44"
+    repoEtag: W/"9d5c8a598478796c7e0889348be50c1cb56c3915a752f14d6908abff9f5b34ae"
+    releasesEtag: W/"d309dcda0c5126f495c792dbfc8ba5c4658dbe8d5b589a53a238681c8f9ddd93"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

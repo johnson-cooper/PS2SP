@@ -19,19 +19,23 @@ source:
   url: 'https://github.com/AmuroRX-93/AC2-Chinese-Patch'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-29T08:17:18Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.3.2-fix.1
+  name: 装甲核心2 中文 0.3.2-fix.1 · 文字与剧情影片累计修订
+  publishedAt: '2026-10-12T10:58:26Z'
+  url: 'https://github.com/AmuroRX-93/AC2-Chinese-Patch/releases/tag/v0.3.2-fix.1'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
+  lastSynchronized: '2026-12-08T20:27:25.352Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8813cb3ff856ab3fbfe79f0a37f4bf1b3c89a688b7bda854647f4892d9102cf7"
+    releasesEtag: W/"37dc96145d7bfaf2bf7b3625f7b7191db08de9f14656ddc540b50d8487a1a931"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -44,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.
