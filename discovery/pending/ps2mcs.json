@@ -1,0 +1,16 @@
+{
+  "repository": "craigshaw/ps2mcs",
+  "repositoryId": "864587465",
+  "url": "https://github.com/craigshaw/ps2mcs",
+  "description": "ps2mcs is a command line tool that syncs PS2 memory card images between a MemCard PRO 2 and PC",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-08T20:52:51.158Z",
+  "checkedAt": "2026-12-08T20:52:51.158Z"
+}

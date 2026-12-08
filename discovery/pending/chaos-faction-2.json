@@ -1,0 +1,16 @@
+{
+  "repository": "AthenaENV-PS2-GAMES/Chaos-Faction-2",
+  "repositoryId": "1488684778",
+  "url": "https://github.com/AthenaENV-PS2-GAMES/Chaos-Faction-2",
+  "description": "Chaos Faction 2 PS2 port",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"ps2 port\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-08T20:52:51.158Z",
+  "checkedAt": "2026-12-08T20:52:51.158Z"
+}
