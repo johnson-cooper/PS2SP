@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-23T19:01:53Z'
+  lastCommit: '2026-12-06T21:56:48Z'
 latestRelease:
-  tag: v0.3.2-beta
-  name: v0.3.2 beta — som dos vídeos sem cortes
-  publishedAt: '2026-11-22T19:18:09Z'
-  url: 'https://github.com/portretrogames/yugiohps1praps2/releases/tag/v0.3.2-beta'
+  tag: v0.3.3-beta
+  name: v0.3.3 beta — telas com a cara do Yu-Gi-Oh
+  publishedAt: '2026-12-06T21:45:14Z'
+  url: 'https://github.com/portretrogames/yugiohps1praps2/releases/tag/v0.3.3-beta'
 activity:
-  lastSynchronized: '2026-12-06T07:35:28.930Z'
+  lastSynchronized: '2026-12-08T07:45:45.977Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e8ff777bcc2085b5ea236d4cd50cb69dfad89e735f05b3609e41b60e09f5e028"
-    releasesEtag: W/"e139503351bc4508e5d9305cb0f8f4eaf3c3a2463eb83cd059a3d75d66de9f02"
+    repoEtag: W/"0c921d0a7937f0d32bae261b61989df38124f5aef47048539eee06327e4e548f"
+    releasesEtag: W/"057cd72500cf7b6556101eb4b223ba44fc4d8581cc639159c58d573543fcd2be"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

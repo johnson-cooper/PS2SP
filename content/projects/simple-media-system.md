@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/Simple-Media-System/releases/tag/v3.0.0-rev4
 activity:
-  lastSynchronized: '2026-12-06T07:35:18.387Z'
+  lastSynchronized: '2026-12-08T07:45:35.509Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c3ea5ee8d1bcbfb4eea1df2c04b0faab7a702cf5f9d63ac3761f20cda67b0017"
-    releasesEtag: W/"6318527905b8fd5613d47f72fc843fdb99fa04c5481681040315044a5a3a0a81"
+    repoEtag: W/"ca3d836e9a5504ab70d6f662c2c7ff8d233e3fe27e5cdf6cbb93fa3657354147"
+    releasesEtag: W/"83e850d88b4690a154b2e31e3d50ff4fe7820288d2e12218768a6159346274d7"
 discovery:
   method: curated-owner
   confidence: 100

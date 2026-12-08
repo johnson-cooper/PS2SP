@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-29T14:53:06Z'
   url: 'https://github.com/DiscoStarslayer/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-06T07:34:17.325Z'
+  lastSynchronized: '2026-12-08T07:44:29.225Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad4c9440dd4f589a244888a9a6eed60f057dee9b965f46aeca6e82a2ea27325a"
-    releasesEtag: W/"36a5a97e1a953ba28d295607d8121c151cc4a91bda08e9393def6ee7c11f7858"
+    repoEtag: W/"fd232725e873b1406b56a30b460a0f823c62ba79b0d78c1244b82b5653a02346"
+    releasesEtag: W/"e55f2301b985c7ac918edce99858725b6fbe5694f5e3d6d76d1c0e10058d9d8f"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

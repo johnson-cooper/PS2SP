@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/NovalysDev/PhantomStation/releases/tag/v1.0.10'
 activity:
   lastChecked: '2026-11-02T15:20:22.952Z'
-  lastSynchronized: '2026-12-06T07:34:24.559Z'
+  lastSynchronized: '2026-12-08T07:44:36.748Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6d5e53400185f11c0a3154af568535090396f35dc198c0c8e40a4785978a3a6c"
-    releasesEtag: W/"0c418502d757fcc73e98351f55dbb7caa77ce63750aa8ce935f365e27ff5cbb3"
+    repoEtag: W/"b5b2e1c4f43b29cf38a118cbfa9bf53f9aa1b6e142fc5bf37234deab81ba4da2"
+    releasesEtag: W/"857cbab49586dfe3448fb83cf6307ee675b1f5edb4a8aedba64d2034e66eed27"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
   lastCommit: '2026-12-05T15:34:07Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-05T15:34:07Z'
   url: 'https://github.com/minidrimizinx-eng/HTML2PS2/releases/tag/v2.2'
 activity:
-  lastSynchronized: '2026-12-06T07:34:57.228Z'
+  lastSynchronized: '2026-12-08T07:45:12.986Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1019e4e8bb7d1b62ea5d5787f3488b43b0315556f1f7e70d263faacba759e87"
-    releasesEtag: W/"37c0f07ea298a5071e86fdac9db72d2143e6c70584ecd23f2944c18a620904ed"
+    repoEtag: W/"7a8fda1906b5f80ec22d1995273b287610ef7be665af476e6670de3faf892110"
+    releasesEtag: W/"79ce0735ebc241cce983eed82c585901560aa1e5eaf65eb98caa4e821fd62042"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

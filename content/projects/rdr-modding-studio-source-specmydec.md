@@ -20,19 +20,19 @@ repository:
   defaultBranch: v2.0
   stars: 0
   forks: 0
-  lastCommit: '2026-12-03T03:39:42Z'
+  lastCommit: '2026-12-07T17:54:29Z'
 latestRelease:
-  tag: v2.4.5
-  name: RDR Modding Studio 2.4.5
-  publishedAt: '2026-12-03T03:39:42Z'
-  url: 'https://github.com/SpecMyDec/rdr-modding-studio-source/releases/tag/v2.4.5'
+  tag: v2.4.8
+  name: RDR Modding Studio 2.4.8
+  publishedAt: '2026-12-07T17:54:30Z'
+  url: 'https://github.com/SpecMyDec/rdr-modding-studio-source/releases/tag/v2.4.8'
 activity:
-  lastSynchronized: '2026-12-06T07:35:11.723Z'
+  lastSynchronized: '2026-12-08T07:45:28.363Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"660075749dc4b52d303fbc564895522bb5c11dc2bd857c588cd5050f76514878"
-    releasesEtag: W/"4d21d99f4b6cb3201c0e83d0ac9e0758308d208fc93021af6060d6789e0f36a6"
+    repoEtag: W/"8165f75794d0a78d68a3fd62b3a57d09594b019fc63026a8e3a5a8897d7f21e3"
+    releasesEtag: W/"b6f804aae6b0871d682fce85d373f88fa97c64b13fedea8d30c8b8c50bf678f3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

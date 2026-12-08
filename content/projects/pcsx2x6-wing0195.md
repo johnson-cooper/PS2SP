@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-10T12:57:27Z'
   url: 'https://github.com/Wing0195/pcsx2x6/releases/tag/UE-PCB'
 activity:
-  lastSynchronized: '2026-12-06T07:34:22.970Z'
+  lastSynchronized: '2026-12-08T07:44:35.092Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"afbca5980de439c7afa8189444e89106e3df869bf84fa6f68f13407f472b2932"
-    releasesEtag: W/"f5d91b12323ec087b760eda22c97f5efa4e53ee79cc9fd7934c9608da63afc20"
+    repoEtag: W/"414145c9ad2eddc8484ae3d67dbb2e395da06ae6548a34460eafec4f63a728bb"
+    releasesEtag: W/"742253001b28cf7b4dd0ca3d8c9cde92c87680140f16531aaddd4ddb98e1f896"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

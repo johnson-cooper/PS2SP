@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T07:34:27.535Z'
+  lastSynchronized: '2026-12-08T07:44:41.242Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d4787bf1b76b81cb5cdba202f56768861b24e87f8ca8ea99dbcfed8c8c1ca50"
-    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
+    repoEtag: W/"d20655854bfc9961e0e3ed5d908808fad06a976d447f2dec501acb2804d0450a"
+    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
 discovery:
   method: 'fork-network:CastanaEddd/Play-'
   confidence: 100

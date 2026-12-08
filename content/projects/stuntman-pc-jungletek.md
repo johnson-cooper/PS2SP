@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T07:35:20.541Z'
+  lastSynchronized: '2026-12-08T07:45:37.878Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"40cc7e93c847dd8a71771d91d6c636662cdbfe603220fbd6957ff8b18a539703"
-    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
+    repoEtag: W/"a8d7ef1d0ba3a3de1b101453fdd6defb3706acdd09771ef13fa83f442cfdba70"
+    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
 discovery:
   method: 'fork-network:LAB0ULANGE/stuntman-pc'
   confidence: 100

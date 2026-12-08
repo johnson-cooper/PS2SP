@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2023-10-21T21:56:30Z'
   url: 'https://github.com/citronalco/OPL-Daily-Builds/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-06T07:34:04.637Z'
+  lastSynchronized: '2026-12-08T07:44:15.656Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"44da9fed06a583f0193c90fc4ed34e662ea5a8ac1eabfcb51a41069c3c105c3b"
-    releasesEtag: W/"33c861aac81a75ecc4eadef392a458cd7052be3aa9619fc35b357ff6e20eb950"
+    repoEtag: W/"a5995b12eb084a6384d9c664c7d54604e1f22d774d301d2a3d8fd9f2bcf6168d"
+    releasesEtag: W/"8f5ea1625ca58243b633bb852d277c83cf96776064a3116b28e565e27a7671f5"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

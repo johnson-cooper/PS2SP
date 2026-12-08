@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-11-28T10:46:11Z'
   url: 'https://github.com/GorGylka/OSD-XMB-HD/releases/tag/3'
 activity:
-  lastSynchronized: '2026-12-06T07:34:07.247Z'
+  lastSynchronized: '2026-12-08T07:44:18.648Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"faff2a9d16c3d91f08a8f4a540b86233f002162b59230a11a2222e2f7b7dcdb8"
-    releasesEtag: W/"8d20f9bbf3934ee085bfeedc069d403ee529f1dc371abc98495712e32d02941a"
+    repoEtag: W/"02ea68e59c2277aa88c21db7e29df89c8b4b5f243f82086401a7e68ce1ad7dac"
+    releasesEtag: W/"e5db9e10cea320d719af714e05bf1c35be4374b58a237693246d9da4de447396"
 discovery:
   method: 'fork-network:HiroTex/OSD-XMB'
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/SynapticDreams/decomp.wtf/releases/tag/v0.10.7'
 activity:
   lastChecked: '2026-10-16T06:23:09.688Z'
-  lastSynchronized: '2026-12-06T07:33:10.872Z'
+  lastSynchronized: '2026-12-08T07:43:18.088Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98e341282e3cb48e8269b3292895a020ba6edfd70d03b431fcaa49060ca38c10"
-    releasesEtag: W/"f6a662133d867b32561c345c34431712550ebf8717fa55c8e66104e906c12363"
+    repoEtag: W/"5a05a52481f5e909f17d1473c29c823b632625c146e526d2e2bf0c20aa7ba961"
+    releasesEtag: W/"71765e745cf15977e23c73b8246534903498c007e8731cd8a4dd80dc3a431119"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

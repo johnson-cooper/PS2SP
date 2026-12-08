@@ -20,19 +20,19 @@ repository:
   defaultBranch: rollback
   stars: 1
   forks: 0
-  lastCommit: '2026-12-02T17:44:16Z'
+  lastCommit: '2026-12-07T10:48:13Z'
 latestRelease:
-  tag: v0.5.7
-  name: Mawarunco v0.5.7
-  publishedAt: '2026-12-02T17:44:25Z'
-  url: 'https://github.com/rmikorow/mawarunco/releases/tag/v0.5.7'
+  tag: v0.5.8
+  name: Mawarunco v0.5.8
+  publishedAt: '2026-12-07T10:48:15Z'
+  url: 'https://github.com/rmikorow/mawarunco/releases/tag/v0.5.8'
 activity:
-  lastSynchronized: '2026-12-06T07:33:45.253Z'
+  lastSynchronized: '2026-12-08T07:43:54.535Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d6834c9a85f87ea3f8cd2a730b0d3fb93ad778e52681002ba5bf969412341c39"
-    releasesEtag: W/"9ae0c296fa71084132237d3e2f6bd8123471af81b74be14f2bc58a52f2a897a4"
+    repoEtag: W/"fa561d037fe3b76b696356be8fbfec752d445106c5adef325b5a574617f4367e"
+    releasesEtag: W/"fba3e378f0dca67bb373959f2e8e23eeb07019143ba4363867f4287a72a403ed"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

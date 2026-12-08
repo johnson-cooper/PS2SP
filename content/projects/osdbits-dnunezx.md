@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T07:34:10.359Z'
+  lastSynchronized: '2026-12-08T07:44:22.032Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0793b7a4d3c2ea5f16a56aea0c77c7b145cb00ad49e59ae1b84ed01d4b209512"
-    releasesEtag: '"b12aec3c4b1b783884f70de93678d070c4a0fce644dd499fb01939d0e4d49ad8"'
+    repoEtag: W/"2b985f00cc37d057c43f07b663422a30c15df11017fb1cf0b87a66359dfa5c31"
+    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
 discovery:
   method: 'fork-network:aap/osdbits'
   confidence: 100
