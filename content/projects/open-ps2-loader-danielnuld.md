@@ -26,7 +26,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 4
-  forks: 0
+  forks: 2
   lastCommit: '2026-09-29T06:04:55Z'
 latestRelease:
   tag: ps5-ui-v2
@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/danielnuld/Open-PS2-Loader/releases/tag/ps5-ui-v2'
 activity:
   lastChecked: '2026-09-29T00:31:29.234Z'
-  lastSynchronized: '2026-11-26T05:05:18.943Z'
+  lastSynchronized: '2026-12-09T05:47:25.515Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a34bcc66dc57acd5a3b3724153d474e69660e3cc435ea2ae55af7d9feba1a99"
-    releasesEtag: W/"31d675d8b31c0d6614b5e8ad180bd5455fa84863f97c86504561e8b1a0587d56"
+    repoEtag: W/"3a25d5776e966f46f706fb31877104f8999f4c67c8e7572e7e3786fc3abda55e"
+    releasesEtag: W/"1f520663539ea7f8328ee11992270d3c94ea3188a341976439491199dff40e25"
 discovery:
   method: github-maintained-fork
   confidence: 100

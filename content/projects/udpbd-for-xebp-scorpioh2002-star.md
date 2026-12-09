@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:06:59.774Z'
+  lastSynchronized: '2026-12-09T05:49:17.923Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1690662fda32c21962ad6f2cd41428271dad96be8095ed46c4a6348ff8dc38ad"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"0664a763e648625e322a61200c473aaf55284c19466bf236071a4f54599dc712"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:MegaBitmap/UDPBD-for-XEBP'
   confidence: 100

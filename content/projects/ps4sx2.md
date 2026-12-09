@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-25T16:37:15Z'
+  lastCommit: '2026-12-08T15:27:37Z'
 latestRelease:
-  tag: v01.00-menu-bios
-  name: PS4SX2 Emu 01.00 – con Menú de PS2 (BIOS)
-  publishedAt: '2026-11-22T22:48:30Z'
-  url: 'https://github.com/king1999asas/PS4SX2/releases/tag/v01.00-menu-bios'
+  tag: kit-primal-176
+  name: PPsuperIA2 · Kit Primal 176
+  publishedAt: '2026-12-08T15:27:37Z'
+  url: 'https://github.com/king1999asas/PS4SX2/releases/tag/kit-primal-176'
 activity:
   lastChecked: '2026-11-23T08:14:50.675Z'
-  lastSynchronized: '2026-11-26T05:06:38.076Z'
+  lastSynchronized: '2026-12-09T05:48:53.288Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"75c836f4338ab8ff4feacf14b7a7e7cb9b22d57d925e3004ab8a28ce7743b420"
-    releasesEtag: W/"7d7da37a5128b492598de2629c5d6ed6818d2809ca96defdac90b5c8b4546790"
+    repoEtag: W/"e4bb3df59556e2a7588ce1cc48ef97790a9fd3b0f9b8776d8a740d1265bb7f8f"
+    releasesEtag: W/"303d44a68d02eb16803549b258b017dd0fd0472928d4fbb5ca66dc3bbafdc056"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

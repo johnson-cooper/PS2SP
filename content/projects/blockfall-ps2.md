@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-22T00:35:07Z'
   url: 'https://github.com/calcario-math/BLOCKFALL-PS2/releases/tag/Lan%C3%A7amentos'
 activity:
-  lastSynchronized: '2026-11-26T05:04:27.840Z'
+  lastSynchronized: '2026-12-09T05:46:28.571Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc76f3d6ea054cee4cc39f27d8f8d57c3f71b84c6e8b5f74e718d2a4ef7d2e0d"
-    releasesEtag: W/"45a080603f59c78fc89f1aa235999db1ac32ad1a1e2866fccd851358981dd04c"
+    repoEtag: W/"43fbbd399d5cfcd76c48775eb51257ff7ee322db546d0bb1b0995eb67f9af162"
+    releasesEtag: W/"5db151a05e1adeda53c654c2f59f69b4024bb52c8e7e50cfc76a2f5f10a49fc8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

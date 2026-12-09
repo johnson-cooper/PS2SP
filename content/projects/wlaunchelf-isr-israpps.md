@@ -26,7 +26,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 327
+  stars: 332
   forks: 17
   lastCommit: '2026-08-28T23:22:14Z'
 latestRelease:
@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2026-01-14T03:21:46Z'
   url: 'https://github.com/israpps/wLaunchELF_ISR/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:07:02.920Z'
+  lastSynchronized: '2026-12-09T05:49:21.364Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"515e3ca5766b40147a23b4074204ad873cc9b020672e919742a47aa900a6b4a4"
-    releasesEtag: W/"5473c2d9a646a72b7ef77b8cc83afe3e9d8d1dfaaeab597b79bd262d356c4d74"
+    repoEtag: W/"dd62f700ceb5a66412b06d184ad7f058a1a0e93f10a228abe9f67f296cbb0151"
+    releasesEtag: W/"f0954ab25e949ef9786efd0d1d62aaedb2a81766e623889c7bc00da829933ce6"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

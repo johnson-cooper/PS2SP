@@ -35,12 +35,12 @@ latestRelease:
   url: >-
     https://github.com/YAGAMI55/OPL-Daily-Builds/releases/tag/v1.2.0-PSXPB-1.0-6f6aacf
 activity:
-  lastSynchronized: '2026-11-26T05:05:31.158Z'
+  lastSynchronized: '2026-12-09T05:47:38.418Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2f317fc4dc60aca849edf5e99d72f156996338e33c0da2355dd6b00273d7217d"
-    releasesEtag: W/"406fbf336897b0f255fb5a886c46e92f265dee3759758ed31fbc1f1d3281160c"
+    repoEtag: W/"9981d5b8cf9fc13708072fa81c91dcf95376236ea77465db418ebe37339fe41f"
+    releasesEtag: W/"12f4a746fc32bb29d53bea3567541a275610e2d4252797c0b93835a56d5d756a"
 discovery:
   method: 'fork-network:Jay-Jay-OPL/OPL-Daily-Builds'
   confidence: 100

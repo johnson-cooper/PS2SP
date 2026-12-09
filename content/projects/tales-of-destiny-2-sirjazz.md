@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-25T17:30:45Z'
+  lastCommit: '2026-11-28T17:37:42Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:06:54.487Z'
+  lastSynchronized: '2026-12-09T05:49:12.517Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"23d6f5658769d7d6298fb4d6fb6082f9b4d36a6b4a058079039b947954b44571"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"7dcfc1b1be8559933e51fe2027a1244cf9948902c88b7ea2064fd4f855c6b607"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:Gandorfin/Tales-of-Destiny-2'
   confidence: 100

@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-11-01T16:54:42Z'
+  lastCommit: '2026-11-29T21:18:00Z'
 latestRelease:
   tag: latest
   name: Latest Build
   publishedAt: '2022-08-06T17:00:08Z'
   url: 'https://github.com/CookiePLMonster/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:05:44.398Z'
+  lastSynchronized: '2026-12-09T05:47:54.002Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a5d8a718b7b042321321e1f1c57ce6e224a9f173744ab9b5dcb6f5de6a7d7bb"
-    releasesEtag: W/"d0279bd69fbc83d9aec79d419b7920f16c729632cc95c1f37d753069aa939a85"
+    repoEtag: W/"69361508bc8ff1d47acd97e9a8f40cf27ea2ae88500c46fbde8b2caa9a3091ef"
+    releasesEtag: W/"63f0b3f85b67016d073c61116ee298a2510f9f4fd09c9165fcd1d2d97ef54477"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

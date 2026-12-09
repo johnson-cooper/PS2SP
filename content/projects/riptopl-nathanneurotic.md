@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: rebuild/main
-  stars: 34
-  forks: 4
-  lastCommit: '2026-11-26T04:39:42Z'
+  stars: 75
+  forks: 10
+  lastCommit: '2026-12-09T05:41:33Z'
 latestRelease:
-  tag: rolling-ra
-  name: RetroAchievements
-  publishedAt: '2026-11-26T04:36:45Z'
-  url: 'https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra'
+  tag: v1.0.7
+  name: RiptOPL 1.0.7
+  publishedAt: '2026-12-09T01:08:25Z'
+  url: 'https://github.com/NathanNeurotic/RiptOPL/releases/tag/v1.0.7'
 activity:
-  lastSynchronized: '2026-11-26T05:06:46.548Z'
+  lastSynchronized: '2026-12-09T05:49:03.627Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"12d001c943683f6236fc502ba33e8d685b82ba72d2d4c55486092233f677af2b"
-    releasesEtag: W/"985c1a96c66177dd7c31937d205a9b1f42c2426796fb3011e6c177a0bbcdaca1"
+    repoEtag: W/"e13ebc22dc50ef45003c3dc98e8ede2d456ddf9cc594bd9540ef278e3478c225"
+    releasesEtag: W/"43849bceec9ebdb5ee90b39c615865a0bb3d5f1f3a4cfb58c1e4770a75ef4eaa"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

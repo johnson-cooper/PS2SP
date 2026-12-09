@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2020-10-22T17:34:46Z'
   url: 'https://github.com/belek666/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:05:17.600Z'
+  lastSynchronized: '2026-12-09T05:47:24.162Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"11d4aeeb70390eb2ca9b23b535d46cb18f5cd0234cbab6574b77e71326dd655b"
-    releasesEtag: W/"80c255f5d747f483d54b8c3f82d6d5b3e137c298db9224b76743e7acce7807ee"
+    repoEtag: W/"9452762d02201da72b37aebc6b65dfe769fb81eb741d7d3df8ca4e77c5cecdf8"
+    releasesEtag: W/"e1b0c8095c257444099fda2451dac7d8ddc18fa89e33725843601d4c5427caca"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

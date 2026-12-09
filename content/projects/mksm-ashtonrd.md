@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:05:09.150Z'
+  lastSynchronized: '2026-12-09T05:47:14.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df7d2343d149d7834ee2d49dcec7fb9f00a4ef71f34c9c21175cb077ff658a36"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"70e49888fbf7654c9157206abde8acd7fc44e55165c0309d780c5bb1485aeced"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:lagando/MKSM'
   confidence: 100

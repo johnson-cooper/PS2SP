@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2021-07-22T12:27:24Z'
   url: 'https://github.com/Jay-Jay-OPL/Fceumm-PS2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:04:36.991Z'
+  lastSynchronized: '2026-12-09T05:46:38.746Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd63ad07775d82b1ea7f4dbff0482aed56df4cd9c677cf0d3f99ae1dd5d4e146"
-    releasesEtag: W/"191a05b1b911b9f3dc9936e484c0ab2079fed44995fb2319f1c9c66c5f74d8d1"
+    repoEtag: W/"c2252adb342defe21936a9e8f87d276fa4e6acabaecf7fd47b523a2db28ea2e4"
+    releasesEtag: W/"a1b4222073c680efe5abbfde3daf6ffa9dc7400a2bece833383e1844f39bfe9b"
 discovery:
   method: 'fork-network:ps2homebrew/Fceumm-PS2'
   confidence: 100

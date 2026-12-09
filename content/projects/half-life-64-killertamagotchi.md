@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-27T03:00:13Z'
+  lastCommit: '2026-12-05T10:15:40Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:04:48.547Z'
+  lastSynchronized: '2026-12-09T05:46:51.465Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c4e188830c44d4b8ef133511bf4df32cc59ecfc5cc0d15d3f32b0ccdee9f5701"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"1e916fa30ef88ec7f922e3aaa0190fac21bd60aa2588abbeb153b5187b36c41c"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:ToxyCola/Half-Life-Nintendo-64-Port'
   confidence: 95

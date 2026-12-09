@@ -36,12 +36,12 @@ latestRelease:
   publishedAt: '2026-11-19T05:25:15Z'
   url: 'https://github.com/viktortestmetrstandart/yaopl/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:07:09.915Z'
+  lastSynchronized: '2026-12-09T05:49:28.863Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b94d5d0b5b1fe13c99b3de3773ec3afa526a9884589150a7be5255fd62bc7dec"
-    releasesEtag: W/"612bc1b51c29257a5cc60266026424ebabde022c2a5edbef8c8b63be80e418fa"
+    repoEtag: W/"2610fd73f777a6f2f997476bf75d8313bed692c581c00cc19b28737e788aa5ec"
+    releasesEtag: W/"e2e26dfb1684e004df49de08bb85a2a4ccd536e771fe0e1f647a58862063c405"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

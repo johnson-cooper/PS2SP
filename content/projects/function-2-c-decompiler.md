@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-22T00:53:59Z'
+  lastCommit: '2026-12-09T03:22:57Z'
 latestRelease:
   tag: v0.12.0
   name: Function_2_C_Decompiler 0.12.0
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/FlyPhantomFly/Function_2_C_Decompiler/releases/tag/v0.12.0
 activity:
   lastChecked: '2026-10-26T07:00:06.885Z'
-  lastSynchronized: '2026-11-26T05:04:43.498Z'
+  lastSynchronized: '2026-12-09T05:46:45.727Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5ab0990cc980f2eb30dd5703e8e248e17f7b20f7153a4d618b599085ef77656"
-    releasesEtag: W/"4a6e3aa16d366b5915b6c024b14d2ae66534665cbe9f9774815eebec7da02f75"
+    repoEtag: W/"93802e37f7c299e594e6252d653f4c5ee9657aa4d3ea729057b0bdb087859388"
+    releasesEtag: W/"26c85795b1ee3d72127cec07cbd1c0c04296a5a074d7cb5f94cb733ebbb64949"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

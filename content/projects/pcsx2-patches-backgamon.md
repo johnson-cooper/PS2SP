@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-03-05T09:54:36Z'
   url: 'https://github.com/backgamon/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T05:05:43.876Z'
+  lastSynchronized: '2026-12-09T05:47:53.371Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ac454b334344ca0e5955699e189c97ba630b3938457335abbf292037cbee9d7d"
-    releasesEtag: W/"4164c2212781d6ab5de9a20d448eef3e923b90f466c9e2a6d78d3c73af6ff510"
+    repoEtag: W/"13b386cbf2aad5186ef90d6a192db1e059405790f03371e4068d1803831980aa"
+    releasesEtag: W/"4a84f546bf9a6a3ef9559fcc2491e97f5028e9a102c1af8aa8fed014890035cf"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

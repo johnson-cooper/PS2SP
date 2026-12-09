@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-18T22:20:13Z'
   url: 'https://github.com/bucanero/ps2-master-patcher/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-26T05:06:07.210Z'
+  lastSynchronized: '2026-12-09T05:48:20.443Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ddf67a13db4f21dd0bb352a3d2f4655d09d2803526d6fa4b97a30fa39805c4be"
-    releasesEtag: W/"44b9579936492640e9500d53b1aebb92053dd3a159ea58447a647ded2d8b055c"
+    repoEtag: W/"52d27b04f0aafaac584f0af1ee96b97998817ea72ec5e18d78707c19ad5459cd"
+    releasesEtag: W/"14d519d80f8a6d023f40a391e1a68836df7c97d98f71068cb132f541af2eed1d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

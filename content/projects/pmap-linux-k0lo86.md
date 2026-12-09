@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-02-01T21:42:51Z'
   url: 'https://github.com/k0lo86/PMAP-Linux/releases/tag/0.1'
 activity:
-  lastSynchronized: '2026-11-26T05:05:58.307Z'
+  lastSynchronized: '2026-12-09T05:48:10.321Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d76c0d606419e336e4f14ce6ef448e07da23bc2035314f533484ce67579d6415"
-    releasesEtag: W/"9a2d426990139cc8584915bbccc32937cf15833392f73e4fec33e9e276b2151d"
+    repoEtag: W/"0bd2e5b9143c3be5b8ba88a9bca7532b40ad86ff4cd2c5874d8be11f46b7a9e2"
+    releasesEtag: W/"8e4a8b7d8ca56c4821978d46d3d54d8b7ac3dc741f9c5b7e7f70d2b50ddbc7bb"
 discovery:
   method: 'fork-network:ps2homebrew/PMAP'
   confidence: 95

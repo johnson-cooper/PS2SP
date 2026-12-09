@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-20T18:53:53Z'
   url: 'https://github.com/Bastian2024/pcsx2-3ds/releases/tag/Pineapple'
 activity:
-  lastSynchronized: '2026-11-26T05:05:33.631Z'
+  lastSynchronized: '2026-12-09T05:47:42.903Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ceaa765e25357f701de8f84bad3bc9f8e16f743399cf532bdf173989a760b1dd"
-    releasesEtag: W/"d448d0db510c63c9e9bc8496764de093fbd7018bb3b9f27133ee9829f7f6eaba"
+    repoEtag: W/"5db7dcfafe9c9297d6af145abb8cf4056a4464fb5d776b7c6afca21324ea9c3f"
+    releasesEtag: W/"7fa50928bbd607f1505cf8588bbfb42e4d355e87ffbc1f9c6270a3d051356579"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

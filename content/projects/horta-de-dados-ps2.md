@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-09T19:38:48Z'
   url: 'https://github.com/thieffran88/horta_de_dados_PS2/releases/tag/v1.0.2'
 activity:
-  lastSynchronized: '2026-11-26T05:04:50.242Z'
+  lastSynchronized: '2026-12-09T05:46:53.045Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f9443177e672c614cf0e89105a543fcdc298809bf3cee4cda0b627d3f81dfb7f"
-    releasesEtag: W/"8af1170321c6e7fb3d1a63c9f401a8fc73333408417ff04490ef96728a156a81"
+    repoEtag: W/"846cb6b9c0050d557fa2f7965563936713b96402be358c75a0c7e68c05b7bc0f"
+    releasesEtag: W/"7d3e4c517f5d8384e92bab76c238a4fbafde78a6f205aa982236a1e3f66ee0d4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

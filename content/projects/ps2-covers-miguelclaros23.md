@@ -19,7 +19,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 0
-  forks: 0
+  forks: 1
   lastCommit: '2024-07-08T15:06:46Z'
 latestRelease:
   tag: null
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:06:04.399Z'
+  lastSynchronized: '2026-12-09T05:48:17.060Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17ab32a8462b614ddaa52529e8b9a61433de3740282ec35bf1ba02a10e351713"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"fce8d6cb756ab65321238aec1e5da629ebcc34767b2de742923fa72b9908ed56"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:xlenore/ps2-covers'
   confidence: 100

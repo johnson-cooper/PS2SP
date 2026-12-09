@@ -24,20 +24,21 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 1
-  lastCommit: '2026-11-21T07:17:41Z'
+  lastCommit: '2026-12-05T12:12:54Z'
 latestRelease:
-  tag: v0.99.1
-  name: v0.99.1 (beta)
-  publishedAt: '2026-11-21T01:02:20Z'
-  url: 'https://github.com/DeZer04/sengoku-basara-2-heroes-id/releases/tag/v0.99.1'
+  tag: app-v1.1.1
+  name: Aplikasi Android Basara Indo Patcher v1.1.1
+  publishedAt: '2026-11-30T03:11:20Z'
+  url: >-
+    https://github.com/DeZer04/sengoku-basara-2-heroes-id/releases/tag/app-v1.1.1
 activity:
   lastChecked: '2026-11-18T13:27:32.696Z'
-  lastSynchronized: '2026-11-26T05:06:48.948Z'
+  lastSynchronized: '2026-12-09T05:49:06.775Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c17718e15466512a558b80a2455c4666fa0e7940af5005c3e509d7b2b64a577b"
-    releasesEtag: W/"9e2f9a62f4ab958f7907c16cce4dd5ed00c0a0a299021d2bca232d27c385448e"
+    repoEtag: W/"9ec9c49775c612a671246467914f414573dcd8e42d4cc90754668d750a8e96be"
+    releasesEtag: W/"9a70c91ed7be2db3b67225bd10a41dab37ba1de05eb6d1ca4486e0b7aba26f68"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

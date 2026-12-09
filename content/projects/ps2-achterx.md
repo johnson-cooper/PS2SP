@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:05:59.432Z'
+  lastSynchronized: '2026-12-09T05:48:11.398Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3596dc8377cb94abb5fabe2eee676dbd67a557f8d9e9d5765c9ec15d8220f79"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"ff049abeb4d39ed7253d073699bcc2e0e72f829b8786fb2e31dfd49a8324837e"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:warmenhoven/ps2'
   confidence: 95

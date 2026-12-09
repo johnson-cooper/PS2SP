@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:04:44.568Z'
+  lastSynchronized: '2026-12-09T05:46:46.954Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"09ad497595be6e49cbc3b846c2ed1f59450d852a895816a59bfc575ef05b5da7"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"3449a9f1836cc47c56ad2933c36a9d101311cdee3a34db8de2f02b8886ebe57a"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:2ez4gcx/game-center-retro-launcher'
   confidence: 95

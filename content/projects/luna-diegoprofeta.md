@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-25T01:22:07Z'
+  lastCommit: '2026-12-08T20:58:21Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:05:06.447Z'
+  lastSynchronized: '2026-12-09T05:47:12.508Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6652924a192d4dab5e337fc4e5b66adb508aa61bc8f95c2cecd60976ecddba9"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"adc75043a5a7efb18f096e0dd69b638fbe2a9bf837e8c81ceead5c6cc6b652c5"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

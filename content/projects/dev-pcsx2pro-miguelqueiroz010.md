@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-26T13:33:47Z'
   url: 'https://github.com/MiguelQueiroz010/dev-pcsx2pro/releases/tag/v1.7.2084'
 activity:
-  lastSynchronized: '2026-11-26T05:04:35.199Z'
+  lastSynchronized: '2026-12-09T05:46:36.858Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"25d0b932c24f26e167fa503b872ba31b169e948422be628b6a2a01d5fc343b68"
-    releasesEtag: W/"b78313a9d6dc5e16b16fb98e33bf5953cd160ccb12b9d813450b8c6f2a5c8ebf"
+    repoEtag: W/"6301da92f472eccf1a913f50e3e377c28bebf8f9074777e80e945c5cc12f366e"
+    releasesEtag: W/"f786f18024f492d7b999d727905223b884af24c8cd20717f22973d912b6ec954"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

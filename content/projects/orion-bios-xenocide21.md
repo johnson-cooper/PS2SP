@@ -22,16 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T06:21:33Z'
+  lastCommit: '2026-12-08T07:00:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T08:57:59.144Z'
+  lastSynchronized: '2026-12-09T05:47:39.670Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b879bb7b81e0cd4161535309df134f818d57e468296a9d51ec806ecbc9ffba12"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: frjoga/orion-bios
   source: frjoga/orion-bios
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

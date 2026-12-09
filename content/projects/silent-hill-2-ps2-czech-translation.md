@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Nwah67/Silent-Hill-2-PS2-Czech-Translation/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-26T05:06:51.029Z'
+  lastSynchronized: '2026-12-09T05:49:09.020Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"39ea9a62aa56fa0fa78ec77e3780a8e49d0d5123b0a09de984f8011b605d6ded"
-    releasesEtag: W/"f9c53b0256d794fb56a52e6e2addd979ba21167bbf0b5840dd0820dc228193ea"
+    repoEtag: W/"12b1441cebb2980ad8961002c75a49c249b64bd886f1ac6f785692985d0d987d"
+    releasesEtag: W/"4b228b62452b7a4540c1e75f4bb2b60ef84b35cb3038086fa5fd13a0503fee8f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:06:40.678Z'
+  lastSynchronized: '2026-12-09T05:48:56.153Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dff015f8dbe9c3c15af4cc086dbea546e2bc0708ab0e087b84ff7eb557abb258"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"e1464977ac9f82ab23619406c0518f1cce9e963c9f4e63898790f08df08e4cfd"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:adamix95-lab/PSX_DVR_ISO_MANAGER'
   confidence: 95

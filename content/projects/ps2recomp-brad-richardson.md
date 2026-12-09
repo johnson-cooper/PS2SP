@@ -33,12 +33,12 @@ latestRelease:
   url: >-
     https://github.com/brad-richardson/PS2Recomp/releases/tag/android-prebuilt-82fcd61da77efd7d2ae449cd53a2a9c55122f53430a245ba8dfa33fc4c29302c
 activity:
-  lastSynchronized: '2026-11-26T05:06:21.909Z'
+  lastSynchronized: '2026-12-09T05:48:36.161Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82994ee9a3897b9d7a5cfb33e88b5d601390bff0aeb93753d4c20e6734c2f660"
-    releasesEtag: W/"5fb56cec8d0fe1e3e6102103676032f0e52cb4e82fcbd9ed27eed4e2becb4a18"
+    repoEtag: W/"e6a846377bffb4e1cc28f8c9b3cf54d677590febe7cf7d3c85623b741dd2c265"
+    releasesEtag: W/"de3daf3294e00dee6797792038858767c1599288ca415dba03f3d8cfe4c2bc68"
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

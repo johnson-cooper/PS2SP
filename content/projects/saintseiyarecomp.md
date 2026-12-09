@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 37
+  stars: 38
   forks: 3
-  lastCommit: '2026-11-19T15:00:56Z'
+  lastCommit: '2026-11-26T20:21:24Z'
 latestRelease:
-  tag: v0.2.10
-  name: 'Saint Seiya: The Hades PC port v0.2.10'
-  publishedAt: '2026-11-19T15:01:03Z'
-  url: 'https://github.com/matpdev/SaintSeiyaRecomp/releases/tag/v0.2.10'
+  tag: v0.2.12
+  name: 'Saint Seiya: The Hades PC port v0.2.12'
+  publishedAt: '2026-11-26T20:21:30Z'
+  url: 'https://github.com/matpdev/SaintSeiyaRecomp/releases/tag/v0.2.12'
 activity:
-  lastSynchronized: '2026-11-26T05:06:48.465Z'
+  lastSynchronized: '2026-12-09T05:49:06.210Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f59f5dcc60e02452fc36227e79b96efc092c79e78773bc54dd0e245ad671555c"
-    releasesEtag: W/"822ff22a543ab46f93d1073e6743062675f8d4d1002e5df69471af1c19de26cc"
+    repoEtag: W/"ba8892558899a1a36c6926db57e5bb818af97458a62ae86672b051c1354b04ed"
+    releasesEtag: W/"4cba6b87257f47797fca8b021c9d63565cf62f2f35f726a977e587e5b89dfd8c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

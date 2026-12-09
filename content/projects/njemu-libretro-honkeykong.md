@@ -13,26 +13,26 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: HonkeyKong/NJEMU-Libretro
+  repository: DeadSignalLabs/NJEMU-Libretro
   repositoryId: '1437024425'
 repository:
   archived: false
-  defaultBranch: cps2_improvements
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-10T03:18:33Z'
+  lastCommit: '2026-12-08T02:20:52Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T05:05:15.784Z'
+  lastSynchronized: '2026-12-09T05:47:21.828Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aaf63a0e7515ad0e3cf5990dc9b83dd9bee080709ce92821ee1863eadda2a850"
-    releasesEtag: '"7807fc945c82a55a373917423d07bcc65bba2c22ba0a38e4906861cea414cdb8"'
+    repoEtag: W/"b40e05ae0ede3d7abb16e8b69579c10362d81ca929bf5b958306d21464244a92"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

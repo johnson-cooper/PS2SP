@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T18:16:32.202Z'
+  lastSynchronized: '2026-12-09T05:48:08.580Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"298cda277d83257acc6964266e0a1142bfd18348e8105b5e11b041989ab59d74"
+    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
 discovery:
   method: 'fork-network:Specht2010/Play-'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: Specht2010/Play-
   source: jpd002/Play-
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/ohabibo/chaindive-english-patch/releases/tag/v1.1'
 activity:
   lastChecked: '2026-10-08T02:16:36.120Z'
-  lastSynchronized: '2026-11-26T05:04:31.346Z'
+  lastSynchronized: '2026-12-09T05:46:32.315Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e3e79e2e2a8170b5f8b21b807f2c0589e59cd471a5cbf86d16abb1a6d5ba3755"
-    releasesEtag: W/"f7edb8e5ce3710a6e4dd160bc638cc750ea3ab0af7602d10bef179a944b6c6ab"
+    repoEtag: W/"93a393e8219740da8214da96a46691e13d4152e7b19cee37ec747318b0ba6781"
+    releasesEtag: W/"6062a6b3a46e387106b0eba45d9675d33a4badb291469674bf3e194069262cf8"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

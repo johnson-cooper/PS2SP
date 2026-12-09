@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-06T18:32:08Z'
   url: 'https://github.com/moesuito/ARMSX2/releases/tag/2.6.7.1'
 activity:
-  lastSynchronized: '2026-11-26T05:04:18.812Z'
+  lastSynchronized: '2026-12-09T05:46:18.309Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1b53e21a5296c166c911cfa7fd3014b83301387afef88411cf26450d2449810c"
-    releasesEtag: W/"5a95ccf40f6f9d84dcbc2eed2df3a4abc188a2c46bdae603050ac77e3c03b3e9"
+    repoEtag: W/"5b62316ceac653b348087861dcfb82edc762629e0b5e7016ac4d7bda4bfa2d30"
+    releasesEtag: W/"32cbeb8089650c4b57945ffd0452d9824525ef6a4aaf14039d7493c2b6e3ae88"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100
