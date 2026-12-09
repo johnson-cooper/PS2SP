@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-08T06:48:23Z'
   url: 'https://github.com/basilrum/eva2_ps2_eng_translation/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-08T20:27:56.209Z'
+  lastSynchronized: '2026-12-09T20:59:03.824Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a72d857e570cfd5591e2132018b549e9c446cb6ef3f9f4fcf0dc37cd163d10cb"
-    releasesEtag: W/"955a48c1ed81d408beb497cf27bafd070a4f593bebe741fa1e4ffde8d29aca39"
+    repoEtag: W/"73f0a8e63f998bcc98df408256a33c57436c8f84ff328b56f80fcb8632e088bd"
+    releasesEtag: W/"4d34b471536c945fecd510519bf93037e55d85af907e1c58bc15afdc5472598c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

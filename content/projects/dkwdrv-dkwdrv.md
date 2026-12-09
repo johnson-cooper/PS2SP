@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-24T17:25:36Z'
   url: 'https://github.com/DKWDRV/DKWDRV/releases/tag/1.7.6z'
 activity:
-  lastSynchronized: '2026-12-08T20:27:52.159Z'
+  lastSynchronized: '2026-12-09T20:58:59.274Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b0b7a3a6540f1281de5e7607b0b049930e2ee16c3e075cbfeebbd84dd2e0f85f"
-    releasesEtag: W/"e058ba4bf66ba573e05d398766a792a602f4067bdc80af2fc59a4e7b3913c433"
+    repoEtag: W/"2ebe40ee7b10eff0e6cb99e60d39c498cef1c04953416854d983a93faf307c09"
+    releasesEtag: W/"bd3df684765c6359607244907e935eeba6a6112495c2e9d1fe6197527dfdc1ce"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

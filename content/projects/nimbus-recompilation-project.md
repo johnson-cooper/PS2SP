@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.4.1
 activity:
   lastChecked: '2026-11-10T01:45:54.437Z'
-  lastSynchronized: '2026-12-08T20:28:35.212Z'
+  lastSynchronized: '2026-12-09T20:59:41.677Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9d5c8a598478796c7e0889348be50c1cb56c3915a752f14d6908abff9f5b34ae"
-    releasesEtag: W/"d309dcda0c5126f495c792dbfc8ba5c4658dbe8d5b589a53a238681c8f9ddd93"
+    repoEtag: W/"cae781e656f853268adf2533b84226b49a2778c6961f226e4d085b3ffa4d9e28"
+    releasesEtag: W/"ae5e8a6cd9f7903e2d95cf282ff42866dee9148c61bb3b797c80215d13b5c37f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

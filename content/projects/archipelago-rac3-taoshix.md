@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 19
   forks: 1
-  lastCommit: '2026-12-07T23:15:18Z'
+  lastCommit: '2026-12-09T17:09:28Z'
 latestRelease:
-  tag: v0.8.0
-  name: RaC3 APWorld v0.8.0
-  publishedAt: '2026-12-07T18:31:43Z'
-  url: 'https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.0'
+  tag: v0.8.1
+  name: RaC3 APWorld v0.8.1
+  publishedAt: '2026-12-09T17:09:29Z'
+  url: 'https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.1'
 activity:
-  lastSynchronized: '2026-12-08T20:27:26.574Z'
+  lastSynchronized: '2026-12-09T20:58:35.354Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"54e121b0498440f63cd2f850a156027eb5c55c6d1561ae3feb7bc9ce9ad2f199"
-    releasesEtag: W/"6bfbd286ffdecba99181932259e047aaa0308e6e43a543b1be7cf6b3f07fe45a"
+    repoEtag: W/"e21a67fbc45df2c92f5a8b71ceb5f9fa5575a1fb15ce0e2e1de932f2318e6f76"
+    releasesEtag: W/"4ecd70e641aaae52c137cfa03437a6cdb17dbbb1b4a9b8f44c428a6c968ebb6a"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 95

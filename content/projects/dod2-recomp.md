@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/soyjxck/dod2-recomp'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-09T12:32:30Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0-alpha
+  name: Drakengard 2 Recompiled 0.1.0 alpha
+  publishedAt: '2026-12-09T02:56:41Z'
+  url: 'https://github.com/soyjxck/dod2-recomp/releases/tag/v0.1.0-alpha'
 activity:
   lastChecked: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-09T20:59:00.808Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d41345de3b7d4bd252a682d54c556d76cc0111dcd6ea1390992b6e19c334b72b"
+    releasesEtag: W/"b7ec2861c62e30e31fb72b035f4c620cf4c2ca7f847b5154314e99cbfa2e7b3a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

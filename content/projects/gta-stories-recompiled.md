@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 116
-  forks: 2
-  lastCommit: '2026-12-03T16:40:47Z'
+  stars: 117
+  forks: 3
+  lastCommit: '2026-12-09T05:18:06Z'
 latestRelease:
   tag: v0.3.3
   name: GTA Stories Recompiled 0.3.3
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/batinium/gta-stories-recompiled/releases/tag/v0.3.3'
 activity:
   lastChecked: '2026-11-19T20:58:49.736Z'
-  lastSynchronized: '2026-12-08T20:28:08.315Z'
+  lastSynchronized: '2026-12-09T20:59:15.123Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad4421967ceed5e6ca81e84c23bc5d0c0699dfa06216d8e2b43e1a47ecaf8120"
-    releasesEtag: W/"a87d8043460fc0aa60c77f194acc975b1703ba325298c6d07d57d5e8717f6ce2"
+    repoEtag: W/"3508b6c50b106145059b3e19f36ca81c1f776dd8adb98aaaf79d8690a7dbfb3d"
+    releasesEtag: W/"25d30d4f458e5514591d1896096ded263d328efe39c8a06fe3335fd0593569f4"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 85

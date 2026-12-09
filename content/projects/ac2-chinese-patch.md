@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/AmuroRX-93/AC2-Chinese-Patch/releases/tag/v0.3.2-fix.1'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
-  lastSynchronized: '2026-12-08T20:27:25.352Z'
+  lastSynchronized: '2026-12-09T20:58:34.104Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8813cb3ff856ab3fbfe79f0a37f4bf1b3c89a688b7bda854647f4892d9102cf7"
-    releasesEtag: W/"37dc96145d7bfaf2bf7b3625f7b7191db08de9f14656ddc540b50d8487a1a931"
+    repoEtag: W/"652dd129882b259269f9da1ff25a026289df76fad231d097603d585000bc4150"
+    releasesEtag: W/"f312245cc36565814fafc08e98864c08ad560729ad7b3fe4c263e94e74ac8880"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

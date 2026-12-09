@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-26T13:25:53Z'
   url: 'https://github.com/Rickow/lecteur-ps2/releases/tag/v0.3.1'
 activity:
-  lastSynchronized: '2026-12-08T20:28:17.843Z'
+  lastSynchronized: '2026-12-09T20:59:24.448Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a86e34982de70fa9dbd960960af1f62f0d0d7923c95ff21ca05186d297606ce8"
-    releasesEtag: W/"b8d2e280c2c37b859f23c29ec589b2a7cb78d8cbdf39d0f67c0ad81e49600e2b"
+    repoEtag: W/"5cf2a80060b3573c179b7a8e160193c799bc8c15a08deb73380851352f8dc201"
+    releasesEtag: W/"47d356d1fed57cacb5715fccbccc17de33233fbc9ababb006524f6d9fa759366"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

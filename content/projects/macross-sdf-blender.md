@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-17T10:31:17Z'
   url: 'https://github.com/Tzeentchnet/Macross-SDF-Blender/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-08T20:28:25.267Z'
+  lastSynchronized: '2026-12-09T20:59:31.726Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6a4c97a456df1fb654453f06dc6e5ddde2da9a94ad90a02f47bc0510ae66bdd"
-    releasesEtag: W/"fe5d791655f42ce3a374bb917234fddba311f2f4632da003a7698e2382e58fb8"
+    repoEtag: W/"a14434ebfbaf2d5d4b6f823ad782fb9c739cf19ccd3f6dbb0e709bc9f1fbb068"
+    releasesEtag: W/"592dc2b6dbdebf4b68c68c9c9fc9ddc23c9473f787987e2fbde62b60cf868a97"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/pepasjc/GameSync/releases/tag/0.5.4'
 activity:
   lastChecked: '2026-09-29T11:01:59.784Z'
-  lastSynchronized: '2026-12-08T20:28:01.342Z'
+  lastSynchronized: '2026-12-09T20:59:08.538Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"85a4e01db78aa4f65b383e4e1386ec55f8904d7d2fe529bfe18f17f60cff4298"
-    releasesEtag: W/"c3b4cc6a2ed2981e6b8ba8d09546eced7753ea7fc6cbcb7cd40230cb916b6809"
+    repoEtag: W/"d22b55479e04bfa819283e734ff21fde269a586582d27753b0dc020b64c7b06f"
+    releasesEtag: W/"192687dde58ee1da713930ed4394b3e66251be4b1d7cb7fdc364e01ce8833e02"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 90
