@@ -1,0 +1,16 @@
+{
+  "repository": "markofiume/osdsys-three",
+  "repositoryId": "1490355500",
+  "url": "https://github.com/markofiume/osdsys-three",
+  "description": "An approximation of the PlayStation 2 OSDSYS in Three.js for use on the web",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-09T21:44:11.350Z",
+  "checkedAt": "2026-12-09T21:44:11.350Z"
+}

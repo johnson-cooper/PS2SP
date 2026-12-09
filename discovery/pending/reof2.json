@@ -1,0 +1,16 @@
+{
+  "repository": "caprado/REOF2",
+  "repositoryId": "672145308",
+  "url": "https://github.com/caprado/REOF2",
+  "description": "PS2 Resident Evil Outbreak File #2 decompilation and preservation project",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-09T21:44:11.350Z",
+  "checkedAt": "2026-12-09T21:44:11.350Z"
+}
