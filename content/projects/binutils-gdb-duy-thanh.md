@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T09:04:44.068Z'
+  lastSynchronized: '2026-12-10T09:38:22.431Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7c9bbeae893292071d8b688bfc24ad00416558a0aad59db3f68bef9f768b1ec6"
-    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
+    repoEtag: W/"5222404a05a469584c2a9c93d52309f22a5793c3581f8c02a015868ae6235e4b"
+    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
 discovery:
   method: 'fork-network:ps2dev/binutils-gdb'
   confidence: 95

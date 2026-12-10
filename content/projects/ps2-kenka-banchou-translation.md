@@ -30,9 +30,12 @@ latestRelease:
   url: >-
     https://github.com/CleberBrns/ps2-kenka-banchou-translation/releases/tag/v0.0.1-pilot
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-10T09:40:22.546Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4ef1d3290b82db3623c4e446293c89aed05af029fe3a1c219d5696e6369c3738"
+    releasesEtag: W/"fcf2c983296aff10453ef84df13359f4ab0bcb7e9d7fb6db3851de30676298b9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

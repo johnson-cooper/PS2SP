@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 16
+  stars: 17
   forks: 0
   lastCommit: '2026-11-13T17:37:36Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-13T17:39:11Z'
   url: 'https://github.com/oMrRexD/sd2cloud/releases/tag/v2.1'
 activity:
-  lastSynchronized: '2026-12-05T09:07:19.959Z'
+  lastSynchronized: '2026-12-10T09:41:02.285Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e1b2b0805dcd21dea29938f831078dd391ce75325fa065ef1e8ea41a58687378"
-    releasesEtag: W/"4a842d1432d2349720669b6b983ff62e92b5a8810a295cd061176080222b0e4e"
+    repoEtag: W/"fd446f68b99462b028a5a8d2c5d1b11de7210828870b0217659e97f4a0fdfcce"
+    releasesEtag: W/"eff0bb927c5e98c689c4b842754ec8ce73ab5096ea208d0ebcee5e539b1bfa9a"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

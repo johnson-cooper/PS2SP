@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T09:04:48.483Z'
+  lastSynchronized: '2026-12-10T09:38:27.168Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f6041edfe2523f9ff703e476fee44b0d8667ffe59664dd8b71efb3c31b3aa76"
-    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
+    repoEtag: W/"e7d1418504635e1380d5856a5d4f482d0207a1b4719ede6192c23357b87f3fa9"
+    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
 discovery:
   method: 'fork-network:intycat/Butterscotch-MiyooCFW'
   confidence: 95

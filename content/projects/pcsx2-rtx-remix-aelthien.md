@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-01-14T07:25:44Z'
   url: 'https://github.com/Aelthien/pcsx2-rtx-remix/releases/tag/0.0.1'
 activity:
-  lastSynchronized: '2026-12-05T09:06:17.686Z'
+  lastSynchronized: '2026-12-10T09:39:57.362Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"644ba83c484ebea3e993e17263109c0e3e21d9b7019a693c7158bb85793e308c"
-    releasesEtag: W/"6b3574cb5e54160d54e8dfcd60f9a14632ccb2e7c302d7eb9e93557453c18cd3"
+    repoEtag: W/"d0d868294a450994f2b17ff3bdf5df38e11850b3fdacb6fe77a379b9681f39c4"
+    releasesEtag: W/"177fc080fa1b41dbfeec1d6157af49ae94b9f6b86bf788d6b83fbc8569f33025"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

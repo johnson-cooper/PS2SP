@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-17T08:21:07Z'
   url: 'https://github.com/Tokman5/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-05T09:06:16.124Z'
+  lastSynchronized: '2026-12-10T09:39:55.667Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b56a3a1bf9f3ff84708b727bb8a019d8a92f83e8de92547cee0f06b0a4238d78"
-    releasesEtag: W/"f4f21b09fdafe93d04fc97425c12053afc9716907ce83a1cb0266d28a6ffec1f"
+    repoEtag: W/"4af9c92f86d08f066daf677d56e56fbf5a99a35be8f19f35d9f2fb8aca9ee685"
+    releasesEtag: W/"ded9c978632c0adb48547a0150cf7849920362e8ec0d9b969ca06d3d21379fbe"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

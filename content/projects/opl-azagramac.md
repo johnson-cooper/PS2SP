@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-12-04T23:08:31Z'
   url: 'https://github.com/azagramac/OPL/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-05T09:05:58.686Z'
+  lastSynchronized: '2026-12-10T09:39:38.702Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6982a25fe60117fa3164f9135ca6ef12e86b87690885b66c49f2f5ee3b831001"
-    releasesEtag: W/"5d13d16cfa410e916f905999076de1bc53764fe117a162ef0ae5d817c1635c5c"
+    repoEtag: W/"0c92c58e3c186b8e539c005b9e23c6b4acb8a43b29271ff25f1fa25458f58025"
+    releasesEtag: W/"1b32e2bb7a6d532b0f5f2186482945f47d77f7a2735c5aab2b8ba6c2c3a002ed"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

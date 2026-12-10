@@ -27,19 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2024-10-06T16:57:01Z'
+  lastCommit: '2026-12-06T14:27:22Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T09:07:04.792Z'
+  lastSynchronized: '2026-12-10T09:40:46.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b1f26fb6547762f912d6b29dd4c16a3e7976ddc101e10fcd5a5fc0b9e0aea445"
-    releasesEtag: '"aafcf2e08dc0de2285600960f8b779d8ef1ffb11b556f65145b8297f68b1ffda"'
+    repoEtag: W/"987193bd35ae934372198884aff4c58670fca8a0330cffe60189e023eae33f91"
+    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
 discovery:
   method: 'fork-network:ps2dev/ps2toolchain'
   confidence: 95

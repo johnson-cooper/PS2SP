@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-04T18:36:57Z'
   url: 'https://github.com/efimandreev0/Butterscotch/releases/tag/v1.3'
 activity:
-  lastSynchronized: '2026-12-05T09:04:47.956Z'
+  lastSynchronized: '2026-12-10T09:38:26.563Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5837fb79b980dce86d2e0203d762575966a28c66077ec44a05473df90ffdc0e8"
-    releasesEtag: W/"142376b42db038877b75fba67f131fcb20d2b370d0d9262d09babafad8550373"
+    repoEtag: W/"cd048e56a803acc7c751c62c0a20cc5edbf512cfa42cb80dbe56948e0aac7a9d"
+    releasesEtag: W/"99283f0cb1657b19762373261760d7b3fa397dfd8c31bc09b894799b074215f1"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

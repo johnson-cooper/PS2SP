@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T19:30:23.867Z'
+  lastSynchronized: '2026-12-10T09:38:41.555Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"37e136426a3ed87a7e4f45f1f2f9e1ff64f675f8412881e0db392fac23ec48f0"
+    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

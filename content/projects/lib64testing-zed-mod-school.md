@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Zed-Mod-School/lib64testing/releases/tag/v0.0.5-mario-v4-updated-collision-2.0
 activity:
-  lastSynchronized: '2026-12-05T09:05:28.630Z'
+  lastSynchronized: '2026-12-10T09:39:08.400Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b3ad738f724ee9787db7016fed5edd84252832b6d6cad47ea314164ae6b406f"
-    releasesEtag: W/"23cf1408b30e696c59a7600ec38ecc210b4f61ca84497b30e5c892b35f2cf6bb"
+    repoEtag: W/"c562e2fab8e7696d3943d5f577206f607226be612a6fd2de22a221d5e91ba465"
+    releasesEtag: W/"3cff56a1cde975760bc2a9f9b14e0ddba4dfc4a4ec5e8443341c381e4dd319d2"
 discovery:
   method: 'fork-network:Zed-Mod-School/mod-base-test-1'
   confidence: 95
