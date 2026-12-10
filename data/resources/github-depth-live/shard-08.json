@@ -77618,6 +77618,21 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — apk/adreno/resources/package_1",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/apk/adreno/resources/package_1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "apk/adreno/resources/package_1"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@kr-subtitle-trans — decompiler",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/kr-subtitle-trans/decompiler",
         "keywords": [
@@ -122226,6 +122241,21 @@
           "Ziemas/eegs",
           "iop-thread-display",
           "mengualp/iris_ps2_emu"
+        ]
+      },
+      {
+        "name": "mininxd/NetherSX2-patch@main — submodule: adreno-gpu-vulkan-code-sample-framework",
+        "url": "https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "adreno-gpu-vulkan-code-sample-framework",
+          "https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework"
         ]
       },
       {

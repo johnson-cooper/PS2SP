@@ -77907,6 +77907,21 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — native",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "native"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@kr-subtitle-trans — goal_src/jak1/engine/game",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/kr-subtitle-trans/goal_src/jak1/engine/game",
         "keywords": [
@@ -121960,6 +121975,21 @@
           "https://github.com/MarkusMaal/SoundFont2.git",
           "script_compiler",
           "www"
+        ]
+      },
+      {
+        "name": "mininxd/NetherSX2-patch@main — submodule: pcsx2",
+        "url": "https://github.com/pcsx2/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "pcsx2",
+          "https://github.com/pcsx2/pcsx2"
         ]
       },
       {

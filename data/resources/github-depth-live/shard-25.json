@@ -77041,6 +77041,23 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — mali_gpu",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/mali_gpu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "mali_gpu",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@kr-subtitle-trans — goal_src/jak2/levels/demo",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/kr-subtitle-trans/goal_src/jak2/levels/demo",
         "keywords": [

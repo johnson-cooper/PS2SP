@@ -122074,6 +122074,21 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — submodule: armsx2",
+        "url": "https://github.com/armsx2/armsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "armsx2",
+          "https://github.com/armsx2/armsx2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2sdk-ports@move-to-newlib — submodule: libtap",
         "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/move-to-newlib/libtap",
         "keywords": [

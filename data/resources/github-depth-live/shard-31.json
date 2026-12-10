@@ -76879,6 +76879,23 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — pcsx2",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "pcsx2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@master — goal_src/jakx/engine/common-obs/driver",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/master/goal_src/jakx/engine/common-obs/driver",
         "keywords": [

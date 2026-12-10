@@ -76966,6 +76966,23 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — armsx2",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/armsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "armsx2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "mininxd/SAVESX2@master — myMCpp",
         "url": "https://github.com/mininxd/SAVESX2/tree/master/myMCpp",
         "keywords": [

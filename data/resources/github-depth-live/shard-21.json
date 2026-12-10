@@ -74297,6 +74297,23 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — adreno-gpu-vulkan-code-sample-framework",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/adreno-gpu-vulkan-code-sample-framework",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "adreno-gpu-vulkan-code-sample-framework",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@kr-subtitle-trans — goal_src/jak2/levels/city/port",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/kr-subtitle-trans/goal_src/jak2/levels/city/port",
         "keywords": [
@@ -119248,6 +119265,21 @@
           "main",
           "third_party/PSX_MiSTer",
           "https://github.com/MiSTer-devel/PSX_MiSTer.git"
+        ]
+      },
+      {
+        "name": "mininxd/NetherSX2-patch@main — submodule: mali_gpu",
+        "url": "https://github.com/x-tinkerer/mali_gpu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "mali_gpu",
+          "https://github.com/x-tinkerer/mali_gpu"
         ]
       },
       {

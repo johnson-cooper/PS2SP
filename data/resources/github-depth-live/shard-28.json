@@ -119596,6 +119596,21 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — submodule: ps2",
+        "url": "https://github.com/libretro/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "ps2",
+          "https://github.com/libretro/ps2"
+        ]
+      },
+      {
         "name": "uyjulian/helloWorldPS2@mongoose_test — submodule: mongoose",
         "url": "https://github.com/cesanta/mongoose",
         "keywords": [

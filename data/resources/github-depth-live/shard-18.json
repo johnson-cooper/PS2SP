@@ -76105,6 +76105,23 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — ps2",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "ps2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "minkione/okhi@main — stuff/espcode/managed_components/espressif__esp_modem/examples/modem_psm",
         "url": "https://github.com/minkione/okhi/tree/main/stuff/espcode/managed_components/espressif__esp_modem/examples/modem_psm",
         "keywords": [
