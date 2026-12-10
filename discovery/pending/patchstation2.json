@@ -1,0 +1,16 @@
+{
+  "repository": "nwester627/patchstation2",
+  "repositoryId": "1490681552",
+  "url": "https://github.com/nwester627/patchstation2",
+  "description": "Bake PCSX2 patches into your own PS2 disc images, keeping the original CRC",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-10T09:58:41.107Z",
+  "checkedAt": "2026-12-10T09:58:41.107Z"
+}
