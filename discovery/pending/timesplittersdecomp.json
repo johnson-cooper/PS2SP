@@ -1,0 +1,16 @@
+{
+  "repository": "MoAttic/TimeSplittersDecomp",
+  "repositoryId": "1490055377",
+  "url": "https://github.com/MoAttic/TimeSplittersDecomp",
+  "description": "A work-in-progress decompilation of TimeSplitters (2000) for the PS2",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-11T21:26:41.532Z",
+  "checkedAt": "2026-12-11T21:26:41.532Z"
+}
