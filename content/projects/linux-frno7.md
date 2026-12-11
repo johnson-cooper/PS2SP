@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-04T07:05:10Z'
   url: 'https://github.com/frno7/linux/releases/tag/ps2-main-package'
 activity:
-  lastSynchronized: '2026-12-09T20:59:29.404Z'
+  lastSynchronized: '2026-12-11T20:54:39.288Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c79330522a6fecf480ca436cf1b5ef3582c2f34fa2928e4cebd38bdd8ea3a5bd"
-    releasesEtag: W/"b8a46650063436eccac5ab98e0ce58fdff5a1a04a45ad6ea3d45b23b2fd5de75"
+    repoEtag: W/"e6b9d211ba36f7e907fa25a03b996b04d72d90fd90091b37b88bfee4ada40e9f"
+    releasesEtag: W/"e45f872eaa1f87d589913d82853e2b12cf0f5a0ca2a448ba8e4998fae649445b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

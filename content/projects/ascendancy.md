@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/95xrb/ascendancy/releases/tag/v0.2.2'
 activity:
   lastChecked: '2026-12-07T23:18:12.764Z'
-  lastSynchronized: '2026-12-09T20:58:43.760Z'
+  lastSynchronized: '2026-12-11T20:53:52.868Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dddcaa1af3fd3add51d4241caedebd6b5e8ae9ab4cd4e1cafcde184cb0ac7cc1"
-    releasesEtag: W/"4e13aab2d3cfba11c7304f012161c362cd51a95b5d51a2596a1fa9ec2a75f436"
+    repoEtag: W/"17ef5a25992cc0c3f30a0f71f690dc0baec4f47261ec5e374ef42288716a69d1"
+    releasesEtag: W/"588b9fc3d0e63d41f4eca2847a031515d563f8653c412fb405ab5c7ebc8575b8"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

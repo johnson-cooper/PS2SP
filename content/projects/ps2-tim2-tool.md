@@ -23,8 +23,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 10
-  forks: 0
+  stars: 11
+  forks: 1
   lastCommit: '2026-11-11T13:09:36Z'
 latestRelease:
   tag: v2.0.0
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/PS2HomeDeveloper/ps2-tim2-tool/releases/tag/v2.0.0'
 activity:
   lastChecked: '2026-09-29T00:27:09.556Z'
-  lastSynchronized: '2026-12-09T21:00:50.311Z'
+  lastSynchronized: '2026-12-11T20:55:54.743Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f3fbd8c29301a963825ddd3d5d402e287e3152929482cbcac59a37c829519e6e"
-    releasesEtag: W/"49f17232fdb2b318f6faec9d4e32667b30876d025615bf38c0622cd09de17c1d"
+    repoEtag: W/"202467b365209b34121d0fefbcf628e928363a8e8330e3b1d3a2fccbcf1ea99a"
+    releasesEtag: W/"229ec257e63ca00951119513b7b3c75c99741f7f62b8dbb845a599d4dbd6da5e"
 discovery:
   method: github-search
   confidence: 100

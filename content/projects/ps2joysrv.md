@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/adlerosn/ps2joysrv/releases/tag/v0.0.1'
 activity:
   lastChecked: '2026-09-29T00:27:12.567Z'
-  lastSynchronized: '2026-12-09T21:00:55.471Z'
+  lastSynchronized: '2026-12-11T20:55:59.251Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e2f582efdec43930f9463bfc8261ffb4cf156778807d8e01cf2878fc1c7e4d2"
-    releasesEtag: W/"4d2242e6cab8643febab4558fa71c0c7bb5a139161e99ddb5ff86b7e21609fb2"
+    repoEtag: W/"4d4be31a7d261bb16cea78ca4f8f2a38d014c96c63497510210e9b8f46f2f90b"
+    releasesEtag: W/"9e1bed5fcc19779d3d6e2fc4cb9905a67b3d8a264cc45cdb5d6116cfeef5562b"
 discovery:
   method: github-search
   confidence: 100

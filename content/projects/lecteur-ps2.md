@@ -21,7 +21,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 2
-  forks: 6
+  forks: 7
   lastCommit: '2026-09-26T13:25:53Z'
 latestRelease:
   tag: v0.3.1
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-26T13:25:53Z'
   url: 'https://github.com/Rickow/lecteur-ps2/releases/tag/v0.3.1'
 activity:
-  lastSynchronized: '2026-12-09T20:59:24.448Z'
+  lastSynchronized: '2026-12-11T20:54:34.082Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5cf2a80060b3573c179b7a8e160193c799bc8c15a08deb73380851352f8dc201"
-    releasesEtag: W/"47d356d1fed57cacb5715fccbccc17de33233fbc9ababb006524f6d9fa759366"
+    repoEtag: W/"915c492f7d10f16e0a53c0a8fb28419607b57a019a3f0f3ab39bc651f014f0ee"
+    releasesEtag: W/"365bfb422005b6338ba83be93604cfc68e6835685f2e60108e6db5572b8830ae"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

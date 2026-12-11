@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-17T02:36:32Z'
   url: 'https://github.com/uyjulian/ps2link/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-09T21:00:56.186Z'
+  lastSynchronized: '2026-12-11T20:56:00.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"65e98599138478a84f32ac3f14c02c43201b46fc53925fcf4ea5d70ae234c58f"
-    releasesEtag: W/"92c072a674622ce8fd858cace9ae97a233351d0d6272fd52bb50fdf84e1057b4"
+    repoEtag: W/"12c60a5edbbcfe575f4c0dc73b506a9ba2354f4627850ad3e55da4989c296c3e"
+    releasesEtag: W/"aa4c6d5fbb6c3c5b86be517d23ce2d399ccca6591935b472bf019ce10d4bb98e"
 discovery:
   method: 'fork-network:ps2dev/ps2link'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T21:00:14.126Z'
+  lastSynchronized: '2026-12-11T20:55:22.445Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b174500ce1a3fab2991a34de28322926492f8cfc708fb8381d71e76e24bb27c"
-    releasesEtag: '"75e02498511127c382d7a4ca12e29c2a08e39e28400d52999867e78b4739c4f7"'
+    repoEtag: W/"dab5a5d35a5649ddc493ef1654411e750f88982a4c811e7aa8813a78d02c594a"
+    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

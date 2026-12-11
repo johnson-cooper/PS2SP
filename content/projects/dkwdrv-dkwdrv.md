@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 428
+  stars: 429
   forks: 12
   lastCommit: '2026-11-24T17:25:35Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-24T17:25:36Z'
   url: 'https://github.com/DKWDRV/DKWDRV/releases/tag/1.7.6z'
 activity:
-  lastSynchronized: '2026-12-09T20:58:59.274Z'
+  lastSynchronized: '2026-12-11T20:54:08.940Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ebe40ee7b10eff0e6cb99e60d39c498cef1c04953416854d983a93faf307c09"
-    releasesEtag: W/"bd3df684765c6359607244907e935eeba6a6112495c2e9d1fe6197527dfdc1ce"
+    repoEtag: W/"07b6a7dedb5fe61e345375611a39eedbc283601e5378429fc9f293bcc4a7df1c"
+    releasesEtag: W/"7a32c9367b65aeffada2cf9efda65b6f649b1c9956f7ddc8aa3ae50609a7a5ef"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -23,20 +23,20 @@ repository:
   defaultBranch: master
   stars: 2
   forks: 1
-  lastCommit: '2026-11-12T15:59:33Z'
+  lastCommit: '2026-12-11T17:30:46Z'
 latestRelease:
-  tag: 0.5.4
-  name: 'Wii U, GameCube and MiSTer clients'
-  publishedAt: '2026-09-23T11:47:05Z'
-  url: 'https://github.com/pepasjc/GameSync/releases/tag/0.5.4'
+  tag: 0.5.5
+  name: PS5 client and a new look on every client
+  publishedAt: '2026-12-11T17:30:41Z'
+  url: 'https://github.com/pepasjc/GameSync/releases/tag/0.5.5'
 activity:
   lastChecked: '2026-09-29T11:01:59.784Z'
-  lastSynchronized: '2026-12-09T20:59:08.538Z'
+  lastSynchronized: '2026-12-11T20:54:17.915Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d22b55479e04bfa819283e734ff21fde269a586582d27753b0dc020b64c7b06f"
-    releasesEtag: W/"192687dde58ee1da713930ed4394b3e66251be4b1d7cb7fdc364e01ce8833e02"
+    repoEtag: W/"c0f0ae203d8bad8ec59ea4945d4939aeb7164e931dad17b76bbb3a67baa3b1ab"
+    releasesEtag: W/"7fa4d8b48973a6df1affa341f7d37eda9f03aeb03b32efb020862fb191aaa854"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 90

@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 117
+  stars: 128
   forks: 3
   lastCommit: '2026-12-09T05:18:06Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/batinium/gta-stories-recompiled/releases/tag/v0.3.3'
 activity:
   lastChecked: '2026-11-19T20:58:49.736Z'
-  lastSynchronized: '2026-12-09T20:59:15.123Z'
+  lastSynchronized: '2026-12-11T20:54:24.777Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3508b6c50b106145059b3e19f36ca81c1f776dd8adb98aaaf79d8690a7dbfb3d"
-    releasesEtag: W/"25d30d4f458e5514591d1896096ded263d328efe39c8a06fe3335fd0593569f4"
+    repoEtag: W/"b1f71081b02808804562125f0d54928b2c1c00962454548b232ee1f7490954cf"
+    releasesEtag: W/"466a4e606d47bfa88d4ce05427a38540e4d9ffb56f6d536cc2a3317747f08b21"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 85

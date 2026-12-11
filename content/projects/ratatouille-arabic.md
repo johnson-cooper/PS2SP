@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-16T15:10:26Z'
   url: 'https://github.com/abod77/ratatouille-arabic/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-12-09T21:01:19.792Z'
+  lastSynchronized: '2026-12-11T20:56:22.153Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"20966332a8a23d49171b14a1c1d659e302a975102c48b5c679aa513b84333946"
-    releasesEtag: W/"dd0e8d72f9f7dfec0d1de49b903106bd624f9f8f5702e35c20d07f20a7096045"
+    repoEtag: W/"5a87a88bb97a820157a059958b28ad43ae24aaf9733bd40a57151fa0897a3a08"
+    releasesEtag: W/"31a0cd73b3aa66ef440d8788bec1c77b623ac4d793ad2cff9e3fe1169df9d772"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

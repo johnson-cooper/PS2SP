@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-10T16:15:29Z'
   url: 'https://github.com/thieffran88/Jogo_das_Boias_PS2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-09T20:59:23.832Z'
+  lastSynchronized: '2026-12-11T20:54:33.385Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"341e4384983028cf9de2135381668427e1a8e3279aca4d11229900c429489ed4"
-    releasesEtag: W/"93fd15d3df3a25609d47a996bbb6508eb0d715167ae30087d61badf600f2c793"
+    repoEtag: W/"0d1f58116e2a0c7124a814ee8e8f0b1b8e6729b9b43a397f6ef5c7cfa9ed6bb8"
+    releasesEtag: W/"6b32bdf76d74864900c71ea94d397daae76aa6f3d43d528355c52e4817b2adca"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

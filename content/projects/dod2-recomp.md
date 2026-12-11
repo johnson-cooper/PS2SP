@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-09T12:32:30Z'
+  lastCommit: '2026-12-10T01:06:09Z'
 latestRelease:
-  tag: v0.1.0-alpha
-  name: Drakengard 2 Recompiled 0.1.0 alpha
-  publishedAt: '2026-12-09T02:56:41Z'
-  url: 'https://github.com/soyjxck/dod2-recomp/releases/tag/v0.1.0-alpha'
+  tag: v0.1.1-alpha
+  name: Drakengard 2 Recompiled 0.1.1 alpha
+  publishedAt: '2026-12-10T01:05:49Z'
+  url: 'https://github.com/soyjxck/dod2-recomp/releases/tag/v0.1.1-alpha'
 activity:
   lastChecked: '2026-12-09T06:10:07.582Z'
-  lastSynchronized: '2026-12-09T20:59:00.808Z'
+  lastSynchronized: '2026-12-11T20:54:10.512Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d41345de3b7d4bd252a682d54c556d76cc0111dcd6ea1390992b6e19c334b72b"
-    releasesEtag: W/"b7ec2861c62e30e31fb72b035f4c620cf4c2ca7f847b5154314e99cbfa2e7b3a"
+    repoEtag: W/"47949804e1cb0d53bef8de7fa92b19ae0eaeeae4de43948fb7325e3fcfa91b43"
+    releasesEtag: W/"e5d7e0ab042ece6fa889432023fb77b4fd0407e96cd722b7f7ff0f6a7467f9c9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
