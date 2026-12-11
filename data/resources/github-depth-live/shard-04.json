@@ -65838,6 +65838,36 @@
         ]
       },
       {
+        "name": "khant735/PCSX2-Userspace-LAN@master — 3rdparty/rapidjson",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "khant735/PCSX2-Userspace-LAN@master — pcsx2-qt/Tools",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
         "name": "ki999ki7890-cmyk/Open-PS2-Loader@main — modules/iopcore/cdvdfsv",
         "url": "https://github.com/ki999ki7890-cmyk/Open-PS2-Loader/tree/main/modules/iopcore/cdvdfsv",
         "keywords": [
@@ -78482,6 +78512,36 @@
           "Mrlinkwii/pcsx2",
           "secret-",
           "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/demangler",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/vulkan",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/vulkan"
         ]
       },
       {
@@ -101624,6 +101684,246 @@
           "Sparkey333/jak-project",
           "master",
           "lsp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/demangler",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/vulkan",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — 3rdparty/fmt",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/plutosvg",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/rapidjson",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/plutovg",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/cpuinfo",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/discord-rpc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/libzip",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — pcsx2",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/libchdr",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/rapidyaml",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/plutovg",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/plutovg"
         ]
       },
       {

@@ -2929,6 +2929,19 @@
         ]
       },
       {
+        "name": "Fabulu/Busin0Translation — branch: master",
+        "url": "https://github.com/Fabulu/Busin0Translation/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Fabulu/Busin0Translation",
+          "master"
+        ]
+      },
+      {
         "name": "Fancy2209/Butterscotch — branch: ps2_main",
         "url": "https://github.com/Fancy2209/Butterscotch/tree/ps2_main",
         "keywords": [
@@ -45098,6 +45111,21 @@
         ]
       },
       {
+        "name": "Equiel-1703/ps2-dev-learning@main — 2-file-loading",
+        "url": "https://github.com/Equiel-1703/ps2-dev-learning/tree/main/2-file-loading",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Equiel-1703/ps2-dev-learning",
+          "main",
+          "2-file-loading"
+        ]
+      },
+      {
         "name": "eraycep/pcsx2@fix-unsaved-breakpoints — 3rdparty/d3d12memalloc",
         "url": "https://github.com/eraycep/pcsx2/tree/fix-unsaved-breakpoints/3rdparty/d3d12memalloc",
         "keywords": [
@@ -59372,6 +59400,21 @@
           "israpps/Open-PS2-Loader",
           "venao-idea1",
           "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "israpps/opentuna-payload@patch-1 — exploit",
+        "url": "https://github.com/israpps/opentuna-payload/tree/patch-1/exploit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/opentuna-payload",
+          "patch-1",
+          "exploit"
         ]
       },
       {
@@ -77594,6 +77637,21 @@
           "Mrlinkwii/pcsx2",
           "secret-",
           "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/winwil",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/winwil"
         ]
       },
       {
@@ -101773,6 +101831,141 @@
           "Sparkey333/jak-project",
           "master",
           "test"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/rcheevos",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — 3rdparty/glad",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — 3rdparty/rapidjson",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — pcsx2-driverdiag",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "pcsx2-driverdiag"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/plutovg/examples",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/rapidyaml",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/zydis",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/fmt",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/fmt"
         ]
       },
       {

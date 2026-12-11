@@ -8194,6 +8194,19 @@
         ]
       },
       {
+        "name": "SPD13/armsx2-steam-frame — branch: android-override-tint",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint"
+        ]
+      },
+      {
         "name": "SpiceDev/binutils-gdb — branch: cagney_framebase-20030326-branch",
         "url": "https://github.com/SpiceDev/binutils-gdb/tree/cagney_framebase-20030326-branch",
         "keywords": [
@@ -44885,6 +44898,21 @@
         ]
       },
       {
+        "name": "Equiel-1703/ps2-dev-learning@main — 7-mov-textured-square",
+        "url": "https://github.com/Equiel-1703/ps2-dev-learning/tree/main/7-mov-textured-square",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Equiel-1703/ps2-dev-learning",
+          "main",
+          "7-mov-textured-square"
+        ]
+      },
+      {
         "name": "ericornelas424/pcsx2-kzfix@master — 3rdparty/freesurround",
         "url": "https://github.com/ericornelas424/pcsx2-kzfix/tree/master/3rdparty/freesurround",
         "keywords": [
@@ -45332,6 +45360,21 @@
           "F0bes/gsKit",
           "master",
           "examples/fontm"
+        ]
+      },
+      {
+        "name": "Fabulu/Busin0Translation@master — tools",
+        "url": "https://github.com/Fabulu/Busin0Translation/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fabulu/Busin0Translation",
+          "master",
+          "tools"
         ]
       },
       {
@@ -65580,6 +65623,36 @@
           "KevinDevelopment/Open-PS2-Loader",
           "master",
           "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "khant735/PCSX2-Userspace-LAN@master — 3rdparty/vixl",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "khant735/PCSX2-Userspace-LAN@master — pcsx2-gsrunner",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "pcsx2-gsrunner"
         ]
       },
       {
@@ -102074,6 +102147,216 @@
           "SparrowLii/libsmb2",
           "master",
           "libsmb2_rs"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — 3rdparty/freesurround",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — 3rdparty/lzma",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/vixl",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/simpleini",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/googletest",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — common",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "common"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/restart-load-op — 3rdparty/cpuinfo",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/restart-load-op/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/restart-load-op",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/restart-load-op — 3rdparty/plutosvg",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/restart-load-op/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/restart-load-op",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/libzip",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — pcsx2",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/simpleini",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/winwil"
         ]
       },
       {

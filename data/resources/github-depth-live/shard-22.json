@@ -44405,6 +44405,21 @@
         ]
       },
       {
+        "name": "Equiel-1703/ps2-dev-learning@main — 1-dualshock-io",
+        "url": "https://github.com/Equiel-1703/ps2-dev-learning/tree/main/1-dualshock-io",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Equiel-1703/ps2-dev-learning",
+          "main",
+          "1-dualshock-io"
+        ]
+      },
+      {
         "name": "eraycep/pcsx2@master — 3rdparty/libzip/lib",
         "url": "https://github.com/eraycep/pcsx2/tree/master/3rdparty/libzip/lib",
         "keywords": [
@@ -66347,6 +66362,21 @@
         ]
       },
       {
+        "name": "khant735/PCSX2-Userspace-LAN@master — 3rdparty/winwil",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
         "name": "ki999ki7890-cmyk/Open-PS2-Loader@master — modules/ds34bt/iop",
         "url": "https://github.com/ki999ki7890-cmyk/Open-PS2-Loader/tree/master/modules/ds34bt/iop",
         "keywords": [
@@ -69464,6 +69494,21 @@
           "laurence-trippen/tyra",
           "tyrav1-rocket_league",
           "src/engine/include/loaders"
+        ]
+      },
+      {
+        "name": "LawlessCowboy/ray3@main — tools",
+        "url": "https://github.com/LawlessCowboy/ray3/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LawlessCowboy/ray3",
+          "main",
+          "tools"
         ]
       },
       {
@@ -78421,6 +78466,21 @@
           "Mrlinkwii/pcsx2",
           "secret-",
           "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/vixl",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/vixl"
         ]
       },
       {
@@ -102164,6 +102224,171 @@
           "sozud/sfiii-decomp",
           "main",
           "include/port"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/vixl",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/libzip/lib",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — 3rdparty/demangler",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — 3rdparty/libretro",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/lzma",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/rainterface",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/restart-load-op — 3rdparty/rapidyaml",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/restart-load-op/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/restart-load-op",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "platforms/android/app/src/main/cpp"
         ]
       },
       {

@@ -5321,6 +5321,19 @@
         ]
       },
       {
+        "name": "Mrlinkwii/pcsx2 — branch: teeessst",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Mrlinkwii/pcsx2",
+          "teeessst"
+        ]
+      },
+      {
         "name": "MrThickDick/NetherSX2-patch — branch: main",
         "url": "https://github.com/MrThickDick/NetherSX2-patch/tree/main",
         "keywords": [
@@ -8061,6 +8074,19 @@
           "repository",
           "Soxforrow/neutrino",
           "agent-3-sync-timeout"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame — branch: android-march-ndk",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk"
         ]
       },
       {
@@ -67153,6 +67179,36 @@
         ]
       },
       {
+        "name": "khant735/PCSX2-Userspace-LAN@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "khant735/PCSX2-Userspace-LAN@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/khant735/PCSX2-Userspace-LAN/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "khant735/PCSX2-Userspace-LAN",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
         "name": "ki999ki7890-cmyk/Open-PS2-Loader@main — modules/network/SMSTCPIP",
         "url": "https://github.com/ki999ki7890-cmyk/Open-PS2-Loader/tree/main/modules/network/SMSTCPIP",
         "keywords": [
@@ -79484,6 +79540,21 @@
         ]
       },
       {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/zydis",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/zydis"
+        ]
+      },
+      {
         "name": "mrpippy/jak-project@arm_mac — goal_src/jak1/engine/game",
         "url": "https://github.com/mrpippy/jak-project/tree/arm_mac/goal_src/jak1/engine/game",
         "keywords": [
@@ -87528,6 +87599,21 @@
           "p01arst0rm/Open-PS2-Loader",
           "master",
           "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "pablonolascoo/nfs-mw-2005-ps2-port@main — native-engine",
+        "url": "https://github.com/pablonolascoo/nfs-mw-2005-ps2-port/tree/main/native-engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pablonolascoo/nfs-mw-2005-ps2-port",
+          "main",
+          "native-engine"
         ]
       },
       {
@@ -103368,6 +103454,231 @@
           "Sparkey333/jak-project",
           "master",
           "test/goalc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/libretro",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/zydis",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/soundtouch",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — 3rdparty/fast_float",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — 3rdparty/plutovg/examples",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — pcsx2-eerunner",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — pcsx2/ps2/Iop",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/ccc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/vixl",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/fmt",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/ccc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/vixl",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/vixl"
         ]
       },
       {
@@ -121871,96 +122182,6 @@
         ]
       },
       {
-        "name": "howawesome64/ARMSX2@winarm64-lse — submodule: plutovg",
-        "url": "https://github.com/sammycage/plutovg",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "batmanisunderwork/ARMSX2",
-          "master",
-          "plutovg",
-          "https://github.com/sammycage/plutovg.git",
-          "phone-input",
-          "SgtBilko76/ARMSX2-3D",
-          "dependabot/github_actions/ci-deps-854f0839bc",
-          "quest-vr-stereo",
-          "cscd98/pcsx2",
-          "armsx2-deps",
-          "fix-x86",
-          "no-actual-vulkan",
-          "no-vulkan",
-          "no-vulkan-test",
-          "test4",
-          "test5",
-          "webos",
-          "x86-fix-comp",
-          "ARMSX2/ARMSX2",
-          "android-march-ndk",
-          "android-override-tint",
-          "bug-report-upload",
-          "cop2-product-clamp",
-          "dynamic-ee-cyclerate",
-          "ee-speed-2026-10",
-          "gs-tile-renderer",
-          "mvu-clamp-resident-bounds",
-          "mvu-local-rules",
-          "trigger-rest-deadzone",
-          "talafhas/ARMSX2",
-          "retroid-development",
-          "jansenmccloud/ARMSX2",
-          "Richpol99/ARMSX2",
-          "gamedb/gt4-mobile-overrides",
-          "patches/gt4-triggers-and-nointerlace",
-          "Shriyashzzz/ARMSX2",
-          "XDaoFangxiX/ARMSX2-Alpha",
-          "GS/HW-Various-small-fixes",
-          "Patch-CustomDriver-Part2",
-          "Patch-QualityOfLife",
-          "Patch-QualityOfLife-Part2",
-          "Patch-QualityOfLife-Part3",
-          "Patch-RevampSetting",
-          "Patch-ShaderCache",
-          "gs_writeback_downscale",
-          "jni-thread-ownership",
-          "patch-AppTab",
-          "patch-CustomDriver",
-          "patch-DeviceTier",
-          "patch-eewaitcycles",
-          "patch-performance",
-          "patch-performance-part2",
-          "patch-renderer",
-          "patch-resolution",
-          "revert-523-feat/unified-number-row",
-          "testing-dev",
-          "testing-dev-plus",
-          "testing-dev-plus-backup",
-          "testing-dev-plus-backup-v2",
-          "testing-dev-plus-backup-v3",
-          "testing-dev-plus-backup-v4",
-          "testing-dev-plus-backup-v5",
-          "testing-dev-plus-backup-v6",
-          "testing-dev-plus-backup-v7",
-          "testing-dev-plus-backup-v8",
-          "testing-dev-plus-backup-v9",
-          "testing-dev-plus-backup-v10",
-          "thorskin6657-sudo/ARMSX2DS",
-          "dualscreen-companion",
-          "siramok/ARMSX2",
-          "aaron4567891-prog/ARMSX2",
-          "beadbeed/ARMSX2",
-          "outbreak-vr",
-          "outbreak-vr-frame",
-          "asrafaha1-spec/ARMSX2ios",
-          "ios16-compat",
-          "howawesome64/ARMSX2",
-          "winarm64-dxc-fix",
-          "winarm64-lse"
-        ]
-      },
-      {
         "name": "MarkusMaal/FlipnicFileTools@www — submodule: SoundFont2",
         "url": "https://github.com/MarkusMaal/SoundFont2",
         "keywords": [
@@ -122085,6 +122306,102 @@
           "pfsfuse-dokany",
           "phy1um/pfsshell",
           "SolomLorr/PS2---pfsshell"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — submodule: plutovg",
+        "url": "https://github.com/sammycage/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "batmanisunderwork/ARMSX2",
+          "master",
+          "plutovg",
+          "https://github.com/sammycage/plutovg.git",
+          "phone-input",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-854f0839bc",
+          "quest-vr-stereo",
+          "cscd98/pcsx2",
+          "armsx2-deps",
+          "fix-x86",
+          "no-actual-vulkan",
+          "no-vulkan",
+          "no-vulkan-test",
+          "test4",
+          "test5",
+          "webos",
+          "x86-fix-comp",
+          "ARMSX2/ARMSX2",
+          "android-march-ndk",
+          "android-override-tint",
+          "bug-report-upload",
+          "cop2-product-clamp",
+          "dynamic-ee-cyclerate",
+          "ee-speed-2026-10",
+          "gs-tile-renderer",
+          "mvu-clamp-resident-bounds",
+          "mvu-local-rules",
+          "trigger-rest-deadzone",
+          "talafhas/ARMSX2",
+          "retroid-development",
+          "jansenmccloud/ARMSX2",
+          "Richpol99/ARMSX2",
+          "gamedb/gt4-mobile-overrides",
+          "patches/gt4-triggers-and-nointerlace",
+          "Shriyashzzz/ARMSX2",
+          "XDaoFangxiX/ARMSX2-Alpha",
+          "GS/HW-Various-small-fixes",
+          "Patch-CustomDriver-Part2",
+          "Patch-QualityOfLife",
+          "Patch-QualityOfLife-Part2",
+          "Patch-QualityOfLife-Part3",
+          "Patch-RevampSetting",
+          "Patch-ShaderCache",
+          "gs_writeback_downscale",
+          "jni-thread-ownership",
+          "patch-AppTab",
+          "patch-CustomDriver",
+          "patch-DeviceTier",
+          "patch-eewaitcycles",
+          "patch-performance",
+          "patch-performance-part2",
+          "patch-renderer",
+          "patch-resolution",
+          "revert-523-feat/unified-number-row",
+          "testing-dev",
+          "testing-dev-plus",
+          "testing-dev-plus-backup",
+          "testing-dev-plus-backup-v2",
+          "testing-dev-plus-backup-v3",
+          "testing-dev-plus-backup-v4",
+          "testing-dev-plus-backup-v5",
+          "testing-dev-plus-backup-v6",
+          "testing-dev-plus-backup-v7",
+          "testing-dev-plus-backup-v8",
+          "testing-dev-plus-backup-v9",
+          "testing-dev-plus-backup-v10",
+          "thorskin6657-sudo/ARMSX2DS",
+          "dualscreen-companion",
+          "siramok/ARMSX2",
+          "aaron4567891-prog/ARMSX2",
+          "beadbeed/ARMSX2",
+          "outbreak-vr",
+          "outbreak-vr-frame",
+          "asrafaha1-spec/ARMSX2ios",
+          "ios16-compat",
+          "howawesome64/ARMSX2",
+          "winarm64-dxc-fix",
+          "winarm64-lse",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "pr/movie-deinterlace",
+          "pr/restart-load-op",
+          "pr/volumetric-renderer",
+          "ps2v"
         ]
       },
       {

@@ -7804,6 +7804,19 @@
         ]
       },
       {
+        "name": "SPD13/armsx2-steam-frame — branch: gs-tile-renderer",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer"
+        ]
+      },
+      {
         "name": "SpiceDev/binutils-gdb — branch: binutils-2_31-branch",
         "url": "https://github.com/SpiceDev/binutils-gdb/tree/binutils-2_31-branch",
         "keywords": [
@@ -43585,6 +43598,21 @@
         ]
       },
       {
+        "name": "Equiel-1703/ps2-dev-learning@main — 3-basic-gs",
+        "url": "https://github.com/Equiel-1703/ps2-dev-learning/tree/main/3-basic-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Equiel-1703/ps2-dev-learning",
+          "main",
+          "3-basic-gs"
+        ]
+      },
+      {
         "name": "eraycep/pcsx2@master — 3rdparty/rainterface",
         "url": "https://github.com/eraycep/pcsx2/tree/master/3rdparty/rainterface",
         "keywords": [
@@ -77178,6 +77206,51 @@
         ]
       },
       {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/cubeb",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/fast_float",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — tests/ctest/core",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "tests/ctest/core"
+        ]
+      },
+      {
         "name": "mrpippy/jak-project@arm_mac — game",
         "url": "https://github.com/mrpippy/jak-project/tree/arm_mac/game",
         "keywords": [
@@ -100704,6 +100777,111 @@
           "tools/m2c",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/cubeb",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/fast_float",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/rainterface",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@dynamic-ee-cyclerate — common",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/dynamic-ee-cyclerate/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "dynamic-ee-cyclerate",
+          "common"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — 3rdparty/plutovg",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/googletest",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/googletest",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/googletest"
         ]
       },
       {

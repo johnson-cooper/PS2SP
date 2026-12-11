@@ -78302,6 +78302,21 @@
         ]
       },
       {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/freesurround",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
         "name": "MrMC/libsmb2@mrmc-1.0.0-3 — lib",
         "url": "https://github.com/MrMC/libsmb2/tree/mrmc-1.0.0-3/lib",
         "keywords": [
@@ -85633,6 +85648,21 @@
           "P3PS1M4X/Open-PS2-Loader",
           "master",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "pablonolascoo/nfs-mw-2005-ps2-port@main — mods",
+        "url": "https://github.com/pablonolascoo/nfs-mw-2005-ps2-port/tree/main/mods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pablonolascoo/nfs-mw-2005-ps2-port",
+          "main",
+          "mods"
         ]
       },
       {
@@ -101564,6 +101594,141 @@
           "SparrowLii/libsmb2",
           "master",
           "tests"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-march-ndk — 3rdparty/freesurround",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-march-ndk/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-march-ndk",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — common",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "common"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — 3rdparty/libzip",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — tests/ctest/core/gs",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/rcheevos",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/cpuinfo",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — tests/ctest/core/gs",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "tests/ctest/core/gs"
         ]
       },
       {
@@ -120797,7 +120962,94 @@
         ]
       },
       {
-        "name": "howawesome64/ARMSX2@winarm64-lse — submodule: subprojects/dlg",
+        "name": "mengualp/iris_ps2_emu@master — submodule: deps/tomlplusplus",
+        "url": "https://github.com/marzer/tomlplusplus",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "allkern/iris",
+          "iop-cached",
+          "deps/tomlplusplus",
+          "https://github.com/marzer/tomlplusplus",
+          "master",
+          "arcum42/iris",
+          "tomlplusplus",
+          "cualquiercosa327/iris",
+          "FelipeGamingYT/iris-backup",
+          "ioncodes/iris",
+          "JordanTheToaster/iris",
+          "KornelHajto/iris",
+          "lazymaster101/iris",
+          "ee-jit",
+          "Link4Electronics/iris",
+          "mingcc5240/iris",
+          "momo-AUX1/iris",
+          "Mrlinkwii/iris",
+          "Randomuser8219/iris",
+          "RussPalms/iris_dev",
+          "cached-ee",
+          "desr",
+          "TomasRytir/iris",
+          "torchesburn/iris",
+          "Xphalnos/iris",
+          "LLVM-CI",
+          "zay448345045/iris-emu",
+          "vu-cached",
+          "Ziemas/eegs",
+          "iop-thread-display",
+          "module-list",
+          "mengualp/iris_ps2_emu"
+        ]
+      },
+      {
+        "name": "paradajz/Stroom@master — submodule: third_party/ps2sdk",
+        "url": "https://github.com/ps2dev/ps2sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "NathanNeurotic/pfsshell",
+          "cache_pol",
+          "external/ps2sdk",
+          "https://github.com/ps2dev/ps2sdk.git",
+          "cache_pol2",
+          "ext2",
+          "master",
+          "pfs2tar-improvements",
+          "work/pfsshell-8mb-windows",
+          "ps2homebrew/pfsshell",
+          "copilot/fix-pfsshell-build-issue",
+          "copilot/replace-fuse-with-fuse3",
+          "362053534/pfsshell",
+          "Hajime0512/pfsshell",
+          "jkopanski/pfsshell",
+          "mwtremblay/pfsshell",
+          "paradajz/Stroom",
+          "third_party/ps2sdk"
+        ]
+      },
+      {
+        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/angle",
+        "url": "https://github.com/Purplesmaug96/angle",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Purplesmaug96/Butterscotch",
+          "x360-xdk",
+          "vendor/angle",
+          "https://github.com/Purplesmaug96/angle.git"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — submodule: subprojects/dlg",
         "url": "https://github.com/nyorain/dlg",
         "keywords": [
           "PS2",
@@ -120904,94 +121156,13 @@
           "ios16-compat",
           "howawesome64/ARMSX2",
           "winarm64-dxc-fix",
-          "winarm64-lse"
-        ]
-      },
-      {
-        "name": "mengualp/iris_ps2_emu@master — submodule: deps/tomlplusplus",
-        "url": "https://github.com/marzer/tomlplusplus",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "allkern/iris",
-          "iop-cached",
-          "deps/tomlplusplus",
-          "https://github.com/marzer/tomlplusplus",
-          "master",
-          "arcum42/iris",
-          "tomlplusplus",
-          "cualquiercosa327/iris",
-          "FelipeGamingYT/iris-backup",
-          "ioncodes/iris",
-          "JordanTheToaster/iris",
-          "KornelHajto/iris",
-          "lazymaster101/iris",
-          "ee-jit",
-          "Link4Electronics/iris",
-          "mingcc5240/iris",
-          "momo-AUX1/iris",
-          "Mrlinkwii/iris",
-          "Randomuser8219/iris",
-          "RussPalms/iris_dev",
-          "cached-ee",
-          "desr",
-          "TomasRytir/iris",
-          "torchesburn/iris",
-          "Xphalnos/iris",
-          "LLVM-CI",
-          "zay448345045/iris-emu",
-          "vu-cached",
-          "Ziemas/eegs",
-          "iop-thread-display",
-          "module-list",
-          "mengualp/iris_ps2_emu"
-        ]
-      },
-      {
-        "name": "paradajz/Stroom@master — submodule: third_party/ps2sdk",
-        "url": "https://github.com/ps2dev/ps2sdk",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "NathanNeurotic/pfsshell",
-          "cache_pol",
-          "external/ps2sdk",
-          "https://github.com/ps2dev/ps2sdk.git",
-          "cache_pol2",
-          "ext2",
-          "master",
-          "pfs2tar-improvements",
-          "work/pfsshell-8mb-windows",
-          "ps2homebrew/pfsshell",
-          "copilot/fix-pfsshell-build-issue",
-          "copilot/replace-fuse-with-fuse3",
-          "362053534/pfsshell",
-          "Hajime0512/pfsshell",
-          "jkopanski/pfsshell",
-          "mwtremblay/pfsshell",
-          "paradajz/Stroom",
-          "third_party/ps2sdk"
-        ]
-      },
-      {
-        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/angle",
-        "url": "https://github.com/Purplesmaug96/angle",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Purplesmaug96/Butterscotch",
-          "x360-xdk",
-          "vendor/angle",
-          "https://github.com/Purplesmaug96/angle.git"
+          "winarm64-lse",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "pr/movie-deinterlace",
+          "pr/restart-load-op",
+          "pr/volumetric-renderer",
+          "ps2v"
         ]
       },
       {
