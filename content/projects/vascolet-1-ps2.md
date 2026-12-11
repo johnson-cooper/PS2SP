@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: '2026-11-28T20:23:45Z'
   url: 'https://github.com/FedericoGamer15/vascolet-1-ps2/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-28T21:53:40.144Z'
+  lastSynchronized: '2026-12-11T03:30:57.099Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b6f1e77a441961fac6460337d76fead61c7c7233b9ca5810c7c21774a2bda92b"
+    releasesEtag: W/"2ec7403fd032b35145c35a1c784ea100c7d9a1f5ca1a3250bd0f726da358f16c"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -48,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

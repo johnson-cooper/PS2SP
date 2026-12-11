@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T19:54:40.116Z'
+  lastSynchronized: '2026-12-11T03:29:20.694Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"7ccff7ae2f017ba201fafe0f04f508185f519d1a4709378f5b35de7f648a852e"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: YodaMMM/NightfirePort
   source: YodaMMM/NightfirePort
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

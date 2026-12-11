@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:16:11.323Z'
+  lastSynchronized: '2026-12-11T03:29:12.092Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"295418a1dc84c4e8b4c16f47d7a3e341524c2863244a0a164226b3b02d6f72d3"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"d46e92fcdb1a2a5ad3412d3b6038d1d5dff19bb15865f9f403c1158ad41d0112"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:N4gtan/mkps2iso'
   confidence: 100

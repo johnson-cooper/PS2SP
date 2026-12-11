@@ -38,12 +38,12 @@ latestRelease:
   url: 'https://github.com/johnson-cooper/2004sp-ps2port/releases/tag/v1.8'
 activity:
   lastChecked: '2026-09-29T10:00:00Z'
-  lastSynchronized: '2026-11-22T03:15:20.971Z'
+  lastSynchronized: '2026-12-11T03:28:21.567Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0a1a3530e60240f334b3eba1960a0ef2d2a885ab73713aa5fc0a58143462f12d"
-    releasesEtag: W/"846d633c9fb759ddbbe437b88251469be0bdf5f2cab317f151c7404315be8499"
+    repoEtag: W/"3f70ea524088f335ac7060f38162aee5e392a45569578077f637379e6272aca3"
+    releasesEtag: W/"45de4ede93ae2cd9a0e95c4a99f77b990922f99aa02aff391ead60de6e783c2b"
 discovery:
   method: curated
   confidence: 100

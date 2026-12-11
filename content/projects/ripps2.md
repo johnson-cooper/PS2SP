@@ -18,23 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 15
-  forks: 1
-  lastCommit: '2026-11-04T22:30:21Z'
+  stars: 20
+  forks: 4
+  lastCommit: '2026-12-08T20:45:18Z'
 latestRelease:
-  tag: v1.4.1-beta
-  name: >-
-    RIPPS2 v1.4.1 beta (build 141): BIBLE's settings on one page, launch keys
-    from your drives
-  publishedAt: '2026-11-04T22:29:45Z'
-  url: 'https://github.com/akilluminati47/RIPPS2/releases/tag/v1.4.1-beta'
+  tag: v1.7.3-beta
+  name: 'RIPPS2 v1.7.3 beta (build 173): the HDD is parked at power off'
+  publishedAt: '2026-12-08T20:45:19Z'
+  url: 'https://github.com/akilluminati47/RIPPS2/releases/tag/v1.7.3-beta'
 activity:
-  lastSynchronized: '2026-11-05T03:32:04.387Z'
+  lastSynchronized: '2026-12-11T03:30:50.191Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"42f0ec8c66080571d7a7aa90b8f43e8e81e01c19856e1696688d4a7aff864ac0"
-    releasesEtag: W/"be7d7824b6d36d3e14b6751aaa33ff3e11e3a2858be276a61a7caf7c04ecffc2"
+    repoEtag: W/"da8c51b13fbcc90e4a3b8cdbba5158129c40f85951ce7cdedfe695f4e44c9348"
+    releasesEtag: W/"9e79e5ab08810ae63cdee743e56119ab64f7ab2ab83b9a89f90be72962433986"
 discovery:
   method: pending-recheck
   confidence: 100

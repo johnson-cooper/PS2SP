@@ -28,9 +28,12 @@ latestRelease:
   publishedAt: '2026-12-06T07:46:34Z'
   url: 'https://github.com/setsuna-gamer/popn_daisyugou/releases/tag/261206.1'
 activity:
-  lastSynchronized: '2026-12-08T20:52:51.158Z'
+  lastSynchronized: '2026-12-11T03:29:55.995Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"44bdba2d5991f2abc14f3d567c793202e602e6a211c0d181593f8b5edd3cafd5"
+    releasesEtag: W/"293dfd7b28e4ff98c2e206623377e6ffd50de8aaa93b219b0f3c33beb3d83f7b"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

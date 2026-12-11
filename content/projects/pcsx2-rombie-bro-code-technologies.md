@@ -20,20 +20,20 @@ repository:
   defaultBranch: rombie
   stars: 0
   forks: 0
-  lastCommit: '2026-11-19T01:45:54Z'
+  lastCommit: '2026-12-06T23:47:08Z'
 latestRelease:
-  tag: rombie-ps2-engine-2026.2.0
-  name: Rombie PS2 Engine 2026.2.0
-  publishedAt: '2026-11-19T01:59:31Z'
+  tag: rombie-ps2-engine-2026.2.1
+  name: Rombie PS2 Engine 2026.2.1
+  publishedAt: '2026-12-06T23:47:28Z'
   url: >-
-    https://github.com/Bro-Code-Technologies/pcsx2-rombie/releases/tag/rombie-ps2-engine-2026.2.0
+    https://github.com/Bro-Code-Technologies/pcsx2-rombie/releases/tag/rombie-ps2-engine-2026.2.1
 activity:
-  lastSynchronized: '2026-11-22T03:16:42.337Z'
+  lastSynchronized: '2026-12-11T03:29:45.035Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6707890dd67ee0e1d73b66668a1f0a64822b4a49ccf04f94acdfc275057a85e6"
-    releasesEtag: W/"1dfa5345a0200a9217ffcf2c501ce2446c13edaf069a14238639668aef77f966"
+    repoEtag: W/"fc1e5ea6b7dbf7c582589613f7cd4004e5849716fa5248cbc1dc9cb9a19f311e"
+    releasesEtag: W/"563355d42315f2393f4b67325ba909bd7aa4d2884e6c042f894c2cf35af25bd0"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:15:29.599Z'
+  lastSynchronized: '2026-12-11T03:28:29.790Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8bd28e8b033483058c3460361f564ed88e3fc99acecf3235597991b44e38bf6d"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"ef302378f220d6602bf38c241f98783a2f0025a0882e85ef7c5dc512517ea9df"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:terremoth/awesome-ps2'
   confidence: 100

@@ -25,22 +25,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
-  lastCommit: '2026-11-11T20:45:05Z'
+  lastCommit: '2026-12-09T21:43:24Z'
 latestRelease:
-  tag: v1.2.0
-  name: Odyssey Launcher 1.2.0
-  publishedAt: '2026-11-10T23:44:41Z'
-  url: 'https://github.com/GeekRhapsody/OdysseyLauncher/releases/tag/v1.2.0'
+  tag: v1.5.0
+  name: Odyssey Launcher 1.5.0
+  publishedAt: '2026-12-09T17:51:33Z'
+  url: 'https://github.com/GeekRhapsody/OdysseyLauncher/releases/tag/v1.5.0'
 activity:
   lastChecked: '2026-10-08T16:57:35.240Z'
-  lastSynchronized: '2026-11-22T03:16:19.535Z'
+  lastSynchronized: '2026-12-11T03:29:21.250Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52f250f150d8ab54011e910879157cc63c70eca416a47d369ff4c10fe28196ac"
-    releasesEtag: W/"c075f8ef6612d82486c597ffc3acaa4fbe8c6a1f540e70a40fdece26bf0b3690"
+    repoEtag: W/"67bc6eeb0814de8a11ae3e4a277170192a447d520ac82388d651e0fe6e0a0733"
+    releasesEtag: W/"67b3d1f21539f17f87d9cfe8ff3f632b8a95f77fdd9f19b95797f93dd38bc4c5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

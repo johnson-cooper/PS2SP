@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:17:45.967Z'
+  lastSynchronized: '2026-12-11T03:30:53.134Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"97ae145955f7c53f70be4b700d5c2d2455c813713ae5c6b890fb07abe9283790"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"4ea3e38b2fd377b0cbbabd4c3d031ba25e5a77704fb28486d79900b2e2deccdc"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:ticohq/tico-NetherSX2'
   confidence: 100

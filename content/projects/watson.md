@@ -24,7 +24,7 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-21T14:51:35Z'
+  lastCommit: '2026-12-10T22:47:38Z'
 latestRelease:
   tag: watson-0.1.0-pcsx2-v2.9.97
   name: Watson 0.1.0 on PCSX2 v2.9.97
@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/JeanxPereira/Watson/releases/tag/watson-0.1.0-pcsx2-v2.9.97
 activity:
   lastChecked: '2026-10-04T08:48:40.209Z'
-  lastSynchronized: '2026-11-22T03:17:50.498Z'
+  lastSynchronized: '2026-12-11T03:30:58.116Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"198911bb58648bb40ccdc2121654822aa08620ae43a4f112253f06dc6fab9518"
-    releasesEtag: W/"92020fad5422943154369f2eaa3b5d027f40d7c11e0b7a3a818385a6823a4fff"
+    repoEtag: W/"4a3af3ba9072099cdacc2f52f32348a6fc91232c2e3877f9d1e31e26e1816904"
+    releasesEtag: W/"02ffe7b39fb31008efd0b4a9e24784e0ec90c355bcce2139202fa7eac2e16cbb"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -21,23 +21,23 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 17
+  stars: 23
   forks: 0
-  lastCommit: '2026-11-21T05:22:19Z'
+  lastCommit: '2026-11-27T21:12:04Z'
 latestRelease:
-  tag: v1.4.2
-  name: MVP Baseball 2005 Recomp v1.4.2 — Easier setup and in-launcher updates
-  publishedAt: '2026-11-21T05:21:05Z'
+  tag: v1.6.2
+  name: 'MVP Baseball 2005 Recomp v1.6.2: rosters apply right away, new player faces'
+  publishedAt: '2026-11-27T04:19:20Z'
   url: >-
-    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v1.4.2
+    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v1.6.2
 activity:
   lastChecked: '2026-11-21T08:46:04.198Z'
-  lastSynchronized: '2026-11-22T03:16:12.885Z'
+  lastSynchronized: '2026-12-11T03:29:14.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dbd7176ff94b9766dce5a0feb5849d23bbe661c3b3619b988b5a60a6dbf9dd9b"
-    releasesEtag: W/"48e6ab3618f5dc395d18a056d44e7cd06b8e391d67c343d45d424867a112f2bc"
+    repoEtag: W/"21ecb083270a9bbc3ad2a963ca0aa29cc74b5a3c66cddd5647d94141fa1ee4b5"
+    releasesEtag: W/"42d6bcda24b35a6365e422dcfab051dda19ce2fb20f04d77eac6840094a593cc"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

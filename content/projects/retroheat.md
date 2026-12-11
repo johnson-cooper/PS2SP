@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-22T01:44:18Z'
+  lastCommit: '2026-12-11T02:58:13Z'
 latestRelease:
-  tag: raw-2026-11
-  name: Raw listings 2026-11
-  publishedAt: '2026-11-01T00:30:56Z'
-  url: 'https://github.com/rflpazini/retroheat/releases/tag/raw-2026-11'
+  tag: raw-2026-12
+  name: Raw listings 2026-12
+  publishedAt: '2026-12-02T07:19:09Z'
+  url: 'https://github.com/rflpazini/retroheat/releases/tag/raw-2026-12'
 activity:
   lastChecked: '2026-09-29T11:01:59.784Z'
-  lastSynchronized: '2026-11-22T03:17:41.931Z'
+  lastSynchronized: '2026-12-11T03:30:48.620Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aa12199029c7cca89f046ad88984c008eaa72bcb4f7940ef33d12777ba09cc8b"
-    releasesEtag: W/"1108666543faa9cde80acd561edbd8dc2dbb56ebb30ae972341b3e96f8ffc436"
+    repoEtag: W/"a6e3a7e681bd59cb1d0a9706429d6bc530b0aee0b361271a8a5c53663f1de5d2"
+    releasesEtag: W/"42d9b59fc8658e20f70cb0b884ffefd7dfb50167f5e71ff5c2ecdfb9ae9e63c7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

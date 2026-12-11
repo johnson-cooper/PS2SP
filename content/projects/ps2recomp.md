@@ -21,9 +21,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3896
-  forks: 256
-  lastCommit: '2026-10-23T14:39:54Z'
+  stars: 3972
+  forks: 282
+  lastCommit: '2026-11-24T21:58:37Z'
 latestRelease:
   tag: v0.4
   name: v0.4
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ran-j/PS2Recomp/releases/tag/v0.4'
 activity:
   lastChecked: '2026-09-29T00:28:53.209Z'
-  lastSynchronized: '2026-11-22T03:17:21.355Z'
+  lastSynchronized: '2026-12-11T03:30:27.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ca935a9f75bc8917066c80c6b31557e655c704d45a5b6f0abc2f3c891654f12"
-    releasesEtag: W/"ae18031754e315c7972e69a9d632c508639a09fbf769aefe743873e42702ed32"
+    repoEtag: W/"afb2ad336f60674b44a6d004202fee9bc9c533427759b36d5f60e3f25b987592"
+    releasesEtag: W/"b919f2dafae82eb7f8b30df44159627e694154fe05495fcc317596d1f1f196ae"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 100

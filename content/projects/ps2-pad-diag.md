@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-03T17:49:32Z'
   url: 'https://github.com/FSMaker77/PS2-Pad-Diag/releases/tag/v2.0'
 activity:
-  lastSynchronized: '2026-11-22T03:17:01.551Z'
+  lastSynchronized: '2026-12-11T03:30:06.097Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"02438542ca1a46d9c685a7f88ae329148a43d91fd6d79a191b1a5b0acbf1f8bb"
-    releasesEtag: W/"cb74876c7b11edddb9870a4ffae0109c70c4be338523b706d9447d913fadd855"
+    repoEtag: W/"a1f3cfc23f6ee350bd37a95500bb1d47b395ac18fd0ea9a91e25fd2804cb6b57"
+    releasesEtag: W/"af4516976f05dc33ea757f69051305540d78400fd740f443b37d41c1f3076828"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

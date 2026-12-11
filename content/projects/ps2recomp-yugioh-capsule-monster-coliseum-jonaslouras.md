@@ -24,21 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: cmc-port
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-10-28T13:10:17Z'
+  lastCommit: '2026-11-29T08:05:27Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.0
+  name: v1.0.0
+  publishedAt: '2026-11-29T08:05:27Z'
+  url: >-
+    https://github.com/jonaslouras/ps2recomp-yugioh-capsule-monster-coliseum/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-22T03:17:20.366Z'
+  lastSynchronized: '2026-12-11T03:30:26.176Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6aa0a4dde142bc3c6782d1bf6700a6eb68afbcd88e97ecc6fab242a0561f1859"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"2cb17357ed12c4494c15568219cc815822adbd73cb1be6b111b8c77945b992e9"
+    releasesEtag: W/"debbc4ec1fc057dac7b97aed5b5c97d41583924a9a82b9e3bb199a815a0b0f5d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T08:36:21.177Z'
+  lastSynchronized: '2026-12-11T03:28:56.668Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2a2ff8ed57487a8b05e218532d5fd1a10888c11a8af744762cc5feb9d45652a2"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:frno7/iopmod'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: frno7/iopmod
   source: frno7/iopmod
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

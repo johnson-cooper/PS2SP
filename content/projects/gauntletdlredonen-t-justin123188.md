@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-22T17:16:09Z'
+  lastCommit: '2026-12-10T01:36:57Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T18:03:17.818Z'
+  lastSynchronized: '2026-12-11T03:28:48.352Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a6ad76c7bb39d352758fea5d1d718ce922c84158240601bc2c89b68582c81c69"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: jeddhor/GauntletDLRedone
   source: jeddhor/GauntletDLRedone
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

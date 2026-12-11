@@ -15,7 +15,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: LinuxJessi/xsg-i-decomp-detached
+  repository: JessiGodsibb/xsg-i-decomp-detached
   repositoryId: '1419813906'
 repository:
   archived: false
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:17:54.257Z'
+  lastSynchronized: '2026-12-11T03:31:02.902Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"710c36e19aa3529bed03c0b23f754f7493a892b8c2836371b2d157db3940e353"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"c0409fa6d971ae3c05770f3ca1e45d7058c3176a8ec55c40a21da21dc3156aaa"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

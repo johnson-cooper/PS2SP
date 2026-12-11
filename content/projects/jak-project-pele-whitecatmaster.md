@@ -15,7 +15,7 @@ license: ISC
 homepage: 'https://opengoal.dev'
 source:
   provider: github
-  repository: WhiteCatMaster/jak-project-pele
+  repository: mionocastro/jak-project-pele
   repositoryId: '937306808'
 repository:
   archived: false
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:15:57.656Z'
+  lastSynchronized: '2026-12-11T03:28:59.862Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fa3b16a1e805e7966945e4334d571ea7f3c7096e61eadf12f73cfcb102cd5ce"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"8239906fdbb340757fd7027fe8c7e9cf931cad522dca0436671502e2dc6a09ea"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

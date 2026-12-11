@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2025-11-01T22:22:35Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:15:26.598Z'
+  lastSynchronized: '2026-12-11T03:28:26.899Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b53b8c0073676df7c4b032c2b0c3ca6e95ce0613b2f5749b8755bdc5cb906ad1"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"20546dc4eef398ab53f8882fde46e909d81df4319fe4323da76bd47cb3e67c40"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

@@ -27,8 +27,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 214
-  forks: 6
+  stars: 239
+  forks: 7
   lastCommit: '2026-11-13T02:13:50Z'
 latestRelease:
   tag: launcher-v0.4.0
@@ -37,12 +37,12 @@ latestRelease:
   url: 'https://github.com/danielalves96/gow-pc-port/releases/tag/launcher-v0.4.0'
 activity:
   lastChecked: '2026-11-18T03:52:09.394Z'
-  lastSynchronized: '2026-11-22T03:15:47.768Z'
+  lastSynchronized: '2026-12-11T03:28:49.857Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d909e99094da8613357a98ea68952f05e4c1f1e7aa0124f5990ad6e94a168ea"
-    releasesEtag: W/"78aab90751f45b7c776f460b527cca608ad86a11e3c703e56e40c7003ce413a9"
+    repoEtag: W/"fce5712764d452180eab1e5b16228d0c7a29ff48f5a55eb66740161138c13c3b"
+    releasesEtag: W/"4fe26177d688d9f2200d0c0f04ca02b4d99421eccb241907b1460a4e28d0592c"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

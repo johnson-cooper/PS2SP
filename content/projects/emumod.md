@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
+  stars: 7
   forks: 2
   lastCommit: '2026-10-26T03:09:46Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-26T03:09:46Z'
   url: 'https://github.com/Sparretro/EmuMod/releases/tag/v2.2.0'
 activity:
-  lastSynchronized: '2026-11-22T03:15:39.907Z'
+  lastSynchronized: '2026-12-11T03:28:41.228Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe2099a7f2b74325d40d7770b2f88556a29310c37487265e914ed3d5816780fb"
-    releasesEtag: W/"4b7b51042dcde6ae6e3280d6167f766e9aaa7a3bcdd516d488608f09f7387b40"
+    repoEtag: W/"286d055aea93c0dfd911d2217d9996bbbbdc001d9919f4486d75e60bbc9d6b28"
+    releasesEtag: W/"beba50ead61e83bc19d1f750e1a24055024b2c5c13d7bb01c0a27c8916d23a88"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

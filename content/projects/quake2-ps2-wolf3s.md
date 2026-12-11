@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T03:17:37.755Z'
+  lastSynchronized: '2026-12-11T03:30:44.141Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c41b0db79428e11f9a417a0483fac06eb3dc2bb7d38c39ecc755d04d3985a38d"
-    releasesEtag: '"0343964b28fb2eda143511ab450b2bffb6215822f235192fb1be4cc3a8b0fb1f"'
+    repoEtag: W/"7e561789d54d1e56312b47986657b5b0ce3c598a44d8665eba11bebe72356e49"
+    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

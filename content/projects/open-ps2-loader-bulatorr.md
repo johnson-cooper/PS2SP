@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-04-07T12:28:34Z'
   url: 'https://github.com/bulatorr/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T03:16:21.095Z'
+  lastSynchronized: '2026-12-11T03:29:22.718Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"90e1ed5afadb60f1ef6c750a28726f3b29ef133d13ca3694b908ae080e8f0974"
-    releasesEtag: W/"40ce532e8f8ac837a0fbdae88140627b06ed7ee186f4308a96724af4bcf86c31"
+    repoEtag: W/"8bc69671421718d227323f02602fc4db14df98a0b6399903716a1e5ac4edfe2a"
+    releasesEtag: W/"e5842b9ace3642ce618bcf3b50d878e8e0daee431c3e97446d9a19581434f232"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100
