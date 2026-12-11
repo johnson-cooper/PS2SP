@@ -5490,6 +5490,19 @@
         ]
       },
       {
+        "name": "NathanNeurotic/Launchstation — branch: codex/saildot4k-targeted-parity-20261117",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/codex/saildot4k-targeted-parity-20261117",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/Launchstation",
+          "codex/saildot4k-targeted-parity-20261117"
+        ]
+      },
+      {
         "name": "NathanNeurotic/libsmb2 — branch: usmb2",
         "url": "https://github.com/NathanNeurotic/libsmb2/tree/usmb2",
         "keywords": [
@@ -66384,6 +66397,21 @@
         ]
       },
       {
+        "name": "Kodake/pcsx2@master — tests/ctest",
+        "url": "https://github.com/Kodake/pcsx2/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Kodake/pcsx2",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
         "name": "kolomeets80/jak-project@master — goal_src/jak2/levels/demo",
         "url": "https://github.com/kolomeets80/jak-project/tree/master/goal_src/jak2/levels/demo",
         "keywords": [
@@ -80110,6 +80138,306 @@
           "NathanNeurotic/launcHER",
           "fix/nichdd-pfs-writethrough",
           "launcher/iop/udpfs/udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@audit/codex-findings-2026-11-17 — iop/ps2hdd_osd",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/audit/codex-findings-2026-11-17/iop/ps2hdd_osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "audit/codex-findings-2026-11-17",
+          "iop/ps2hdd_osd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude-audit-findings — docs",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude-audit-findings/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude-audit-findings",
+          "docs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude-audit-findings — iop/smb2man/usmb2",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude-audit-findings/iop/smb2man/usmb2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude-audit-findings",
+          "iop/smb2man/usmb2"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-72ddb1 — __Headers",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-72ddb1/__Headers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-72ddb1",
+          "__Headers"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-72ddb1 — iop/ds34usb/ee",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-72ddb1/iop/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-72ddb1",
+          "iop/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-d44n6r — exploits",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-d44n6r/exploits",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-d44n6r",
+          "exploits"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-d44n6r — iop/ps2ips_rpc",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-d44n6r/iop/ps2ips_rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-d44n6r",
+          "iop/ps2ips_rpc"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-g371vm — loader",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-g371vm/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-g371vm",
+          "loader"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-g371vm — windows/cloud-relay",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-g371vm/windows/cloud-relay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-g371vm",
+          "windows/cloud-relay"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@claude/project-thread-l1fka2 — iop/smbman",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/claude/project-thread-l1fka2/iop/smbman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "claude/project-thread-l1fka2",
+          "iop/smbman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@codex/saildot4k-targeted-parity-20261117 — iop/smb2man",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/codex/saildot4k-targeted-parity-20261117/iop/smb2man",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "codex/saildot4k-targeted-parity-20261117",
+          "iop/smb2man"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@download-metrics — res",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/download-metrics/res",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "download-metrics",
+          "res"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@feat/saildot4k-selected-wins-20261115 — iop/smbman",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/feat/saildot4k-selected-wins-20261115/iop/smbman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "feat/saildot4k-selected-wins-20261115",
+          "iop/smbman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/mmce-udpfs-backup-publication — iop/pccf",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/mmce-udpfs-backup-publication/iop/pccf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/mmce-udpfs-backup-publication",
+          "iop/pccf"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/restore-sdk-ilink — iop/hdd_format",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/restore-sdk-ilink/iop/hdd_format",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/restore-sdk-ilink",
+          "iop/hdd_format"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/restore-sdk-ilink — iop/vmcman",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/restore-sdk-ilink/iop/vmcman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/restore-sdk-ilink",
+          "iop/vmcman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/secondary-hdd-units-appearance-dates-20261117 — loader",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/secondary-hdd-units-appearance-dates-20261117/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/secondary-hdd-units-appearance-dates-20261117",
+          "loader"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/secondary-hdd-units-appearance-dates-20261117 — windows/cloud-relay",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/secondary-hdd-units-appearance-dates-20261117/windows/cloud-relay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/secondary-hdd-units-appearance-dates-20261117",
+          "windows/cloud-relay"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@fix/smb-session-state-ci-audit-20261107 — iop/ds34bt/iop",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/smb-session-state-ci-audit-20261107/iop/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "fix/smb-session-state-ci-audit-20261107",
+          "iop/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Launchstation@gemini-audit-findings — iop/nfsman",
+        "url": "https://github.com/NathanNeurotic/Launchstation/tree/gemini-audit-findings/iop/nfsman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Launchstation",
+          "gemini-audit-findings",
+          "iop/nfsman"
         ]
       },
       {
@@ -112489,6 +112817,36 @@
           "vbreuibvso/jak-project",
           "gh-readonly-queue/master/pr-2202-722ffa3f1922e118bc54a7ac2d9862d4f0f3a6cd",
           "goal_src/jak2/engine/game"
+        ]
+      },
+      {
+        "name": "VenkSociety/ClassiCube@master — misc",
+        "url": "https://github.com/VenkSociety/ClassiCube/tree/master/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VenkSociety/ClassiCube",
+          "master",
+          "misc"
+        ]
+      },
+      {
+        "name": "VenkSociety/ClassiCube@master — misc/32x",
+        "url": "https://github.com/VenkSociety/ClassiCube/tree/master/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VenkSociety/ClassiCube",
+          "master",
+          "misc/32x"
         ]
       },
       {
