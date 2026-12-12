@@ -1,0 +1,16 @@
+{
+  "repository": "dantekall/hedgehopper",
+  "repositoryId": "1493648657",
+  "url": "https://github.com/dantekall/hedgehopper",
+  "description": "HedgeHopper is a custom PlayStation 2 game engine built for locked 60fps performance. Featuring a zero-parse v3/v4 binary asset pipeline, dynamic MIPS s7 symbol linking, asynchronous IOP OVERLORD streaming, Havok physics, and live Ethernet REPL code hot-swapping.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-12T11:30:39.274Z",
+  "checkedAt": "2026-12-12T11:30:39.274Z"
+}
