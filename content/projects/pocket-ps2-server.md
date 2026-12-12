@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-28T14:17:51Z'
   url: 'https://github.com/wraphs/pocket-ps2-server/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-01T11:53:13.559Z'
+  lastSynchronized: '2026-12-12T11:08:23.515Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8e699f344d845387fb1d37846f23589374781ef969bf2bf3e09b463c31382548"
-    releasesEtag: W/"97ab6ad781066c93bec325b96e3c45b18b452254a6fd102651210ef29cbd634c"
+    repoEtag: W/"6792bb78d0e9f505394267bc430ccfe748f308420feca1a8e29ca19a26c69c08"
+    releasesEtag: W/"e821eca0aed746d9168f6ec87eb6f62d00acab8f995de3f949541fd6f56f9260"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -21,8 +21,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 55
-  forks: 3
+  stars: 54
+  forks: 4
   lastCommit: '2026-07-23T13:49:53Z'
 latestRelease:
   tag: v0.4.3
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/hkmodd/ps2-recomp-Agent-SKILL/releases/tag/v0.4.3'
 activity:
   lastChecked: '2026-09-29T00:29:14.395Z'
-  lastSynchronized: '2026-12-01T11:53:26.879Z'
+  lastSynchronized: '2026-12-12T11:08:36.425Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a138e5606588f82cf88374913bb2b3d76ee7f71d97455fecec325749fadb5719"
-    releasesEtag: W/"7fc83c849763e5ec4d51067e1d3002430cb5a4ecdd904c69aebda05f4723e3e0"
+    repoEtag: W/"a7df575c0d9554dafbed07e8863baf91666eff1e0fac89b23c1a44a912a9663c"
+    releasesEtag: W/"b173ff1b1b8ba1c2eb7a64bfcd0991611c24cc6dc1597df43703bc80de921e2b"
 discovery:
   method: github-search
   confidence: 100

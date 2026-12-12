@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:53:43.586Z'
+  lastSynchronized: '2026-12-12T11:08:51.315Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6aaf94e194bed5f4d6d9c16e99e1a55748787c651b7b814246b2bb34067559b6"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"139e1dd13b24524c1f17ed96ebe110f7c555ac146ba00fc81608194fef230119"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:xerpi/ps2sdk'
   confidence: 100

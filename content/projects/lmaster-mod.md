@@ -22,20 +22,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-01T11:35:57Z'
+  lastCommit: '2026-12-11T21:33:59Z'
 latestRelease:
-  tag: v0.6.0
-  name: LMASTER Mod 0.6.0
-  publishedAt: '2026-11-19T17:57:11Z'
-  url: 'https://github.com/NexxusDrakoMultimedia/LMASTER-Mod/releases/tag/v0.6.0'
+  tag: v0.9.0
+  name: LMASTER Mod 0.9.0
+  publishedAt: '2026-12-11T21:34:10Z'
+  url: 'https://github.com/NexxusDrakoMultimedia/LMASTER-Mod/releases/tag/v0.9.0'
 activity:
   lastChecked: '2026-10-24T07:36:20.803Z'
-  lastSynchronized: '2026-12-01T11:52:12.562Z'
+  lastSynchronized: '2026-12-12T11:07:21.283Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5599156897e30a229bfd4dc891cc80be76f0c1286fc6efabcf54321b7c22ff89"
-    releasesEtag: W/"cc9fc9f70bf34f3b000de6d4551e53f9ce69e7d7629b072a90e45ec1f4c2bbbb"
+    repoEtag: W/"5af05e47305e1c3876c32e7833829d0ec5029652db578b29824b101f55f4e98c"
+    releasesEtag: W/"622c2a8de7202298332db368523172eaee13f2f0de5a2fd886afd69fc8d04ff1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

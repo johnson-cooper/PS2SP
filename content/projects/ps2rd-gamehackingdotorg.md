@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:53:37.480Z'
+  lastSynchronized: '2026-12-12T11:08:45.665Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c93c0c4ca1ff23673223c2cf8f1439b463b250eac82631dfbe2d4035f6631ee0"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"4769bdc5099bb9f061c1637fbb0e44e7e5f0483efc6bc44f1a501fcdb2156fe4"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:mlafeldt/ps2rd'
   confidence: 100

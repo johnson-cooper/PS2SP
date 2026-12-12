@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-07T19:11:47Z'
   url: 'https://github.com/PixeliGer/OrbitOPL-Toolbox/releases/tag/nightly-rc'
 activity:
-  lastSynchronized: '2026-12-01T11:52:42.537Z'
+  lastSynchronized: '2026-12-12T11:07:49.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9110ebb739bd491f727896117e7aeca42452b7af834f593710d76837e2bff53a"
-    releasesEtag: W/"0477137887d7101add5b61cadde556183a9474297c0c9704fa1bca71cc52ec73"
+    repoEtag: W/"d8bee79b089874d72b309cd648613a5151767a309899e7b4d09e3a0a4f68b05f"
+    releasesEtag: W/"5f69efbe91e91e8cbdfc6445882650b3ea4b185a6b0615efe0d298d0c03d72bf"
 discovery:
   method: 'fork-network:Luden02/OrbitPS2-Manager'
   confidence: 95

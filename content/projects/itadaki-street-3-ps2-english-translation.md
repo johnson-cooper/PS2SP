@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/ryosama/itadaki-street-3-ps2-english-translation/releases/tag/v13
 activity:
-  lastSynchronized: '2026-12-01T11:52:02.074Z'
+  lastSynchronized: '2026-12-12T11:07:11.073Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"09d20f609cac020a919d56dbd469681c7c4cd44e26268cc17d4a022a59197e11"
-    releasesEtag: W/"8b2d508af67d8b747d4a02e68123a38e0261d9f1e82c5e1772ec6c085af2eec3"
+    repoEtag: W/"bf77c7acbb156a7e02fff6c8334effe870ccf94302e8c7ff1c686c9afccb90ca"
+    releasesEtag: W/"007b698d0ca69630192eb2f103fef662f08135bd3589915d1aa727037820b0d9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

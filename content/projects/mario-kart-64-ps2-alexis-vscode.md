@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-10-13T21:40:22Z'
   url: 'https://github.com/Alexis-VsCode/mario-kart-64-ps2/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-01T11:52:14.653Z'
+  lastSynchronized: '2026-12-12T11:07:23.209Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b4c90e0c8842320ea7bc9976d8acaeb5ec44bff759ca7b2aa9956f30b6b8d1ac"
-    releasesEtag: W/"a904657e0857fe5794a29e53fb4fa797f4c9c4989f7e0f6539552d654365144d"
+    repoEtag: W/"b23a16155cb9c271d4c274a133f80fb4e2452001cbcf582004dbfa50b2baf4c2"
+    releasesEtag: W/"8b9286fe6b253f564bfd1423b57c876a40daf5a17b13e16a2a422edaa8294433"
 discovery:
   method: 'fork-network:anthoo582/mario-kart-64-ps2'
   confidence: 100

@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 6
+  stars: 18
   forks: 0
-  lastCommit: '2026-11-25T17:54:57Z'
+  lastCommit: '2026-12-06T18:02:33Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: 1.0.2
+  name: ARMSX2-nx 1.0.2
+  publishedAt: '2026-12-06T18:02:34Z'
+  url: 'https://github.com/NaGaa95/ARMSX2-nx/releases/tag/1.0.2'
 activity:
-  lastSynchronized: '2026-12-01T11:51:26.774Z'
+  lastSynchronized: '2026-12-12T11:06:35.119Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc0749a38045572450f5b53455fbb3fddafba1b2039b186bcc185403de25a1d5"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"1e8acaad64a503ce6d452b22e6ccd6939d36bd9dff8b0817b44a5b10cad98d07"
+    releasesEtag: W/"16bad1ab1ba88b5bd6f095c2153388e9ad1a34d2dba65fd63ee8bc2fefe58344"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

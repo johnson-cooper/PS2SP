@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/Chardelyce/PS2-Switch-theme/releases/tag/v1.01'
 activity:
   lastChecked: '2026-09-29T00:27:38.981Z'
-  lastSynchronized: '2026-12-01T11:53:28.120Z'
+  lastSynchronized: '2026-12-12T11:08:37.596Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cfc7df244684ec5c4c4f8384edcfe4104a2075f6f1c522f0ea9eb6acc0427c31"
-    releasesEtag: W/"87cddddc118a25c8cb538ebeb0bd68725d0670bd227596c4246b99ded0fc52aa"
+    repoEtag: W/"b8f6e3322cae6ec495432f279967faccca8e2aa72709d279b4ff05e2b93d2dbe"
+    releasesEtag: W/"5fd183c1d5dc2035ad79c1f3c686a5483779960ff989a3254855cfbb64bc96e2"
 discovery:
   method: github-search
   confidence: 100

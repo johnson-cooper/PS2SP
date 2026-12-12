@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:53:15.367Z'
+  lastSynchronized: '2026-12-12T11:08:25.110Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14695dbbf4a29dfa5f9d37f9a28163a7e6a462778cb6828603c9b385a6c67c14"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"eb9036e5d93c2ce953492ea8abfaf10875a161471ba57a4b85323115fd13f0dc"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:pcm720/protopwn'
   confidence: 100

@@ -21,7 +21,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 42
-  forks: 5
+  forks: 4
   lastCommit: '2025-03-25T12:02:21Z'
 latestRelease:
   tag: null
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:52:15.149Z'
+  lastSynchronized: '2026-12-12T11:07:23.704Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7546754519d03465142993d4b234865f04ef4e5229d5f211cc8be371cd9e0928"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"15320d06d71d2584fe2d22778c47aacb886b779cf848bc471f0743ca4e857e8a"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 95

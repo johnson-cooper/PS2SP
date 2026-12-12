@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 3
-  forks: 1
+  forks: 2
   lastCommit: '2026-11-21T02:44:05Z'
 latestRelease:
   tag: ios-v0.7.16
@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/ribeirogustav/downhill-revived-ios/releases/tag/ios-v0.7.16
 activity:
-  lastSynchronized: '2026-12-01T11:51:43.224Z'
+  lastSynchronized: '2026-12-12T11:06:50.449Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"94b1ddfcf6dd7dc02ff8bfd40df67f87db6eb494f42c8a687d2ea52d16224512"
-    releasesEtag: W/"e74a28dc666cb6f82b9c389e150b43eb4bbd4e979eb2d3a23ff2b1ab3bea1969"
+    repoEtag: W/"441953896520b6548fad25397a862141146ef75a1ce66c849932ee97d546202a"
+    releasesEtag: W/"cbc3f4b166105f5623ff12e09c31eca80fb9af9a783cd620d0ca7ee904429b4f"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

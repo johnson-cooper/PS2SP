@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Dotngnix/opl-manager-linux/releases/tag/v0.8.0'
 activity:
   lastChecked: '2026-11-03T00:02:44.895Z'
-  lastSynchronized: '2026-12-01T11:52:39.963Z'
+  lastSynchronized: '2026-12-12T11:07:47.510Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6cb59983c7c99ea1aac253a67e9e25d803d92947a102f8daa0f5ea666c4c91a3"
-    releasesEtag: W/"fa33fc3c69c67acdfd8447bdadf392f004816052ae4bc92d7d0e91900321f964"
+    repoEtag: W/"e16baa9fc9721c7b597d31ed01e8b67863df43ea7347d1a146195a94531a2c44"
+    releasesEtag: W/"b885e9c7a3ca0e13308f7b669267f8ba3f99118fdb51a022bce400381b1219a1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

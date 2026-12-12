@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-12T11:09:11.576Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"93104f902c5050d645dcd75863f67e47eb5a84f0b1dcc8bbf3361c404c292cff"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: NathanNeurotic/RiptOPL
   source: NathanNeurotic/RiptOPL
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

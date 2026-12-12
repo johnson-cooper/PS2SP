@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:54:07.941Z'
+  lastSynchronized: '2026-12-12T11:09:13.861Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b9fab65d9eafa77e649f1fedde01cd7d60def0e4d283772ec377f82ddf196a45"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"dc89fa444e6f218546634e173a3dbb4e741895693e74c7d48b30d33ad468895d"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:tihmstar/sd2psx_firmware'
   confidence: 95

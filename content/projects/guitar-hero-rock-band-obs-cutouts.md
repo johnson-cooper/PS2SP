@@ -19,19 +19,24 @@ source:
   url: 'https://github.com/badmattias/Guitar-Hero-Rock-Band-OBS-Cutouts'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 5
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-09T05:27:26Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: cutouts
+  name: All Cutouts for GH & RB
+  publishedAt: '2026-03-17T00:28:59Z'
+  url: >-
+    https://github.com/badmattias/Guitar-Hero-Rock-Band-OBS-Cutouts/releases/tag/cutouts
 activity:
   lastChecked: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-12T11:07:06.739Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"84f3fc5496517c8b9d26ba44e50928953bcc0a7daa94d5baa2524a64f30a414d"
+    releasesEtag: W/"5cf55b0945f4eca5ff352aad2110b234f181e42f7c2841d70ee1b0aaefdfaf8f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -44,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

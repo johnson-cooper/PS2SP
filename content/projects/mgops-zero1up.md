@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:52:16.751Z'
+  lastSynchronized: '2026-12-12T11:07:25.225Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c39001cb0c0ae75e4ba58026e7b2011746a7da0a479b1bb27e734bc7bc1c5a6"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"de5c5e685f152f3ded132463a50e3dba3913d9b58138ae85a581634f0570fa6b"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:curi0us/mgops'
   confidence: 95

@@ -17,8 +17,8 @@ source:
 repository:
   archived: false
   defaultBranch: ps2
-  stars: 3
-  forks: 0
+  stars: 2
+  forks: 1
   lastCommit: '2026-10-25T00:22:39Z'
 latestRelease:
   tag: v1.0.3-ps2
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-25T00:23:01Z'
   url: 'https://github.com/Nicolasalucin/fallout2-ce-ps2/releases/tag/v1.0.3-ps2'
 activity:
-  lastSynchronized: '2026-12-01T11:51:45.590Z'
+  lastSynchronized: '2026-12-12T11:06:52.678Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f2e438a683c3c728b8475c5071cae633e84f757bd65c9de9f0eda7b1fe14c132"
-    releasesEtag: W/"c055094d264380794aa9353397edaf1b3bcc938ecb8b9de44494be5c5bd88082"
+    repoEtag: W/"ec1b5c6d321f21268a8c04910f2d575971ef01e7f9399e30c75e335939c39868"
+    releasesEtag: W/"2ee2b7d08f016848791de424751b3730979901676bb81ce28d86caf1c2aa9c19"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

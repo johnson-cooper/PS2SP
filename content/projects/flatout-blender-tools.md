@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-08-31T19:35:38Z'
   url: 'https://github.com/ravenDS/flatout-blender-tools/releases/tag/v1.8.0'
 activity:
-  lastSynchronized: '2026-12-01T11:51:47.515Z'
+  lastSynchronized: '2026-12-12T11:06:54.327Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a38eb385c1c38a6a28007bca4f2d938c615f17e60fc9df015323352dc096dafb"
-    releasesEtag: W/"b2586840afe03133c83e0fc06f06c53b83617e0ecd5646881b34b7db6f81d54b"
+    repoEtag: W/"dd25d26f1ae41b4f79dfc5636d645ec49c237cd644262c82f5e9d63a37f400d6"
+    releasesEtag: W/"faf87e6977f3d9b63b67c0bb2bc9a52861de81787a648d502825a47e3e026456"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

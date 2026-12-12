@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:52:44.821Z'
+  lastSynchronized: '2026-12-12T11:07:52.785Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b79cdaa0ad00b6869487e7519d47192170a99ee4fb3886d9cc19f58f5d210e99"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"7db5eb7f127840ddcd23d2e0364e9125da7a3cf8c332ed56299c57ebb6c9ec11"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:Arntzen-Software/parallel-gs'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:54:18.857Z'
+  lastSynchronized: '2026-12-12T11:09:23.226Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7a837603ef678dcf8289c2de6d69ad6a4b6e2be46cd34104c8c099f5817770ce"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"b237a6aef08d2c60018ecdb356c720f2b2597ac6e0d45cc55a150369aefd10e7"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:pcm720/udpfsd'
   confidence: 95

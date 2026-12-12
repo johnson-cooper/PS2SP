@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/lucasonline0/opl-linux-toolbox/releases/tag/v1.4.2'
 activity:
   lastChecked: '2026-09-29T00:27:26.188Z'
-  lastSynchronized: '2026-12-01T11:52:38.978Z'
+  lastSynchronized: '2026-12-12T11:07:46.863Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0098b4328ee1def656e3d77e6b7175512050f56c9ae081a87184f1a45b1098c3"
-    releasesEtag: W/"1230d8bfbf43694e3c558a40b4798a70acc33a6b0280d774613dea98aa0a6738"
+    repoEtag: W/"06f8dc1e7f417543b4f335a2e2a998d121db9bef7ad5cc29d56cffb78a7c2f0a"
+    releasesEtag: W/"7d8aa6fbf7b66db2dc60c0696a7e992750b510428cd44f14bc0462099ecfaf15"
 discovery:
   method: github-search
   confidence: 100

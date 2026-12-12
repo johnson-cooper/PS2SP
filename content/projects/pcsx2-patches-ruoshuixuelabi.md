@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-04-15T08:05:03Z'
   url: 'https://github.com/ruoshuixuelabi/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-01T11:52:56.469Z'
+  lastSynchronized: '2026-12-12T11:08:03.473Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17187e40df0207c236b5612d68bea1db215d610ba2aac167b8886fa7833a8d5b"
-    releasesEtag: W/"927ddcee345ae5d1566af6b331be37904e1e29eac084e5304ce246c40791931a"
+    repoEtag: W/"6bf114d1e00b62aed2368d5c676786b6d218e488bfacb3135f8aeb8251f28957"
+    releasesEtag: W/"96122fdd78b0d95f3984baf41611775092fdc302544f428a5ae405d2a485955c"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
+  stars: 7
   forks: 2
   lastCommit: '2026-10-18T06:55:35Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-18T05:05:07Z'
   url: 'https://github.com/Ral-sei/Butterscotch360-Next/releases/tag/Next-v0.3'
 activity:
-  lastSynchronized: '2026-12-01T11:51:37.241Z'
+  lastSynchronized: '2026-12-12T11:06:44.843Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cece163904b20708cf50390232dd3fb006059c65e9c046e6c624d0f579879047"
-    releasesEtag: W/"542d94e2db579076a0e043bcb395d194bba4d203d26bafc45ae9aa95bb41b5a0"
+    repoEtag: W/"9dc7668f3cf211c45ee36a32de4546ef2ee892df83abc177a7c95a14732bf8dc"
+    releasesEtag: W/"46a5dc5c279af99cb2227502222fbad2c9a6b8e4102ac4d519e422fd98f8191c"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

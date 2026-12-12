@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-17T04:14:52Z'
+  lastCommit: '2026-12-12T05:11:03Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0-alpha.2
+  name: ps2-native v0.1.0-alpha.2
+  publishedAt: '2026-12-08T00:10:37Z'
+  url: 'https://github.com/fabegalo/ps2-native/releases/tag/v0.1.0-alpha.2'
 activity:
-  lastSynchronized: '2026-12-01T11:53:24.769Z'
+  lastSynchronized: '2026-12-12T11:08:34.205Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c44b99850bc1a1c529a00ab242166208636df9a3c651c0853f948f5292b6285c"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"0b624e9510f67484dd55365ecbeddb0cb288597e4cf91af8f456d57e73eedb66"
+    releasesEtag: W/"6df05acc37b498c7172cd46c40b2c2873481eaa071602365c40c685d30eca35f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

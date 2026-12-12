@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-03T05:03:29Z'
   url: 'https://github.com/yymz072-beep/ps2-game-hanhua/releases/tag/v1.7.0'
 activity:
-  lastSynchronized: '2026-12-01T11:51:43.873Z'
+  lastSynchronized: '2026-12-12T11:06:51.037Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6409e9c13995011a90b3708974c3cf84da7fbf43ff66f2221042ce51aa6d9c84"
-    releasesEtag: W/"5db3f9c06e81f234d583171195af404531dfddc2d60669e20b3ebcaf2b2ac7df"
+    repoEtag: W/"086930dd4b4bc8d71429d3214120d13862e69139b428ab96d2edbf26fcac5ee8"
+    releasesEtag: W/"53a3ed516c77b3c73cecbf19e608a0043c04e571c9060e3d1db50b3e33d952bb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

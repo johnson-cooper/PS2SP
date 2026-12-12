@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2022-11-11T03:31:39Z'
   url: 'https://github.com/uyjulian/ps2dev/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-01T11:53:34.959Z'
+  lastSynchronized: '2026-12-12T11:08:43.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e021f74672f70f56b6917ddb0522d40014a97693d5be0d7c59ae891e51420a9"
-    releasesEtag: W/"5af1242a42d70acc8e954c5fcf35c7539472967942b027bceffec6675f56c526"
+    repoEtag: W/"0c061d3bffa1eb2773999a343a2695c0976ca8cca0fe75d4c09deffd18e122be"
+    releasesEtag: W/"6ff06b8dff30447a8057551f249a3e79a5e0cd5797fb376fc591b7bad57be1e9"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

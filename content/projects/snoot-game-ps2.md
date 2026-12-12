@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-14T17:27:06Z'
+  lastCommit: '2026-12-06T04:06:32Z'
 latestRelease:
-  tag: v1.0.0
-  name: Snoot Game para PS2 v1.0.0
-  publishedAt: '2026-11-14T17:27:06Z'
-  url: 'https://github.com/FranciscoCV2707/snoot-game-ps2/releases/tag/v1.0.0'
+  tag: v1.1.0
+  name: Snoot Game para PS2 v1.1.0
+  publishedAt: '2026-12-06T03:19:38Z'
+  url: 'https://github.com/FranciscoCV2707/snoot-game-ps2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-01T11:54:13.609Z'
+  lastSynchronized: '2026-12-12T11:09:18.673Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"070619b661ff8182d92257511e73930dd7ed05aa1f8661f3d34abf4e8d6ffa30"
-    releasesEtag: W/"abb5bf1d5836804405289e38abcf37aefca096f8dd01a3ecd85a774ff45a50d0"
+    repoEtag: W/"3b5703ff1a817ef542cfbccec8a81452425bf63eccc67865de39b07f7c7911af"
+    releasesEtag: W/"11254787d11246b3c44af4386d820a8cd1274c8d959083cf893c59ca762d9a02"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

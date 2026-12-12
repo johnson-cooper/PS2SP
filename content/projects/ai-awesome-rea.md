@@ -19,7 +19,7 @@ license: MIT
 homepage: 'https://awesomerea.org'
 source:
   provider: github
-  repository: yjktb2dgnm-rgb/ai-Awesome-REA
+  repository: oxysnowcone/ai-Awesome-REA
   repositoryId: '1431114124'
   url: 'https://github.com/yjktb2dgnm-rgb/ai-Awesome-REA'
 repository:
@@ -35,12 +35,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-10-23T17:27:12.070Z'
-  lastSynchronized: '2026-12-01T11:51:23.599Z'
+  lastSynchronized: '2026-12-12T11:06:30.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"781aa26c0af226be2e91f3d9702cf3206108d33af919ecff5ec8bd98f289bdef"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"25052247393543bebb6382a4b17cd431acb1915cdfd697a795e56a51e12ed888"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

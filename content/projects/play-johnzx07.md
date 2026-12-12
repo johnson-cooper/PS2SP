@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-12T03:24:13Z'
   url: 'https://github.com/Johnzx07/Play-/releases/tag/ios26-jit-v4'
 activity:
-  lastSynchronized: '2026-12-01T11:53:06.163Z'
+  lastSynchronized: '2026-12-12T11:08:16.089Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e62667afee57a30cae99228c459de82a0dbf9fb60866fc986a4054fe6e12e58f"
-    releasesEtag: W/"ff64cdb142504a10db8681fe5cbafa3909a62951704ab5e52e66615bdd779ae0"
+    repoEtag: W/"c13fd5ef90dc6e619e4547450eeaf172badc62b4a592ecd5779050235a81f465"
+    releasesEtag: W/"4e232b3b0507e4eb82402e585cc03b5aeae04659830d08ecc9a3a5fc4f03c0b8"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

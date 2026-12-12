@@ -24,8 +24,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 695
-  forks: 81
+  stars: 700
+  forks: 80
   lastCommit: '2026-10-13T04:09:36Z'
 latestRelease:
   tag: '190107'
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/wLaunchELF/releases/tag/190107'
 activity:
   lastChecked: '2026-09-29T00:27:15.938Z'
-  lastSynchronized: '2026-12-01T11:54:22.023Z'
+  lastSynchronized: '2026-12-12T11:09:26.684Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a3141bbe2a0358bbe122dae60a84fc5fc2fe9dbb721f3535a82c445117f3e7f5"
-    releasesEtag: W/"1c351f0eec43be54a34e7eae7846e6c115e83a902afbfb863ba2020d91821361"
+    repoEtag: W/"f82e24e86cf3323048b7a062259c1e6c38db1ec92029e7f54107f1bf86992f81"
+    releasesEtag: W/"9717b647ce18da97ae1445364aab8ca0369e4fb4dc00cddbcdf4d71695c3dec6"
 discovery:
   method: curated
   confidence: 100

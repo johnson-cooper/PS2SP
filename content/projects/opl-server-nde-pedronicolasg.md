@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2023-10-08T13:19:48Z'
   url: 'https://github.com/pedronicolasg/OPL-Server-NDE/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-01T11:52:40.554Z'
+  lastSynchronized: '2026-12-12T11:07:48.168Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9b5e101ef9ba8cfbc146afad217bc48faa51162e151444fb74ceb24a43485d29"
-    releasesEtag: W/"b8e3c5ba1f5973830d359e3e3666c3c8c493a01101f39b20fb95eaa0a0fb6b32"
+    repoEtag: W/"b58660d2e5e17a8b87efe60f26847c8e4865f78571aec71ff1bff2dbb0ed4a3a"
+    releasesEtag: W/"d77c603bb5378028eadc620ede4256347c92647394c45f282f6a52e6ce8ddaa9"
 discovery:
   method: 'fork-network:elmariolo/OPL-Server'
   confidence: 95

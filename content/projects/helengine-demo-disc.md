@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 1
-  lastCommit: '2026-10-26T01:31:52Z'
+  lastCommit: '2026-12-08T23:12:12Z'
 latestRelease:
   tag: v1.0.0
   name: v1.00
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/helworks/helengine-demo-disc/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-09-29T00:29:21.569Z'
-  lastSynchronized: '2026-12-01T11:51:59.790Z'
+  lastSynchronized: '2026-12-12T11:07:08.872Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63dacaa1a0dd1b877578e25c0edf03a032c96c407d735e46bbb0569c94afc09e"
-    releasesEtag: W/"59c00c6576fec1879bbe64f630e170ce4cff0b4258e38d86c990727c288aad6d"
+    repoEtag: W/"fbf91c785329392734adde26e1392f05edc78f5248fe74a61660b2902c7632a6"
+    releasesEtag: W/"1a9f982a36719a6784b792b5e1d17b51be2883eaffc00f93756eb68b758e89d5"
 discovery:
   method: 'pending-promotion:github-related-owner'
   confidence: 85

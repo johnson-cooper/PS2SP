@@ -21,9 +21,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 106
+  stars: 109
   forks: 7
-  lastCommit: '2026-12-01T00:51:33Z'
+  lastCommit: '2026-12-12T00:56:32Z'
 latestRelease:
   tag: v0.8.3
   name: 'rac1-native 0.8.3: a Windows hotfix'
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/RAC-Native/rac1-native-game/releases/tag/v0.8.3'
 activity:
   lastChecked: '2026-10-12T16:07:57.694Z'
-  lastSynchronized: '2026-12-01T11:53:59.733Z'
+  lastSynchronized: '2026-12-12T11:09:06.158Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14d9f2f516ed6e7e71ef291f9158e8baadf9dfe49f28c36964aee017243f9f7d"
-    releasesEtag: W/"bfcf3bfc93977fb3ff266e31f38e6f721d722e8c4952c5029d319bef2dfb29b1"
+    repoEtag: W/"33c0ccb8aa007edde3667be6e034d1bc275d7d366b2a7c943bb5a23a2b2bf9e5"
+    releasesEtag: W/"926dccff83902b3ce956b31cc0b9e3b6f08099843c5be35a67eda74971f1ad58"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/mostdak1ng/The-Warriors-60FPS-Patch/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-08T09:29:03.897Z'
-  lastSynchronized: '2026-12-01T11:54:14.759Z'
+  lastSynchronized: '2026-12-12T11:09:19.676Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a59e5fc4b680a22de94f7a646289be11f28c490c6c7324e4305de410d534b0b"
-    releasesEtag: W/"804e893709439ef91a4b50e8723c14b38b94194756ffad74351bf8c6ac987138"
+    repoEtag: W/"2d8d7e354eaa3e9aa60cf64870341b5d5f7e8fbfe1e3ed917cab646fb1b50944"
+    releasesEtag: W/"ca43a9e54b79ff8a64478d05badf7579b5ed107c9a684a61b0891f1e04871520"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

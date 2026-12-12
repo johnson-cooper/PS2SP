@@ -28,19 +28,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-08-09T07:40:14Z'
+  lastCommit: '2026-12-05T06:54:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:51:31.765Z'
+  lastSynchronized: '2026-12-12T11:06:39.703Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e8a6c6cda69dad4489f720c8774dbeac0655f0c80c2a0b6a8b82a837664315a"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"f8d86df12e29032331e704f46a2249e70984681f2c01bccb113962a00773f3f5"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

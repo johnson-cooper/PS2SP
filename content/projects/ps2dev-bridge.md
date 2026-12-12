@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Brook-sys/ps2dev-bridge/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-22T22:45:56.958Z'
-  lastSynchronized: '2026-12-01T11:53:32.487Z'
+  lastSynchronized: '2026-12-12T11:08:41.296Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0f3cb47cff0ad0d2114ada860002273a9822e824fd329a5318efa5409f1a6460"
-    releasesEtag: W/"4fe50303fcee0ead73744b91ca022b4ac48bf314d6e3000719db67e3156dd69d"
+    repoEtag: W/"64a7f3d042460b2038536b0c3e7551d85762528963e87b8943738dbef579062e"
+    releasesEtag: W/"7fa9b95273adbeb128ccf524fb2180a4d59d9b522cceb3172a46810d8ac896dd"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75

@@ -16,7 +16,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: meh7an/ps2-web-recomp
+  repository: Meh7an/ps2-web-recomp
   repositoryId: '1420603268'
 repository:
   archived: false
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:53:30.023Z'
+  lastSynchronized: '2026-12-12T11:08:39.190Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b7664e3105ba15fbffc7c6a47b5921b00a414e0c511f68971fe15f628736200"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"526cf717f25a5cd01e845795e3db8aa32c8746a941c19128bde62a5ac98f42c5"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

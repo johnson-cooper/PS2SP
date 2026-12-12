@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-20T07:57:03Z'
+  lastCommit: '2026-12-12T09:20:51Z'
 latestRelease:
   tag: v0.11.2
   name: Loadout for PS2 0.11.2
   publishedAt: '2026-11-20T06:28:36Z'
   url: 'https://github.com/IVazharov/loadout-ps2/releases/tag/v0.11.2'
 activity:
-  lastSynchronized: '2026-12-01T11:52:13.254Z'
+  lastSynchronized: '2026-12-12T11:07:21.844Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e99036d3d9e6e85388d180f71d719d1640786812024d13f7a71b92645cc4d87"
-    releasesEtag: W/"706f131834aeb1c04f53abb58966def0cf2c40e2d1b8dd4c329f56bd08373c9c"
+    repoEtag: W/"03075e74500d0628594d2e0008d8c3d5bc349c53e8c76e11feb4d6d4d0324823"
+    releasesEtag: W/"b3ed65124eb32f6aea42ed4ee49093b66c1616475e40f67d451591cac7395d5e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

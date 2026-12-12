@@ -22,19 +22,19 @@ repository:
   defaultBranch: ps2-legend
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T20:59:23Z'
+  lastCommit: '2026-12-10T23:01:37Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T11:53:23.249Z'
+  lastSynchronized: '2026-12-12T11:08:32.115Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"378ff0cfc931722d0b3ed6a4e39aed8fafc08f76a43083b41e23cc8df9a56e92"
-    releasesEtag: '"fdb3c1ea5e27d02c1ac95f650bb7566b3975f8e6072f3a65fa932933a060e98a"'
+    repoEtag: W/"96a13ea85738811dd7027f7b4a9711cb0022665b407cfafefcb633fc6548324f"
+    releasesEtag: '"b32b59c80e66f9ea4cd08d889e754d5593b02d2ffd2a6fc6ae762278c46e3441"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
