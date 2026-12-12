@@ -80856,6 +80856,21 @@
         ]
       },
       {
+        "name": "nathanialf/ico@ntsc — docs",
+        "url": "https://github.com/nathanialf/ico/tree/ntsc/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "ntsc",
+          "docs"
+        ]
+      },
+      {
         "name": "nathanialf/ico@ntsc — lib/decomp-permuter",
         "url": "https://github.com/nathanialf/ico/tree/ntsc/lib/decomp-permuter",
         "keywords": [

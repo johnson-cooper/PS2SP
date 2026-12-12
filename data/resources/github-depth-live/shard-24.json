@@ -20770,6 +20770,21 @@
         ]
       },
       {
+        "name": "ayourtch/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/ayourtch/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ayourtch/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
+        ]
+      },
+      {
         "name": "AYUSHMIT/jak-project@master — goal_src/jak2/levels/city/port",
         "url": "https://github.com/AYUSHMIT/jak-project/tree/master/goal_src/jak2/levels/city/port",
         "keywords": [
@@ -81128,6 +81143,36 @@
           "nathanialf/ico-pc",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "nathanialf/ico@cn — tools",
+        "url": "https://github.com/nathanialf/ico/tree/cn/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "cn",
+          "tools"
+        ]
+      },
+      {
+        "name": "nathanialf/ico@jun26 — docs",
+        "url": "https://github.com/nathanialf/ico/tree/jun26/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "jun26",
+          "docs"
         ]
       },
       {

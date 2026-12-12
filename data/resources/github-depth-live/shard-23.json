@@ -80519,6 +80519,36 @@
         ]
       },
       {
+        "name": "nathanialf/ico@jpn — tools",
+        "url": "https://github.com/nathanialf/ico/tree/jpn/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "jpn",
+          "tools"
+        ]
+      },
+      {
+        "name": "nathanialf/ico@kor — docs",
+        "url": "https://github.com/nathanialf/ico/tree/kor/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "kor",
+          "docs"
+        ]
+      },
+      {
         "name": "NathanNeurotic/BDMAssault@atad — __bdm_assault",
         "url": "https://github.com/NathanNeurotic/BDMAssault/tree/atad/__bdm_assault",
         "keywords": [

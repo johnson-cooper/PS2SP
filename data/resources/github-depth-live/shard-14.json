@@ -13411,6 +13411,21 @@
         ]
       },
       {
+        "name": "abod77/ratatouille-arabic@main — tools",
+        "url": "https://github.com/abod77/ratatouille-arabic/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "abod77/ratatouille-arabic",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "abyebyebye/ps2sdk@master — iop/dev9",
         "url": "https://github.com/abyebyebye/ps2sdk/tree/master/iop/dev9",
         "keywords": [
@@ -20213,6 +20228,21 @@
           "ayla6/Funtuna-Fork",
           "main",
           "FreeMcBoot/elf_loader/src/loader"
+        ]
+      },
+      {
+        "name": "ayourtch/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/ayourtch/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ayourtch/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
         ]
       },
       {
@@ -79778,6 +79808,21 @@
           "lib/decomp-permuter",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "nathanialf/ico@jun26 — tools",
+        "url": "https://github.com/nathanialf/ico/tree/jun26/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nathanialf/ico",
+          "jun26",
+          "tools"
         ]
       },
       {
