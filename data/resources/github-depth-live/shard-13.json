@@ -5529,6 +5529,19 @@
         ]
       },
       {
+        "name": "NathanNeurotic/launcHER — branch: claude/project-thread-ufa9fi",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/claude/project-thread-ufa9fi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/launcHER",
+          "claude/project-thread-ufa9fi"
+        ]
+      },
+      {
         "name": "NathanNeurotic/Launchstation — branch: fix/restore-sdk-ilink",
         "url": "https://github.com/NathanNeurotic/Launchstation/tree/fix/restore-sdk-ilink",
         "keywords": [
@@ -26723,6 +26736,21 @@
           "clagrisenti/jak-project-fork",
           "master",
           "goal_src/jak1/pc"
+        ]
+      },
+      {
+        "name": "cnobis/rac1-decomp-fork@feat/func_L00_0024BD18 — tools",
+        "url": "https://github.com/cnobis/rac1-decomp-fork/tree/feat/func_L00_0024BD18/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cnobis/rac1-decomp-fork",
+          "feat/func_L00_0024BD18",
+          "tools"
         ]
       },
       {
@@ -80645,6 +80673,21 @@
         ]
       },
       {
+        "name": "NathanNeurotic/launcHER@codex/ember-cue-argument — utils/installer",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/ember-cue-argument/utils/installer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "codex/ember-cue-argument",
+          "utils/installer"
+        ]
+      },
+      {
         "name": "NathanNeurotic/launcHER@codex/pages-favicon — launcher",
         "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/pages-favicon/launcher",
         "keywords": [
@@ -80689,6 +80732,171 @@
           "launcher/iop/mmceman",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@fix/published-pages-neutral-palette-20261114 — patcher/iop",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/fix/published-pages-neutral-palette-20261114/patcher/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "fix/published-pages-neutral-palette-20261114",
+          "patcher/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@fix/published-pages-neutral-palette-20261114 — utils/ps1vn",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/fix/published-pages-neutral-palette-20261114/utils/ps1vn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "fix/published-pages-neutral-palette-20261114",
+          "utils/ps1vn"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/cfg-2 — launcher",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/cfg-2/launcher",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/cfg-2",
+          "launcher"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/docs-2 — utils/loader",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/docs-2/utils/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/docs-2",
+          "utils/loader"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/handoff-2 — launcher/iop/popfs",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/handoff-2/launcher/iop/popfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/handoff-2",
+          "launcher/iop/popfs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/path-table — docs/handoff/2026-11-11",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/path-table/docs/handoff/2026-11-11",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/path-table",
+          "docs/handoff/2026-11-11"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/smb-2 — launcher",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/smb-2/launcher",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/smb-2",
+          "launcher"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/trojan — launcher/iop/pops_iomanx",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/trojan/launcher/iop/pops_iomanx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/trojan",
+          "launcher/iop/pops_iomanx"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/trojan-2 — patcher/iop",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/trojan-2/patcher/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/trojan-2",
+          "patcher/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/trojan-2 — utils/ps1vn",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/trojan-2/utils/ps1vn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/trojan-2",
+          "utils/ps1vn"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@style/neutral-documentation-palette-20261114 — examples",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/style/neutral-documentation-palette-20261114/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "style/neutral-documentation-palette-20261114",
+          "examples"
         ]
       },
       {

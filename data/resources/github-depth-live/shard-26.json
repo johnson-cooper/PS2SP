@@ -4073,6 +4073,19 @@
         ]
       },
       {
+        "name": "Jeffsteelflex/nightfire-port — branch: main",
+        "url": "https://github.com/Jeffsteelflex/nightfire-port/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jeffsteelflex/nightfire-port",
+          "main"
+        ]
+      },
+      {
         "name": "jendo42/ps2toolchain-dvp — branch: MJE-devel",
         "url": "https://github.com/jendo42/ps2toolchain-dvp/tree/MJE-devel",
         "keywords": [
@@ -25890,6 +25903,36 @@
           "closer/PSBBN-Definitive-Project",
           "PSBBN-Definitive-Project-v2.1",
           "games"
+        ]
+      },
+      {
+        "name": "cnobis/rac1-decomp-fork@feat/hard-2 — tools/extract",
+        "url": "https://github.com/cnobis/rac1-decomp-fork/tree/feat/hard-2/tools/extract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cnobis/rac1-decomp-fork",
+          "feat/hard-2",
+          "tools/extract"
+        ]
+      },
+      {
+        "name": "cnobis/rac1-decomp-fork@feat/names-blarg — src/versions/pal_v1/game/loaders",
+        "url": "https://github.com/cnobis/rac1-decomp-fork/tree/feat/names-blarg/src/versions/pal_v1/game/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cnobis/rac1-decomp-fork",
+          "feat/names-blarg",
+          "src/versions/pal_v1/game/loaders"
         ]
       },
       {
@@ -80433,6 +80476,81 @@
         ]
       },
       {
+        "name": "NathanNeurotic/launcHER@claude/project-thread-emdis8 — utils/ps1vn",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/claude/project-thread-emdis8/utils/ps1vn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "claude/project-thread-emdis8",
+          "utils/ps1vn"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@claude/project-thread-met4gq — utils/ps1vn",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/claude/project-thread-met4gq/utils/ps1vn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "claude/project-thread-met4gq",
+          "utils/ps1vn"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@claude/project-thread-oul1v7 — launcher",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/claude/project-thread-oul1v7/launcher",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "claude/project-thread-oul1v7",
+          "launcher"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@codex/ember-cue-argument — launcher/iop/udpfs/udpfs",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/ember-cue-argument/launcher/iop/udpfs/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "codex/ember-cue-argument",
+          "launcher/iop/udpfs/udpfs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@codex/ember-cue-argument — patcher",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/ember-cue-argument/patcher",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "codex/ember-cue-argument",
+          "patcher"
+        ]
+      },
+      {
         "name": "NathanNeurotic/launcHER@codex/pages-favicon — patcher/iop/atad",
         "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/pages-favicon/patcher/iop/atad",
         "keywords": [
@@ -80445,6 +80563,38 @@
           "NathanNeurotic/launcHER",
           "codex/pages-favicon",
           "patcher/iop/atad"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@codex/pops-trace-20261019 — launcher/iop/mmceman",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/pops-trace-20261019/launcher/iop/mmceman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "codex/pops-trace-20261019",
+          "launcher/iop/mmceman",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@codex/pops-trace-20261019 — patcher/iop",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/codex/pops-trace-20261019/patcher/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "codex/pops-trace-20261019",
+          "patcher/iop"
         ]
       },
       {
@@ -80552,6 +80702,126 @@
           "NathanNeurotic/launcHER",
           "fix/udpfs-nack-once",
           "launcher/iop/udpfs/udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/cfg-2 — patcher/iop/atad",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/cfg-2/patcher/iop/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/cfg-2",
+          "patcher/iop/atad"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/handoff — launcher/iop/udpfs/udpbd",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/handoff/launcher/iop/udpfs/udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/handoff",
+          "launcher/iop/udpfs/udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/handoff-2 — examples",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/handoff-2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/handoff-2",
+          "examples"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/handoff-2 — launcher/iop",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/handoff-2/launcher/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/handoff-2",
+          "launcher/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/osd-bin — launcher/iop/smbman",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/osd-bin/launcher/iop/smbman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/osd-bin",
+          "launcher/iop/smbman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/osd-bin — utils/ps1vn",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/osd-bin/utils/ps1vn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/osd-bin",
+          "utils/ps1vn"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/paths — launcher",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/paths/launcher",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/paths",
+          "launcher"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/launcHER@pr23/smb-2 — patcher/iop/atad",
+        "url": "https://github.com/NathanNeurotic/launcHER/tree/pr23/smb-2/patcher/iop/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/launcHER",
+          "pr23/smb-2",
+          "patcher/iop/atad"
         ]
       },
       {
