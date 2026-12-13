@@ -22,16 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-11T21:02:23Z'
+  lastCommit: '2026-12-12T21:34:49Z'
 latestRelease:
-  tag: v0.1.0
-  name: Mega Man X8 Recomp v0.1.0 — First Windows Preview
-  publishedAt: '2026-12-11T21:02:23Z'
-  url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.1.0'
+  tag: v0.4.1
+  name: Mega Man X8 Recomp v0.4.1 — widescreen status bar fixes
+  publishedAt: '2026-12-12T21:34:49Z'
+  url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.4.1'
 activity:
-  lastSynchronized: '2026-12-11T21:26:41.532Z'
+  lastSynchronized: '2026-12-13T17:43:55.857Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2009cfd424b9a224a9664ca55d8274cc05e156142099e144f9e29ecececd8ca0"
+    releasesEtag: W/"0374784561c2a9481612d033d4bc066347fe4b4cad6e2908aad6133030d2aa86"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

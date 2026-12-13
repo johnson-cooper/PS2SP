@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-12-01T16:00:50Z'
   url: 'https://github.com/minhate/Lunar-GH/releases/tag/v0.1.3'
 activity:
-  lastSynchronized: '2026-12-06T17:10:35.142Z'
+  lastSynchronized: '2026-12-13T17:43:53.124Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6d559b1820141fa194b6e7e2ffc428cdfeefec5defe86980d99e8e2e8a239f1"
-    releasesEtag: W/"d916caf6b3fdca71df307be8567114dcb64947af455d2b5ce3fac719c7613821"
+    repoEtag: W/"85ef5deedb9e0e9d7ccc6f89e2368bf6ce96e497a094d6db71b2bff74cea7790"
+    releasesEtag: W/"35e7bd03c905af4b3cd4e1792dad0e98ae2257b39cd5656be02f04ab984d29b8"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

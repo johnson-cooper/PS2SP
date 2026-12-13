@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2gdb/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:27:11.204Z'
-  lastSynchronized: '2026-12-06T17:11:46.155Z'
+  lastSynchronized: '2026-12-13T17:45:15.061Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f3e6725c93c93ebfe12c619490d80504c7c8129e609c96a9b30bf4c68d1dd194"
-    releasesEtag: W/"779b5e91620ad735792fb9431363f64f626ffef9aeb9865335a144a92033c697"
+    repoEtag: W/"d0a0ae53cc1c4fdb1e7a33a944b094b4b595c14076a0fc1d09bef32bfa0a8872"
+    releasesEtag: W/"b6b4cdc93bd5ee55dd9ea72a9358ba2b3caffa229bf3c0469b10be8c905484e4"
 discovery:
   method: curated
   confidence: 100

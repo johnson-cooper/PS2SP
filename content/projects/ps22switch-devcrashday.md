@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
+  stars: 13
   forks: 0
-  lastCommit: '2026-12-02T19:06:05Z'
+  lastCommit: '2026-12-09T15:59:04Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: test
+  name: 'Test Releases for Tekken 5, Tekken 4 and Tekken Tag 1'
+  publishedAt: '2026-12-09T15:59:05Z'
+  url: 'https://github.com/DevCrashDay/ps22switch/releases/tag/test'
 activity:
-  lastSynchronized: '2026-12-06T17:11:43.554Z'
+  lastSynchronized: '2026-12-13T17:45:12.119Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f7e2bb6818bf8f27cc2e39f09cad31c83671a2f3800739cabefccecd38f78c5a"
-    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
+    repoEtag: W/"b1ccf2677779ceb01242af78237b0dabbb99af82c5b8f7beda9396a576291fea"
+    releasesEtag: W/"bb4e9c27d08da4a7745e52c98cebb13370c182f4b2881c9dd4e386df886a3089"
 discovery:
   method: 'fork-network:exoteric33/ps2-native-recomp'
   confidence: 95

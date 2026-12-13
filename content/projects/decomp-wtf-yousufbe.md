@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T17:09:58.865Z'
+  lastSynchronized: '2026-12-13T17:43:11.312Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9426e93405503a68e7f82ee80ebe0a0e1e99150aecc1937b9ea44c9b5c1d2def"
-    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
+    repoEtag: W/"a0b10a0b092da9e6a9c7c2853ca7a97478b75c90f2b6adddcd4f893528a8cb43"
+    releasesEtag: '"472070cd17a2ba0041d69b6a8427d98beb6a406f08123aef6e1f68ab5645477c"'
 discovery:
   method: 'fork-network:valenvivaldi/decomp.wtf'
   confidence: 100

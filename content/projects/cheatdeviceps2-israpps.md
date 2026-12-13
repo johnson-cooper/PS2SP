@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-01-19T19:41:43Z'
   url: 'https://github.com/israpps/CheatDevicePS2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-06T17:09:54.920Z'
+  lastSynchronized: '2026-12-13T17:43:06.530Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4add13205b9178720abc764d2c232c656821c47c63e28ebc6506cf237cb0bc73"
-    releasesEtag: W/"51ff15ec1661a7db62e7c3945d9e91ec99807c2c79adce24898df1d4a76ae174"
+    repoEtag: W/"1989daec7097ace6473c00545f83d47aab536eb7bd66390e662c6169f3af7ffa"
+    releasesEtag: W/"88292ecb7ef15c2ddba8e8180ce1801e1798a147a0be3a8e141ab7eec58655da"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T17:12:25.954Z'
+  lastSynchronized: '2026-12-13T17:46:02.234Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8a80d706a147a96239b9fbeefcfdcc09b43212ad25c4dbecbdf8d333227f2ebb"
-    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
+    repoEtag: W/"f661823baf0c62825a2aefe6812fe70e6d2560a2bbf723070a908671032cce56"
+    releasesEtag: '"472070cd17a2ba0041d69b6a8427d98beb6a406f08123aef6e1f68ab5645477c"'
 discovery:
   method: 'fork-network:Venomalia/HDcube'
   confidence: 95

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T17:10:03.722Z'
+  lastSynchronized: '2026-12-13T17:43:16.684Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"55778c62f8cb9e5bc62b91464a66349a96ef80e42de09f86449ee04f1449fbfb"
-    releasesEtag: '"548ac861e4454c520c78e0315ff7e351d3ba8fc8a54ec78fe8e392daec219aac"'
+    repoEtag: W/"ec6c5dc8374305cbf4981c0e848c421a305a4769dcc0fe4cf5bd2ad8263620f2"
+    releasesEtag: '"472070cd17a2ba0041d69b6a8427d98beb6a406f08123aef6e1f68ab5645477c"'
 discovery:
   method: 'fork-network:sashkinbro/EmuCoreX'
   confidence: 100
