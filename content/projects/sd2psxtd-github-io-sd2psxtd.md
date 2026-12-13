@@ -20,7 +20,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 17
-  forks: 6
+  forks: 5
   lastCommit: '2026-11-25T07:25:10Z'
 latestRelease:
   tag: sc2
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-09-27T14:21:55Z'
   url: 'https://github.com/sd2psXtd/sd2psXtd.github.io/releases/tag/sc2'
 activity:
-  lastSynchronized: '2026-11-28T02:02:36.531Z'
+  lastSynchronized: '2026-12-13T02:58:15.480Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"864fdb1ea8bc7b3838107113cdd84de0ec6216c7a71e25dcebeb239d79789772"
-    releasesEtag: W/"53166e6e304b630a63fffc8f7e9e27f2d3e21adff0efcf1c539f1441721f7013"
+    repoEtag: W/"751a49bdb613d3c101f8b87376cdecf282a755e87dde77772aa1dafbb7b09c34"
+    releasesEtag: W/"4d88d703cb84d3adfea1573883f5fbf175f0bdfda82d3dc48bc79863a56a34c2"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

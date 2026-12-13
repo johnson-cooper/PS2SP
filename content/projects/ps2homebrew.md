@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 5
   lastCommit: '2026-11-19T13:00:28Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T02:02:07.705Z'
+  lastSynchronized: '2026-12-13T02:57:44.377Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"56ee9e3dc01f6ba2c97d1cbb1d8befde6fa5d96df876da8b35a91bac7e369290"
-    releasesEtag: '"841649f0cd049c2d64f45b81101642da390da82cf68d1ea2752f93b1b1c85345"'
+    repoEtag: W/"b8a83f831f454726ece9331c7bb753c8b54ba6716a11dd160fa45483be752e6b"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 95

@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 9
+  stars: 11
   forks: 0
   lastCommit: '2026-11-23T16:26:37Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/moistman42069/JakAndDaxter-Quest-VR/releases/tag/v0.1.9'
 activity:
   lastChecked: '2026-11-14T19:29:01.311Z'
-  lastSynchronized: '2026-11-28T02:00:44.992Z'
+  lastSynchronized: '2026-12-13T02:55:55.367Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e71832af42693dc0e42e266700a265e47ca02901095ec3f67e0c625d22c7a953"
-    releasesEtag: W/"6e703d36fca9789cc16ee8ea1e394536bf17327f1bd650c3079faaa4b59abce4"
+    repoEtag: W/"bf6628282c741325abd5fc819a43937b7241a86735549edbb7e187b1dc770628"
+    releasesEtag: W/"dee06fe7f4eb5586f632f7ef59ebe3425b86d6969a79e28e24aa6c5222ece8fe"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

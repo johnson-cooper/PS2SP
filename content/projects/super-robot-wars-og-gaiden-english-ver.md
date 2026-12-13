@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
-  lastCommit: '2026-11-08T17:46:04Z'
+  lastCommit: '2026-11-28T11:59:26Z'
 latestRelease:
-  tag: RC02
-  name: RC02 – Release Candidate 2
-  publishedAt: '2026-11-08T17:35:33Z'
+  tag: v1.00
+  name: v1.00 – Final release
+  publishedAt: '2026-11-28T11:59:11Z'
   url: >-
-    https://github.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/releases/tag/RC02
+    https://github.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/releases/tag/v1.00
 activity:
-  lastSynchronized: '2026-11-28T02:02:41.543Z'
+  lastSynchronized: '2026-12-13T02:58:22.818Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9afa2c858c9f126350ed44087d1ee5b4264782b3ad99d4869a7d7edddf526042"
-    releasesEtag: W/"8c35bc45556b03adde6401faaf37764e3e6542db130d933e0cc561809b942e55"
+    repoEtag: W/"0810960573646afcf0664b78671dec41ff9e7a5ca4ad64a149befe5dedde20be"
+    releasesEtag: W/"2b7bbb189c2224fe873295380c3910f372697f3b59cf0c51301bf7d9d8496673"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

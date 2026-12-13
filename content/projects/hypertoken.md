@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 10
   forks: 0
-  lastCommit: '2026-11-24T14:00:33Z'
+  lastCommit: '2026-11-29T20:25:44Z'
 latestRelease:
-  tag: Optimisation
-  name: HyperToken 1.1
-  publishedAt: '2026-11-24T13:58:37Z'
-  url: 'https://github.com/HammMannCH/HyperToken/releases/tag/Optimisation'
+  tag: SaveFix
+  name: HyperToken 1.2
+  publishedAt: '2026-11-29T20:12:32Z'
+  url: 'https://github.com/HammMannCH/HyperToken/releases/tag/SaveFix'
 activity:
-  lastSynchronized: '2026-11-28T02:00:37.995Z'
+  lastSynchronized: '2026-12-13T02:55:46.722Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"710731cc972c72eb59ce61391f07824dbb8de649fd8041ec2f8d66392efde003"
-    releasesEtag: W/"0a7c0b71b99eb376898b8badb3bd65ce537489138e12c10c08607bfa4b97fbec"
+    repoEtag: W/"68aaa280068382cb482e0a3c5d71b90192a38368af7f029b3d4af8ef7ffb7475"
+    releasesEtag: W/"17aa89df9e28b452efb676eb23347507e3ca67f4f0ee52a9692d6b4353ca887d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

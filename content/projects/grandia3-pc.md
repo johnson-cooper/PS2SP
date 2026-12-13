@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 64
-  forks: 3
-  lastCommit: '2026-11-25T19:13:03Z'
+  stars: 71
+  forks: 7
+  lastCommit: '2026-12-10T00:17:10Z'
 latestRelease:
-  tag: v1.0.10
-  name: 'v1.0.10: new settings menu'
-  publishedAt: '2026-11-22T01:26:28Z'
-  url: 'https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.10'
+  tag: v1.0.12
+  name: 'v1.0.12: analog stick running, more subtitles, Linux / Steam Deck zip fix'
+  publishedAt: '2026-12-09T23:06:39Z'
+  url: 'https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.12'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-11-28T02:00:35.305Z'
+  lastSynchronized: '2026-12-13T02:55:43.069Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c660e5b97f4416f95e47b676b2f94db263e88b1943a3568915998812977cbec2"
-    releasesEtag: W/"0f0689e418c24dbe5c2cb3d6baa5450e33b057c70a9f69731404510b8d2b93df"
+    repoEtag: W/"6409deff8a66344d852877f579a52994f3eaa5a7658d8ec954b13d179bc04e6f"
+    releasesEtag: W/"de2bd56d55453149500f52275a8e360323974e810c829d51764428f3e2c5dd08"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -39,9 +39,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T04:58:13.966Z'
+  lastSynchronized: '2026-12-13T02:58:18.063Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"fb3c32d510cf4c455d062c3d3ba9a1b9bae066540f6c44a63f362340a992fe5d"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'fork-network:umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port'
   confidence: 100
@@ -60,5 +63,4 @@ relationships:
   forkOf: umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port
   source: umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

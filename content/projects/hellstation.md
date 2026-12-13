@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 8
   forks: 0
-  lastCommit: '2026-11-27T22:21:34Z'
+  lastCommit: '2026-12-09T21:42:24Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T02:00:37.520Z'
+  lastSynchronized: '2026-12-13T02:55:45.943Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"32a27345f86999c52b43e7523902d5d07998972b13d987d536b5789dd6a1a412"
-    releasesEtag: '"841649f0cd049c2d64f45b81101642da390da82cf68d1ea2752f93b1b1c85345"'
+    repoEtag: W/"820670ca172a7150f3499913fc250f6a38d8dd3e6de8f49de604b916e941563c"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

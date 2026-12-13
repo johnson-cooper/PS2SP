@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T08:36:21.177Z'
+  lastSynchronized: '2026-12-13T02:57:33.864Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"08430f5d9bff61a7bd74bebe3658451e9acd3a7fff010d82d35ce716f6ef9b9b"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'fork-network:frno7/linux'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: frno7/linux
   source: torvalds/linux
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

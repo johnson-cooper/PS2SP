@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/sync-on-luma/xebplus-neutrino-loader-plugin/releases/tag/2.9.7
 activity:
   lastChecked: '2026-09-29T00:27:31.245Z'
-  lastSynchronized: '2026-11-28T02:02:54.396Z'
+  lastSynchronized: '2026-12-13T02:58:38.246Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a3275de9da00063694dd4d53dafcbda5b0603dc516c2579f0609ee7152751bd"
-    releasesEtag: W/"c502193de593dc03812dda7516d4c059fbe492d5a1eee7554523ea38432ed405"
+    repoEtag: W/"9275164b92ab07b6c35f732cfd8d373ba65012d6f717d6200069beaeb7e5cbea"
+    releasesEtag: W/"c5b9c69892b08392415d0ad6465585b3f221edaba545ffda21f7c5103d2449cb"
 discovery:
   method: github-search
   confidence: 100

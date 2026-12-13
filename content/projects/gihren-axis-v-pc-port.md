@@ -22,18 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
-  lastCommit: '2026-11-30T04:18:30Z'
+  lastCommit: '2026-12-04T03:42:26Z'
 latestRelease:
-  tag: v1.0.0
-  name: Gihren PC Port Launcher v1.0.0
-  publishedAt: '2026-11-30T04:18:30Z'
-  url: 'https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.0.0'
+  tag: v1.1.3
+  name: Gihren PC Port v1.1.3 (Linux & Windows Launchers + EN Pack v2.1)
+  publishedAt: '2026-12-04T01:42:58Z'
+  url: 'https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.1.3'
 activity:
-  lastSynchronized: '2026-11-30T14:28:52.717Z'
+  lastSynchronized: '2026-12-13T02:55:41.827Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"33edcedf4cc4dc910d87b73a95fa162878599d5f58e7c16b0785ba51730c284b"
+    releasesEtag: W/"7fc54c5db960d4c67a807c94ff1f916ed9aa9eced1ec7a63d0057ee000f40fe1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -18,7 +18,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: nahshongraham97/console-skill
+  repository: arcosianIzeHakai/console-skill
   repositoryId: '1437599548'
 repository:
   archived: false
@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T02:00:22.945Z'
+  lastSynchronized: '2026-12-13T02:55:27.463Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e15708ef23264c61f5afd663b7497401a1feb0683984a750f4b63af4650e4eb7"
-    releasesEtag: '"841649f0cd049c2d64f45b81101642da390da82cf68d1ea2752f93b1b1c85345"'
+    repoEtag: W/"8b07d9e842fefe5f367396ee6be83df7894002260b047024df8c8e833c0ca826"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'fork-network:Jakeschincariol/console-skill'
   confidence: 100

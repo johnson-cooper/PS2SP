@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T02:02:44.820Z'
+  lastSynchronized: '2026-12-13T02:58:26.365Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1db49abfcab4e01bca1b0810a805788cd49024ac0fe27b82884222e5c99492c4"
-    releasesEtag: '"841649f0cd049c2d64f45b81101642da390da82cf68d1ea2752f93b1b1c85345"'
+    repoEtag: W/"5659ff96ccf09d6af869ca24316544848b6d949176a84df2ef0eeda8a39e82a5"
+    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
 discovery:
   method: 'fork-network:GTTeancum/Timesplitters'
   confidence: 100

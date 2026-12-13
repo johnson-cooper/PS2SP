@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2021-05-09T19:47:10Z'
   url: 'https://github.com/AKuHAK/ps2client/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-28T02:02:05.058Z'
+  lastSynchronized: '2026-12-13T02:57:41.147Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d37b42aa96c30c9d19c7267da23c2919f1e18c35eec7cf8bc04925e1f270de74"
-    releasesEtag: W/"8f3a8f5808212f26da1216691f9574f22b6960304af8bbb1e3ddc7d83fd8f13b"
+    repoEtag: W/"37708bf2a56ec3c96d9ce7d59ea67ecea4d680bc16e329789a1f06323bb421a2"
+    releasesEtag: W/"8039eb82e51367ef380b7556ce78742cf2ddfc6fcebd62fd9a98dd8db279972a"
 discovery:
   method: 'fork-network:BoGanon/ps2client'
   confidence: 95
