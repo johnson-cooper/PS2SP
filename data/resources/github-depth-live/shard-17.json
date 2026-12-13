@@ -6192,6 +6192,45 @@
         ]
       },
       {
+        "name": "O-Marmullaku/pcsx2 — branch: 2.2.x",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.2.x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "O-Marmullaku/pcsx2",
+          "2.2.x"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2 — branch: master",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "O-Marmullaku/pcsx2",
+          "master"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2 — branch: memory-card-destroyer-9000",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/memory-card-destroyer-9000",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "O-Marmullaku/pcsx2",
+          "memory-card-destroyer-9000"
+        ]
+      },
+      {
         "name": "octopod-daydreamer/3s-decomp — branch: main",
         "url": "https://github.com/octopod-daydreamer/3s-decomp/tree/main",
         "keywords": [
@@ -49155,6 +49194,21 @@
         ]
       },
       {
+        "name": "gabrielfalcao/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/gabrielfalcao/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gabrielfalcao/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
+        ]
+      },
+      {
         "name": "GameHackingDotOrg/ps2rd@develop — iop/debugger",
         "url": "https://github.com/GameHackingDotOrg/ps2rd/tree/develop/iop/debugger",
         "keywords": [
@@ -64120,6 +64174,21 @@
         ]
       },
       {
+        "name": "jcsix694/def-jam-vendetta-recomp@master — tools",
+        "url": "https://github.com/jcsix694/def-jam-vendetta-recomp/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jcsix694/def-jam-vendetta-recomp",
+          "master",
+          "tools"
+        ]
+      },
+      {
         "name": "JDHalfrack/pcsx2@0.9.8 — 3rdparty/SDL-1.3.0-5387/test",
         "url": "https://github.com/JDHalfrack/pcsx2/tree/0.9.8/3rdparty/SDL-1.3.0-5387/test",
         "keywords": [
@@ -70765,6 +70834,51 @@
           "liolu/rac2-gc-decomp",
           "decomp/parent-native-families-20261008",
           "src/sdk"
+        ]
+      },
+      {
+        "name": "literalynn/BurnoutDominatorReversed@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/literalynn/BurnoutDominatorReversed/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "literalynn/BurnoutDominatorReversed",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "literalynn/BurnoutDominatorReversed@next — android",
+        "url": "https://github.com/literalynn/BurnoutDominatorReversed/tree/next/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "literalynn/BurnoutDominatorReversed",
+          "next",
+          "android"
+        ]
+      },
+      {
+        "name": "literalynn/BurnoutDominatorReversed@next — tools/ghidra",
+        "url": "https://github.com/literalynn/BurnoutDominatorReversed/tree/next/tools/ghidra",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "literalynn/BurnoutDominatorReversed",
+          "next",
+          "tools/ghidra"
         ]
       },
       {
@@ -85316,6 +85430,503 @@
           "nuyuls79/Open-PS2-Loader",
           "v1.1.z",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@0.9.8 — 3rdparty/SDL-1.3.0-5387/test/nds-test-progs/sprite",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/0.9.8/3rdparty/SDL-1.3.0-5387/test/nds-test-progs/sprite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "0.9.8",
+          "3rdparty/SDL-1.3.0-5387/test/nds-test-progs/sprite"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@1.0 — tools/bin2cpp",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/1.0/tools/bin2cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "1.0",
+          "tools/bin2cpp"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@1.2.x — tools/bin2cpp",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/1.2.x/tools/bin2cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "1.2.x",
+          "tools/bin2cpp"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@1.6.x — plugins/onepad_legacy",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/1.6.x/plugins/onepad_legacy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "1.6.x",
+          "plugins/onepad_legacy"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@2.0.x — 3rdparty/fast_float",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.0.x/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "2.0.x",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@2.2.x — pcsx2/GS",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.2.x/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "2.2.x",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@2.4.x — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.4.x/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "2.4.x",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@2.4.x — updater",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.4.x/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "2.4.x",
+          "updater"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@2.8.x — 3rdparty/fmt",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/2.8.x/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "2.8.x",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@dependabot/github_actions/ci-deps-9e7c201158 — 3rdparty/ccc",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/dependabot/github_actions/ci-deps-9e7c201158/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "dependabot/github_actions/ci-deps-9e7c201158",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@dma_gifbackpressure — 3rdparty/glad",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/dma_gifbackpressure/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@dma_gifbackpressure — 3rdparty/rapidjson",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/dma_gifbackpressure/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@dma_gifbackpressure — 3rdparty/soundtouch",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/dma_gifbackpressure/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@flathub-manualdispatch — 3rdparty/rainterface",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/flathub-manualdispatch/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "flathub-manualdispatch",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@flathub-manualdispatch — pcsx2-qt/Tools",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/flathub-manualdispatch/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "flathub-manualdispatch",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@flathub-oops — tests/ctest/core",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/flathub-oops/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "flathub-oops",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@flatpak-ci-fix-yay — 3rdparty/cubeb",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@flatpak-ci-fix-yay — 3rdparty/rcheevos",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_dssplit — 3rdparty/imgui",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_dssplit/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_dssplit",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_dssplit — 3rdparty/vixl",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_dssplit/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_dssplit",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_dssplit — pcsx2-gsrunner",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_dssplit/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_dssplit",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_dx11_ds_as_rt_less_copies — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_dx11_ds_as_rt_less_copies/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_dx11_ds_as_rt_less_copies",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_formatchangetbw — 3rdparty/discord-rpc",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_formatchangetbw/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_formatchangetbw",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_formatchangetbw — 3rdparty/freesurround",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_formatchangetbw/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_formatchangetbw",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_formatchangetbw — tests/ctest/core/GS",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_formatchangetbw/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_formatchangetbw",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_wrchacking — 3rdparty/fmt/fmt",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_wrchacking/3rdparty/fmt/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/fmt/fmt",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_wrchacking — 3rdparty/zstd",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_wrchacking/3rdparty/zstd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/zstd"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@gs_wrchacking — updater",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/gs_wrchacking/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "gs_wrchacking",
+          "updater"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@memory-card-destroyer-9000 — pcsx2/GS",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/memory-card-destroyer-9000/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "memory-card-destroyer-9000",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@misc_auto_blend — 3rdparty/vulkan",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/misc_auto_blend/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "misc_auto_blend",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@misc_auto_blend — pcsx2/ps2/Iop",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/misc_auto_blend/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "misc_auto_blend",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "O-Marmullaku/pcsx2@rc_0.9.6 — plugins/FWnull/Linux",
+        "url": "https://github.com/O-Marmullaku/pcsx2/tree/rc_0.9.6/plugins/FWnull/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "O-Marmullaku/pcsx2",
+          "rc_0.9.6",
+          "plugins/FWnull/Linux"
         ]
       },
       {
