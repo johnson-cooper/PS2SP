@@ -1,0 +1,16 @@
+{
+  "repository": "ADHD-TISM/Tenchu-Fatal-Shadows-Recomp",
+  "repositoryId": "1494694281",
+  "url": "https://github.com/ADHD-TISM/Tenchu-Fatal-Shadows-Recomp",
+  "description": "Static recompilation of Tenchu: Fatal Shadows (PS2) to native Windows. Very early, not playable. Bring your own game.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-13T18:28:47.019Z",
+  "checkedAt": "2026-12-13T18:28:47.019Z"
+}
