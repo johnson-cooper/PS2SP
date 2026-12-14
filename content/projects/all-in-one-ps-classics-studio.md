@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/Laudadio93/all-in-one-ps-classics-studio/releases/tag/source-2026.11.19
 activity:
   lastChecked: '2026-11-19T20:58:49.736Z'
-  lastSynchronized: '2026-12-08T07:43:03.624Z'
+  lastSynchronized: '2026-12-14T07:54:04.998Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e30599cfbb8d827a92751ae377483dfa2da808c75992257a5f54b9682754ce57"
-    releasesEtag: W/"7bc60bedfa76ae8be21e8af09030fecea527c1c4bd135807f796d895fdfe5035"
+    repoEtag: W/"0d4f0306e69156d511d5ecf4a922c7cebddbad0ed8a5ef75b22ef11eb7732108"
+    releasesEtag: W/"23d664ae949140bb5c48b4296289cd7b3cb8fb02fdf4271b5290ef61813e1d77"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

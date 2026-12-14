@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-10-16T12:59:21Z'
+  lastCommit: '2026-12-12T06:04:25Z'
 latestRelease:
   tag: UE-PCB
   name: PCSX2X6 UE-PCB TCP/UDP V1.5.1
   publishedAt: '2026-09-10T12:57:27Z'
   url: 'https://github.com/Wing0195/pcsx2x6/releases/tag/UE-PCB'
 activity:
-  lastSynchronized: '2026-12-08T07:44:35.092Z'
+  lastSynchronized: '2026-12-14T07:55:44.627Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"414145c9ad2eddc8484ae3d67dbb2e395da06ae6548a34460eafec4f63a728bb"
-    releasesEtag: W/"742253001b28cf7b4dd0ca3d8c9cde92c87680140f16531aaddd4ddb98e1f896"
+    repoEtag: W/"d3dc04971ce96b52a5b6a6beccb27af4f7525af702167eef87575df2c206a85b"
+    releasesEtag: W/"2ea7f8469a76e9f272116c42d6653418192aa853848995acbe47c8ebcbbc0ed7"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:44:23.088Z'
+  lastSynchronized: '2026-12-14T07:55:31.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"491d3e3eada72228c128ac5dc8b1d479e71a442b40bcd8a734f5b7d5275a3114"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"de95f9d5215ce5b3610dbf82be034b663f7667108f05cbefdc582aa6caaa0d1e"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'fork-network:israpps/PAKerUtility'
   confidence: 95

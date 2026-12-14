@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-27T09:14:39Z'
   url: 'https://github.com/PeterDelta/PCSX2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-08T07:44:31.472Z'
+  lastSynchronized: '2026-12-14T07:55:40.530Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b28b0b7a88778d704f9cbcaac6f6a1f7254c504052c24e92532bd441bfed50d"
-    releasesEtag: W/"09a52b1103a807ddf3ba2d0beac3252245f0f4e0473489e1cb7e13fcd2cf7829"
+    repoEtag: W/"f1b8b420bca9a9922d029d9f656edc684bc46e4ea41399ccadb7254dd8304533"
+    releasesEtag: W/"645aae9154d5cd8d370a80b623a48856aa6e7d83895a19ef72677cab47d6eaf6"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

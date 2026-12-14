@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/GDX-X/Rockstar-Games-Uncensored-PS2/releases/tag/Uncensored
 activity:
-  lastSynchronized: '2026-12-08T07:45:32.556Z'
+  lastSynchronized: '2026-12-14T07:56:47.683Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0c18425d69568e38aa227709da56d231ff463c2de92fa7b4a7f790350e0043a2"
-    releasesEtag: W/"dbfb90d76ea4b4b9e6d694b1fcae7aea8504baa8d79c5bf698f14d1e09e61ff9"
+    repoEtag: W/"d974fa7917581656772a4ba26e0d04885ca5d40eb5ed418dd5c3e7879a88b82c"
+    releasesEtag: W/"7e9eba95d123969fdfa4cd5a1246f6d8c6044ac7f3ab54aae229cbb252c28bda"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

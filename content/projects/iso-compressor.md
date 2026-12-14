@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 20
+  stars: 21
   forks: 1
   lastCommit: '2026-10-31T06:01:25Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/wako69420/iso-compressor/releases/tag/v1.4.3'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-12-08T07:43:38.697Z'
+  lastSynchronized: '2026-12-14T07:54:44.199Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c03bb27f933ade41d3ef07b15d8c7719db186705fbb2310848e0361a3c95966e"
-    releasesEtag: W/"5dafb54fa8a0f3f448ead16ddb69e65485ebf16148cb8f4000ba4e941cdfd651"
+    repoEtag: W/"c53f5623ef5e6abb25e0f03db90de9b2b2037a041032e221d5d116b4d120d842"
+    releasesEtag: W/"3b6e23640eb85192f62ad1a9765dc30b833d84bd7b5be30d30f31bee27488c35"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

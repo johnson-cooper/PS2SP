@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:43:09.144Z'
+  lastSynchronized: '2026-12-14T07:54:10.660Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ee1353c3e5ed72011a5c1d74e704860d9f93d07fc91c7b86940ba96632e3ffd5"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"0bbe293a4de4975be527bdf34aa4f186fe479ea4b48c55403df622d36313d146"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

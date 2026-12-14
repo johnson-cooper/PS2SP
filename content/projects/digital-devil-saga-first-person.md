@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/gymzatan/Digital-Devil-Saga-First-Person/releases/tag/usa-camera
 activity:
   lastChecked: '2026-10-09T09:38:29.415Z'
-  lastSynchronized: '2026-12-08T07:43:21.521Z'
+  lastSynchronized: '2026-12-14T07:54:23.711Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"154fae4423eebc7a71a2f8dda1b15e3ac789525e6f73f614a95da66c4b13725e"
-    releasesEtag: W/"18fa6dcb6c22ddba0e6ced6a7a91e698f17bbf267f7398c4778ad2607bedba4b"
+    repoEtag: W/"145bd907168031664de83a453698a004e126ef4db3cbf29a291db095cd96cf99"
+    releasesEtag: W/"c7678d695e94891bd4233edad1bfd1b1d1533765bf3b733a70e6e83b3743ae78"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

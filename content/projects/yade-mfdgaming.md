@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-03-06T07:36:20Z'
   url: 'https://github.com/MFDGaming/YADE/releases/tag/v1.0.7'
 activity:
-  lastSynchronized: '2026-12-08T07:45:44.797Z'
+  lastSynchronized: '2026-12-14T07:57:00.099Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b871dcc6dd94f1b9f53123a4c718bf7e76a35af4ebdab5a0a9f237a7787cc302"
-    releasesEtag: W/"970a252905e7c352b2e5a318d3030233215a71a8ecfd7973b87160100063d15f"
+    repoEtag: W/"b181efdac49292ed04198c3f210766ec1e7c9a2827c0cafdf4909bbb4e3a2598"
+    releasesEtag: W/"9013f84a0b05038f7467c09a27de7d91a9d49aadd707c61878a7ba0189d31584"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

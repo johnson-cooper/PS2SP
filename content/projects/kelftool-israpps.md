@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-03-22T16:13:20Z'
   url: 'https://github.com/israpps/kelftool/releases/tag/last-tested'
 activity:
-  lastSynchronized: '2026-12-08T07:43:47.915Z'
+  lastSynchronized: '2026-12-14T07:54:53.955Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6a55f1df16151e1f752a655359a84298e1483f7af4dfb1b97c89f459bed4635"
-    releasesEtag: W/"1c81ddd7e336a71627729f1f71723957a3b321999a822d4f35f8d69f32abb6f4"
+    repoEtag: W/"661172c785c8192b51efb650c55da704132d2eaf88afcb1a98d2e75158d684df"
+    releasesEtag: W/"847959b88c099f90d4595e97f92edfd02b0ffe46bed4772184f50c5242def3c2"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

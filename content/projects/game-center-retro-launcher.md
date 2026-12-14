@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-30T09:46:09Z'
   url: 'https://github.com/2ez4gcx/game-center-retro-launcher/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-12-08T07:43:29.557Z'
+  lastSynchronized: '2026-12-14T07:54:32.686Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e43b61601b7b93c434b1ae18e05911f6a41a4c57f7ed169ef5b85b64fa778d36"
-    releasesEtag: W/"f497a942c960812604770a6a5b48ce7a6e44a4f06badcbfe4b114260a0b8b098"
+    repoEtag: W/"0bc5fd5e8a0344af906210cc193ab4ebf2231a04c0afafd5fe60208b1495cada"
+    releasesEtag: W/"8ba7a890ee64ea2d27f49dbf51a79e5c9cc633f8f9731d1d8fe53dedc6e36efc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

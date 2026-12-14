@@ -21,19 +21,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-09-07T22:52:38Z'
+  lastCommit: '2026-12-13T09:07:21Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:43:13.409Z'
+  lastSynchronized: '2026-12-14T07:54:15.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4efcdcc28d174d3a59993e1291c770b2606db7a66abf29407640dee053f3f876"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"ca095f99b3ebe750c362627853469147cb0b699dcaee755b28858bb790d5c97e"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'fork-network:YacaloX-Studios/cnk-decomp'
   confidence: 95

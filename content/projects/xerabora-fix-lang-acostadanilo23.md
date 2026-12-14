@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:45:44.242Z'
+  lastSynchronized: '2026-12-14T07:56:59.488Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe187108e2d28281648688d091a440232e71aa0ddebdcf2be624408c68c96148"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"cdb3e81915c9734b147a1cab33c83895375793232cb528eec69368fe88222c8b"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'fork-network:hacan359/xerabora'
   confidence: 100

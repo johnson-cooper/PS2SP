@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Knaidev/nfsu-archipelago/releases/tag/v0.5.0'
 activity:
   lastChecked: '2026-11-12T22:52:52.287Z'
-  lastSynchronized: '2026-12-08T07:44:01.889Z'
+  lastSynchronized: '2026-12-14T07:55:08.983Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a2bf77861a36d0b3db6fb9d2aade935ef8cf6691005a8ddd2935a9806bcd5db4"
-    releasesEtag: W/"4510991f0d041563910b91b6ab9b89b44ee4f366296dab78273cdb8cbc3351a1"
+    repoEtag: W/"ed205df1ec70708379071427fb197fcc9e19c538265b1d271c5869b25f3ce8ee"
+    releasesEtag: W/"3fb886293d1475aa03f49d0e55b865c07866bea18b1c6dbf5f41703905816f8a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

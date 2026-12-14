@@ -13,26 +13,26 @@ license: GPL-3.0
 homepage: 'https://pcsx2.net'
 source:
   provider: github
-  repository: ARNA-Tech20/ArnaSX2
+  repository: ARNA-Tech20/ArnaSX
   repositoryId: '1478920052'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T04:08:37Z'
+  lastCommit: '2026-12-11T01:31:01Z'
 latestRelease:
-  tag: v1.0.46
-  name: ArnaSX v1.0.46
-  publishedAt: '2026-12-07T04:08:23Z'
-  url: 'https://github.com/ARNA-Tech20/ArnaSX2/releases/tag/v1.0.46'
+  tag: v1.0.55
+  name: ArnaSX v1.0.55
+  publishedAt: '2026-12-11T01:30:42Z'
+  url: 'https://github.com/ARNA-Tech20/ArnaSX/releases/tag/v1.0.55'
 activity:
-  lastSynchronized: '2026-12-08T07:43:07.068Z'
+  lastSynchronized: '2026-12-14T07:54:08.947Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3774a771d804e6ec169b340315d76db001a4815022ede09cc6cac3bbee5d50a6"
-    releasesEtag: W/"a8f9ac2cd93494b7363ce653eedb726a38722f3cea34608b72514bf40c512b05"
+    repoEtag: W/"cd70f27ce272a54d284ff4e47035a1bba79945b2e7ebb89f61c1bb7ed8536a64"
+    releasesEtag: W/"ac8a56b85b876a618cfcdff85f72410ed6bf8db79bc8f860aba52967f5573606"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

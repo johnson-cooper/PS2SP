@@ -16,7 +16,7 @@ source:
   repository: WeAreTommyBruh/Legaia2-Decomp
   repositoryId: '1419009138'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 7
   forks: 0
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:43:48.337Z'
+  lastSynchronized: '2026-12-14T07:54:54.495Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9c0ccc7118504823adc4353f9d96a951b74b6868cc6ded6d06eb18f3d587a4fd"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"364bf767c1a2dc256d844da23ebea5be8142c1e454e901376de31e69e9f485e9"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

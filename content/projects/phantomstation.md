@@ -24,20 +24,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-04T20:12:52Z'
+  lastCommit: '2026-12-13T19:53:01Z'
 latestRelease:
-  tag: v1.0.10
-  name: PhantomStation 1.0.10 — Test release / Version de test
-  publishedAt: '2026-11-27T11:12:16Z'
-  url: 'https://github.com/NovalysDev/PhantomStation/releases/tag/v1.0.10'
+  tag: v1.0.11
+  name: PhantomStation 1.0.11 — Test release / Version de test
+  publishedAt: '2026-12-13T19:54:18Z'
+  url: 'https://github.com/NovalysDev/PhantomStation/releases/tag/v1.0.11'
 activity:
   lastChecked: '2026-11-02T15:20:22.952Z'
-  lastSynchronized: '2026-12-08T07:44:36.748Z'
+  lastSynchronized: '2026-12-14T07:55:46.525Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b5b2e1c4f43b29cf38a118cbfa9bf53f9aa1b6e142fc5bf37234deab81ba4da2"
-    releasesEtag: W/"857cbab49586dfe3448fb83cf6307ee675b1f5edb4a8aedba64d2034e66eed27"
+    repoEtag: W/"7812bc1c751b48da5c89ff1e865edce6b651c2d03cae6313074571ee8472d852"
+    releasesEtag: W/"072aa5c8d59372142085501aca6fd849ba0d5c281f7814441ae0a5986a515ec5"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

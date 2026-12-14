@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T07:44:36.169Z'
+  lastSynchronized: '2026-12-14T07:55:45.833Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"affd8ceb9857a8fccca9b81414bd90068f8d5e756188b6badeae937dec5c19ca"
-    releasesEtag: '"a0895e24374707945399a3ddecec7229bf6c77b1cdfc12699c2a108d7e21d2a3"'
+    repoEtag: W/"697370fae63051f0fe896a064785a38212509f54bfc0de94ce8d569abba6aeea"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'fork-network:GDX-X/PFS2-HDD-Manager'
   confidence: 100

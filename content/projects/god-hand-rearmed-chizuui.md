@@ -25,19 +25,22 @@ source:
   repositoryId: '1490337553'
 repository:
   archived: false
-  defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-12-09T18:18:14Z'
+  defaultBranch: android-sdl
+  stars: 1
+  forks: 1
+  lastCommit: '2026-12-14T03:34:30Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-14T07:54:37.860Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"14d19949cbcb7aa984b903d47ea3ba272d2c8e34bd6f363f42b3ea1cffbb635a"
+    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -54,5 +57,4 @@ relationships:
   forkOf: God-Hand-Rearmed/God-Hand-Rearmed
   source: LasVola/godhand-recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

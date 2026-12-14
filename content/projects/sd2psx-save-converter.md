@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 48
+  stars: 49
   forks: 2
   lastCommit: '2025-05-09T15:02:34Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-03-15T13:54:48Z'
   url: 'https://github.com/GDX-X/sd2psx-save-converter/releases/tag/1.4'
 activity:
-  lastSynchronized: '2026-12-08T07:45:34.834Z'
+  lastSynchronized: '2026-12-14T07:56:50.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6a65eb36fb8b0e07d23b5c4b277c3efb4eb9709fcaadee37a7f8ade1275bb89"
-    releasesEtag: W/"37d10614eea932e72b042bfde0daa9c30c5b47b3d296996f69ee56750262cbb6"
+    repoEtag: W/"5a69340e46ce79742004d60b81f2e993be6ebdcf0169ba1119a745740a12dcb7"
+    releasesEtag: W/"4356ce0de54855a958707666253dfe5ba0e2e738e7fdde8e9ce074c42ff59c1a"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

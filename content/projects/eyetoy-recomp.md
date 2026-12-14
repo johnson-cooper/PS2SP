@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-03T15:21:52Z'
   url: 'https://github.com/TheBozos/EyeToy_Recomp/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-08T07:43:24.048Z'
+  lastSynchronized: '2026-12-14T07:54:26.547Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51924bf909788321b3f4bdc3f7626dc632bef7d3bf22bd36982e3707fff9c896"
-    releasesEtag: W/"9da542eb6511eba7716ec74014cc2382626be505ad599b24b0097fd8a5daba18"
+    repoEtag: W/"a90f95d270827b01d2bfe736088f1d925cff2b738af79a1da0b8617f89649833"
+    releasesEtag: W/"f8030050749dae674ceb1f5aa39a5b540918c8d8460740dd802d40afd67bb1a5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
