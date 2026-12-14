@@ -5178,6 +5178,45 @@
         ]
       },
       {
+        "name": "NathanNeurotic/Open-PS2-Loader — branch: claude/project-thread-0jgu33",
+        "url": "https://github.com/NathanNeurotic/Open-PS2-Loader/tree/claude/project-thread-0jgu33",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/Open-PS2-Loader",
+          "claude/project-thread-0jgu33"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Open-PS2-Loader — branch: claude/project-thread-4dvtik-break",
+        "url": "https://github.com/NathanNeurotic/Open-PS2-Loader/tree/claude/project-thread-4dvtik-break",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/Open-PS2-Loader",
+          "claude/project-thread-4dvtik-break"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Open-PS2-Loader — branch: claude/project-thread-5u441w-stmcb",
+        "url": "https://github.com/NathanNeurotic/Open-PS2-Loader/tree/claude/project-thread-5u441w-stmcb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/Open-PS2-Loader",
+          "claude/project-thread-5u441w-stmcb"
+        ]
+      },
+      {
         "name": "NathanNeurotic/opentuna-payload-remapped — branch: workflows",
         "url": "https://github.com/NathanNeurotic/opentuna-payload-remapped/tree/workflows",
         "keywords": [
@@ -5435,6 +5474,58 @@
           "repository",
           "NathanNeurotic/ps2suitcase-mod",
           "codex/update-viewportbuilder-for-fixed-window-size"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL — branch: claude/project-thread-7s7euk",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-7s7euk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-7s7euk"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL — branch: claude/project-thread-90pb9d",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-90pb9d",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-90pb9d"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL — branch: credits/gdx-x-pfs2-hdd-manager",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/credits/gdx-x-pfs2-hdd-manager",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/RiptOPL",
+          "credits/gdx-x-pfs2-hdd-manager"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL — branch: perf/mmce-art-stall-and-frame-clock",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/perf/mmce-art-stall-and-frame-clock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/RiptOPL",
+          "perf/mmce-art-stall-and-frame-clock"
         ]
       },
       {
@@ -82382,6 +82473,1521 @@
           "NathanNeurotic/ps2suitcase-mod",
           "codex/refactor-packing-logic-and-gui-updates",
           "crates/ps2-mcm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@audit/unfinished-review-2026-11-16 — modules/ds34usb/iop",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/audit/unfinished-review-2026-11-16/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "audit/unfinished-review-2026-11-16",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@backup/pre-741-ps1-performance-launch-handoff — modules/ds34bt/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/backup/pre-741-ps1-performance-launch-handoff/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "backup/pre-741-ps1-performance-launch-handoff",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/bdm-start-device-identify — modules/ds34usb",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/bdm-start-device-identify/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/bdm-start-device-identify",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/bdm-start-device-identify — modules/ilink/IEEE1394_bd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/bdm-start-device-identify/modules/ilink/IEEE1394_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/bdm-start-device-identify",
+          "modules/ilink/IEEE1394_bd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/igr-dmac-kernel-calls — modules/bdm/libbdm",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/igr-dmac-kernel-calls/modules/bdm/libbdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/igr-dmac-kernel-calls",
+          "modules/bdm/libbdm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-0vysqm — modules/iopcore/cdvdman",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-0vysqm/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-0vysqm",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-0vysqm-part2 — modules/ds34bt/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-0vysqm-part2/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-0vysqm-part2",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-1szi0n — modules/debug/udptty-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-1szi0n/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-1szi0n",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-1szi0n — tools/pc/apa-recovery",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-1szi0n/tools/pc/apa-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-1szi0n",
+          "tools/pc/apa-recovery"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-2ppsck — modules/isofs",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-2ppsck/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-2ppsck",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-2ppsck — modules/network/httpclient",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-2ppsck/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-2ppsck",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-3zpz7o — modules/network/nbns",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-3zpz7o/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-3zpz7o",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-4dvtik-break — modules/ds34usb/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-4dvtik-break/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-4dvtik-break",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5i50vz — modules/network/ps2ips",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5i50vz/modules/network/ps2ips",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5i50vz",
+          "modules/network/ps2ips"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5r395t — modules/bdm",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5r395t/modules/bdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5r395t",
+          "modules/bdm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5r395t — modules/iopcore/imgdrv",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5r395t/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5r395t",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5r395t — modules/network/smbinit",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5r395t/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5r395t",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5u441w — modules/mcemu",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5u441w/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5u441w",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-5u441w-v4 — modules/network/smap_udpbd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-5u441w-v4/modules/network/smap_udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-5u441w-v4",
+          "modules/network/smap_udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-7s7euk — modules/debug/ps2link",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-7s7euk/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-7s7euk",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-7s7euk — modules/network/smbman-ra",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-7s7euk/modules/network/smbman-ra",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-7s7euk",
+          "modules/network/smbman-ra"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-83kfvx — modules/mcemu",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-83kfvx/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-83kfvx",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-90pb9d — modules/debug/ps2link",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-90pb9d/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-90pb9d",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-90pb9d — modules/network/smbman-ra",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-90pb9d/modules/network/smbman-ra",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-90pb9d",
+          "modules/network/smbman-ra"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-a7yv2z — modules/network/smap-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-a7yv2z/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-a7yv2z",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-c4zg3v — ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-c4zg3v/ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-c4zg3v",
+          "ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-d44n6r — modules/bdm",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-d44n6r/modules/bdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-d44n6r",
+          "modules/bdm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-d44n6r — modules/iopcore/imgdrv",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-d44n6r/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-d44n6r",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-d44n6r — modules/network/smbinit",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-d44n6r/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-d44n6r",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-eivc52 — modules/hdd/xhdd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-eivc52/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-eivc52",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-eivc52 — modules/ilink/iLinkman",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-eivc52/modules/ilink/iLinkman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-eivc52",
+          "modules/ilink/iLinkman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-f414po — modules/hdd/atad",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-f414po/modules/hdd/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-f414po",
+          "modules/hdd/atad"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-f414po — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-f414po/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-f414po",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-f414po — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-f414po/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-f414po",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-jiysgr-langswap-wip — modules/debug/udptty-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-jiysgr-langswap-wip/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-jiysgr-langswap-wip",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-jiysgr-langswap-wip — tools/pc/apa-recovery",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-jiysgr-langswap-wip/tools/pc/apa-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-jiysgr-langswap-wip",
+          "tools/pc/apa-recovery"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-jiysgr-pads-wip — modules/hdd/atad",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-jiysgr-pads-wip/modules/hdd/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-jiysgr-pads-wip",
+          "modules/hdd/atad"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-jiysgr-pads-wip — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-jiysgr-pads-wip/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-jiysgr-pads-wip",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-jiysgr-pads-wip — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-jiysgr-pads-wip/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-jiysgr-pads-wip",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-k9uxqh — tools/pc",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-k9uxqh/tools/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-k9uxqh",
+          "tools/pc"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-kjldbg — modules/bdm",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-kjldbg/modules/bdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-kjldbg",
+          "modules/bdm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-kjldbg — modules/iopcore/imgdrv",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-kjldbg/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-kjldbg",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-kjldbg — modules/network/smbinit",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-kjldbg/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-kjldbg",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-l4mhs6 — modules/ds34usb/iop",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-l4mhs6/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-l4mhs6",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-n0t7wh — modules/ds34usb/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-n0t7wh/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-n0t7wh",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-ocafth — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-ocafth/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-ocafth",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-pwc79s — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-pwc79s/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-pwc79s",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-pwc79s — modules/network/SMSTCPIP",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-pwc79s/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-pwc79s",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-sm5kkn — modules/isofs",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-sm5kkn/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-sm5kkn",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-sm5kkn — modules/network/httpclient",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-sm5kkn/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-sm5kkn",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-ucxrpv — modules/bdmevent",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-ucxrpv/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-ucxrpv",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-ucxrpv — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-ucxrpv/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-ucxrpv",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-uv7tbs — modules/debug/udptty-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-uv7tbs/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-uv7tbs",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-uv7tbs — tools/pc/apa-recovery",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-uv7tbs/tools/pc/apa-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-uv7tbs",
+          "tools/pc/apa-recovery"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-vcf701 — modules/bdm/libbdm",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-vcf701/modules/bdm/libbdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-vcf701",
+          "modules/bdm/libbdm"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-x72bi5 — modules/network/ps2ips",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-x72bi5/modules/network/ps2ips",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-x72bi5",
+          "modules/network/ps2ips"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/project-thread-yu6gxm — modules/network/SMSUTILS",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/project-thread-yu6gxm/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/project-thread-yu6gxm",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/ra-bounded-followups-725 — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/ra-bounded-followups-725/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/ra-bounded-followups-725",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/ra-diag-725 — modules/network/smap_udpbd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/ra-diag-725/modules/network/smap_udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/ra-diag-725",
+          "modules/network/smap_udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/tab-fade-removal-1796743803 — ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/tab-fade-removal-1796743803/ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/tab-fade-removal-1796743803",
+          "ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/neutrino"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@claude/wiki-sync-pre-in-table-cell — modules/network/smap-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/claude/wiki-sync-pre-in-table-cell/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "claude/wiki-sync-pre-in-table-cell",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@codex/analog-off-investigation — modules/isofs",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/codex/analog-off-investigation/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "codex/analog-off-investigation",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@codex/analog-off-investigation — modules/network/httpclient",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/codex/analog-off-investigation/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "codex/analog-off-investigation",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@codex/analog-off-investigation — modules/network/udpfs_bd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/codex/analog-off-investigation/modules/network/udpfs_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "codex/analog-off-investigation",
+          "modules/network/udpfs_bd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@credits/gdx-x-pfs2-hdd-manager — modules/debug/ps2link",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/credits/gdx-x-pfs2-hdd-manager/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "credits/gdx-x-pfs2-hdd-manager",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@credits/gdx-x-pfs2-hdd-manager — modules/network/smbman-ra",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/credits/gdx-x-pfs2-hdd-manager/modules/network/smbman-ra",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "credits/gdx-x-pfs2-hdd-manager",
+          "modules/network/smbman-ra"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/credit-belomaxorka-yaopl-20261028 — modules/debug/udptty-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/credit-belomaxorka-yaopl-20261028/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/credit-belomaxorka-yaopl-20261028",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/credit-belomaxorka-yaopl-20261028 — tools/pc/apa-recovery",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/credit-belomaxorka-yaopl-20261028/tools/pc/apa-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/credit-belomaxorka-yaopl-20261028",
+          "tools/pc/apa-recovery"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/fork-gap-reaudit-20261129 — modules/ds34bt/iop",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/fork-gap-reaudit-20261129/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/fork-gap-reaudit-20261129",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/fork-gap-reaudit-20261129 — modules/hdd/apa",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/fork-gap-reaudit-20261129/modules/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/fork-gap-reaudit-20261129",
+          "modules/hdd/apa"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/fork-gap-reaudit-20261129 — modules/mx4sio_bd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/fork-gap-reaudit-20261129/modules/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/fork-gap-reaudit-20261129",
+          "modules/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/rmarinho01-credits — modules/bdmevent",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/rmarinho01-credits/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/rmarinho01-credits",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/rmarinho01-credits — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/rmarinho01-credits/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/rmarinho01-credits",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/yaopl-parity-agent-handoff-2026-10-28 — modules/bdmassault/ilink_bd_assault",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/yaopl-parity-agent-handoff-2026-10-28/modules/bdmassault/ilink_bd_assault",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/yaopl-parity-agent-handoff-2026-10-28",
+          "modules/bdmassault/ilink_bd_assault"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@docs/yaopl-parity-agent-handoff-2026-10-28 — modules/iopcore/resetspu",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/docs/yaopl-parity-agent-handoff-2026-10-28/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "docs/yaopl-parity-agent-handoff-2026-10-28",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feat/pops-numbered-folders — modules/hdd/atad",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feat/pops-numbered-folders/modules/hdd/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feat/pops-numbered-folders",
+          "modules/hdd/atad"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feat/pops-numbered-folders — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feat/pops-numbered-folders/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feat/pops-numbered-folders",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feat/pops-numbered-folders — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feat/pops-numbered-folders/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feat/pops-numbered-folders",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feat/xerabora-v24 — modules/ds34usb/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feat/xerabora-v24/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feat/xerabora-v24",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feature/neutrino-physical-disc-esr — modules/bdmevent",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feature/neutrino-physical-disc-esr/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feature/neutrino-physical-disc-esr",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@feature/neutrino-physical-disc-esr — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/feature/neutrino-physical-disc-esr/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "feature/neutrino-physical-disc-esr",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/art-tabs-launch-regressions — src/app",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/art-tabs-launch-regressions/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/art-tabs-launch-regressions",
+          "src/app"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/art-tabs-launch-regressions — tools/pc/iso2opl",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/art-tabs-launch-regressions/tools/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/art-tabs-launch-regressions",
+          "tools/pc/iso2opl"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/art-tabs-launch-regressions — tools/pc/opl2iso",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/art-tabs-launch-regressions/tools/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/art-tabs-launch-regressions",
+          "tools/pc/opl2iso"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/bdm-idle-art-progress — modules/mcemu",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/bdm-idle-art-progress/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/bdm-idle-art-progress",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/bdm-idle-cfg-titles — modules/network/smap-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/bdm-idle-cfg-titles/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/bdm-idle-cfg-titles",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/ember-exfat-name-placeholder — modules/iopcore/cdvdman",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/ember-exfat-name-placeholder/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/ember-exfat-name-placeholder",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/ember-library-scan-latency — modules/ds34bt/ee",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/ember-library-scan-latency/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/ember-library-scan-latency",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/held-launch-4885 — modules/network/smap_udpbd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/held-launch-4885/modules/network/smap_udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/held-launch-4885",
+          "modules/network/smap_udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/igr-menu-open — modules/network/nbns",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/igr-menu-open/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/igr-menu-open",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/keyboard-text-ghosting — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/keyboard-text-ghosting/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/keyboard-text-ghosting",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/launch-handoff-frame-pump — modules/network/smap_udpbd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/launch-handoff-frame-pump/modules/network/smap_udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/launch-handoff-frame-pump",
+          "modules/network/smap_udpbd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/launch-handoff-spinner-retention — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/launch-handoff-spinner-retention/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/launch-handoff-spinner-retention",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/mx4sio-art-and-launch — modules/bdmassault/ilink_bd_assault",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/mx4sio-art-and-launch/modules/bdmassault/ilink_bd_assault",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/mx4sio-art-and-launch",
+          "modules/bdmassault/ilink_bd_assault"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/mx4sio-art-and-launch — modules/iopcore/resetspu",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/mx4sio-art-and-launch/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/mx4sio-art-and-launch",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/nbd-771 — ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/EMBER/games",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/nbd-771/ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/EMBER/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/nbd-771",
+          "ship/Example/APP_RIPTOPL-OFFICIALROLLING-VERSION.ZIP/EMBER/games"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/nbd-handoff-and-idle-refresh — modules/ds34bt/iop",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/nbd-handoff-and-idle-refresh/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/nbd-handoff-and-idle-refresh",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/nbd-handoff-and-idle-refresh — modules/hdd/apa",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/nbd-handoff-and-idle-refresh/modules/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/nbd-handoff-and-idle-refresh",
+          "modules/hdd/apa"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@fix/nbd-handoff-and-idle-refresh — modules/mx4sio_bd",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/fix/nbd-handoff-and-idle-refresh/modules/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "fix/nbd-handoff-and-idle-refresh",
+          "modules/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@Pre-PS1-Optimizations — modules/debug/udptty-ingame",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/Pre-PS1-Optimizations/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "Pre-PS1-Optimizations",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/RiptOPL@Pre-PS1-Optimizations — tools/pc/apa-recovery",
+        "url": "https://github.com/NathanNeurotic/RiptOPL/tree/Pre-PS1-Optimizations/tools/pc/apa-recovery",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/RiptOPL",
+          "Pre-PS1-Optimizations",
+          "tools/pc/apa-recovery"
         ]
       },
       {
