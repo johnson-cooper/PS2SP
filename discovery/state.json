@@ -550,37 +550,27 @@
           "507775",
           "1267145484",
           "725205304",
-          "1491405738"
+          "1491405738",
+          "1183888342"
         ],
-        "lastScannedAt": "2026-12-13T18:28:47.019Z"
+        "lastScannedAt": "2026-12-14T08:17:20.071Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-13T18:28:47.019Z",
-    "finishedAt": "2026-12-13T18:30:47.117Z",
+    "startedAt": "2026-12-14T08:17:20.071Z",
+    "finishedAt": "2026-12-14T08:19:29.932Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 12,
-    "queued": 11,
-    "ignored": 115,
+    "published": 14,
+    "queued": 3,
+    "ignored": 124,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
   },
   "forks": {
-    "queue": [
-      "DahSidiAbdallah/dorgenark",
-      "ossoss123w-boop/downhill-web",
-      "timftw21/p3fes-recompilation",
-      "Padrosum/pddl",
-      "celebweb/ps2-auto-cht",
-      "Burrrrr1s/Roadkill-recomp",
-      "iamchuck504/SOTC-Recomps2",
-      "mynameistc/TStation",
-      "pkiesshauer/warriors-orochi-recomp-cook",
-      "hello8383-spec/gta-sa-ps2-recompiled"
-    ],
+    "queue": [],
     "scannedRepositories": [
       "johnson-cooper/2004sp-ps2port",
       "crowded-street/3s-decomp",
@@ -8882,7 +8872,33 @@
       "vviikkyy866-ux/armsx2",
       "fooskow/bolt-native",
       "dakriy/classicube",
-      "lorransouzaaguiar/digimon-world-data-squad-recomp"
+      "lorransouzaaguiar/digimon-world-data-squad-recomp",
+      "dahsidiabdallah/dorgenark",
+      "ossoss123w-boop/downhill-web",
+      "timftw21/p3fes-recompilation",
+      "padrosum/pddl",
+      "celebweb/ps2-auto-cht",
+      "burrrrr1s/roadkill-recomp",
+      "iamchuck504/sotc-recomps2",
+      "mynameistc/tstation",
+      "pkiesshauer/warriors-orochi-recomp-cook",
+      "hello8383-spec/gta-sa-ps2-recompiled",
+      "arna-tech20/arnasx",
+      "soundblue2/beetle-neopop-ps2",
+      "press5elect/crux2",
+      "creijon/endgame",
+      "shadwolf-labs/gunbuster-ps2-en",
+      "maizon/maizoopl",
+      "soundblue2/metal-slug-anthology-ps2-pal-input-lag-fix",
+      "n-modding/nuld_launcher",
+      "levkoldas/operation-ps2",
+      "mixomo/pcsx2-xess-fg",
+      "ramn100dev/ps2hdd-tui",
+      "joseph-digiovanni/sce-binutils-2.10-ee",
+      "soundblue2/snes9x2002-ps2",
+      "shadwolf-labs/yamato1-ps2-en",
+      "thesparda/dorgenark",
+      "phononenom/crux2"
     ]
   }
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "magnusyunus7/Shadow-Hearts-Covenant-PC-port",
+  "repositoryId": "1468671022",
+  "url": "https://github.com/magnusyunus7/Shadow-Hearts-Covenant-PC-port",
+  "description": "Native Windows port of Shadow Hearts: Covenant (PS2), built by statically recompiling the game's MIPS code to C++ with PS2Recomp. Uses Vulkan graphics and translated VU1/sound-driver code. (Work in progress, and no game data is included)",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-14T08:17:20.071Z",
+  "checkedAt": "2026-12-14T08:17:20.071Z"
+}
