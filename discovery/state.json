@@ -551,20 +551,21 @@
           "1267145484",
           "725205304",
           "1491405738",
-          "1183888342"
+          "1183888342",
+          "1496813222"
         ],
-        "lastScannedAt": "2026-12-14T08:17:20.071Z"
+        "lastScannedAt": "2026-12-15T05:41:11.389Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-14T08:17:20.071Z",
-    "finishedAt": "2026-12-14T08:19:29.932Z",
+    "startedAt": "2026-12-15T05:41:11.389Z",
+    "finishedAt": "2026-12-15T05:43:19.151Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 14,
-    "queued": 3,
-    "ignored": 124,
+    "published": 13,
+    "queued": 1,
+    "ignored": 128,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8898,7 +8899,22 @@
       "soundblue2/snes9x2002-ps2",
       "shadwolf-labs/yamato1-ps2-en",
       "thesparda/dorgenark",
-      "phononenom/crux2"
+      "phononenom/crux2",
+      "ironsniper1/cluefinders-4th-grade---playstation-2-port",
+      "m-badri/fortran-code-on-github",
+      "almost-drowned-rat/god-of-war-2-recompiled-android",
+      "gradipoo/gta-sa-ps2-recompiled-multiplayer",
+      "surematu88/macross-ps2-en",
+      "yrayga/opl-minimal-collection",
+      "squirtledev/ottsel-build",
+      "juniorllontopdiaz11-dotcom/pandn2",
+      "allmeatball/pcsx2",
+      "shaywoconnor/ps2-game",
+      "zexyen/ps2-port-engine",
+      "b4ttycre4se/ps2apple",
+      "nekochochas-creator/pss-studio-ps2",
+      "nekochochas-creator/zim-studio-ps2",
+      "johnson-cooper/mercury-engine"
     ]
   }
 }
