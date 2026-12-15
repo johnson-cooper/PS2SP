@@ -13688,6 +13688,66 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — 3rdparty/rainterface",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@master — pcsx2",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/demangler",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — tests/ctest/core",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "tests/ctest/core"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@tar-merge — elf/theme/tools",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/tar-merge/elf/theme/tools",
         "keywords": [
@@ -19346,6 +19406,96 @@
           "ArtifaxTech/sly1",
           "main",
           "tools/codematcher"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — common",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "common"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — pcsx2/ps2/Iop",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/cpuinfo",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/lzma",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — pcsx2-driverdiag",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "pcsx2-driverdiag"
         ]
       },
       {
@@ -53495,6 +53645,21 @@
           "repository internals",
           "hunterk/ps2",
           "newrebasing",
+          "tools"
+        ]
+      },
+      {
+        "name": "HyperNova-0ring/crashwoc-decomp-ps2@main — tools",
+        "url": "https://github.com/HyperNova-0ring/crashwoc-decomp-ps2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HyperNova-0ring/crashwoc-decomp-ps2",
+          "main",
           "tools"
         ]
       },

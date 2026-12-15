@@ -13791,6 +13791,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b114 — tools/audio-studio",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b114/tools/audio-studio",
         "keywords": [
@@ -19441,6 +19456,141 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/fmt",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/vulkan",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/zydis",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/libretro",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/rapidyaml",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — common",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "common"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/simpleini",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/googletest",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/googletest"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer@master — 1965/__Package/INSTALL/APPS",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/master/1965/__Package/INSTALL/APPS",
         "keywords": [
@@ -24531,6 +24681,36 @@
           "caunas/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@func_L02_002D5250 — tools",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/func_L02_002D5250/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "func_L02_002D5250",
+          "tools"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@main — nonmatching",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/main/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "main",
+          "nonmatching"
         ]
       },
       {

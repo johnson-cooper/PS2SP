@@ -14119,6 +14119,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — tests/ctest/common",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b114 — elf/bible",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b114/elf/bible",
         "keywords": [
@@ -19899,6 +19914,96 @@
           "ArtifaxTech/sly1",
           "main",
           "src"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/googletest",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/discord-rpc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/libchdr",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — pcsx2",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/rainterface",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/vixl",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/vixl"
         ]
       },
       {

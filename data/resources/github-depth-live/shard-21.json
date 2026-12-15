@@ -862,6 +862,19 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2 — branch: dynamic-ee-cyclerate",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate"
+        ]
+      },
+      {
         "name": "ashrafmaroc/Open-PS2-Loader — branch: v1.1.z",
         "url": "https://github.com/ashrafmaroc/Open-PS2-Loader/tree/v1.1.z",
         "keywords": [
@@ -13543,6 +13556,36 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/vulkan",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — tests/ctest/common",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@tar-merge — elf/ember",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/tar-merge/elf/ember",
         "keywords": [
@@ -19039,6 +19082,141 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/cubeb",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — pcsx2-eerunner",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/fmt",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/rcheevos",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/plutosvg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/imgui",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/vixl",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/vixl"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer@IOPRebuild — 1953/irx/source/mctools",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/IOPRebuild/1953/irx/source/mctools",
         "keywords": [
@@ -23574,6 +23752,21 @@
           "caws/PS2Recomp",
           "feature/audiopf_iop_lle",
           "ps2xIOP/tools"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@func_L02_002D5250 — src/libgcc",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/func_L02_002D5250/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "func_L02_002D5250",
+          "src/libgcc"
         ]
       },
       {
@@ -52540,6 +52733,21 @@
           "hunterk/ps2",
           "patch-1",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "HyperNova-0ring/crashwoc-decomp-ps2@main — src/sdk",
+        "url": "https://github.com/HyperNova-0ring/crashwoc-decomp-ps2/tree/main/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HyperNova-0ring/crashwoc-decomp-ps2",
+          "main",
+          "src/sdk"
         ]
       },
       {

@@ -4203,6 +4203,19 @@
         ]
       },
       {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy — branch: main",
+        "url": "https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main"
+        ]
+      },
+      {
         "name": "jeapostrophe/ps2 — branch: newrebasing",
         "url": "https://github.com/jeapostrophe/ps2/tree/newrebasing",
         "keywords": [
@@ -14042,6 +14055,51 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/cpuinfo",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/libzip",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — pcsx2",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "pcsx2"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b125 — elf/neutrino",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b125/elf/neutrino",
         "keywords": [
@@ -19114,6 +19172,66 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/plutovg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/lzma",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — common",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "common"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/rainterface",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer@FIX-CI — 1953/__Package/INSTALL/APPS",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/FIX-CI/1953/__Package/INSTALL/APPS",
         "keywords": [
@@ -23645,6 +23763,21 @@
           "caws/PS2Recomp",
           "main",
           "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@main — src/libgcc",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/main/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "main",
+          "src/libgcc"
         ]
       },
       {
@@ -53058,6 +53191,21 @@
         ]
       },
       {
+        "name": "HyperNova-0ring/crashwoc-decomp-ps2@main — config/pal103/status/game",
+        "url": "https://github.com/HyperNova-0ring/crashwoc-decomp-ps2/tree/main/config/pal103/status/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HyperNova-0ring/crashwoc-decomp-ps2",
+          "main",
+          "config/pal103/status/game"
+        ]
+      },
+      {
         "name": "iamsuperbraeden-lab/AthenaEnv@clean-api — ee_modules/ode/ode",
         "url": "https://github.com/iamsuperbraeden-lab/AthenaEnv/tree/clean-api/ee_modules/ode/ode",
         "keywords": [
@@ -63085,6 +63233,21 @@
           "JDHalfrack/pcsx2",
           "stats_avgvps",
           "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — tools/attic",
+        "url": "https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy/tree/main/tools/attic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main",
+          "tools/attic"
         ]
       },
       {

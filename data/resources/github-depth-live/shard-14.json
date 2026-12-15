@@ -14036,6 +14036,36 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — pcsx2/GS",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — tests/ctest/core/GS",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b126 — tools/lang119b",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b126/tools/lang119b",
         "keywords": [
@@ -19557,6 +19587,231 @@
           "Arntzen-Software/parallel-gs",
           "vram-copy-rewrite",
           "dump"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/glad",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/winwil",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/fmt",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/plutovg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/vixl",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — common",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "common"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/cpuinfo",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/libzip/lib",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/plutosvg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — pcsx2-driverdiag",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "pcsx2-driverdiag"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/libzip",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/soundtouch",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/fast_float",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/vulkan",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/vulkan"
         ]
       },
       {

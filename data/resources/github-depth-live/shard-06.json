@@ -13770,6 +13770,36 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — pcsx2-gsrunner",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@master — updater",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "updater"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b114 — elf/bearssl",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b114/elf/bearssl",
         "keywords": [
@@ -19154,6 +19184,141 @@
           "Arntzen-Software/parallel-gs",
           "tri-quad-uv-rounding-shenanigans",
           "sandbox"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/libzip",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/soundtouch",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/ccc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/discord-rpc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — tests/ctest/core/gs",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/glad",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/plutovg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/libchdr",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/libchdr"
         ]
       },
       {
@@ -123299,6 +123464,21 @@
           "utility-toolbar",
           "utility-toolbar-v2",
           "ItsPepperpot/IndustrialPark"
+        ]
+      },
+      {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — submodule: tools/transmuter",
+        "url": "https://github.com/macabeus/transmuter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main",
+          "tools/transmuter",
+          "https://github.com/macabeus/transmuter.git"
         ]
       },
       {

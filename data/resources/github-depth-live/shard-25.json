@@ -589,6 +589,19 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2 — branch: gs-tile-renderer",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer — branch: EE_SIO",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/EE_SIO",
         "keywords": [
@@ -13893,6 +13906,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — common",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "common"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b125 — elf/ember",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b125/elf/ember",
         "keywords": [
@@ -19492,6 +19520,201 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/libretro",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/simpleini",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — pcsx2",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/plutovg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/vixl",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — pcsx2-gsrunner",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/ccc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/freesurround",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — tests/ctest/core/gs",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/demangler",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/demangler"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer@ps2link — 1966/irx/source/mctools",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/ps2link/1966/irx/source/mctools",
         "keywords": [
@@ -24128,6 +24351,21 @@
           "caws/PS2Recomp",
           "feature/audiopf_iop_lle",
           "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@func_L02_002D5250 — src/game",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/func_L02_002D5250/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "func_L02_002D5250",
+          "src/game"
         ]
       },
       {

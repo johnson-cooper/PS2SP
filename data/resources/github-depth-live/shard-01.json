@@ -810,6 +810,19 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2 — branch: android-march-ndk",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arunoruto/ARMSX2",
+          "android-march-ndk"
+        ]
+      },
+      {
         "name": "ashrafmaroc/Open-PS2-Loader — branch: revert-1149-stopUsingFioFunctions",
         "url": "https://github.com/ashrafmaroc/Open-PS2-Loader/tree/revert-1149-stopUsingFioFunctions",
         "keywords": [
@@ -19048,6 +19061,66 @@
           "doxygen-awesome-css",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/plutovg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/rapidyaml",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/rapidyaml"
         ]
       },
       {
@@ -64524,6 +64597,21 @@
           "JDHalfrack/pcsx2",
           "stats_avgvps",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — tools/attic/orchestrator",
+        "url": "https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy/tree/main/tools/attic/orchestrator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main",
+          "tools/attic/orchestrator"
         ]
       },
       {

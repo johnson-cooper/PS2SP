@@ -290,6 +290,19 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2 — branch: master",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "akilluminati47/RIPPCSX2",
+          "master"
+        ]
+      },
+      {
         "name": "AKuHAK/apascan — branch: master",
         "url": "https://github.com/AKuHAK/apascan/tree/master",
         "keywords": [
@@ -13701,6 +13714,51 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@master — 3rdparty/zydis",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/libzip/lib",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@main — elf/ember",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/main/elf/ember",
         "keywords": [
@@ -18834,6 +18892,141 @@
           "ArtifaxTech/sly1",
           "main",
           "config"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — tests/ctest/core/gs",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — pcsx2-eerunner",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/glad",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/winwil",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/plutosvg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/rapidjson",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/fmt",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/simpleini",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — pcsx2-driverdiag",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/pcsx2-driverdiag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "pcsx2-driverdiag"
         ]
       },
       {
@@ -63982,6 +64175,21 @@
           "JDHalfrack/pcsx2",
           "stats_avgvps",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — tools",
+        "url": "https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main",
+          "tools"
         ]
       },
       {

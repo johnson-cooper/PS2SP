@@ -1252,6 +1252,19 @@
         ]
       },
       {
+        "name": "cblackler19/rac1-decomp — branch: main",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "cblackler19/rac1-decomp",
+          "main"
+        ]
+      },
+      {
         "name": "charsdavy/libsmb2 — branch: endianness-tests",
         "url": "https://github.com/charsdavy/libsmb2/tree/endianness-tests",
         "keywords": [
@@ -14280,6 +14293,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — common",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "common"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@tar-merge — tools/lang116",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/tar-merge/tools/lang116",
         "keywords": [
@@ -19514,6 +19542,81 @@
           "Arntzen-Software/parallel-gs",
           "vram-copy-host-forwarding",
           "gs"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/rapidyaml",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/cpuinfo",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/libzip",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/libretro",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/plutovg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/plutovg/examples"
         ]
       },
       {
@@ -65520,6 +65623,21 @@
           "JDHalfrack/pcsx2",
           "rc_0.9.6",
           "plugins/USBnull/Win32"
+        ]
+      },
+      {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — docs/modules",
+        "url": "https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy/tree/main/docs/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy",
+          "main",
+          "docs/modules"
         ]
       },
       {
@@ -125593,6 +125711,35 @@
         ]
       },
       {
+        "name": "JeanxPereira/CrystalOSD-Decomp-Legacy@main — submodule: tools/decomp-permuter",
+        "url": "https://github.com/simonlindholm/decomp-permuter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "nathanialf/ico",
+          "aug6",
+          "lib/decomp-permuter",
+          "https://github.com/simonlindholm/decomp-permuter",
+          "ntsc",
+          "celophi/so3-decomp",
+          "master",
+          "tools/decomp-permuter",
+          "https://github.com/simonlindholm/decomp-permuter.git",
+          "freshollie/mk64-ps2",
+          "main",
+          "ps2",
+          "sound",
+          "sound-disasm",
+          "Tororoi/Chronicle",
+          "claude/upbeat-rubin-1k4y7n",
+          "permuting/decomp-permuter",
+          "JeanxPereira/CrystalOSD-Decomp-Legacy"
+        ]
+      },
+      {
         "name": "mengualp/iris_ps2_emu@master — submodule: deps/asmjit",
         "url": "https://github.com/asmjit/asmjit",
         "keywords": [
@@ -125652,34 +125799,6 @@
           "master",
           "myMCpp",
           "https://github.com/PCSX2/myMCpp"
-        ]
-      },
-      {
-        "name": "Tororoi/Chronicle@claude/upbeat-rubin-1k4y7n — submodule: permuting/decomp-permuter",
-        "url": "https://github.com/simonlindholm/decomp-permuter",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "nathanialf/ico",
-          "aug6",
-          "lib/decomp-permuter",
-          "https://github.com/simonlindholm/decomp-permuter",
-          "ntsc",
-          "celophi/so3-decomp",
-          "master",
-          "tools/decomp-permuter",
-          "https://github.com/simonlindholm/decomp-permuter.git",
-          "freshollie/mk64-ps2",
-          "main",
-          "ps2",
-          "sound",
-          "sound-disasm",
-          "Tororoi/Chronicle",
-          "claude/upbeat-rubin-1k4y7n",
-          "permuting/decomp-permuter"
         ]
       },
       {

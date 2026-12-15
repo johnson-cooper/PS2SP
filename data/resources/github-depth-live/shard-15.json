@@ -251,6 +251,19 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2 — branch: rippcsx2",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2"
+        ]
+      },
+      {
         "name": "AKuHAK/binutils-gdb — branch: binutils-2_25-branch",
         "url": "https://github.com/AKuHAK/binutils-gdb/tree/binutils-2_25-branch",
         "keywords": [
@@ -13314,6 +13327,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — tools/site/logo",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/tools/site/logo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "tools/site/logo"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b125 — elf/patches/archive-8be6259",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b125/elf/patches/archive-8be6259",
         "keywords": [
@@ -18882,6 +18910,141 @@
           "ArtifaxTech/sly1",
           "theonlyzac-dev",
           "tools"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/freesurround",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/plutosvg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/plutosvg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — common",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "common"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/plutovg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/ccc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@gs-tile-renderer — 3rdparty/vulkan",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/gs-tile-renderer/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/soundtouch",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/soundtouch"
         ]
       },
       {

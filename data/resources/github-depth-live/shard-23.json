@@ -654,6 +654,19 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2 — branch: ee-speed-2026-10",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer — branch: master",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/master",
         "keywords": [
@@ -3355,6 +3368,19 @@
           "repository",
           "hunterk/ps2",
           "newrebasing"
+        ]
+      },
+      {
+        "name": "HyperNova-0ring/crashwoc-decomp-ps2 — branch: main",
+        "url": "https://github.com/HyperNova-0ring/crashwoc-decomp-ps2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "HyperNova-0ring/crashwoc-decomp-ps2",
+          "main"
         ]
       },
       {
@@ -14197,6 +14223,21 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — pcsx2/GS",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "pcsx2/GS"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b114 — elf/patches/archive-8be6259",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b114/elf/patches/archive-8be6259",
         "keywords": [
@@ -19966,6 +20007,201 @@
           "Arntzen-Software/parallel-gs",
           "vram-copy-rewrite",
           "sandbox"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/ccc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/vulkan",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/zydis",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/discord-rpc",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/plutosvg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — 3rdparty/googletest",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@dynamic-ee-cyclerate — pcsx2/ps2/Iop",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/dynamic-ee-cyclerate/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/imgui",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — 3rdparty/plutovg/examples",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@ee-speed-2026-10 — pcsx2-eerunner",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/ee-speed-2026-10/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "ee-speed-2026-10",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/fast_float",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/fast_float"
         ]
       },
       {

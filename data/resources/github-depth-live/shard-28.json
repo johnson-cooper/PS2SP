@@ -628,6 +628,19 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2 — branch: master",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arunoruto/ARMSX2",
+          "master"
+        ]
+      },
+      {
         "name": "as0554157332-png/NetherSX2-patch — branch: main",
         "url": "https://github.com/as0554157332-png/NetherSX2-patch/tree/main",
         "keywords": [
@@ -13821,6 +13834,51 @@
         ]
       },
       {
+        "name": "akilluminati47/RIPPCSX2@master — 3rdparty/ccc",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@master — 3rdparty/fmt",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "akilluminati47/RIPPCSX2@rippcsx2 — 3rdparty/glad",
+        "url": "https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "akilluminati47/RIPPCSX2",
+          "rippcsx2",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2@b129 — elf/bible",
         "url": "https://github.com/akilluminati47/RIPPS2/tree/b129/elf/bible",
         "keywords": [
@@ -18910,6 +18968,96 @@
         ]
       },
       {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/lzma",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-march-ndk — 3rdparty/plutosvg",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-march-ndk/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-march-ndk",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/vulkan",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@android-override-tint — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/android-override-tint/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "android-override-tint",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/freesurround",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — 3rdparty/rapidjson",
+        "url": "https://github.com/arunoruto/ARMSX2/tree/mvu-clamp-resident-bounds/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arunoruto/ARMSX2",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
         "name": "asdlei99/FreeMcBoot-Installer@EE_SIO — 1966/irx/source/secrsif",
         "url": "https://github.com/asdlei99/FreeMcBoot-Installer/tree/EE_SIO/1966/irx/source/secrsif",
         "keywords": [
@@ -23635,6 +23783,21 @@
           "caws/PS2Recomp",
           "lotr",
           "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "cblackler19/rac1-decomp@main — tools",
+        "url": "https://github.com/cblackler19/rac1-decomp/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cblackler19/rac1-decomp",
+          "main",
+          "tools"
         ]
       },
       {
