@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:49:24.315Z'
+  lastSynchronized: '2026-12-15T05:11:21.709Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"33143506b47346fcf8b6002ae1769ee7c5ddf469c317989ee66f73c2b390e52b"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"fc12838ea5d8f766ed3df4efc458499f4653c667d0fd8d5c7b71c1e9c41c21b3"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:ps2homebrew/wOPL'
   confidence: 100

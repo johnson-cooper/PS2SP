@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-08T15:27:37Z'
+  lastCommit: '2026-12-14T23:02:24Z'
 latestRelease:
   tag: kit-primal-176
   name: PPsuperIA2 · Kit Primal 176
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/king1999asas/PS4SX2/releases/tag/kit-primal-176'
 activity:
   lastChecked: '2026-11-23T08:14:50.675Z'
-  lastSynchronized: '2026-12-09T05:48:53.288Z'
+  lastSynchronized: '2026-12-15T05:10:45.685Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e4bb3df59556e2a7588ce1cc48ef97790a9fd3b0f9b8776d8a740d1265bb7f8f"
-    releasesEtag: W/"303d44a68d02eb16803549b258b017dd0fd0472928d4fbb5ca66dc3bbafdc056"
+    repoEtag: W/"b660afb30f617ea8328ee95c5db493ea4f3cda94f4347117714153bb64ebba28"
+    releasesEtag: W/"d8e64317126c0d2d8e7b195acc2e2c6fee3fa15988ff328d6d37294a81128346"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-12-19T22:56:00Z'
   url: 'https://github.com/gferrerds/FORK-Open-PS2-Loader/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-09T05:46:39.859Z'
+  lastSynchronized: '2026-12-15T05:08:17.278Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aa7dbb42b0337dc704409c2bd39b9d29d2c4c6494e7a11ff43672fee6dcf5897"
-    releasesEtag: W/"fd5c4f791338eb0b062b9aad99b9a57afb75673f1b54b72642ae5515cb6cd63e"
+    repoEtag: W/"8d751e720bdb527aa8ef704e5284b97ecf991447d42b0de051d8a95ec1ba31cb"
+    releasesEtag: W/"63ec72a0a94702c356acc1fb728c2486ad3885ac9a434aea66638f31cff1c033"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

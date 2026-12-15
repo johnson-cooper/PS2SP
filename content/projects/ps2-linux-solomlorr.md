@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-15T05:10:07.359Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a689674715cf905c8dd7b4fed147ed33b765af5c5aa81a36dcee2ca20a826f07"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:citronalco/ps2-linux'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: citronalco/ps2-linux
   source: torvalds/linux
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

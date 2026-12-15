@@ -19,7 +19,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 0
-  forks: 0
+  forks: 1
   lastCommit: '2026-10-19T16:32:11Z'
 latestRelease:
   tag: null
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:47:52.080Z'
+  lastSynchronized: '2026-12-15T05:09:35.995Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fecdfaf60fe6a05db514b5ded9fb171be0ed0dfcd4448496ed30bd0ae155709b"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"01e462953b5c8c9f30dbd96f7836955921fd58fb7a0aebe6b3177f48feb23532"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

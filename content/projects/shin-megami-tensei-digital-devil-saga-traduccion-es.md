@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/johanderohan/shin-megami-tensei-digital-devil-saga-traduccion-es/releases/tag/v1.0
 activity:
   lastChecked: '2026-11-11T18:03:48.531Z'
-  lastSynchronized: '2026-12-09T05:49:08.517Z'
+  lastSynchronized: '2026-12-15T05:11:03.634Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9aaad14ee557ea04d6505d7289b39b1dca77fce671e42c3d11f09a281f27d79e"
-    releasesEtag: W/"119b9139e8552c7db5a49d328f7f718a5989250f615c42ff5e6e330492c66170"
+    repoEtag: W/"a6d57f19def89ed1a4c8b53763ab4ca2bd37684a8322943e3ff26bd29392d70f"
+    releasesEtag: W/"8b37cc01949b1cbd7d1bad63225b6dd2f51ae50e957cacef8c40ba071294ecc0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

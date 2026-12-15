@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: rebuild/main
-  stars: 75
-  forks: 10
-  lastCommit: '2026-12-09T05:41:33Z'
+  stars: 81
+  forks: 12
+  lastCommit: '2026-12-15T05:08:58Z'
 latestRelease:
-  tag: v1.0.7
-  name: RiptOPL 1.0.7
-  publishedAt: '2026-12-09T01:08:25Z'
-  url: 'https://github.com/NathanNeurotic/RiptOPL/releases/tag/v1.0.7'
+  tag: v1.0.8
+  name: RiptOPL 1.0.8
+  publishedAt: '2026-12-13T04:29:27Z'
+  url: 'https://github.com/NathanNeurotic/RiptOPL/releases/tag/v1.0.8'
 activity:
-  lastSynchronized: '2026-12-09T05:49:03.627Z'
+  lastSynchronized: '2026-12-15T05:10:58.198Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e13ebc22dc50ef45003c3dc98e8ede2d456ddf9cc594bd9540ef278e3478c225"
-    releasesEtag: W/"43849bceec9ebdb5ee90b39c615865a0bb3d5f1f3a4cfb58c1e4770a75ef4eaa"
+    repoEtag: W/"a765097f61d8cf073b0be2a977e24865dc67d779449ee89270641c5fb125fcdc"
+    releasesEtag: W/"ed69fd083eca55c5daed39ff0943ea1f9bacec6a85d750678c0e0de4b19d5013"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

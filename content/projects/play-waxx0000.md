@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:48:08.580Z'
+  lastSynchronized: '2026-12-15T05:09:53.867Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"298cda277d83257acc6964266e0a1142bfd18348e8105b5e11b041989ab59d74"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"c7812b625832e08c4b9198020693af2bba5f7f61222b7a016b08380e8d4bf673"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:Specht2010/Play-'
   confidence: 100

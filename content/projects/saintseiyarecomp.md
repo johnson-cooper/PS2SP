@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 38
+  stars: 39
   forks: 3
   lastCommit: '2026-11-26T20:21:24Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-26T20:21:30Z'
   url: 'https://github.com/matpdev/SaintSeiyaRecomp/releases/tag/v0.2.12'
 activity:
-  lastSynchronized: '2026-12-09T05:49:06.210Z'
+  lastSynchronized: '2026-12-15T05:11:01.142Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba8892558899a1a36c6926db57e5bb818af97458a62ae86672b051c1354b04ed"
-    releasesEtag: W/"4cba6b87257f47797fca8b021c9d63565cf62f2f35f726a977e587e5b89dfd8c"
+    repoEtag: W/"d59da35e367088d91ab0caa0109e77da96a877a0524ba589cb43797b8341ee15"
+    releasesEtag: W/"ff40706c319506ca9e9ee2f47d03641b46fe25e0f2b8b3801d8dcc161719bd4e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

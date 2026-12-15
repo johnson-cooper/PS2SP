@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-06T08:42:10Z'
   url: 'https://github.com/nonunsaram/shadow-the-hedgehog-korean/releases/tag/v0.2'
 activity:
-  lastSynchronized: '2026-12-09T05:49:07.968Z'
+  lastSynchronized: '2026-12-15T05:11:02.945Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b5b365f97871f13a887f39ffddec37fbc2331fd6cf4a663d46051bb1a3895b4"
-    releasesEtag: W/"6795e3825b8460ee26ab7f23f2733179934e5c829262ca2ca44082f360ecc49e"
+    repoEtag: W/"3a70e3bd7333d7fbd6d88f7e93afee62204beab3fa6e9b49edd8851861b16b78"
+    releasesEtag: W/"71a195823b9fbbd3a7433e48da70faa240519a2082816bc349df133b098f5214"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 206
+  stars: 205
   forks: 19
   lastCommit: '2026-03-02T20:20:47Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/israpps/PlayStation2-Basic-BootLoader/releases/tag/v1.2.0'
 activity:
   lastChecked: '2026-09-29T00:27:10.134Z'
-  lastSynchronized: '2026-12-09T05:48:27.408Z'
+  lastSynchronized: '2026-12-15T05:10:16.273Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd6b78642ce67f86475affb3eece43a099efd123d864e5729eb075afe79ad298"
-    releasesEtag: W/"aad2a887bdbf0122ad77d84c860f027a7660a9d1b860731ffc4e35dadb4e2283"
+    repoEtag: W/"75b5586a1cc3b3d6c7501f475168d63a7ccf4b21f3b9b9cfa0db1ebfa9748fb1"
+    releasesEtag: W/"94d297aa22239ea7d3c4b03fc1ef0a2eb7fdbcc92ee014c185b1c5e60e689e40"
 discovery:
   method: curated
   confidence: 100

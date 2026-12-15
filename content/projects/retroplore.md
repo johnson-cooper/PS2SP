@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-10T22:53:38Z'
+  lastCommit: '2026-12-11T21:31:52Z'
 latestRelease:
   tag: rolling
-  name: retrOPLore Rolling (0069284)
+  name: retrOPLore Rolling (fb419d0)
   publishedAt: '2026-12-10T22:32:08Z'
   url: 'https://github.com/NathanNeurotic/retrOPLore/releases/tag/rolling'
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-15T05:10:56.616Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ab4dd4c5ad42f945e867a603a200a218ee8962be4c4e79b9337df998400a0d90"
+    releasesEtag: W/"ffb508c197d076ae0387a8bd3f6b3d02ca4889a0a2e219642b560d1c9c99b14c"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

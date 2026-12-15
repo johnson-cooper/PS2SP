@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2021-06-25T09:22:35Z'
   url: 'https://github.com/shooter0106/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-09T05:47:35.577Z'
+  lastSynchronized: '2026-12-15T05:09:17.365Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"145c911b64a50c692c6a325a293d1eccb048aa79660a410c29794e5245a8f34c"
-    releasesEtag: W/"57e134b47311a67f73f6e6c6d37ed797cd36c5c54a4c8db88b5004fd131beb88"
+    repoEtag: W/"9eadba75545be7d478c19da21fb0f514ff2b55d8c1d7bf5357109cb9823bf6f6"
+    releasesEtag: W/"58277f98181692681390ba83264ba12ceaec8ed32156c444b579b0734ac138b2"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

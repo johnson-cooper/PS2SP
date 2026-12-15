@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-01T16:15:23Z'
   url: 'https://github.com/Mixomo/pcsx2-XeSS-FG/releases/tag/0.0.1'
 activity:
-  lastSynchronized: '2026-12-13T18:28:47.019Z'
+  lastSynchronized: '2026-12-15T05:09:45.900Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f55344523b24ec7b62ec0381faaeaf79d300764031e1bc4442b52f865339e879"
+    releasesEtag: W/"41e246f99f33c2ed4a339d8c66ac1d74d9bc9bc34a5894d6d319ad746e74b204"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

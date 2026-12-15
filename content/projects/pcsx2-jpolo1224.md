@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-12T12:54:29Z'
   url: 'https://github.com/jpolo1224/pcsx2/releases/tag/2.5.9'
 activity:
-  lastSynchronized: '2026-12-09T05:47:49.869Z'
+  lastSynchronized: '2026-12-15T05:09:33.353Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f453d0869cc00e2704491a3f5ed88f8b52e180e5e17094ee3571900e2394b906"
-    releasesEtag: W/"ece3eef3d99a23c849323dc677325b5ae988e422b91a5a66f728bc411d0fc8cb"
+    repoEtag: W/"cd9b47220b57074d7b5c58a9607a8cd909b367ec1d1b8d0ae893ada19ccf7052"
+    releasesEtag: W/"2d4bdcea5d2d9ed3752dece8f7b855df5311683062e14627a3c6ec2803a124c0"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

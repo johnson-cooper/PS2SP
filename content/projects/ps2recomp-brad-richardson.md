@@ -19,7 +19,7 @@ source:
   repository: brad-richardson/PS2Recomp
   repositoryId: '1376336241'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 0
   forks: 0
@@ -33,12 +33,12 @@ latestRelease:
   url: >-
     https://github.com/brad-richardson/PS2Recomp/releases/tag/android-prebuilt-82fcd61da77efd7d2ae449cd53a2a9c55122f53430a245ba8dfa33fc4c29302c
 activity:
-  lastSynchronized: '2026-12-09T05:48:36.161Z'
+  lastSynchronized: '2026-12-15T05:10:26.368Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e6a846377bffb4e1cc28f8c9b3cf54d677590febe7cf7d3c85623b741dd2c265"
-    releasesEtag: W/"de3daf3294e00dee6797792038858767c1599288ca415dba03f3d8cfe4c2bc68"
+    repoEtag: W/"5752c9bd9a4d0b1a4c7278436040fb117fe53f905c85f1c7c0f212ce0096d1dd"
+    releasesEtag: W/"8d6498eaf09d024282e3337cce90c207d705d972ebd509fbdcf85683dce6208c"
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

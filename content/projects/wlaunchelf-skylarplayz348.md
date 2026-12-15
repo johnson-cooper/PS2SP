@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-07-08T21:18:09Z'
   url: 'https://github.com/fuzzyghosty/wLaunchELF/releases/tag/Nightly'
 activity:
-  lastSynchronized: '2026-12-09T05:49:23.776Z'
+  lastSynchronized: '2026-12-15T05:11:21.042Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c72768bcfea915863c4e9a0d2531e2c50e9d3393edbfbfc1a0b687bbcd9ed50"
-    releasesEtag: W/"9bf3a50eced18c87ea75586b27742e97de8217047c487fed511c4a53139bcba6"
+    repoEtag: W/"cb879cffd0286393c5cc1fdbeba58ab77417426a8e3214ec4cd50b8d6f06ee15"
+    releasesEtag: W/"ff9df1b213ceed9b70c0b0fe7df37097c93af49d6a6cf8e9bd4db808e17ff6b6"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

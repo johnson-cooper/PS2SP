@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:48:29.675Z'
+  lastSynchronized: '2026-12-15T05:10:18.897Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"301a24a0002251603eec9e60793737c3737fa8713aba6a4db6960fa0a765bc44"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"e030ce9d2891d8f73cc08b8aaa953a7a29b985f6d65af136b30c1105ec7d2926"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:ps2dev/ps2dev-docker'
   confidence: 95

@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-13T00:49:38Z'
   url: 'https://github.com/celebweb/ps2-auto-cht/releases/tag/v1.5'
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-15T05:09:58.027Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e05a2cc2bb56f5f60945a2a058fdb99c30d7bff37c81bbb454588ec587595bed"
+    releasesEtag: W/"240fca8f42bf4e78d09aa28f4e0be235c815bd6ebb722b49f67f4b3e358b7386"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -48,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:47:39.105Z'
+  lastSynchronized: '2026-12-15T05:09:21.166Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0825846eca84b8003a5da70aae6c764a0b0a887b16b40dc05ae43d0845f20713"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"d8221aa9369cd32ad6d0f5c29258feadeca7859f61831d623e4f5dd7d762f1e6"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:angelicaunt/ORBIT-Ps4-Ps5-Jailbrake'
   confidence: 95

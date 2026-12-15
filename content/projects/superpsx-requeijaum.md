@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:49:11.347Z'
+  lastSynchronized: '2026-12-15T05:11:06.916Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ca2068f09a37686c3450f58262923c99a5b04b895b4dd529f3e1764576e73a80"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"8be996522a35b32c954c22989517e1e87c040c2b7d512b25c0da3c77cfd0399b"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:AKuHAK/superpsx'
   confidence: 100

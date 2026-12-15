@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-26T05:37:31Z'
   url: 'https://github.com/IzumiHsieh/chimera-core-pcsx2/releases/tag/dotr-v1'
 activity:
-  lastSynchronized: '2026-12-09T05:46:33.480Z'
+  lastSynchronized: '2026-12-15T05:08:09.685Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c94ee772521ae740e872056a8bada0281549ae669bbefdc1e957c4115ce8b63"
-    releasesEtag: W/"16e29c32a7f72d797688bb202bf297ff5605cdb564ede3eb8874f98b0e84329a"
+    repoEtag: W/"6f71f342c9018a21749211f3ea6551e68786b827ba0cdfd58f8b95aa2461c086"
+    releasesEtag: W/"ca02a0d1e98017b4d63518fba53157a8503c4a6f942539b06eb10c0b3d14b697"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

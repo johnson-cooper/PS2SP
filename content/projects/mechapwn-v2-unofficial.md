@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2
+  stars: 3
   forks: 1
   lastCommit: '2026-10-14T16:29:12Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/amxcs/MechaPwn-v2-unofficial/releases/tag/force-unlock-v2-r1
 activity:
   lastChecked: '2026-10-14T18:54:17.306Z'
-  lastSynchronized: '2026-12-09T05:47:14.392Z'
+  lastSynchronized: '2026-12-15T05:08:54.058Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6bc4b78fc9d094c1df1013fdf4ae9dfb420c74c3928e502954e5f3fa85514644"
-    releasesEtag: W/"5bbb27a6e1e57aa984e557a949e2e53ff4fff460feba562a4bd76ab588c2c14a"
+    repoEtag: W/"6f6d8458741fb5c6af7ca5776d74d1f681709e8be844d667fd466a411a69f53b"
+    releasesEtag: W/"fe2ce59428938a121f14842e2e54638166dc526eb18a9187795cedd33476d191"
 discovery:
   method: 'pending-promotion:incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 90

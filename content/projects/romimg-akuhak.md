@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2024-09-16T18:45:59Z'
   url: 'https://github.com/AKuHAK/ROMIMG/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-12-09T05:49:04.285Z'
+  lastSynchronized: '2026-12-15T05:10:58.878Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2d47f2febef547f0b3bb89ee5b6996870e54a8954edbdb2cfe2cde5d2c9890d8"
-    releasesEtag: W/"bb1260e15be97bf7aced995da6aa40df897585d84fdc8af4961a8fe4b3074038"
+    repoEtag: W/"394af1037411a767b4854f518c5857aef5a58c09dc95c47a362cbf7b19b08f3d"
+    releasesEtag: W/"297cbaf51d9b0effb3608dbb624479aac61104b15a0860fb81abcc8d47cac8ea"
 discovery:
   method: 'fork-network:israpps/ROMIMG'
   confidence: 95

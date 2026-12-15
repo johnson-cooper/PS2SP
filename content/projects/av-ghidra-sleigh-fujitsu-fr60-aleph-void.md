@@ -33,9 +33,12 @@ latestRelease:
   url: >-
     https://github.com/aleph-void/AV-Ghidra-SLEIGH-Fujitsu-FR60/releases/tag/ghidra-rare-v1.0.0
 activity:
-  lastSynchronized: '2026-12-11T21:26:41.532Z'
+  lastSynchronized: '2026-12-15T05:08:02.031Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"475f35ac9c0ef5ecc5296f2eb5b5e1097e0aeff85677a2b3516f48b1a4541af1"
+    releasesEtag: W/"d3defd5460a7b1cd8ad5fa4672d219342adef50603003931d9cf1ea59c833497"
 discovery:
   method: 'fork-network:desrdev/ghidra-fr60'
   confidence: 95
@@ -51,5 +54,4 @@ relationships:
   forkOf: desrdev/ghidra-fr60
   source: desrdev/ghidra-fr60
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

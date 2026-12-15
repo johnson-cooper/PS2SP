@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-12-08T21:47:19Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/HAB3X/OpenOutbreak/releases/tag/v0.2.0'
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-12-09T05:46:27.982Z'
+  lastSynchronized: '2026-12-15T05:08:03.236Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1951a768a5bbe5a8e5c4cee5962aeb21dc7c381e54d5559bc47d323e9f8a486c"
-    releasesEtag: W/"6580bf6826d3556050a6a45cba65910c1ab60cbde855656d896cfe1012410dbb"
+    repoEtag: W/"da66df6f934716a7155adfa92495ce223c2e19fbb1e1d62ce0fadc51592c86e2"
+    releasesEtag: W/"56246e87b9a6864e190ea4a40754d5fa112740cec3527f490e4e6ed3cbc5e98a"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-04-12T16:45:22Z'
   url: 'https://github.com/alex-free/tonyhax/releases/tag/v1.6.3i'
 activity:
-  lastSynchronized: '2026-12-09T05:49:14.142Z'
+  lastSynchronized: '2026-12-15T05:11:10.119Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"90a596f4dd4740ceda4235d7bedb885b0238e20b18c1e8bf346d21066bae326c"
-    releasesEtag: W/"a6f65a0eb669d98300f2f3b86905700bb296dbd2219d078ce05d15e7d3fb0e2e"
+    repoEtag: W/"b9684d27a05a2a4c2b8948c4a3d90cbd4f5cc7762978be08ae3bbff6df36fa24"
+    releasesEtag: W/"9018c651fc082d00a16401ced3892041eb5c795714a3b252944e62192e96dc9f"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

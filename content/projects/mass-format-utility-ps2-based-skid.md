@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/Based-Skid/Mass-Format-Utility-PS2/releases/tag/untagged-fe327013102786382f4f
 activity:
-  lastSynchronized: '2026-12-09T05:47:13.826Z'
+  lastSynchronized: '2026-12-15T05:08:53.374Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"26734ce0b70f6fca0be228eb4b5d9de3715d1f601c71cf310cf284418e181a77"
-    releasesEtag: W/"74c631fa3f7f3dfaaeeb981fe9682d763a7fbf7254326bfbfa5cbc65e6795f22"
+    repoEtag: W/"ba5dbaed5617412c73d0e605d2dfe9528b655338da1653702977d5a0af066ab8"
+    releasesEtag: W/"eb57e9b17f15ee40aa55fc61e5a68723f4037530d180d6a0163a9bc4f6936cb9"
 discovery:
   method: 'fork-network:Zero1UP/PS2-Memory-Card-Formatter'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:46:51.963Z'
+  lastSynchronized: '2026-12-15T05:08:30.953Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93faa71bed398a9bfaac1e7ba5a064fd20c30f0178e89c9dcc2c4830cd959b15"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"503f01f2a5a287c49d5d5dffa05dd6da592badfe222e5e123a6fc6178f9d8e81"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:ps2homebrew/HDDChecker'
   confidence: 100

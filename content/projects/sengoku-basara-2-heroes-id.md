@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 6
   forks: 1
   lastCommit: '2026-12-05T12:12:54Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/DeZer04/sengoku-basara-2-heroes-id/releases/tag/app-v1.1.1
 activity:
   lastChecked: '2026-11-18T13:27:32.696Z'
-  lastSynchronized: '2026-12-09T05:49:06.775Z'
+  lastSynchronized: '2026-12-15T05:11:01.733Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9ec9c49775c612a671246467914f414573dcd8e42d4cc90754668d750a8e96be"
-    releasesEtag: W/"9a70c91ed7be2db3b67225bd10a41dab37ba1de05eb6d1ca4486e0b7aba26f68"
+    repoEtag: W/"f027927fd53bda6f5a1c8f87b6f3f1d5478859cc9872dbe4ef06c2fab6a4d292"
+    releasesEtag: W/"7b3a7e82eeb384290e4f28f9f99786baf47ce7205c4e8536392dcbb14f975d08"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

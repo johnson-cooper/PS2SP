@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-22T19:07:12Z'
   url: 'https://github.com/spc970-dumper-union/spc970-dumper/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-09T05:49:10.798Z'
+  lastSynchronized: '2026-12-15T05:11:06.253Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3ee62ddcd9856168f35963e7e65bdfd430a5ab0546ebe5c95a37c4f63ae551bb"
-    releasesEtag: W/"4cf60552c862339bd6d3b5e5d7a0b49f330c9d97fa890d0b87abfc925f3d556b"
+    repoEtag: W/"87490868aaa4a6a8cd137bf001d6bb61a6e23c6f638d0613b748985a6d297c8f"
+    releasesEtag: W/"e1feb97cccf6843218ba52ba0e8b097c4b31bba73b16b80f01c3bd7e33f4c8f9"
 discovery:
   method: pending-recheck
   confidence: 100

@@ -21,8 +21,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 27
-  forks: 3
+  stars: 32
+  forks: 4
   lastCommit: '2026-10-16T03:23:32Z'
 latestRelease:
   tag: v0.3.10
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/acklavidian/decomp_wots2/releases/tag/v0.3.10'
 activity:
   lastChecked: '2026-10-14T18:54:17.306Z'
-  lastSynchronized: '2026-12-09T05:46:34.486Z'
+  lastSynchronized: '2026-12-15T05:08:10.834Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2de63b5e9399fa2bf63d0cc675add7bc08fee2ec09cb44b1a62b2406502db122"
-    releasesEtag: W/"4410fcf427c5418c389415997aec0aca2fc4edc4134c87fc49e5bca808b36278"
+    repoEtag: W/"9b2656ebd01bfdd893c1520f6600f7eec2e188fc013f27f1af830e7ab469f513"
+    releasesEtag: W/"df763a3b9dc6182b26119c11f9a52d963cad6e77c89c27e67a9a0d020060e31e"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-09T01:30:44Z'
+  lastCommit: '2026-12-13T07:42:33Z'
 latestRelease:
   tag: v2026.11.8001
   name: LUNA PT-BR v2026.11.8001
   publishedAt: '2026-11-23T16:53:20Z'
   url: 'https://github.com/tales92/LUNA-PT-BR/releases/tag/v2026.11.8001'
 activity:
-  lastSynchronized: '2026-12-09T05:47:13.133Z'
+  lastSynchronized: '2026-12-15T05:08:52.746Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3dfda10ea8451c770e17c6b3170321d9681c689ad0b2db924703ecc17250ad54"
-    releasesEtag: W/"861d433ee6afee194cc41913f8a2c1f80c247f9ba886ee1652f4d29ca3ebabff"
+    repoEtag: W/"5d5cc49dec1fd2fe1637cf23a2cb9c199450710ab47e6bbcbb9301cbdbf9eafc"
+    releasesEtag: W/"e75e004df702e0c89b635c4ba890ee9802d6b4a47134424787d5ba73509214aa"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

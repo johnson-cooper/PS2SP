@@ -17,7 +17,7 @@ source:
   repository: brad-richardson/parallel-gs
   repositoryId: '1382172772'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 0
   forks: 0
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T05:47:41.454Z'
+  lastSynchronized: '2026-12-15T05:09:23.480Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd9aedc8eff8c548d90927f0aa6e29cda6e906facdd4b356a70b9276deae16b5"
-    releasesEtag: '"a44a5c2f5517906c5b0e2ae3c8bcb6c2ea4652897121970e32ee501f6f53ad1a"'
+    repoEtag: W/"b550c94bde6296ee886553777f811b70e8879175f5f40b34bf8b6401901f1dcc"
+    releasesEtag: '"dfeb30135f84cd9fe4eab21bf28bcfed34a6cc07d0a2a1521f7423191c231c16"'
 discovery:
   method: 'fork-network:Arntzen-Software/parallel-gs'
   confidence: 100
