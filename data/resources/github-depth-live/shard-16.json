@@ -1434,6 +1434,19 @@
         ]
       },
       {
+        "name": "CRASHARKI/pcsx2_patches — branch: main",
+        "url": "https://github.com/CRASHARKI/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CRASHARKI/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
         "name": "cristian-11-cell/Funtuna-Fork — branch: emergency",
         "url": "https://github.com/cristian-11-cell/Funtuna-Fork/tree/emergency",
         "keywords": [
@@ -2786,6 +2799,19 @@
         ]
       },
       {
+        "name": "F0bes/pcsx2_patches — branch: main",
+        "url": "https://github.com/F0bes/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "F0bes/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
         "name": "Fancy2209/Butterscotch — branch: gpu_and_text",
         "url": "https://github.com/Fancy2209/Butterscotch/tree/gpu_and_text",
         "keywords": [
@@ -3082,6 +3108,32 @@
           "repository",
           "FunTuna-Team/wLaunchELF_ISR",
           "iLink"
+        ]
+      },
+      {
+        "name": "FuxorLuck/pcsx2_patches — branch: patch-3",
+        "url": "https://github.com/FuxorLuck/pcsx2_patches/tree/patch-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "FuxorLuck/pcsx2_patches",
+          "patch-3"
+        ]
+      },
+      {
+        "name": "FuxorLuck/pcsx2_patches — branch: ws_darkwatch",
+        "url": "https://github.com/FuxorLuck/pcsx2_patches/tree/ws_darkwatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "FuxorLuck/pcsx2_patches",
+          "ws_darkwatch"
         ]
       },
       {

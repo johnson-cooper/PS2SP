@@ -1031,6 +1031,32 @@
         ]
       },
       {
+        "name": "CRASHARKI/pcsx2_patches — branch: CrashNitroKart",
+        "url": "https://github.com/CRASHARKI/pcsx2_patches/tree/CrashNitroKart",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CRASHARKI/pcsx2_patches",
+          "CrashNitroKart"
+        ]
+      },
+      {
+        "name": "crashGG/pcsx2_patches — branch: 18truck16b9",
+        "url": "https://github.com/crashGG/pcsx2_patches/tree/18truck16b9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "crashGG/pcsx2_patches",
+          "18truck16b9"
+        ]
+      },
+      {
         "name": "cscd98/pcsx2 — branch: webos",
         "url": "https://github.com/cscd98/pcsx2/tree/webos",
         "keywords": [
@@ -2483,6 +2509,19 @@
           "branch",
           "repository",
           "foxpas/libsmb2",
+          "patch-1"
+        ]
+      },
+      {
+        "name": "FuxorLuck/pcsx2_patches — branch: patch-1",
+        "url": "https://github.com/FuxorLuck/pcsx2_patches/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "FuxorLuck/pcsx2_patches",
           "patch-1"
         ]
       },
