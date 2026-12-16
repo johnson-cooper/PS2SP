@@ -5750,6 +5750,19 @@
         ]
       },
       {
+        "name": "NathanNeurotic/POPSLoader — branch: docs/ps2sp-project-link",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/docs/ps2sp-project-link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/POPSLoader",
+          "docs/ps2sp-project-link"
+        ]
+      },
+      {
         "name": "NathanNeurotic/POPSLoader — branch: safe",
         "url": "https://github.com/NathanNeurotic/POPSLoader/tree/safe",
         "keywords": [
@@ -8386,6 +8399,32 @@
           "repository",
           "tallero/ps2toolchain",
           "master"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3 — branch: add-back-locations",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/add-back-locations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Taoshix/Archipelago-RaC3",
+          "add-back-locations"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3 — branch: funny-draco",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/funny-draco",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Taoshix/Archipelago-RaC3",
+          "funny-draco"
         ]
       },
       {
@@ -82647,6 +82686,351 @@
         ]
       },
       {
+        "name": "NathanNeurotic/POPSLoader@claude/popsloader-i18n-followup — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/popsloader-i18n-followup/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/popsloader-i18n-followup",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/popsloader-ilink-bdma — .research/tools",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/popsloader-ilink-bdma/.research/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/popsloader-ilink-bdma",
+          ".research/tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/popsloader-ilink-bdma — tools",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/popsloader-ilink-bdma/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/popsloader-ilink-bdma",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/popsloader-release-1.4.2 — modules/pademu",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/popsloader-release-1.4.2/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/popsloader-release-1.4.2",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-2g71hq — iop",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-2g71hq/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-2g71hq",
+          "iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-2g71hq — src/elf_loader",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-2g71hq/src/elf_loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-2g71hq",
+          "src/elf_loader"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-81h8ar — docs/translations",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-81h8ar/docs/translations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-81h8ar",
+          "docs/translations"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-81h8ar — iop/embed/BDMASSAULT_MX4SIO",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-81h8ar/iop/embed/BDMASSAULT_MX4SIO",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-81h8ar",
+          "iop/embed/BDMASSAULT_MX4SIO"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-ead1ww — .research/tools",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-ead1ww/.research/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-ead1ww",
+          ".research/tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-ead1ww — tools",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-ead1ww/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-ead1ww",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-lsiylk — modules/ds34usb",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-lsiylk/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-lsiylk",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-np27sn — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-np27sn/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-np27sn",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-y8k8m2-i18n — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-y8k8m2-i18n/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-y8k8m2-i18n",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@claude/project-thread-y8k8m2-okeanos — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/claude/project-thread-y8k8m2-okeanos/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "claude/project-thread-y8k8m2-okeanos",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@docs/ps2sp-project-link — .research",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/docs/ps2sp-project-link/.research",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "docs/ps2sp-project-link",
+          ".research"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@feat/okeanos-disc-lists-615 — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/feat/okeanos-disc-lists-615/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "feat/okeanos-disc-lists-615",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@fix/bdma-adaptive-off-equip-616 — modules/pademu",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/fix/bdma-adaptive-off-equip-616/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "fix/bdma-adaptive-off-equip-616",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@fix/issue-605-required-bdma-master — modules",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/fix/issue-605-required-bdma-master/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "fix/issue-605-required-bdma-master",
+          "modules"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@fix/issue-605-required-bdma-master — modules/ds34bt/ee",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/fix/issue-605-required-bdma-master/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "fix/issue-605-required-bdma-master",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@fix/issue-605-required-bdma-master — modules/ds34usb/iop",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/fix/issue-605-required-bdma-master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "fix/issue-605-required-bdma-master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@fix/issue-605-required-bdma-slovak — modules/ds34usb/ee",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/fix/issue-605-required-bdma-slovak/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "fix/issue-605-required-bdma-slovak",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@gemini-audit-findings — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/gemini-audit-findings/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "gemini-audit-findings",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/POPSLoader@master — modules/ds34bt",
+        "url": "https://github.com/NathanNeurotic/POPSLoader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/POPSLoader",
+          "master",
+          "modules/ds34bt"
+        ]
+      },
+      {
         "name": "NathanNeurotic/ps2sdk@master — iop/dev9/aifdev9",
         "url": "https://github.com/NathanNeurotic/ps2sdk/tree/master/iop/dev9/aifdev9",
         "keywords": [
@@ -101693,6 +102077,51 @@
         ]
       },
       {
+        "name": "signal-alchemist/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/signal-alchemist/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "signal-alchemist/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "signal-alchemist/pcsx2@master — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/signal-alchemist/pcsx2/tree/master/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "signal-alchemist/pcsx2",
+          "master",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "signal-alchemist/pcsx2@master — tools",
+        "url": "https://github.com/signal-alchemist/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "signal-alchemist/pcsx2",
+          "master",
+          "tools"
+        ]
+      },
+      {
         "name": "Silvathunder9-OpenGoalMods/Jak3StrafingMod@master — goal_src/jak1/examples",
         "url": "https://github.com/Silvathunder9-OpenGoalMods/Jak3StrafingMod/tree/master/goal_src/jak1/examples",
         "keywords": [
@@ -106682,6 +107111,96 @@
           "tanosysoft/AthenaEnv",
           "main",
           "src/elf_loader/src/loader"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@070-bugfixes — worlds/earthbound/modules",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/070-bugfixes/worlds/earthbound/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "070-bugfixes",
+          "worlds/earthbound/modules"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@bolt-crank-progressive-wrench-fix — test/cpp/intset",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/bolt-crank-progressive-wrench-fix/test/cpp/intset",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "bolt-crank-progressive-wrench-fix",
+          "test/cpp/intset"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@cleanups — worlds/alttp/enemizer_data",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/cleanups/worlds/alttp/enemizer_data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "cleanups",
+          "worlds/alttp/enemizer_data"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@sewer-gravity — test/cpp",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/sewer-gravity/test/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "sewer-gravity",
+          "test/cpp"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@sewer-gravity — worlds/lingo/data",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/sewer-gravity/worlds/lingo/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "sewer-gravity",
+          "worlds/lingo/data"
+        ]
+      },
+      {
+        "name": "Taoshix/Archipelago-RaC3@staging — worlds/earthbound/modules",
+        "url": "https://github.com/Taoshix/Archipelago-RaC3/tree/staging/worlds/earthbound/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Taoshix/Archipelago-RaC3",
+          "staging",
+          "worlds/earthbound/modules"
         ]
       },
       {
