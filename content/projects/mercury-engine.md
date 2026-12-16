@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-14T23:27:56Z'
   url: 'https://github.com/johnson-cooper/mercury-engine/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-15T05:41:11.389Z'
+  lastSynchronized: '2026-12-16T21:45:40.471Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"38617a49076ae24db04f9e7137b748b778132d520182d144b37d6d015ed00da7"
+    releasesEtag: W/"a10f2fe623106836c10e3204ff8d24f661f794b0acbcaa1848fd14cd7f2fa06b"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

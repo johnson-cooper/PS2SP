@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T21:55:39.652Z'
+  lastSynchronized: '2026-12-16T21:46:03.459Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ca72dfe97a85a201f61f0d9e1b422e9763312f7ee79f0a2f8d53c2c378ffdf8b"
-    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
+    repoEtag: W/"0d868ed80a0677175ec02ff2012024a5425ab91147ac943962b7607ef0ba4be7"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:DDinghoya/OPL-Daily-Builds'
   confidence: 95

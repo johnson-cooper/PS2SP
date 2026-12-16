@@ -13,29 +13,29 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://github.com/kebestzy/android-decomp-wots2/releases/tag/beta-2'
 source:
   provider: github
-  repository: kebestzy/decomp_wots2
-  repositoryId: '1458505505'
+  repository: kebestzy/android-decomp-wots2
+  repositoryId: '1496413384'
 repository:
   archived: false
-  defaultBranch: android-v106
+  defaultBranch: android-beta
   stars: 0
   forks: 0
-  lastCommit: '2026-11-15T14:04:35Z'
+  lastCommit: '2026-12-16T12:49:33Z'
 latestRelease:
-  tag: v1.0.18
-  name: v1.0.18 — Perbaikan black screen (FBO rusak saat rotasi)
-  publishedAt: '2026-11-15T14:04:36Z'
-  url: 'https://github.com/kebestzy/decomp_wots2/releases/tag/v1.0.18'
+  tag: beta-6
+  name: Beta 6
+  publishedAt: '2026-12-16T12:49:33Z'
+  url: 'https://github.com/kebestzy/android-decomp-wots2/releases/tag/beta-6'
 activity:
-  lastSynchronized: '2026-11-15T21:49:51.900Z'
+  lastSynchronized: '2026-12-16T21:44:54.955Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd63e2453e1e1db3a59e08b19c2da3346052931b36f2243526a6da268d296afc"
-    releasesEtag: W/"aac3b6640ad5cd6386dd3751bb63009c9c4535f84b2c6f9008a3f9e91c59e8b3"
+    repoEtag: W/"6d8064aa2540a867b4c57c97429c9de3bce0bd6fe9bf5a2ba3f69b156f232dbd"
+    releasesEtag: W/"9b762abdf721f87a6603cb19d0c6a80e2f563e765e00a31f3e929b1c106434ac"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

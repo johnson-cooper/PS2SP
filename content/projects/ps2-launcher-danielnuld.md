@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 33
-  forks: 5
-  lastCommit: '2026-12-07T21:34:01Z'
+  stars: 40
+  forks: 10
+  lastCommit: '2026-12-10T16:40:48Z'
 latestRelease:
-  tag: v1.3
-  name: NULD v1.3
-  publishedAt: '2026-11-19T21:41:10Z'
-  url: 'https://github.com/danielnuld/nuld/releases/tag/v1.3'
+  tag: v1.4
+  name: NULD v1.4
+  publishedAt: '2026-12-10T16:46:37Z'
+  url: 'https://github.com/danielnuld/nuld/releases/tag/v1.4'
 activity:
-  lastSynchronized: '2026-12-07T21:56:22.023Z'
+  lastSynchronized: '2026-12-16T21:46:46.894Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3416c1431fea10c85cd828e325a6a9eb6fba53f0ce3dbeaa373833d909c1dfe6"
-    releasesEtag: W/"c17ef25839ae1a4cb20181782890977872ef1218d9be6289fdd41372f4f55aef"
+    repoEtag: W/"a7a817b63dd56b2f722ec390cd56d363794be83d0fa290c389466b358780a995"
+    releasesEtag: W/"be077ad14b336e2ebd1f7195d421cc740b83c96c6cfb4fa0386aaf23bea244ee"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

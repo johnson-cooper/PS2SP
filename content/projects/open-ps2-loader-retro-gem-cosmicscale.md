@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-06-21T19:01:27Z'
   url: 'https://github.com/CosmicScale/Open-PS2-Loader-Retro-GEM/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-07T21:55:33.030Z'
+  lastSynchronized: '2026-12-16T21:45:56.450Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b7de96d00925d098ebc794452fd1bc92665151861d6a34337b3fc02e928942d7"
-    releasesEtag: W/"41235bfebcef01b01d449e14527f4d82298183a67f62c036725300f838dcb86c"
+    repoEtag: W/"d2d858ec0b079f0c33e9468ccb7ce84d9bf181160deb1a92440254f8888cff1e"
+    releasesEtag: W/"6da73967027aa5b39d407c383ffe16e22e4915956342f47a7addbafedbd57c24"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

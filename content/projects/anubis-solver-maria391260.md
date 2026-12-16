@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T20:52:51.158Z'
+  lastSynchronized: '2026-12-16T21:44:37.678Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"93e7a4505a4a047c6af35485dde2b045a5fd6cc5e5449aaa18f049124e10fb90"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:celikfana-lab/anubis-solver'
   confidence: 95
@@ -48,5 +51,4 @@ relationships:
   forkOf: celikfana-lab/anubis-solver
   source: celikfana-lab/anubis-solver
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

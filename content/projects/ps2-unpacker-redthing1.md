@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T21:56:27.472Z'
+  lastSynchronized: '2026-12-16T21:46:53.505Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1bfff6f53b8dbae4cca86ef30afc9527ef5bbe844d2ffe92d28d19cc11da52a4"
-    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
+    repoEtag: W/"b729ca11cd2fc4aaf10dacd140e348c531a3204e7585b461bab213672aa6ea93"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:ps2homebrew/ps2-unpacker'
   confidence: 95

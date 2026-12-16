@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 330
   forks: 8
-  lastCommit: '2026-12-05T14:04:54Z'
+  lastCommit: '2026-12-14T22:36:23Z'
 latestRelease:
-  tag: v4.1.1
-  name: OpenROM v4.1.1
-  publishedAt: '2026-12-02T10:59:00Z'
-  url: 'https://github.com/M5Devs/OpenROM/releases/tag/v4.1.1'
+  tag: v4.5.0
+  name: OpenROM v4.5.0
+  publishedAt: '2026-12-13T19:45:16Z'
+  url: 'https://github.com/M5Devs/OpenROM/releases/tag/v4.5.0'
 activity:
   lastChecked: '2026-09-29T00:28:24.384Z'
-  lastSynchronized: '2026-12-07T21:55:38.934Z'
+  lastSynchronized: '2026-12-16T21:46:02.804Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1541d09f76dc143ab2e6feb510bb174d50ba15d78f37d5816d6e0e34cf517676"
-    releasesEtag: W/"ca3df55f82dc87700877b50a00955c005979130c10c08c8aa6100cdff7fb3efc"
+    repoEtag: W/"fed8e1d0cb1f094cc09f84ba936015eb91e0781840ceac669ca2bee993d23474"
+    releasesEtag: W/"f0aa6ee1c3a042979a24c355ba29d49df4b1eaa1e4d42195d7380f6b6fa8bd16"
 discovery:
   method: github-search
   confidence: 100

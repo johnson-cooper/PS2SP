@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-05T18:47:36Z'
   url: 'https://github.com/Aquacraft2/Minified-pcsx2-3D-covers/releases/tag/V3'
 activity:
-  lastSynchronized: '2026-12-07T21:55:17.479Z'
+  lastSynchronized: '2026-12-16T21:45:41.098Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c58f9c7f2a071281289992d769d36846b232b22c684d7fc01249044a27d613f0"
-    releasesEtag: W/"87d922bc342f82a1b026ebf0e4d8c1b23a7730c2da1b1a11473ff8475e0b4005"
+    repoEtag: W/"f1a56755d1aecae39048e9f398c8cb9cff74a9574ae7ebfd84278792803b4e0c"
+    releasesEtag: W/"738a863abc34a54fc3d1eb85fc7fd068c3471ef4586d76b8e93560689a3c1363"
 discovery:
   method: 'fork-network:xlenore/ps2-covers'
   confidence: 100

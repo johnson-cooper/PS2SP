@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Trixarian/ARMSX2/releases/tag/come.nanodata.armsx2-nightly-1.0.5-20251120-2349
 activity:
-  lastSynchronized: '2026-12-07T21:54:26.934Z'
+  lastSynchronized: '2026-12-16T21:44:43.287Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"283e65aa506cd5914e36671d92e605638f66720d5b07dfc36f1d3e60079cb99a"
-    releasesEtag: W/"cb6b077618addd112b2bd2f162ead0cc162df5eb0733c037a6b6fc44888419dd"
+    repoEtag: W/"c97983f7d66e0331a4e96948136a033a5d89397803a293a450502158182a13f0"
+    releasesEtag: W/"95830c9622cd0370743b9beb6fb185d8e27cffdfd138e8ae6f8d2eb3a7c800c9"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

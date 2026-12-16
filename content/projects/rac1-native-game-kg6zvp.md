@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T21:57:01.537Z'
+  lastSynchronized: '2026-12-16T21:47:27.551Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27cb2f0a9243160dfb9bbea3955d796ed2e10777d13e9a5ed53ebc9c30c87951"
-    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
+    repoEtag: W/"d0ad608015ba907d8332f20e6652b56a337a98474650a8717cf920ba17495264"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:RAC-Native/rac1-native-game'
   confidence: 100

@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 272
-  forks: 36
-  lastCommit: '2026-12-07T16:32:21Z'
+  stars: 296
+  forks: 45
+  lastCommit: '2026-12-16T20:40:27Z'
 latestRelease:
   tag: v0.0.5
   name: v0.0.5
   publishedAt: '2026-11-09T10:28:13Z'
   url: 'https://github.com/exoteric33/ps2-native-recomp/releases/tag/v0.0.5'
 activity:
-  lastSynchronized: '2026-12-07T21:56:23.242Z'
+  lastSynchronized: '2026-12-16T21:46:48.272Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"00a409a89ae1e3a6766069832c010864c2fa17eba39a1cea55799591528001d9"
-    releasesEtag: W/"05bf2c066e823109c51b7c51b078592b24bf42328a3c41edc15ab29eb027d85a"
+    repoEtag: W/"8a01ddfc5a5adf6cd23f74859641445b0c7e4c14b5d1f692e5b7f8ece076c6ee"
+    releasesEtag: W/"07a127d69eb145e21e75764d5a294e4202752f3f21d3b08333952dd45e3d6169"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

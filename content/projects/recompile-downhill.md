@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-13T12:35:20Z'
   url: 'https://github.com/riki-rg/recompile-downhill/releases/tag/v0.1.5'
 activity:
-  lastSynchronized: '2026-12-07T21:57:04.788Z'
+  lastSynchronized: '2026-12-16T21:47:30.990Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9ab7df2649712a75c887896025b1c6778954d36e1b72d8481cda0d34679f000f"
-    releasesEtag: W/"2e1895cfadd59ebffc4ed61efe1078f420b88546e6470644fccfbbea0b43fe6a"
+    repoEtag: W/"15896d4ca2f2c2f75e5b727c6d41326036bfd170a0db6d51ee04f7f3c58af0fd"
+    releasesEtag: W/"7e13792f3fc791c564babefc7bb00ae5152c84d710f25b43d977dd439188490d"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

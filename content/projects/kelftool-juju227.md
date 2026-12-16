@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T21:55:09.212Z'
+  lastSynchronized: '2026-12-16T21:45:32.450Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b6cb17241fe582336ee8d7d1e7fa4bd9f0ee34b04acd9d2a93bc8e6e39e0c56"
-    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
+    repoEtag: W/"872d9847b2771b4fd8bf294dc14037167a2acebced59fec915b7404a89f251fe"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:grimdoomer/kelftool'
   confidence: 95

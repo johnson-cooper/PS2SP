@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-08-01T00:27:17Z'
   url: 'https://github.com/iCharlesHu/libsmb2/releases/tag/2026.7'
 activity:
-  lastSynchronized: '2026-12-07T21:55:11.561Z'
+  lastSynchronized: '2026-12-16T21:45:34.784Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82ad6f9a821c3833e2c9bf2284c3048065cdb952f9fed43dd6a2d0fbf033e9b8"
-    releasesEtag: W/"056758aba2344d49008abff65f95891024e6e9612e115832408c08398db4966d"
+    repoEtag: W/"cf50fcf3c19db96a7a51d371c8bc755dc75203f55dfd9e23e341629c8fe502e1"
+    releasesEtag: W/"6ec0b1aab30a0515f2818c62befff606d9dc02b4048acc37a778ffeb4bade5f9"
 discovery:
   method: 'fork-network:sahlberg/libsmb2'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/MarkusMaal/FlipnicFileTools/releases/tag/2.3.1'
 activity:
   lastChecked: '2026-10-07T22:16:51.969Z'
-  lastSynchronized: '2026-12-07T21:54:41.871Z'
+  lastSynchronized: '2026-12-16T21:45:01.899Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd78a516177d78a45b7947cafb945fac767c86472c6955a81a73d9aef2b43844"
-    releasesEtag: W/"393f693b96fe8328093b29bca090ed4dcca7d6b7c8588937ab29a3f910ce0c10"
+    repoEtag: W/"d8075fa7c1e80570b3fad1a32a485d8ed50247e4391d72145faa5b736269e19c"
+    releasesEtag: W/"81ea29501b2ba8b724e48b0519bf17077a275975fd4888412455db649bd567b3"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

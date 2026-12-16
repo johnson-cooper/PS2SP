@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T21:08:24Z'
+  lastCommit: '2026-12-10T21:31:18Z'
 latestRelease:
   tag: beta
   name: Beta diag for Malc Boss
   publishedAt: '2026-12-07T21:08:25Z'
   url: 'https://github.com/ShalltearFR/Grandia3-OpenSkies/releases/tag/beta'
 activity:
-  lastSynchronized: '2026-12-07T21:54:53.689Z'
+  lastSynchronized: '2026-12-16T21:45:15.633Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b6f513d6230c5caf35fba1138f54dcb9172add0b82ac91f4518eb3c16cd96f4b"
-    releasesEtag: W/"195921d01456bc77af373aa06b4ecc5af177880d38da915adaab518802497838"
+    repoEtag: W/"dee16805ac0a935b7f630d3a9708bb4401bab3fbf1b51186cdc7709ff9bb56b6"
+    releasesEtag: W/"2cc367610f9683a29253f4f9c3b0b9ecaac96821b15ab0df4b7d6e4fa6a8314a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -24,7 +24,7 @@ repository:
   defaultBranch: master
   stars: 33
   forks: 0
-  lastCommit: '2026-11-28T04:39:14Z'
+  lastCommit: '2026-12-16T00:26:25Z'
 latestRelease:
   tag: v3.35.0
   name: 'UnoDOS v3.35.0 - Wi-Fi on real hardware, file transfer, and Linux appliances'
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/hmofet/unodos/releases/tag/v3.35.0'
 activity:
   lastChecked: '2026-10-09T16:35:29.097Z'
-  lastSynchronized: '2026-12-07T21:57:22.180Z'
+  lastSynchronized: '2026-12-16T21:47:48.696Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c398ec5f483b403096eaa97aece643fcc49f33ca5e22c25fd9e4ffbfd11a05bf"
-    releasesEtag: W/"6206d3ccf1c945bb7a7c7084d372ef93fc89b558da30c38e4735ffa7642f8e10"
+    repoEtag: W/"fb1758f9e4923ce97526770772755c66b1c4dbf38a7b776bc76591811feaf406"
+    releasesEtag: W/"4407f3bc6b47b12d09aaf836294c36d8ecbc1cef1cfea7defd23e7a370dc93e6"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80

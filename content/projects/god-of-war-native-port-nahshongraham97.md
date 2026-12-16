@@ -17,7 +17,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: nahshongraham97/God-Of-War-Native-Port
+  repository: arcosianIzeHakai/God-Of-War-Native-Port
   repositoryId: '1431592551'
 repository:
   archived: false
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T21:54:51.574Z'
+  lastSynchronized: '2026-12-16T21:45:13.271Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8961c6c53db4d9991d7362683bc103e653ad67c9a31f12699f2bfb3c96decb9a"
-    releasesEtag: '"7389068d164cae0a4e43f8b24ca5202e44e9e1b9abe0d9ddd841e5c0e8390370"'
+    repoEtag: W/"b6022d01fdca36189906e47ce1c9e66615627e89d5475c2550b8265a7162b4b3"
+    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
 discovery:
   method: 'fork-network:Waffle565/God-Of-War-Native-Port'
   confidence: 100
