@@ -23,19 +23,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 1
-  lastCommit: '2026-11-25T12:57:33Z'
+  lastCommit: '2026-12-16T12:17:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:58:49.980Z'
+  lastSynchronized: '2026-12-16T12:28:03.420Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bf604c0df365c30406d96aa757dae65646b093cef81fa0ec80e121ad1a8ba141"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"f539fbf715c7f0d984d3906692415bc54917839b97cd017d0fa3d2868baddc86"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:yanm1103/War_of_the_Monsters_recomp'
   confidence: 95

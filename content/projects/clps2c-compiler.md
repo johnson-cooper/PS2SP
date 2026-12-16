@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/NiV-L-A/CLPS2C-Compiler/releases/tag/CLPS2C-Compiler-1.0.5
 activity:
-  lastSynchronized: '2026-11-25T12:55:47.084Z'
+  lastSynchronized: '2026-12-16T12:25:17.386Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"64406c09c1716949d344191fa56a753dccbaa79aa28dbb60c6dad5d1383e78a4"
-    releasesEtag: W/"a257597521c19150bc6a1cab1bea23bbbf824a5e8e3b753c5e643769f22228c9"
+    repoEtag: W/"f6bafef7092577c9e2870f7bc71d5f7e039404e402214a6b2bc93101669eeca8"
+    releasesEtag: W/"46791ec7891ab560772fec3ea429383fb9c408a84ed18a9840063a32bdbfb6fa"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

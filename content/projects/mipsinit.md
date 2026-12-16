@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/AshMetalRaf/MIPSInit/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-10-31T21:53:36.436Z'
-  lastSynchronized: '2026-11-25T12:56:33.915Z'
+  lastSynchronized: '2026-12-16T12:25:59.255Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"46171fd8bf4224652a658903ad638b67318c05fed7fa4f9294cad48413db89ec"
-    releasesEtag: W/"e3df7f5df3fdbe85c0cf1a411677eb9ab2fbd01795700db29aec68bf58ac1858"
+    repoEtag: W/"3dd27c830a0a3366d42cc3dd9d81010d29f9e955eea76a0227eae23e8458eda0"
+    releasesEtag: W/"f3c14c908768fbbe36c38e3ab32eea611d4ed4fb39d75b4abd5fec00a09b8d5f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

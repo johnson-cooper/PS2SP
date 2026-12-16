@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 93
+  stars: 95
   forks: 6
   lastCommit: '2026-09-07T00:32:04Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-10-04T13:09:15Z'
   url: 'https://github.com/bucanero/psv-save-converter/releases/tag/v1.2.2'
 activity:
-  lastSynchronized: '2026-11-25T12:58:25.623Z'
+  lastSynchronized: '2026-12-16T12:27:39.976Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5b3c8ba08d05cd2a26329d6ceed8daa217ddedacafbd1805afe0cb1915667c5"
-    releasesEtag: W/"e33d576fa8d6d55abb2453dd50204a44674649229ef629a717b9f8a215936d3d"
+    repoEtag: W/"1ac0fe3113c11d8b0ae653921669ac3a8cfd4ab7dc4ce0a030773d40579d78da"
+    releasesEtag: W/"24ef611dc4425ee44c78aa4b73fd2ef731ae22e292663ea31b37820ed1723745"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

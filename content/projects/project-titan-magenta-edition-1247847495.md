@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:57:33.658Z'
+  lastSynchronized: '2026-12-16T12:26:55.105Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"32538324b636c39fbda7bbed24efa769f10eb380f8fa929deae02b5eae018c9f"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"d778b25f6720f01d27c8a1c1b76f041f076a0ae3da3563c4433e6e94a18952e8"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:sobecapaklebs-dev/project-titan-magenta-edition'
   confidence: 100

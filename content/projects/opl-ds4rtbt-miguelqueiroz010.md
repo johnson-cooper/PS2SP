@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2026-10-21T23:06:24Z'
   url: 'https://github.com/MiguelQueiroz010/OPL-DS4RTBT/releases/tag/rt-2.8.0'
 activity:
-  lastSynchronized: '2026-11-25T12:56:57.425Z'
+  lastSynchronized: '2026-12-16T12:26:20.673Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3e4e1610f925f24a790c9f79fa0c6abcc799f648886832db3632f551e1fa5898"
-    releasesEtag: W/"f9dc2bd972031efcdf7e1a31d327e6be7e36a611abeea2ecef4c0a42d162deb9"
+    repoEtag: W/"8a78c8b3088f4fde6a0402a277be47c4899a30b04717c9835beff74132bc8e59"
+    releasesEtag: W/"1939b74a5e16be43bc1bdd3f84faff50a6dea9a61a4020595e9513b8517f7dba"
 discovery:
   method: 'fork-network:rodrigoGalvanDev/OPL-DualSense-BT'
   confidence: 100

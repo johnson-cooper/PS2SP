@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T03:07:38.081Z'
+  lastSynchronized: '2026-12-16T12:26:04.105Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b2a462383cee81776d210cdf1549c2fd03c247fb7abc1abeb137af2f1c2cc31c"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:ZloiKILLER/nfshp2-port-win'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: ZloiKILLER/nfshp2-port-win
   source: ZloiKILLER/nfshp2-port-win
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/obiot/NeoCD-PS2/releases/tag/0.6c'
 activity:
   lastChecked: '2026-09-29T00:27:36.931Z'
-  lastSynchronized: '2026-11-25T12:56:37.275Z'
+  lastSynchronized: '2026-12-16T12:26:02.427Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"671b7bcee656a40240008636d12613d1cabc7767fd4216c6e89db2dd86c418c7"
-    releasesEtag: W/"9995bb29ad15b8cf02a3db027472474b7bd1c493e1a893b7687a592c96188408"
+    repoEtag: W/"d17cfff480e7f9d99de478ccc824bc90933e66465275ce3b649dcdb740243245"
+    releasesEtag: W/"1955f8e597ebdf70f473d911a92aa6f22abedf1c9551b2406e818111d157291d"
 discovery:
   method: github-search
   confidence: 100

@@ -26,7 +26,7 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-11-23T19:53:39Z'
+  lastCommit: '2026-12-01T18:07:53Z'
 latestRelease:
   tag: v0.24.0
   name: decomp.wtf v0.24.0
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/OMGitsMatt45/decomp.wtf/releases/tag/v0.24.0'
 activity:
   lastChecked: '2026-10-18T01:32:12.259Z'
-  lastSynchronized: '2026-11-25T12:55:52.546Z'
+  lastSynchronized: '2026-12-16T12:25:22.472Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"40ed58b77a1490c52236736321b9ad30b5650bee3389c8db5ac25ace6f587bed"
-    releasesEtag: W/"a9a149a90a3e20147d748a1fb700b7fa95ad34f296f6e7eb339528a68d83638e"
+    repoEtag: W/"3a045e92895b43b947b9ed0e4ac58b07709b0bc0fa6405170cb0450a65821a13"
+    releasesEtag: W/"b77f26f1a6d32f6aabbd4cdb18486fa3e9a2fb30043ea49d62eb1a3e2a043429"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:55:44.928Z'
+  lastSynchronized: '2026-12-16T12:25:15.640Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80344e28f7c8362c3e359c1c7bf79b568d21f8a736f63f43164d6624ad394924"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"f2aeca3b57861caae6da39636cea3bec0ea19ff817089e9d83ddac48a924c9b5"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:C0mposer/C-Game-Modding-Utility'
   confidence: 95

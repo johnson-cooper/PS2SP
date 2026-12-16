@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:55:49.206Z'
+  lastSynchronized: '2026-12-16T12:25:19.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a81ed9551014e023697642a514ba209524b80807fd6576a9957a8349215bca7"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"27e8629de111f3cc65527bf22746d676ab2f9222d89e1100f6891567644c0ce0"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:Jakeschincariol/console-skill'
   confidence: 100

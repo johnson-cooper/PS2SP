@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/brbselling/decomp.wtf/releases/tag/v0.10.7'
 activity:
   lastChecked: '2026-10-19T14:59:02.710Z'
-  lastSynchronized: '2026-11-25T12:55:50.676Z'
+  lastSynchronized: '2026-12-16T12:25:20.720Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e59fc57139e072098bc99a4e361280850c23ab099359e67d9cd434e8e1be2067"
-    releasesEtag: W/"f81af47d6927fed0c23ae2759a0accd33be9b8228f581a59a3edf951678b9c41"
+    repoEtag: W/"5947e2649d7386568fb65bb70a4ec43149137d988a1982928f8a91ded44ed8fb"
+    releasesEtag: W/"48ca45ec21158d683744548942cefe68f391f42feaddd64093219b35fb69d444"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

@@ -36,9 +36,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T04:58:13.966Z'
+  lastSynchronized: '2026-12-16T12:25:37.918Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3bbfdcdc89c0262e6c5fab88ff6fced246cdc56ab8c35cceacb35644a1cb4090"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:danielalves96/gow-pc-port'
   confidence: 100
@@ -55,5 +58,4 @@ relationships:
   forkOf: danielalves96/gow-pc-port
   source: danielalves96/gow-pc-port
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

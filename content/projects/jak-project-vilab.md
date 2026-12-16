@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-23T20:34:07Z'
   url: 'https://github.com/vilaB/jak-project/releases/tag/v0.3.8-arm-fix6'
 activity:
-  lastSynchronized: '2026-11-25T12:56:27.455Z'
+  lastSynchronized: '2026-12-16T12:25:54.024Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4368453c00d96c56cadc9844a620ff9a69d7d54a3749056d0e6b3347e1f5ce5f"
-    releasesEtag: W/"ba9804050d33fbbde3b85709cfbaceb0b28f5264831d029d1a535233bab04b5f"
+    repoEtag: W/"45db086cdb4c59849bf906db7cd12127d4b191b0807a3031d186ac8edb2fb2af"
+    releasesEtag: W/"5ef324f3461ab070464c82b24328a497e04155309af425c3bc5e78abe6dbbabd"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

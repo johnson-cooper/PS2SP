@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2023-11-25T05:28:17Z'
   url: 'https://github.com/nroach44/uLaunchELF_XFROM/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:58:46.797Z'
+  lastSynchronized: '2026-12-16T12:27:59.846Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"521a3a76b6327854f7fbcc1d3bb4d79df080b110e14febbfbc9ef206b6611965"
-    releasesEtag: W/"e0ba6299681b3834083f05a7659cbb6f8e03b280beafeead4a25535a83d5b6ea"
+    repoEtag: W/"ce2fa572dfb58606efcda36ddd3ea9b9289f2697bf4bf4cb1f44c82de2972783"
+    releasesEtag: W/"38f25c8c96afb49ce47e360922d9ffc77b543fb857d81c547a03f2a83afd0a2d"
 discovery:
   method: 'fork-network:xfwcfw/uLaunchELF'
   confidence: 95

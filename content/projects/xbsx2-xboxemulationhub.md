@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 134
+  stars: 143
   forks: 24
   lastCommit: '2026-11-01T21:57:20Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-20T15:04:47Z'
   url: 'https://github.com/XboxEmulationHub/XBSX2/releases/tag/v2.0.9.2'
 activity:
-  lastSynchronized: '2026-11-25T12:58:52.802Z'
+  lastSynchronized: '2026-12-16T12:28:05.784Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b0774a435b859b16f7f907985c3759646e26309ffb44e8a8326624d58927d62b"
-    releasesEtag: W/"ecc0ac8d228d23b9970c1cbae975e9e616b9f092fd0372c9dff68b011bee8098"
+    repoEtag: W/"3cf8b0446394c29e53643c6d14d1e295100b0f2abfdd3cb3c2eff006d2da1aa9"
+    releasesEtag: W/"cfcddeb1273d675d3fc5cd73771f16d72e9beac6a914f9bbf1db7a7f939ea2d3"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

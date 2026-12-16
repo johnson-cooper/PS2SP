@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
   lastCommit: '2026-10-19T12:18:25Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-19T12:18:25Z'
   url: 'https://github.com/damagedarchitect/batocera-pi5-ps2/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-11-25T12:55:37.825Z'
+  lastSynchronized: '2026-12-16T12:25:09.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5c02d7038f88040bc9c888724e64e73b010df480ee35c83bd610e2008323225b"
-    releasesEtag: W/"33c3419ea4ffa9947766852ced00510e281f8b6eea35b4e387289cd8b989c22d"
+    repoEtag: W/"559dbfebb602b6f34c9b4d8397cc4b20955b4cce3ef19b991add109d2a60c4b1"
+    releasesEtag: W/"990ac13a32e08fe4dc641ea621a6c3f10216a9d6f4a114c557cafd566bb99168"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

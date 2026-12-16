@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/rafaelferreiram/ps1-2-emulator/releases/tag/v5.2.0'
 activity:
   lastChecked: '2026-10-05T22:55:14.648Z'
-  lastSynchronized: '2026-11-25T12:57:35.050Z'
+  lastSynchronized: '2026-12-16T12:26:56.252Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8af45e4a8a9d1353c3d9ba392f29835050cfc24bf1220f46ab29596a3666e194"
-    releasesEtag: W/"a44652d815cc92ccc76a4e522b5dcaa479f5c09ddcb539778b4ed8a9c03ed25c"
+    repoEtag: W/"afc66c0260bea004df1415b9dd70aa5b2b826488b46a5180ce94ae5d5e97f03e"
+    releasesEtag: W/"36bc67bbdc0735b27a6725c188aa48a3f2b2ad9c851c77e3bbfbf03b17f6171c"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

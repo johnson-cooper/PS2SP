@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-03-31T17:27:47Z'
   url: 'https://github.com/fniq5/Open-PS2-Loader-CodeInject/releases/tag/ci-1.0.0'
 activity:
-  lastSynchronized: '2026-11-25T12:56:43.949Z'
+  lastSynchronized: '2026-12-16T12:26:08.439Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eda807852ef849593fea9a01a9e9d7a33530429ac27002b3a199803e408408ee"
-    releasesEtag: W/"c5e98ed56821d747ac2f4109df64d80402d1ab99558cf5bdbfc28f28e905ba47"
+    repoEtag: W/"82be4b597590c50e37db9efe0e190b5fbe0141392f7f2d713060fa2e89baf626"
+    releasesEtag: W/"b1d2ebf48a28a9e7eb98f41d85d26f71ac2e7dfed05e9464aef1a501f11a40c1"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

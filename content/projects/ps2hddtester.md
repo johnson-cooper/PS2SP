@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 9
+  stars: 10
   forks: 2
   lastCommit: '2023-07-18T07:24:27Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/PS2HDDTester/releases/tag/v1.1'
 activity:
   lastChecked: '2026-09-29T00:27:11.662Z'
-  lastSynchronized: '2026-11-25T12:58:00.447Z'
+  lastSynchronized: '2026-12-16T12:27:18.411Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc8b460f8c2b22645c24c7d0860f90f8eca1db3a591292e21bf8c3942882199f"
-    releasesEtag: W/"374aa5fe6996681463cb55fb33425484b1b1cdad80d3d74c4f8f3ca86ffecf38"
+    repoEtag: W/"60a47a94bc61f3c96968e82450d429bdf7f0af344e2fe11391cbf011a50c0102"
+    releasesEtag: W/"cb463f61341ecf27586d5fa07e5eec09b6a2d3e390f9e5031330bb510dad0a75"
 discovery:
   method: curated
   confidence: 100

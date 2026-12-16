@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-15T07:30:12Z'
   url: 'https://github.com/residenthiago2011/OSD-XMB/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:57:02.080Z'
+  lastSynchronized: '2026-12-16T12:26:24.360Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b23b083e74387f2f850f72c81b36369222b77ff2990f825d9f0e62195f9515f6"
-    releasesEtag: W/"fd0cfacf9020a933c2483099f15c2dff2c3bd2656797038f096635be02810ad9"
+    repoEtag: W/"880e41feaf1065fdba9acd4012e743b3e8c923f3d6afe40dedc74dbfe5cccea0"
+    releasesEtag: W/"72ba5eb12ad2e6bc85ecd4a04ea0fba872608e99b7f13da4c71faa3985f61096"
 discovery:
   method: 'fork-network:HiroTex/OSD-XMB'
   confidence: 100

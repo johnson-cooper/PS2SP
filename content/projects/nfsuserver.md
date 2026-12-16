@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/HarpyWar/nfsuserver/releases/tag/server105'
 activity:
   lastChecked: '2026-10-06T19:50:00Z'
-  lastSynchronized: '2026-11-25T12:56:39.761Z'
+  lastSynchronized: '2026-12-16T12:26:05.163Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"426411e1abbb6d8903f7b7a275fdc92b6b769d3d64524f47d2162f895ab62aa3"
-    releasesEtag: W/"ec15999d47b07ad15d93843ef432d22f50365d28cb95644a226dbc936259ff53"
+    repoEtag: W/"530e1471b53b0656c1a290134488a112b9da9fd9ee22d9a4aa638b99baac56df"
+    releasesEtag: W/"ba63fe1a59c3135e08066d9a106db8a48ada63701acfcadc7c4413237c0e0c38"
 discovery:
   method: curated
   confidence: 100

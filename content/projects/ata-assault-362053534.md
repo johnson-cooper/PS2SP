@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:55:35.719Z'
+  lastSynchronized: '2026-12-16T12:25:08.135Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4d1fcf08d36799738360296b890d38eae3c889417996811c2b9447d1856e4596"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"9f62dac63c9382cd7c7eb4fe366205cb27f8cad5cbdaa11209c17ba84e2ab7c3"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:saildot4k/ATA-Assault'
   confidence: 100

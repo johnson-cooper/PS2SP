@@ -34,9 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-14T08:17:20.071Z'
+  lastSynchronized: '2026-12-16T12:26:24.912Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9d966b40e2795da7745965175a2cbe896e92aa5d3b9df1a9f5d03d6f8a15fb02"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: chrissotraidis/ottsel
   source: chrissotraidis/ottsel
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

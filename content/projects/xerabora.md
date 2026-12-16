@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 62
-  forks: 3
-  lastCommit: '2026-11-22T08:11:00Z'
+  stars: 82
+  forks: 2
+  lastCommit: '2026-12-15T16:10:51Z'
 latestRelease:
-  tag: v2.2.0
-  name: v2.2.0
-  publishedAt: '2026-11-22T08:13:00Z'
-  url: 'https://github.com/hacan359/xerabora/releases/tag/v2.2.0'
+  tag: v2.6.0
+  name: v2.6.0
+  publishedAt: '2026-12-15T16:13:06Z'
+  url: 'https://github.com/hacan359/xerabora/releases/tag/v2.6.0'
 activity:
   lastChecked: '2026-09-29T00:27:16.548Z'
-  lastSynchronized: '2026-11-25T12:58:53.512Z'
+  lastSynchronized: '2026-12-16T12:28:06.363Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"911c604d67bf423b269858da74092de5af10f0e45a27695bfe3eed3fd5e15c88"
-    releasesEtag: W/"0fd5ee89c7d36a83b7ec0279feb59a5d85544613706d4189ee388552c69996e0"
+    repoEtag: W/"9721db9ce3d9da6bfb0302a141104f5601eb5dbb46b8025689c5aa413489c2e7"
+    releasesEtag: W/"01a1690f0763ea2bed5945db10ac8ce8bb6be5545a21ee443f35d2ad5bf3e9d7"
 discovery:
   method: github-search
   confidence: 100

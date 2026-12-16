@@ -25,7 +25,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 66
+  stars: 71
   forks: 0
   lastCommit: '2026-10-31T23:18:56Z'
 latestRelease:
@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/N900x4/HauntingGround-Recomp-Project/releases/tag/v0.2'
 activity:
   lastChecked: '2026-11-04T22:12:45.517Z'
-  lastSynchronized: '2026-11-25T12:56:14.493Z'
+  lastSynchronized: '2026-12-16T12:25:43.593Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b1696905f55c04d7aa9e446ce6f525adc2c710f5ff9a63faaf16c10b01ffb3a"
-    releasesEtag: W/"a8755927951c07e0eb0c84f99437b2e3cdba6a376a70f20647b0d79b3849fd04"
+    repoEtag: W/"730c18e252806a8c00ba2fb5ee18f71112cc43a19380fa88a3d04bc0b64f6082"
+    releasesEtag: W/"3b69c298c4d62dd9249d8d0b7c17fa7ecec36705ceda26a5d2a6f35a6fd9123b"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

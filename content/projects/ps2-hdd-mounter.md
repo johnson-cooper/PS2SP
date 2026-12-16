@@ -21,7 +21,7 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-11-14T20:48:11Z'
+  lastCommit: '2026-12-09T11:58:38Z'
 latestRelease:
   tag: PS2-HDD-MOUNTER-version-1.0
   name: PS2 HDD MOUNTER FOR PC V1.0
@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/R3BU1LD/PS2-HDD-MOUNTER/releases/tag/PS2-HDD-MOUNTER-version-1.0
 activity:
-  lastSynchronized: '2026-11-25T12:57:43.940Z'
+  lastSynchronized: '2026-12-16T12:27:03.604Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52087daba2c8ed91997a267832a4ac42b6ef742be8bc99cf887faddfb7cef894"
-    releasesEtag: W/"9cca36d4c58e861fab65c54c767d79cfd6ce9ebe961d49debcc87682365d8daf"
+    repoEtag: W/"b58464b8286eeba632f092df23a52160da2bace0787cf51f5a4a2802435905e5"
+    releasesEtag: W/"27cb3d88ae7e3a391d51f765524e73ca9c895f25d915efe9c36fc57048cafe9b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

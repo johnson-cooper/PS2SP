@@ -12,8 +12,8 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
-homepage: null
+license: MIT
+homepage: 'https://openrac.dev'
 source:
   provider: github
   repository: OpenRAC/openrac-editor
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/OpenRAC/openrac-editor'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-08T20:15:00Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.2
+  name: OpenRAC Editor v0.1.2
+  publishedAt: '2026-12-08T20:39:15Z'
+  url: 'https://github.com/OpenRAC/openrac-editor/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-12-05T19:30:23.867Z'
+  lastSynchronized: '2026-12-16T12:26:18.365Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0d00b460afb09d9fef2539361cf8c966ed16230e1511d7fd5b2652cce719b3c6"
+    releasesEtag: W/"e904acdead1dadd8e4735122c76851700914740d3ebc32d9eea3773949b3450b"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 70
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PSChuze/prettystellaruniverse/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-10-23T06:28:59.434Z'
-  lastSynchronized: '2026-11-25T12:57:33.014Z'
+  lastSynchronized: '2026-12-16T12:26:54.588Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0f092ab85baa6d0de1f89045d6149c3f8abd96f316aec942b1c1295e1c1c8e95"
-    releasesEtag: W/"0237817b0a7be84bfffaa05d49b811ffddf4ff368aa5f8fe4c23c369e7578e85"
+    repoEtag: W/"786a8cc2653606f022e59c469c17121f6297d3d651b75a2dd634a15eef25e935"
+    releasesEtag: W/"cbbd79262f6881aecf5dcb65c28bb49e74ae6be59d40f745f3759f82d577318d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/OpenGOAL-Unofficial-Mods/jak-project/releases/tag/0.000000000000000000000000000000004
 activity:
-  lastSynchronized: '2026-11-25T12:56:22.968Z'
+  lastSynchronized: '2026-12-16T12:25:50.606Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"010380b181b92eaff16ff087fdb288f5b5f107d34baa22e35d93c406b747c9a4"
-    releasesEtag: W/"b3a6d11d0bec4cb05b04e6153941e33cce893d85794e1fde410c00b1e60e0b00"
+    repoEtag: W/"27d79abbe7980f222f114bc5460fbc6205d3e97e8d0eb3c073ffbbfd5b905529"
+    releasesEtag: W/"0444c09fd682e407202b75dae52546186cdfe6953fcba368fd6a077240ad7834"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

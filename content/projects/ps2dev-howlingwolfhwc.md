@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2025-12-09T19:03:41Z'
   url: 'https://github.com/HowlingWolfHWC/ps2dev/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:57:57.263Z'
+  lastSynchronized: '2026-12-16T12:27:15.441Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"67486ea8a9b0b009a5c38c9726f1c494827ed089f1df93d4eac4545f37fd19aa"
-    releasesEtag: W/"db34ac1d2ac1e3abb3e8244308457bd784c4fb32e208c3d2d2cfab30c50031b7"
+    repoEtag: W/"ffb180fbe8c424d8b953ed9620d641f4450f583819e1c052a2517702400869da"
+    releasesEtag: W/"ede648b3278c4566d56dd3426c37f2f23acda49016fdccf12bef9939d0e78ab2"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

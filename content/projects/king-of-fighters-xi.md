@@ -25,7 +25,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 11
   forks: 0
   lastCommit: '2026-11-05T16:31:43Z'
 latestRelease:
@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/omegakatana92/King-of-Fighters-XI/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-05T18:58:40.172Z'
-  lastSynchronized: '2026-11-25T12:56:28.087Z'
+  lastSynchronized: '2026-12-16T12:25:54.601Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5945971e7480e116f4561f25066ce3ef5c7d670f7816d6af0c981e6aa920718a"
-    releasesEtag: W/"e6489051f74115a2aa2c36c69aeb2831234d62acc5218fbaf294bb20e73054c8"
+    repoEtag: W/"52e0d8f76d4beacfe49cbbfc74cab99ca5394844a52cbce5b7e93cf0b4e6a314"
+    releasesEtag: W/"7c54300777fc07eecd06dd4169841ef6c055fd13f4585cc6e32778fd68f3ad70"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -21,9 +21,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 1
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-23T17:51:04Z'
+  lastCommit: '2026-12-14T18:00:08Z'
 latestRelease:
   tag: v1.0.1
   name: v1.0.1
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Tatsh/resonance/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-09-29T00:28:43.161Z'
-  lastSynchronized: '2026-11-25T12:58:32.345Z'
+  lastSynchronized: '2026-12-16T12:27:46.846Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"925b9a59b6d17e86fd0f7f1e3b5d890abef2fdd9db8ea46ecff31759e4e9da9e"
-    releasesEtag: W/"4026825fa1f60d803843284d3253e5ecabf0a8968a46bafc9751fbd82e9297f1"
+    repoEtag: W/"ff79e9cda328ddffb213e0f197ab03d88151e78b57b710374900377d64ecc523"
+    releasesEtag: W/"79cc00de5b4520a6c4fa5b5324d2c61f0406ad5b1060e5ea7b6c357243ee9acb"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ravenDS/singstar-toolbox/releases/tag/v1.6.0'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-11-25T12:58:39.020Z'
+  lastSynchronized: '2026-12-16T12:27:53.345Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74589a57be4c2a4f4e5e50cf05601540300db307a8941b63e7283dcfd347cce2"
-    releasesEtag: W/"2b58186a2184c6d5c20cff553e67685eedd816e1b5d7ab3eade68bcc534985aa"
+    repoEtag: W/"d49e407392d9a8c2597f9467ec7a94e4be070348c5d46cce5ea155545f768b6f"
+    releasesEtag: W/"f11e1ccd73c46de12dfb83d32016a9fe9314c01f17fc2bc90f96d404fbe87cac"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80

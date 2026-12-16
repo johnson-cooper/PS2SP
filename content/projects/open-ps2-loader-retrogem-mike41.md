@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-07-28T02:56:53Z'
   url: 'https://github.com/MiKE41/Open-PS2-Loader-RetroGem/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:56:51.768Z'
+  lastSynchronized: '2026-12-16T12:26:15.268Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc0626d0e2c43eaf3549ba7d7174b7d7fd9e85d697c23e64885c921bcce3120e"
-    releasesEtag: W/"7e0ca8140b42ac730619df7195431d976aeb82815c11c40c0eed5650a515ecd5"
+    repoEtag: W/"79c6557201b2e67e04e63b33f8639c93dadc4a641cdca3447cb173b82536f12a"
+    releasesEtag: W/"ca78a7b6b69669602f00f73867b6ba325a2f405119234c73eacd86259dafe005"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

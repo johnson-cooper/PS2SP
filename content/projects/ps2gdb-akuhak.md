@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2024-03-17T13:30:00Z'
   url: 'https://github.com/AKuHAK/ps2gdb/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:57:59.722Z'
+  lastSynchronized: '2026-12-16T12:27:17.817Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"917977d25146fcd32aeba82a891c2e30d3e576de589054454c0e16b1db996ce8"
-    releasesEtag: W/"891f3cd076efb638c593381e4b676209e4d86621601d7a00a5aa29e94200757f"
+    repoEtag: W/"a2cd32bcec5be02f50de25ccd9df95ad6fda2b86e24c9bfc3087474a22823ce8"
+    releasesEtag: W/"318c6453e50857fbc7f45a96f478434eb455e9776927d526db3149a9f963de51"
 discovery:
   method: 'fork-network:ps2dev/ps2gdb'
   confidence: 100

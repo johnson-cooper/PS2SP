@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 9
+  stars: 11
   forks: 0
-  lastCommit: '2026-11-07T01:52:59Z'
+  lastCommit: '2026-12-05T04:01:25Z'
 latestRelease:
   tag: v1.0.1
   name: MvC2 3DS v1.0.1 (bugfix)
   publishedAt: '2026-11-07T01:52:59Z'
   url: 'https://github.com/yaboimanguy-a11y/mvc2-3ds/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-11-25T12:56:35.195Z'
+  lastSynchronized: '2026-12-16T12:26:00.172Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e0e434057bdef651a80f083e40c07dd2de6be3e8687a86e95363a95ca586e095"
-    releasesEtag: W/"ef31b3093953ae9c30f991c173062b35e1313376b96ae37d412cf95fc8df8120"
+    repoEtag: W/"fa12ce971d037b60b30dc5e2f09db15c9555d5483e7d97aa7f5f4e9711f4556c"
+    releasesEtag: W/"529bb22e57b27aa46ed5afbaba4b6056cf845a0babbad8d764fa0578f96a8fd4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

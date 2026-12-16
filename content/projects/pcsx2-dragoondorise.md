@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-18T09:22:38Z'
   url: 'https://github.com/dragoonDorise/pcsx2/releases/tag/arm-1.0'
 activity:
-  lastSynchronized: '2026-11-25T12:57:05.718Z'
+  lastSynchronized: '2026-12-16T12:26:28.236Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6a51d7f4170f2f594ba72ad62d0b35c16e1bf4f39f3d42c6d9ff859623fdaf1"
-    releasesEtag: W/"f70d2302c0dc1e28b41217e785380721eae0cdb47c25e3ef9209d31937c6840d"
+    repoEtag: W/"c44a5844a5de62e7edccc11e0a19a2ce91ff1d41dc31eda6f21e58ca1177f041"
+    releasesEtag: W/"a02f7c5fddefbcacfcb7479d91bc34318c1b1ebe4079e41d2df9d0dccf4f1afa"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

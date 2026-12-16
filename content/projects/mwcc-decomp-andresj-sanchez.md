@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-04T03:43:49Z'
+  lastCommit: '2026-12-05T00:49:18Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-04T19:54:40.116Z'
+  lastSynchronized: '2026-12-16T12:26:00.700Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f5044e8e190146a41ef77c7ba30a7bd36386978520f2017c5aeffe07abb1d03a"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:sozud/mwcc-decomp'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: sozud/mwcc-decomp
   source: sozud/mwcc-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

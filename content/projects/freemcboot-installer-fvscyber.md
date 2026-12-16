@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-10-01T15:08:03Z'
   url: 'https://github.com/FVSCyber/FreeMcBoot-Installer/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-25T12:56:05.790Z'
+  lastSynchronized: '2026-12-16T12:25:33.206Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"76133417ac4fb5afa33573a896380c13cc4f3902e52ca3d9d09598d9b0677cc3"
-    releasesEtag: W/"87cc6696edbb985665a83c961ef17c4accecff4a996070b7edfa0b725ea7575e"
+    repoEtag: W/"ea5df83149f91c14523e7c6569e92a12d0d862dcaec1f6c3ccf340acd590614d"
+    releasesEtag: W/"9ef58743e8233410cc8424385d0fb739b8b2fb0470bb36bf50618e60ff7fb01c"
 discovery:
   method: 'fork-network:israpps/FreeMcBoot-Installer'
   confidence: 95

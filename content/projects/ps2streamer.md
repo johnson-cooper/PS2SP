@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-22T10:19:04Z'
   url: 'https://github.com/MrSlopster/ps2streamer/releases/tag/v0.2'
 activity:
-  lastSynchronized: '2026-11-25T12:58:17.474Z'
+  lastSynchronized: '2026-12-16T12:27:33.049Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"65e531abb2e00c5c7b1c72a9fc3191d9fef52d1d033309e4a0e4c04abadb8a8b"
-    releasesEtag: W/"2d7f2be50255bb6f30ed7397309dd7ec0679f4e2b94d46af2030ef3afb398cdc"
+    repoEtag: W/"5f4bf12793bd964c936e9e422d781fcd64ce8aed7068bab3fa2d8157e097af81"
+    releasesEtag: W/"3a265a11713ba47c40c4a7645109c6325b91bcd39dd0b708a5411ea35f5643ef"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

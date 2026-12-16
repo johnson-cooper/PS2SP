@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-22T17:19:01Z'
   url: 'https://github.com/crashbashash/DW4_Crown_Mod/releases/tag/v0.22.0'
 activity:
-  lastSynchronized: '2026-11-25T12:55:55.065Z'
+  lastSynchronized: '2026-12-16T12:25:24.780Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7886157746efab5d17331bffb30b9d406cd2a6ebb56f1119ca5374b4fed856fc"
-    releasesEtag: W/"8b34a13122b99126dd52ce1f57712a3874d547c79b60282d018c5b0a89c858f5"
+    repoEtag: W/"0aa554351b77e4a8c27529af7d90e77a3ac83d4a3da2307a69f572806817a3e6"
+    releasesEtag: W/"60c60b1cfdecc4831ea7b463745603b7d319486bc9dfc6f3e3a60c4e7c3c003c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

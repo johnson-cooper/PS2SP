@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:58:31.684Z'
+  lastSynchronized: '2026-12-16T12:27:45.069Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e58d97ed340ee2552f91aa516742b719a0dd0dae99e0b4a161626b04f8865eca"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"8a36f31206e1831b1614b8fc98fed5c98bd1ff4f1b70ce0bc22658712ee6744c"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:raylib4Consoles/raylib4PlayStation2'
   confidence: 100

@@ -25,19 +25,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 1
-  lastCommit: '2026-11-17T02:20:55Z'
+  lastCommit: '2026-12-10T22:06:44Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:58:15.647Z'
+  lastSynchronized: '2026-12-16T12:27:31.399Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"647c3c3a13c6466c288e38f63ad501464202ac84736509ef3d3c115a5c0d4576"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"05cda23d4cb036f964a2c104039e4719442ab4958b641e1af0bf3461bb894aad"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:ps2dev/ps2sdk-ports'
   confidence: 95

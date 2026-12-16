@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 6
   forks: 0
   lastCommit: '2026-10-15T22:36:24Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-15T22:36:24Z'
   url: 'https://github.com/dphades1572/god-of-war-coop/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-25T12:56:09.753Z'
+  lastSynchronized: '2026-12-16T12:25:36.834Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"61e2c42bec08d9204e480ef5f1ed4d4d2d4effca954823ba88acce6e8e2fffd6"
-    releasesEtag: W/"c4f054873d8abfa2aa820c7ea3ad2aac5fe13313be828ff7a41737ee485bede5"
+    repoEtag: W/"6034d052a507008d1bdc33d3b52842ec7b08d5647fecde7e8e824ad840ed72a4"
+    releasesEtag: W/"3f2b6a2c5dff781bf9da223987ddad77bdba2e07da92802df4079c85aa573bab"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

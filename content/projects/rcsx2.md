@@ -10,7 +10,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -19,19 +19,23 @@ source:
   url: 'https://github.com/ohRobertoCarlos/rcsx2'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-08T20:14:38Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.2.0
+  name: RCSX2 0.2.0
+  publishedAt: '2026-12-08T18:42:45Z'
+  url: 'https://github.com/ohRobertoCarlos/rcsx2/releases/tag/v0.2.0'
 activity:
   lastChecked: '2026-12-04T11:17:25.694Z'
+  lastSynchronized: '2026-12-16T12:27:45.716Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b5e078c02caa34880b31f1d2bc7fb10a796b332c1c515ee1efe4070e7b4126da"
+    releasesEtag: W/"40bfc9691d33f3285d2f632fb2f5f0c44be177027b10d7684c2b043d7974f4f4"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85
@@ -44,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

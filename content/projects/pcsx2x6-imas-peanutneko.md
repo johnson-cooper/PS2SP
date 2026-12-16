@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-08-04T18:46:55Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-08-04T18:46:16Z'
   url: 'https://github.com/PeanutNeko/pcsx2x6-imas/releases/tag/v0.2.20-imas'
 activity:
-  lastSynchronized: '2026-11-25T12:57:20.877Z'
+  lastSynchronized: '2026-12-16T12:26:41.285Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7bea711f5e099b086e146d878d0ad00bff74ef7eeb671c713d2e3fbe6b8796f3"
-    releasesEtag: W/"af5ac558333fc1c90faa46c370e2524a56d11a144f19a12780b2ed5cddee1afd"
+    repoEtag: W/"d261e4e4f6fdf3ab933693c8b644526c61950af05b3abf0c55173f237b4409d5"
+    releasesEtag: W/"cf35639ce6f777bf8b5c4b5b05e95ca32fa0d15b0bbf8f9a49c664d378fc261b"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

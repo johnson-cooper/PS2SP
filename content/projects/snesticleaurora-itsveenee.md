@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 30
+  stars: 32
   forks: 4
   lastCommit: '2026-11-19T00:25:58Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-11-19T00:25:58Z'
   url: 'https://github.com/itsveenee/SNESticleAurora/releases/tag/continuous'
 activity:
-  lastSynchronized: '2026-11-25T12:58:40.407Z'
+  lastSynchronized: '2026-12-16T12:27:54.411Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7695abcc2a57c849cc83fdd0407529ef3e8da2ac0631b3e5982bfe16228c8950"
-    releasesEtag: W/"d68489573d7b379994ee6b1d05300fb8cdfae34d2306c40be4cfa67744e57260"
+    repoEtag: W/"c40c6b34b88a0e0323211e208579bef6081b9bc5580c3510ed3a2fd1f1c525ed"
+    releasesEtag: W/"69d195062084300a67e1cca689fcf3f439ee3d87ddc8acf246c6b1d8441d876c"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

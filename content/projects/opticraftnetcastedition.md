@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ballslober12/OptiCraftNetcastEdition/releases/tag/1.8'
 activity:
   lastChecked: '2026-11-01T19:54:13.519Z'
-  lastSynchronized: '2026-11-25T12:56:59.995Z'
+  lastSynchronized: '2026-12-16T12:26:22.641Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"45144fff5b65f65916e9cac57c582874f843805b17d8e4a69a7eb270a9efa8c0"
-    releasesEtag: W/"575d9c1df6cc95132c80490f65647a9c5832f5bbde184bcf00e16aa04c065b7d"
+    repoEtag: W/"0fede9804edb490f74a1460c82ea156c779ea4410153a5eb6f43fe9153a392e4"
+    releasesEtag: W/"1fcc5eb51fe0e2cb787d7e5d91a18840faa2a7b42bdc51c705e91251b63bc1b9"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

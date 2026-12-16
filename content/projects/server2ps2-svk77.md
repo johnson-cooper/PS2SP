@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-25T12:58:37.681Z'
+  lastSynchronized: '2026-12-16T12:27:51.628Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ab58fa5a0b46cfe1df43dfe483e8bccdda43324e52ce4319befccd77ae2d5a00"
-    releasesEtag: '"952d112940193fc284a4a141c569cf911c7e67981f382acfe4f6132ffdf8939d"'
+    repoEtag: W/"df35892264c6330d9d330eca135d6dd452f4cf719db48c4d81274857747d1441"
+    releasesEtag: '"4cae17b0b589d18f9b290ac5d39d40523eec6cf2a6e85c21229bcfb6ae0984ff"'
 discovery:
   method: 'fork-network:GorGylka/Server2PS2'
   confidence: 95

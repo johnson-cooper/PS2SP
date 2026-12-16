@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/hitchhikr/salvadorPS2/releases/tag/v1.1'
 activity:
   lastChecked: '2026-09-29T00:28:49.251Z'
-  lastSynchronized: '2026-11-25T12:58:37.012Z'
+  lastSynchronized: '2026-12-16T12:27:51.056Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c370e10438d01030a4dc1bb9ffed82151cf4c28f96c8e8b35d5bf16394acc77"
-    releasesEtag: W/"86c63ac1b376bcdeefd21deb04bebe549a769887f1ea17db091ad7b20a32dd3d"
+    repoEtag: W/"c151f8ea4f8e0fe4d52fa99cd329aae96090a42c367e4506ddf0237b1529b8b0"
+    releasesEtag: W/"ea1b849e644627016496524b099ba59c6eb8d7d431573db5d8533f45266d9304"
 discovery:
   method: github-search
   confidence: 95

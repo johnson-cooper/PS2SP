@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/SPD13/arm-sx2-vr-steam-frame/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-17T05:53:23.162Z'
-  lastSynchronized: '2026-11-25T12:55:32.014Z'
+  lastSynchronized: '2026-12-16T12:25:04.737Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"46d9c6eac439015540c6c89c8465872fc8c087d62aa4aea05ab8f1777c009faa"
-    releasesEtag: W/"9aa711af04fac5fe2b87dd16b5f9ef1f240d439b4d282618412727c1b93e15ab"
+    repoEtag: W/"e6eb0e5ce09e5f6394bd077180aa3565d8c72a286c24092349c172d3e8bbc520"
+    releasesEtag: W/"5b8b5a0894c52395e249a9a5c1d8b83bdde9318729f85345ff94bf7eae13beac"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
