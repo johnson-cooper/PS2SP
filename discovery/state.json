@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-16T12:53:56.132Z"
+        "lastScannedAt": "2026-12-16T21:56:32.501Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-16T12:53:56.132Z",
-    "finishedAt": "2026-12-16T12:56:12.568Z",
+    "startedAt": "2026-12-16T21:56:32.501Z",
+    "finishedAt": "2026-12-16T21:58:53.698Z",
     "requests": 350,
-    "searchRequests": 14,
-    "published": 18,
-    "queued": 15,
-    "ignored": 116,
+    "searchRequests": 15,
+    "published": 11,
+    "queued": 2,
+    "ignored": 126,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8945,7 +8945,34 @@
       "savittar-rei66/ps2-recompiler-studio",
       "siege97/ratmosphere-ps2",
       "nerdalertlolz/star-nx",
-      "xneo92x/thief-ps2"
+      "xneo92x/thief-ps2",
+      "israpps/acata-alternative",
+      "scarletnx/amberlith",
+      "redthing1/binja-ps2psp-platform",
+      "eggsalmighty-sudo/blackout.iso",
+      "pwdro2brb/burnout3-crash-editor",
+      "kurikomoe/downhill-revived-standalone-server",
+      "joseph-digiovanni/ee-binutils",
+      "joseph-digiovanni/ee-gcc",
+      "arcosianizehakai/god-of-war-native-port",
+      "rouagmohamadadam2011-afk/open-ps2-loader",
+      "rom-weaver/openps2bios",
+      "ldaponte08-sys/opticraft-heritage-ds4",
+      "yaoyangyaha/pcsx2vision",
+      "demoodite/pgen",
+      "srcortez/ps2-kit",
+      "sd2psxtd/psxdevlink",
+      "pipeknight/r-racing-evolution",
+      "orlvind/riptopl",
+      "pipeknight/sega-rally-2006",
+      "noneawe/singplayer",
+      "therealparmesh/ssx3",
+      "pipeknight/tokyo-xtreme-racer-3",
+      "pipeknight/tokyo-xtreme-racer-drift-2",
+      "pipeknight/tokyo-xtreme-racer-drift",
+      "pipeknight/tokyo-xtreme-racer-zero",
+      "abbaschouhan2005-png/unemployed_ps2",
+      "mythrax-sdk/amberlith"
     ]
   }
 }
