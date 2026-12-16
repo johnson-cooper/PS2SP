@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 52
+  stars: 61
   forks: 2
   lastCommit: '2026-10-30T08:32:11Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-30T07:11:39Z'
   url: 'https://github.com/nathanialf/ico/releases/tag/pal-v1.0.5'
 activity:
-  lastSynchronized: '2026-11-15T01:56:16.357Z'
+  lastSynchronized: '2026-12-16T01:12:17.445Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6039f5a82967bb56abbdd87ee612eb630b37899249a69144175908639d1f79b1"
-    releasesEtag: W/"b08de441b5c4871deeb01b59e6ba641de5b94eb16670c99c405acd552b963a5e"
+    repoEtag: W/"d0e0256ba631efcff1f6d1da215b535054edb3beda5fcd08badabb9c279d7eaf"
+    releasesEtag: W/"07f14c4904a4b8bfb1b0b2ec20dfbf8408221d6cfd4ddb0332008f676b13aea2"
 discovery:
   method: pending-recheck
   confidence: 100

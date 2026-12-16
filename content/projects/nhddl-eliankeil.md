@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-01-02T15:38:51Z'
   url: 'https://github.com/eliankeil/nhddl/releases/tag/Experimental'
 activity:
-  lastSynchronized: '2026-11-15T01:56:45.896Z'
+  lastSynchronized: '2026-12-16T01:12:39.542Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8a7aedb9885304e7d288afc8ec0a25dd91ffabe921e331cf64ebf8f0f80320de"
-    releasesEtag: W/"b5b24c58bb07ea13b5598bee2f2f159ff7e2f85f99487bb6f07e6393990adb08"
+    repoEtag: W/"78b7b3e856b659a1dcc3c42f3f23667d95232e308b26ca4514ac452779ef8971"
+    releasesEtag: W/"2348a1827724ad0e92de42d78e5c1e071496a02f4dbe3e91e4b870a81ddf5e0e"
 discovery:
   method: 'fork-network:pcm720/nhddl'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:56:38.655Z'
+  lastSynchronized: '2026-12-16T01:12:30.888Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba2a3cda240e4d1851e909eff764bbd7bcd97f816145f8c412553d4062c58914"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"592fd8233f037ed37c97d0974f92f1271143caab7fee5c51c6e951b9da658df3"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:ps2dev/libtap'
   confidence: 95

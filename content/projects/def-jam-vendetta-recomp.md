@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 51
+  stars: 70
   forks: 4
-  lastCommit: '2026-11-14T21:31:45Z'
+  lastCommit: '2026-12-13T22:03:28Z'
 latestRelease:
-  tag: v0.6.2
-  name: Def Jam Vendetta Recompiled 0.6.2
-  publishedAt: '2026-11-06T08:02:10Z'
-  url: 'https://github.com/jcsix694/def-jam-vendetta-recomp/releases/tag/v0.6.2'
+  tag: v0.8.2
+  name: Def Jam Vendetta Recompiled 0.8.2
+  publishedAt: '2026-12-13T22:05:04Z'
+  url: 'https://github.com/jcsix694/def-jam-vendetta-recomp/releases/tag/v0.8.2'
 activity:
   lastChecked: '2026-10-12T16:07:57.694Z'
-  lastSynchronized: '2026-11-15T01:55:59.097Z'
+  lastSynchronized: '2026-12-16T01:11:49.799Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"abdd3dfd57ff403e1668d2b43365bce14fa6a7caae88014bb940c66f4607c292"
-    releasesEtag: W/"f7ba9a5e563b8ea770efe8f8c4767a89152b66eb9f14db9ab280e38d61da29e2"
+    repoEtag: W/"8deea3b0cb41485d8cfb908d442b63929dc9da1e2b17430af5f415b1ff32733b"
+    releasesEtag: W/"f8127a4e93dc543ef007a62d31bb14c6198fe32ad8410334e8d44fd42f97bbd4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

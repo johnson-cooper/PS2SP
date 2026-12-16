@@ -12,7 +12,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://igiteam.github.io/ps2-covers/'
 source:
   provider: github
   repository: igiteam/ps2-covers
@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-05-15T09:34:17Z'
+  lastCommit: '2026-12-01T10:57:25Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:57:29.374Z'
+  lastSynchronized: '2026-12-16T01:13:38.997Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4dc19ed94affa7e74fb773f3d309b71a5aac95d2d396e73759fbf3cf3e43242d"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"78041056795f7cf459edae05c6cf6ba4bda3245eb8fd3381bd2dccafc71617dd"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:xlenore/ps2-covers'
   confidence: 100

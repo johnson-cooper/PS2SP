@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 11
   forks: 0
-  lastCommit: '2026-11-29T02:50:38Z'
+  lastCommit: '2026-12-15T19:59:00Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.2
+  name: Steambot_Chronicles_Recomp 0.1.2
+  publishedAt: '2026-12-15T20:07:04Z'
+  url: 'https://github.com/TheBozos/Steambot_Chronicles_Recomp/releases/tag/v0.1.2'
 activity:
-  lastSynchronized: '2026-11-29T03:17:31.498Z'
+  lastSynchronized: '2026-12-16T01:14:31.030Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ed8a9740d1167878627a30a18dd4637e5b7cdc288389911ec48a965e5235bc20"
+    releasesEtag: W/"bc40aaaf9570fdaaa884fa133a0349e907c2fd1271215680d45c0d0ac4e744d1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

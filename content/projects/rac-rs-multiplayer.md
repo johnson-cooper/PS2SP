@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-15T00:36:51Z'
+  lastCommit: '2026-11-16T14:25:41Z'
 latestRelease:
-  tag: v0.4.1.12
-  name: rac-rs-multiplayer 0.4.1.12
-  publishedAt: '2026-11-15T00:36:54Z'
-  url: 'https://github.com/adamlbunch/rac-rs-multiplayer/releases/tag/v0.4.1.12'
+  tag: v0.5.1.2
+  name: rac-rs-multiplayer 0.5.1.2
+  publishedAt: '2026-11-16T14:25:45Z'
+  url: 'https://github.com/adamlbunch/rac-rs-multiplayer/releases/tag/v0.5.1.2'
 activity:
   lastChecked: '2026-11-11T09:51:14.859Z'
-  lastSynchronized: '2026-11-15T01:57:55.354Z'
+  lastSynchronized: '2026-12-16T01:14:13.427Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a4626cc6de2086441039d131d0423966ebb81e309c7225f039ca372030152c3"
-    releasesEtag: W/"98b2e57a2e084f8693e3fcfdec93ddb962ab86102222770815cda39097a83a58"
+    repoEtag: W/"311259e4af9758012d83f41fb302bbcff4783b54e3e5bdf160c64a90c61efe57"
+    releasesEtag: W/"2218cc594dadc69cdc8f41b6aff9ff4e14369695712e0db0cef30b9597607e97"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

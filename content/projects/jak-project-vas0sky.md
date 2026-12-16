@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T12:10:19.958Z'
+  lastSynchronized: '2026-12-16T01:12:26.586Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"dc0bfe3a5e3073667636a46333d53ccf5a63167e3ed555395a4812f52212f9b7"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:manuelx98/jak-project'
   confidence: 95
@@ -46,5 +49,4 @@ relationships:
   forkOf: manuelx98/jak-project
   source: open-goal/jak-project
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

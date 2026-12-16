@@ -21,7 +21,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 277
-  forks: 86
+  forks: 85
   lastCommit: '2026-11-14T07:55:35Z'
 latestRelease:
   tag: '2018-10-19'
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2toolchain/releases/tag/2018-10-19'
 activity:
   lastChecked: '2026-09-29T00:27:13.927Z'
-  lastSynchronized: '2026-11-15T01:57:51.883Z'
+  lastSynchronized: '2026-12-16T01:14:07.418Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"40e19aa0207e77a7d45dfbcf8d28dd5765178c6408e638c0649a3f5402c4e0b8"
-    releasesEtag: W/"badae0432b985b676f8e4fe3d19cfb3de678cfc004ca8bcc485bda7f415bac91"
+    repoEtag: W/"045e7029824dc4694aca492136d5886c97f2e484dea1e3b3814419cc4d014748"
+    releasesEtag: W/"130d46587af63f5387ed4b834e8e3d228a086e45e3aac07a9aee526985da4911"
 discovery:
   method: curated
   confidence: 100

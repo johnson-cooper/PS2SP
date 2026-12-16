@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 62
+  stars: 89
   forks: 0
-  lastCommit: '2026-11-09T16:33:33Z'
+  lastCommit: '2026-12-15T11:58:35Z'
 latestRelease:
-  tag: v1.1.6-beta.1
-  name: v1.1.6-beta.1 5aa42c0
-  publishedAt: '2026-11-07T13:49:18Z'
-  url: 'https://github.com/meetox80/omori/releases/tag/v1.1.6-beta.1'
+  tag: v1.1.9-beta.1
+  name: v1.1.9-beta.1 3bdffc2
+  publishedAt: '2026-12-15T11:58:36Z'
+  url: 'https://github.com/meetox80/omori/releases/tag/v1.1.9-beta.1'
 activity:
   lastChecked: '2026-10-21T12:26:22.872Z'
-  lastSynchronized: '2026-11-15T01:56:48.082Z'
+  lastSynchronized: '2026-12-16T01:12:42.498Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78ed6105af37dba6020cb21da27346f1775688cc2ced4fef89e9e9c52d4e61b5"
-    releasesEtag: W/"87146ad8d21945b5cc85611cc5c0a116b641ada4c13c6804a7d4d9038ebe1d9c"
+    repoEtag: W/"30f2413b5166303121b6dbb0a3e4744b86e13fcfac2e6bd62bf1f4234f6f1895"
+    releasesEtag: W/"561da5cd64e5b0dadd1cf5ea80295433e0eff3d77e33f3e5d22957ac98f4a1b5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

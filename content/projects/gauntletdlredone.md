@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 15
-  forks: 0
-  lastCommit: '2026-11-14T22:21:04Z'
+  stars: 19
+  forks: 1
+  lastCommit: '2026-11-21T00:06:40Z'
 latestRelease:
-  tag: v1.3.2
-  name: 'Gauntlet: Dark Legacy native port 1.3.2'
-  publishedAt: '2026-11-14T02:44:33Z'
-  url: 'https://github.com/jeddhor/GauntletDLRedone/releases/tag/v1.3.2'
+  tag: v1.3.6
+  name: 'Gauntlet: Dark Legacy native port 1.3.6'
+  publishedAt: '2026-11-21T00:06:02Z'
+  url: 'https://github.com/jeddhor/GauntletDLRedone/releases/tag/v1.3.6'
 activity:
   lastChecked: '2026-11-14T07:02:10.381Z'
-  lastSynchronized: '2026-11-15T01:56:09.779Z'
+  lastSynchronized: '2026-12-16T01:12:05.593Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4fb38852d082b74cb09e8bac3761e350236e347bea410256c04723a15b0d64cc"
-    releasesEtag: W/"3174db281e9514939070bb3ded6b4d85aef7347b2c06bf7cc66496cded1c01ab"
+    repoEtag: W/"82de16883defc60179b0121b2b00448462b7d19a63c6cca51b8abf3e31b0f496"
+    releasesEtag: W/"cc22f06e39e5ba7ad2459c4d22743fb95f3bb7f5e99233a21e2faffaf83557e6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

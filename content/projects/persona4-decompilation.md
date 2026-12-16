@@ -9,7 +9,7 @@ tags:
   - auto-discovered
 features: []
 authors: []
-license: null
+license: CC0-1.0
 homepage: null
 source:
   provider: github
@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 60
-  forks: 5
-  lastCommit: '2026-11-09T20:32:08Z'
+  stars: 76
+  forks: 6
+  lastCommit: '2026-12-15T20:08:23Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:57:20.567Z'
+  lastSynchronized: '2026-12-16T01:13:20.904Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c63bf7e9924c9cb6baea14ef83af2eb0fc7492466ebd153703d4f72efd7a51c"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"f7502f033fcc052c313be0facfd615c527be5626ad65130d6db1bc4d1bf4012e"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: pending-recheck
   confidence: 100

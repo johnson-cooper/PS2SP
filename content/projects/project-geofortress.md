@@ -22,18 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 13
   forks: 0
-  lastCommit: '2026-11-29T02:26:28Z'
+  lastCommit: '2026-12-14T02:08:27Z'
 latestRelease:
-  tag: v0.7.1-beta
-  name: Project Geo-Fortress v0.7.1 Beta
-  publishedAt: '2026-11-29T00:42:04Z'
-  url: 'https://github.com/coasterpop/Project-GeoFortress/releases/tag/v0.7.1-beta'
+  tag: v0.9.1.1-beta
+  name: Project Geo-Fortress v0.9.1.1 Beta (Hotfix)
+  publishedAt: '2026-12-14T02:09:06Z'
+  url: 'https://github.com/coasterpop/Project-GeoFortress/releases/tag/v0.9.1.1-beta'
 activity:
-  lastSynchronized: '2026-11-29T03:17:31.498Z'
+  lastSynchronized: '2026-12-16T01:13:34.732Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"86ddfac6b96569e0109bd3ef4d36954c60e2bc40742381534049bc812643762b"
+    releasesEtag: W/"64cb8f10f13a8876802e5092cb29fa50c61d7554b046cdd8e02cba46b359a06c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

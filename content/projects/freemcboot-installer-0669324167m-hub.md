@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:56:07.871Z'
+  lastSynchronized: '2026-12-16T01:12:03.157Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b349a325adc1160a4a87cfc351bf7718309ad2bebc288a07e2f18b43f10165d3"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"d8488cb8e7eddd0c7269eae196b63a44f1dc9b25e8210182862b309b70320d4b"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:israpps/FreeMcBoot-Installer'
   confidence: 95

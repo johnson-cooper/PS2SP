@@ -14,26 +14,26 @@ license: null
 homepage: 'https://github.com/0xdhx0/star-ocean-3-ps2-ptbr/releases/latest'
 source:
   provider: github
-  repository: 0xdhx0/star-ocean-3-ps2-ptbr
+  repository: dhverso/star-ocean-3-ps2-ptbr
   repositoryId: '1440377945'
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-14T19:04:53Z'
+  lastCommit: '2026-12-06T18:15:17Z'
 latestRelease:
-  tag: v1.3
-  name: v1.3 — revisão completa com o japonês
-  publishedAt: '2026-11-08T21:53:26Z'
-  url: 'https://github.com/0xdhx0/star-ocean-3-ps2-ptbr/releases/tag/v1.3'
+  tag: v1.8
+  name: 'Star Ocean: Till the End of Time — Tradução PT-BR v1.8'
+  publishedAt: '2026-12-06T18:15:18Z'
+  url: 'https://github.com/dhverso/star-ocean-3-ps2-ptbr/releases/tag/v1.8'
 activity:
-  lastSynchronized: '2026-11-15T01:58:09.227Z'
+  lastSynchronized: '2026-12-16T01:14:30.430Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c185af7f0c6117828411c401ca4027b68af4da796514b026985f1f7ebc30a663"
-    releasesEtag: W/"829d2b2b777996171e9a8176d6c202efe68d91bfb370e347427c7925b03feba6"
+    repoEtag: W/"16a6b120359f67a61e504f85fccdcececb4fca7ef9c08e8f0013bf7d5e81b145"
+    releasesEtag: W/"a8f6716b970eaf44cff9d337a7ade91e2719359355212ec2fa51fecf8412df77"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

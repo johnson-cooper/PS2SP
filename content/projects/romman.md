@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-11-22T21:21:10Z'
   url: 'https://github.com/israpps/romman/releases/tag/develop-49'
 activity:
-  lastSynchronized: '2026-11-15T01:58:04.955Z'
+  lastSynchronized: '2026-12-16T01:14:24.805Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fdd713f2ce011e010dc5093b5e59fca81a50e2cce7b879018987a0e30188b29c"
-    releasesEtag: W/"9a9e402685b91c62f05e69ba94a62aed4244bf6967ddbd2ce2d0d4434e478373"
+    repoEtag: W/"285c7e5160a8826550845c08baa4b9641c642bd1ae20a3b6b4519f9e2f2b4d4e"
+    releasesEtag: W/"270638be62eb0844001f9f3f18cdab850c899e2dc21182aef2a785ca98f9fbd3"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 9
   forks: 0
-  lastCommit: '2026-11-12T22:26:38Z'
+  lastCommit: '2026-12-15T15:53:18Z'
 latestRelease:
-  tag: v1.1.0
-  name: v1.1.0 5f4a634
-  publishedAt: '2026-11-12T22:26:38Z'
-  url: 'https://github.com/meetox80/tcoaal/releases/tag/v1.1.0'
+  tag: v1.1.1
+  name: v1.1.1 6c5637b
+  publishedAt: '2026-12-14T21:47:47Z'
+  url: 'https://github.com/meetox80/tcoaal/releases/tag/v1.1.1'
 activity:
-  lastSynchronized: '2026-11-15T01:58:09.732Z'
+  lastSynchronized: '2026-12-16T01:14:31.616Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b2dedf21e998feb4ad66ace12aaa7752948846fec9b6a6ab3ace1a3ad5c236b3"
-    releasesEtag: W/"c298653f29019fabac068574c7a90736a5cfa6f1a65b5a12949d633f18782b75"
+    repoEtag: W/"43d69bb25cf8b7cdb8afa2a2b0f88e337ccfb5dbc7b9452be3fb043cad79fba5"
+    releasesEtag: W/"ea25f541f3564968de28646e7903b89c3b87a3b3ca54bb7be0e2b7d36a77bf67"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T03:07:38.081Z'
+  lastSynchronized: '2026-12-16T01:11:55.879Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"12e6601c9a2db018a472862a6974cbe0cba5327db7058dcd79659366ccedd4b0"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:ravenDS/flatout-blender-tools'
   confidence: 95
@@ -44,5 +47,4 @@ relationships:
   forkOf: ravenDS/flatout-blender-tools
   source: ravenDS/flatout-blender-tools
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

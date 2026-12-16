@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2023-05-01T21:44:14Z'
   url: 'https://github.com/DevECoisas/PS2_Dungeon/releases/tag/v0.4.0a'
 activity:
-  lastSynchronized: '2026-11-15T01:57:31.703Z'
+  lastSynchronized: '2026-12-16T01:13:41.806Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b906ce197b205b2dd398046431e37f415b85963cd06f866053bdd06977ef780"
-    releasesEtag: W/"7d362b9267bb950d5f932125b6c1f9e18765a21a02338a9b8ed34f00ce5c8273"
+    repoEtag: W/"0a47afa0a1ff8b4c1c24a556c96214259a4436a2c18f8b67edebcaf00786df2b"
+    releasesEtag: W/"40582eac0f78fa6c9fb49da2d2fa66d4014a0fa685b0feac9a31548f1f3addff"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -21,19 +21,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-03-22T17:11:21Z'
+  lastCommit: '2026-11-21T09:17:03Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:56:41.956Z'
+  lastSynchronized: '2026-12-16T01:12:35.143Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e4f2a045245e02086969db913f6d37a0e273f881516e2d8742d5cdd05132e23"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"fc099e3597614cd9dcac9f089f1ceaa71390d01886c44652da0640f57f66b0e7"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:PCSX2/myMCpp'
   confidence: 100

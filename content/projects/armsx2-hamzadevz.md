@@ -17,22 +17,23 @@ source:
   repositoryId: '1427655473'
 repository:
   archived: false
-  defaultBranch: master
+  defaultBranch: odin3
   stars: 0
   forks: 0
-  lastCommit: '2026-10-30T01:38:32Z'
+  lastCommit: '2026-12-16T00:24:18Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: odin3-20261216-0024-84b369c902
+  name: 'Odin 3 : 84b369c902'
+  publishedAt: '2026-12-16T00:24:18Z'
+  url: >-
+    https://github.com/HamzaDevz/ARMSX2/releases/tag/odin3-20261216-0024-84b369c902
 activity:
-  lastSynchronized: '2026-11-15T01:55:46.900Z'
+  lastSynchronized: '2026-12-16T01:11:32.106Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b23ff07be457aaafbbe975ed7637c95f6b1734543c80c5c035eae8fe6b1db33c"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"58aad4d9527e032aaea29f1f4f1b47b08e08418d21242c85ae27b5196d704921"
+    releasesEtag: W/"7a3d643fd0579b0d91893f12e38fd0c40de7e5bbe535b1ef2a5c0e59e74f137b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

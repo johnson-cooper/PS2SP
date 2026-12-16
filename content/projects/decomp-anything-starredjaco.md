@@ -18,7 +18,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: starredjaco/decomp.anything
+  repository: dizthebot/decomp.anything
   repositoryId: '1445113629'
   url: 'https://github.com/starredjaco/decomp.anything'
 repository:
@@ -34,12 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-11-06T07:24:38.594Z'
-  lastSynchronized: '2026-11-15T01:55:58.000Z'
+  lastSynchronized: '2026-12-16T01:11:48.646Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a3db20022d5f20bbaee9a2e881c0735076e18f54192e827585ef7e47858273a7"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"f19fcd53246443aa61529661db220f98d0600c1d48a83eefefba773fe9de68ab"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

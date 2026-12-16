@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-11-17T07:35:16Z'
   url: 'https://github.com/calcification/psikyo-ps2-240p/releases/tag/1.0.0'
 activity:
-  lastSynchronized: '2026-11-17T13:53:37.544Z'
+  lastSynchronized: '2026-12-16T01:14:09.930Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6cdf8d32103dc7afbc961a060c4a9bf4853f07f83891b20659f3395dde3d9e0b"
+    releasesEtag: W/"f168ce157e7e2c89386018346a5d650d2c2d8da2f9dfa1673c1089090c6936e7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

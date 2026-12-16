@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-09-30T22:34:59Z'
+  lastCommit: '2026-11-20T00:11:05Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T01:58:17.026Z'
+  lastSynchronized: '2026-12-16T01:14:39.887Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0cb4a8d2e3b11702dbe772d839170688f7c4773477b667666e90b0e680c5c2a2"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"f8c4a20485cd44a1258c33872f27edee1dbae0710bed965d1122d1ddc9687501"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'fork-network:XboxEmulationHub/XBSX2'
   confidence: 100

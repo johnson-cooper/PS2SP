@@ -21,20 +21,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-08T19:25:20Z'
+  lastCommit: '2026-12-14T22:43:25Z'
 latestRelease:
-  tag: v1.0.0-2026-11-09
-  name: PS2 Archive Cleanser — Initial Stable Release (v1.0.0-2026-11-09 )
-  publishedAt: '2026-11-08T14:36:31Z'
+  tag: v2.5.9-2026-12-13
+  name: PS2 Archive Cleanser — v2.5.9-2026-12-13
+  publishedAt: '2026-12-14T22:35:55Z'
   url: >-
-    https://github.com/zencatalyst/ps2-archive-cleanser/releases/tag/v1.0.0-2026-11-09
+    https://github.com/zencatalyst/ps2-archive-cleanser/releases/tag/v2.5.9-2026-12-13
 activity:
-  lastSynchronized: '2026-11-15T01:57:27.598Z'
+  lastSynchronized: '2026-12-16T01:13:36.390Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad77f919776c264c84e0fdc3cc7a86723884993d0f818dff2bf478f3ee15c344"
-    releasesEtag: W/"e77cb35c524c54b77bca09325d673f379cac44399d14aebb2a44f0954f658e92"
+    repoEtag: W/"20e32c35ffa4af8b848e40435dbf7915bf0ef2ec527b885ed701dc90b2cda8ef"
+    releasesEtag: W/"616e2f2974d0a265f307ab0cc136cf942c13bcd0bd2ea425e7cee3c78126c8ef"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

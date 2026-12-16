@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 42
+  stars: 43
   forks: 9
   lastCommit: '2026-11-13T17:06:05Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/HDLGameInstaller/releases/tag/v0.821'
 activity:
   lastChecked: '2026-09-29T00:27:04.129Z'
-  lastSynchronized: '2026-11-15T01:56:15.469Z'
+  lastSynchronized: '2026-12-16T01:12:15.084Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6220b728f1c3bcc39c6a56db808f9225ee72b05f46264c5e0cd43942080f1ed4"
-    releasesEtag: W/"3cedd08ac4b45f5a8b2b953652f781dc535513a2ec9b80e3ff1a0f28f4e4bf4a"
+    repoEtag: W/"63afe0df89219f7580c5840848766dea8bf30276ff18ba475536cf6afe2def46"
+    releasesEtag: W/"c60aa42c0a9a8108d97ed055d09dc930c9844d8781812c2a3f065f85c07c13d9"
 discovery:
   method: curated
   confidence: 100

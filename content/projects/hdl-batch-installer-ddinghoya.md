@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2023-08-08T13:13:44Z'
   url: 'https://github.com/DDinghoya/HDL-Batch-installer/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-11-15T01:56:14.436Z'
+  lastSynchronized: '2026-12-16T01:12:13.841Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"544b576772d44adb99c1a7f44b12857a5c11ad9b673fce639f84da392293e790"
-    releasesEtag: W/"b80513827b80a3770f47218352b3ff59e17e23b71f6ddb128814139f50e63322"
+    repoEtag: W/"2749501e0019c4efc36d194835e2b20bcf3d3dbeaa347d3e137f01873743611d"
+    releasesEtag: W/"5266dece50a5d27069ffad28dfa599510a1c9f781b5d52d1b2f93f79cb2e9934"
 discovery:
   method: 'fork-network:israpps/HDL-Batch-installer'
   confidence: 95

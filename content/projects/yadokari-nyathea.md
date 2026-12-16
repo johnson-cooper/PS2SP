@@ -13,26 +13,26 @@ license: GPL-3.0
 homepage: 'https://armsx2.net/'
 source:
   provider: github
-  repository: nyathea/Yadokari
+  repository: nyathea/OunceSX2
   repositoryId: '1457445040'
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
-  forks: 0
-  lastCommit: '2026-11-14T07:48:36Z'
+  stars: 5
+  forks: 1
+  lastCommit: '2026-11-23T18:37:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: '1.1'
+  name: v1.1
+  publishedAt: '2026-11-23T18:26:08Z'
+  url: 'https://github.com/nyathea/OunceSX2/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-11-15T01:58:19.760Z'
+  lastSynchronized: '2026-12-16T01:14:43.440Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"01ba41d3cdbda5f36de24fc8a34b92673aec3776daa04527b9be99e0b5076c27"
-    releasesEtag: '"6eb95556268aca48782e82eb6581a2c2a85a5ae27d7c0770157047c9a4392407"'
+    repoEtag: W/"c4bcce9376072fa0f7f5efca5fae1e800c3aa168cff67d511c575c35e4daa87e"
+    releasesEtag: W/"008aad6a8199ea349bcb608492cfddbcf5d6532ea5e4b813e13e0e6448298a1c"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

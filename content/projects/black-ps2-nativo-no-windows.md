@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T17:49:52Z'
+  lastCommit: '2026-11-29T17:35:51Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T21:53:40.144Z'
+  lastSynchronized: '2026-12-16T01:11:41.533Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8efae19f9cf7ed1f5a59758f4f213c13a54ffc88f6f868b51325b779f6a8ab1c"
+    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

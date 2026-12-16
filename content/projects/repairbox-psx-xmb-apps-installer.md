@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/DanielFergisz/RepairBox-PSX-XMB-Apps-Installer/releases/tag/1.1
 activity:
   lastChecked: '2026-09-29T00:27:50.753Z'
-  lastSynchronized: '2026-11-15T01:57:58.223Z'
+  lastSynchronized: '2026-12-16T01:14:17.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8066dedfee067896d48b935a6c24b174371d590b28b204b9478d8419ada5c9e4"
-    releasesEtag: W/"693dacaca68e77660805da721a3106e4459a4ab3d32cbf3ff7eeb4ff5a99eb20"
+    repoEtag: W/"87f1f01258c5527286ca43071f957b211b63a1dfecd66e24edfb7d8c19830e7c"
+    releasesEtag: W/"97b0485aefb81a390cc6c0a6780f3262d38e7a1c3db6364272957d4132c38fc2"
 discovery:
   method: github-search
   confidence: 100

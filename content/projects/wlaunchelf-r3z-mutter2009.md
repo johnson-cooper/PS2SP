@@ -28,9 +28,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-15T00:01:09Z'
+  lastCommit: '2026-11-21T06:28:18Z'
 latestRelease:
   tag: latest
   name: Latest automated build
@@ -38,12 +38,12 @@ latestRelease:
   url: 'https://github.com/mutter2009/wLaunchELF_R3Z/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:33:05.122Z'
-  lastSynchronized: '2026-11-15T01:58:15.039Z'
+  lastSynchronized: '2026-12-16T01:14:37.436Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a02e41b641d58b3a8fda1cdaef0983e77f8db2be7f099653d2509ab802a4fabc"
-    releasesEtag: W/"a584a27a14cf489e5b102cdab03eb56050de5eb23c1bf56b12f192d72c0428c7"
+    repoEtag: W/"d98bb9772d82a47d692e2861b6989345836b04acc2ff9d0b679dc7d914a87b11"
+    releasesEtag: W/"fc46cff98faac43040c0090f7831742f09df8ada755a23bc95746aa4f98f4685"
 discovery:
   method: github-maintained-fork
   confidence: 100

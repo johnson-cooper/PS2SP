@@ -19,20 +19,21 @@ repository:
   archived: false
   defaultBranch: rebuild/main
   stars: 65
-  forks: 6
-  lastCommit: '2026-11-14T16:18:39Z'
+  forks: 7
+  lastCommit: '2026-11-29T04:06:46Z'
 latestRelease:
-  tag: rolling-ra
-  name: RetroAchievements
-  publishedAt: '2026-11-11T19:00:01Z'
-  url: 'https://github.com/NathanNeurotic/Open-PS2-Loader/releases/tag/rolling-ra'
+  tag: rolling-korium
+  name: Korium
+  publishedAt: '2026-11-29T03:57:24Z'
+  url: >-
+    https://github.com/NathanNeurotic/Open-PS2-Loader/releases/tag/rolling-korium
 activity:
-  lastSynchronized: '2026-11-15T01:58:02.012Z'
+  lastSynchronized: '2026-12-16T01:14:21.397Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5997293564188e3513d0117c5f5441fe1917be95e19e27a61533360a00c9cb81"
-    releasesEtag: W/"c2d350ed91705fadcc8303301f87516497a9e04926d4df73891da5b778b8f8b2"
+    repoEtag: W/"1a981947b6d12b1239609ada45a727e06ba6ad38a5b257489288820dc4ae71ec"
+    releasesEtag: W/"7eb060dd58c6ccd302ffc4171ed764b9d43e792dd2e2101a238ca87484bbb13f"
 discovery:
   method: curated-owner
   confidence: 100

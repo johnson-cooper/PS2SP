@@ -23,16 +23,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-06T17:57:30Z'
+  lastCommit: '2026-12-15T22:58:01Z'
 latestRelease:
   tag: v0.3-linux
   name: BT2 Recomp v0.3 for Linux
   publishedAt: '2026-12-05T02:26:01Z'
   url: 'https://github.com/nicolasgabrielli/BT2-Recomp-Linux/releases/tag/v0.3-linux'
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-16T01:11:42.144Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"708b1e0166ba34440f710302db822a73504268550c145f3f9f7d4dee050cccea"
+    releasesEtag: W/"0b867112132b16a8a74e656a507ee26465483da1ca23bd9f88cf7d7397fbdc6d"
 discovery:
   method: 'fork-network:oric212/BT2-Recomp'
   confidence: 95
@@ -49,5 +52,4 @@ relationships:
   forkOf: oric212/BT2-Recomp
   source: oric212/BT2-Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/RipeStore/ARMSX2/releases/tag/com.nanodata.armsx2-nightly-1.0.4-20251108-0909
 activity:
-  lastSynchronized: '2026-11-15T01:55:49.723Z'
+  lastSynchronized: '2026-12-16T01:11:36.716Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f6a077d482db801a97e88704c39a8550fd8abb200875c76b5d85afce666cd22"
-    releasesEtag: W/"4d947af9b156be4947d80cdb3d227b1d277c9ea68bfb168c78a76b75657a1036"
+    repoEtag: W/"9d20ed92a9448c27f9598c4e730d08288cf7a51e00c49bf05422d814557860c9"
+    releasesEtag: W/"9642233e1e186e9d7541757011fc946f1e9d830721a16b94229cf9314069f64a"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100
