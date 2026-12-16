@@ -1,0 +1,16 @@
+{
+  "repository": "khalilxmodz-stack/Play-ARM32-Enhanced-Edition",
+  "repositoryId": "1498547158",
+  "url": "https://github.com/khalilxmodz-stack/Play-ARM32-Enhanced-Edition",
+  "description": "An open-source Play! emulator port for 32-bit ARM Android devices. Focused on optimizing PlayStation 2 CPU, graphics, and memory emulation with ARMv7, NEON, and JIT techniques to improve performance, reduce resource usage, expand game compatibility, and deliver a stable, efficient native Android experience through targeted engineering and testing.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-16T01:34:40.756Z",
+  "checkedAt": "2026-12-16T01:34:40.756Z"
+}
