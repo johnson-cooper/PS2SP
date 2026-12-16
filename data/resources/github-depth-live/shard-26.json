@@ -693,6 +693,19 @@
         ]
       },
       {
+        "name": "anvantu2-create/pcsx2_patches — branch: main",
+        "url": "https://github.com/anvantu2-create/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "anvantu2-create/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
         "name": "AppMana/pcsx2-web — branch: flathub-manualdispatch",
         "url": "https://github.com/AppMana/pcsx2-web/tree/flathub-manualdispatch",
         "keywords": [
@@ -872,6 +885,19 @@
           "repository",
           "bignaux/ps2mcfs",
           "master"
+        ]
+      },
+      {
+        "name": "bigol83/pcsx2_patches — branch: patch-2",
+        "url": "https://github.com/bigol83/pcsx2_patches/tree/patch-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bigol83/pcsx2_patches",
+          "patch-2"
         ]
       },
       {
@@ -5968,6 +5994,32 @@
           "repository",
           "NathanNeurotic/ps2-SDL",
           "master"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers — branch: claude-audit-findings",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude-audit-findings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/PS2-Servers",
+          "claude-audit-findings"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers — branch: claude/project-thread-rp7eo8",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-rp7eo8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-rp7eo8"
         ]
       },
       {
@@ -83820,6 +83872,756 @@
           "NathanNeurotic/POPSLoader",
           "research/original-wiki-postmerge-audit-20261010",
           "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@agent/fix-smbv1-create-writes-180 — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/agent/fix-smbv1-create-writes-180/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "agent/fix-smbv1-create-writes-180",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@agent/fix-smbv1-create-writes-180 — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/agent/fix-smbv1-create-writes-180/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "agent/fix-smbv1-create-writes-180",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@audit/codex-findings-2026-11-17 — tests/fixtures/ra_hash",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/audit/codex-findings-2026-11-17/tests/fixtures/ra_hash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "audit/codex-findings-2026-11-17",
+          "tests/fixtures/ra_hash"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@audit/codex-findings-2026-11-17 — tools",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/audit/codex-findings-2026-11-17/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "audit/codex-findings-2026-11-17",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@backup/edge-flag-exposure-139 — packaging/systemd",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/backup/edge-flag-exposure-139/packaging/systemd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "backup/edge-flag-exposure-139",
+          "packaging/systemd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@backup/main-before-141 — tools",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/backup/main-before-141/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "backup/main-before-141",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@backup/protocol-mode-selector-142 — packaging/systemd",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/backup/protocol-mode-selector-142/packaging/systemd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "backup/protocol-mode-selector-142",
+          "packaging/systemd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@chore/coderabbit-review-config — tools",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/chore/coderabbit-review-config/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "chore/coderabbit-review-config",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@chore/release-v0.5.1 — packaging/docker",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/chore/release-v0.5.1/packaging/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "chore/release-v0.5.1",
+          "packaging/docker"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@chore/rename-folder-to-portable — packaging/systemd",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/chore/rename-folder-to-portable/packaging/systemd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "chore/rename-folder-to-portable",
+          "packaging/systemd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@ci/bump-actions-sha-pinned — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/ci/bump-actions-sha-pinned/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "ci/bump-actions-sha-pinned",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@ci/bump-actions-sha-pinned — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/ci/bump-actions-sha-pinned/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "ci/bump-actions-sha-pinned",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/codebase-audit-docs-f488da — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/codebase-audit-docs-f488da/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/codebase-audit-docs-f488da",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/codebase-audit-docs-f488da — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/codebase-audit-docs-f488da/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/codebase-audit-docs-f488da",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-08o4y0 — packaging/docker",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-08o4y0/packaging/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-08o4y0",
+          "packaging/docker"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-1bkzzk — packaging/systemd",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-1bkzzk/packaging/systemd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-1bkzzk",
+          "packaging/systemd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-2ppsck — tests/fixtures/ra_hash",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-2ppsck/tests/fixtures/ra_hash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-2ppsck",
+          "tests/fixtures/ra_hash"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-2ppsck — tools",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-2ppsck/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-2ppsck",
+          "tools"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-6oh152 — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-6oh152/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-6oh152",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-6oh152 — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-6oh152/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-6oh152",
+          "smbv1_server"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-6roizs — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-6roizs/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-6roizs",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-6roizs — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-6roizs/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-6roizs",
+          "smbv1_server"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-9p12x8 — android/app/src/main/cpp",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-9p12x8/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-9p12x8",
+          "android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-bh9bjg — packaging/docker",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-bh9bjg/packaging/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-bh9bjg",
+          "packaging/docker"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-emdis8 — tests/fixtures/cd_chd",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-emdis8/tests/fixtures/cd_chd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-emdis8",
+          "tests/fixtures/cd_chd"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-gcezzl — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-gcezzl/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-gcezzl",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-gcezzl — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-gcezzl/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-gcezzl",
+          "smbv1_server"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-jlh55y — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-jlh55y/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-jlh55y",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-jlh55y — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-jlh55y/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-jlh55y",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-jlh55y — packaging/openrc",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-jlh55y/packaging/openrc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-jlh55y",
+          "packaging/openrc"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-nviy6c — android",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-nviy6c/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-nviy6c",
+          "android"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-nviy6c — android/app",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-nviy6c/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-nviy6c",
+          "android/app"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-ohizko — packaging/docker",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-ohizko/packaging/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-ohizko",
+          "packaging/docker"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-sgw31r — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-sgw31r/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-sgw31r",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-sgw31r — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-sgw31r/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-sgw31r",
+          "smbv1_server"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-vv3a2m-view — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-vv3a2m-view/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-vv3a2m-view",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-vv3a2m-view — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-vv3a2m-view/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-vv3a2m-view",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-vv3a2m-view — packaging/openrc",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-vv3a2m-view/packaging/openrc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-vv3a2m-view",
+          "packaging/openrc"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-y8i8rk — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-y8i8rk/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-y8i8rk",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-y8i8rk — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-y8i8rk/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-y8i8rk",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-y8i8rk — packaging/openrc",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-y8i8rk/packaging/openrc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-y8i8rk",
+          "packaging/openrc"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-zwf1j7 — android",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-zwf1j7/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-zwf1j7",
+          "android"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/project-thread-zwf1j7 — android/app",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/project-thread-zwf1j7/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/project-thread-zwf1j7",
+          "android/app"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@claude/ps2servers-v1.0.3-179640864819602 — native/ps2servers-edge/internal/compression/testdata",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/claude/ps2servers-v1.0.3-179640864819602/native/ps2servers-edge/internal/compression/testdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "claude/ps2servers-v1.0.3-179640864819602",
+          "native/ps2servers-edge/internal/compression/testdata"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/library-recursive-index — conformance",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/library-recursive-index/conformance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/library-recursive-index",
+          "conformance"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/library-recursive-index — native/ps2servers-edge",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/library-recursive-index/native/ps2servers-edge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/library-recursive-index",
+          "native/ps2servers-edge"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/neutrino-smb-nightly — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/neutrino-smb-nightly/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/neutrino-smb-nightly",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/neutrino-smb-nightly — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/neutrino-smb-nightly/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/neutrino-smb-nightly",
+          "smbv1_server"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/ra-bounded-submissions — conformance/ra_dependency",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/ra-bounded-submissions/conformance/ra_dependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/ra-bounded-submissions",
+          "conformance/ra_dependency"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/PS2-Servers@codex/ra-bounded-submissions — smbv1_server",
+        "url": "https://github.com/NathanNeurotic/PS2-Servers/tree/codex/ra-bounded-submissions/smbv1_server",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/PS2-Servers",
+          "codex/ra-bounded-submissions",
+          "smbv1_server"
         ]
       },
       {
