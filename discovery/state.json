@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-16T01:34:40.756Z"
+        "lastScannedAt": "2026-12-16T12:53:56.132Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-16T01:34:40.756Z",
-    "finishedAt": "2026-12-16T01:36:59.944Z",
+    "startedAt": "2026-12-16T12:53:56.132Z",
+    "finishedAt": "2026-12-16T12:56:12.568Z",
     "requests": 350,
-    "searchRequests": 15,
-    "published": 9,
-    "queued": 5,
-    "ignored": 127,
+    "searchRequests": 14,
+    "published": 18,
+    "queued": 15,
+    "ignored": 116,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8935,7 +8935,17 @@
       "pairomaniac/udpfsd-launcher",
       "nyathea/ouncesx2",
       "gamegeek720/riptopl",
-      "pepecobain/ouncesx2"
+      "pepecobain/ouncesx2",
+      "eggns12345678910-collab/butterscotch",
+      "se7ensecrets/decompdecomp",
+      "kvelisl/disclab",
+      "robinl-sys/half-life-nintendo-64-port",
+      "humbertodias/macondo",
+      "ayarem21/nfs-mw-2005-ps2-to-pc-windows",
+      "savittar-rei66/ps2-recompiler-studio",
+      "siege97/ratmosphere-ps2",
+      "nerdalertlolz/star-nx",
+      "xneo92x/thief-ps2"
     ]
   }
 }

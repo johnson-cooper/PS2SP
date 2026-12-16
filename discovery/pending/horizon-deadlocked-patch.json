@@ -1,0 +1,16 @@
+{
+  "repository": "Horizon-Private-Server/horizon-deadlocked-patch",
+  "repositoryId": "456674307",
+  "url": "https://github.com/Horizon-Private-Server/horizon-deadlocked-patch",
+  "description": "Patches applied to all Deadlocked PS2 clients connecting to the Horizon private server.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README contains PS2 development/toolchain evidence"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-16T12:53:56.132Z",
+  "checkedAt": "2026-12-16T12:53:56.132Z"
+}

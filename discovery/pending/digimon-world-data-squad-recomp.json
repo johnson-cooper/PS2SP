@@ -1,0 +1,16 @@
+{
+  "repository": "YtaloAzeredo/digimon-world-data-squad-recomp",
+  "repositoryId": "1497940807",
+  "url": "https://github.com/YtaloAzeredo/digimon-world-data-squad-recomp",
+  "description": "Port nativo do Digimon World Data Squad (PS2) para macOS por recompilação estática",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-16T12:53:56.132Z",
+  "checkedAt": "2026-12-16T12:53:56.132Z"
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "ps2max32/mxboot",
+  "repositoryId": "1451845093",
+  "url": "https://github.com/ps2max32/mxboot",
+  "description": "mxboot: a PS2 memory card boot program in its own MXBOOT/ directory (a system update KELF that starts the ELF its config names), with its installer; built with LLVM on maxsdk",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README contains PS2 development/toolchain evidence"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-16T12:53:56.132Z",
+  "checkedAt": "2026-12-16T12:53:56.132Z"
+}
