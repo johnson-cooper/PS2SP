@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-09T08:11:08Z'
   url: 'https://github.com/MatthewBlenk/bully-ps2-16x10/releases/tag/revision-4'
 activity:
-  lastSynchronized: '2026-11-13T16:24:12.052Z'
+  lastSynchronized: '2026-12-17T16:35:02.137Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c62dfb684860b1a50af823cd79a3ae3807259a899d9adc2a8a51707975e2390"
-    releasesEtag: W/"649c6a977391b54084c4b51082f6216ad3c46416822cab7f991484ecbbe3ecb2"
+    repoEtag: W/"9288fc7fa5428b280240965d30b50b7a32abc5729608e874c8d1ba34a6b896fa"
+    releasesEtag: W/"32203b2ce5f4b5a0a351cfd60f5e8c818b8771ba6c94a7f9b35c9b480bb17c13"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

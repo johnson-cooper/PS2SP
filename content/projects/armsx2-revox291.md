@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-29T08:44:02Z'
   url: 'https://github.com/revox291/ARMSX2/releases/tag/nightly-20260829'
 activity:
-  lastSynchronized: '2026-11-13T16:24:04.581Z'
+  lastSynchronized: '2026-12-17T16:34:55.219Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dc8b90705811036d4862abbf23880fa77e9a0a1acac18dc245902275a85f6543"
-    releasesEtag: W/"f40a685a008b2df822deae09345c845708114b509bca40ad2d652d8653a56b3b"
+    repoEtag: W/"ccaaa74f727e509fef524ddc398b07033ef4f09097342a69e546a120327c0b9c"
+    releasesEtag: W/"c0b3b843f6d7f525fe8a792f2e9f781895e091dc8cb1f6ed54bc9f12982b5136"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

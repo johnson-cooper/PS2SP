@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/sync-on-luma/PS2-widescreen-cheats/releases/tag/zip'
 activity:
   lastChecked: '2026-09-29T00:27:31.889Z'
-  lastSynchronized: '2026-11-13T16:26:39.989Z'
+  lastSynchronized: '2026-12-17T16:37:31.927Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c0854c77d5d3ec656c10d0ccad71e64314f5ae99e55d3b515509dbe96ad02d4c"
-    releasesEtag: W/"1bf33bb7e5b474769f66bab3213307721dbf96d6449166eb14a994c44be25ba3"
+    repoEtag: W/"975ae10b0eca4f2728db0b3be0a1c7d3a0288462641773b9e0241bd7ddef2394"
+    releasesEtag: W/"c78f39928e93bf54e6a6b699ee0d31b84c86a61638b0495ab5b1ce64acbce2cb"
 discovery:
   method: github-search
   confidence: 100

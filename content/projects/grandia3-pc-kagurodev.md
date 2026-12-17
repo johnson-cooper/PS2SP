@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T14:21:44.584Z'
+  lastSynchronized: '2026-12-17T16:35:33.539Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"98a12c38fcd78a434d5576ce7d39156df99fbb79e618686898b37d37eea19926"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:GranasSabre/Grandia3-OpenSkies'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: GranasSabre/Grandia3-OpenSkies
   source: GranasSabre/Grandia3-OpenSkies
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

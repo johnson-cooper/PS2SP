@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-12T11:56:56Z'
+  lastCommit: '2026-12-11T22:56:25Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:27:10.150Z'
+  lastSynchronized: '2026-12-17T16:37:59.713Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"36fee83495b091082cef4e64c166e49108a37e895932d3fdd7afc9dccdb6e1e4"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"37e5d1a3a84f71b024e56c89b0572036d1b3b73f6aef0645df61dc59f3d57bd4"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:OpenRAC/rac4-decomp'
   confidence: 100

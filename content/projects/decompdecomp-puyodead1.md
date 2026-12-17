@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-13T03:35:32Z'
+  lastCommit: '2026-12-14T05:44:29Z'
 latestRelease:
-  tag: v1.0.9-alpha.4+puyo.46
-  name: v1.0.9-alpha.4+puyo.46
-  publishedAt: '2026-11-10T17:51:46Z'
+  tag: v1.0.11-alpha.2+puyo.1
+  name: v1.0.11-alpha.2+puyo.1
+  publishedAt: '2026-12-10T19:14:27Z'
   url: >-
-    https://github.com/Puyodead1/decompdecomp/releases/tag/v1.0.9-alpha.4%2Bpuyo.46
+    https://github.com/Puyodead1/decompdecomp/releases/tag/v1.0.11-alpha.2%2Bpuyo.1
 activity:
-  lastSynchronized: '2026-11-13T16:24:26.482Z'
+  lastSynchronized: '2026-12-17T16:35:14.691Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4ca3886b646bd6298024370df26530e92f1e0ddc0a948468e766ca480aa22b93"
-    releasesEtag: W/"210761e6f7deecbbc077bb1e517e84dc6c4c4d606e0e2ba8ef4a00263a1fdc2c"
+    repoEtag: W/"aa070a148a8654845c899e0d763b9dc17c413f077517a4715f5480b32275f801"
+    releasesEtag: W/"545419b70425298513086a8d0b55c0c92415e08b03765f4a9eab1e2dbc5666ee"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

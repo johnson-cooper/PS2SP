@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/omarmendozaaa/emuhub'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-18T00:51:35Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.2.1
+  name: EmuHub v0.2.1
+  publishedAt: '2026-11-18T00:53:51Z'
+  url: 'https://github.com/omarmendozaaa/emuhub/releases/tag/v0.2.1'
 activity:
   lastChecked: '2026-11-18T03:52:09.394Z'
+  lastSynchronized: '2026-12-17T16:35:18.621Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"039abefe496696d49cb1fad20a54edd2d323002ae55509bb448ace29fd1cbfe4"
+    releasesEtag: W/"d5b81524f1058bae41aac945c826be5710520fcc9e238d2407d1b9c2f8095836"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

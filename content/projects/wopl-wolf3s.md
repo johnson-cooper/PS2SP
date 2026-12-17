@@ -13,26 +13,26 @@ license: AFL-3.0
 homepage: 'https://www.psx-place.com/resources/poc-unofficial-open-ps2-loader-uopl.1523/'
 source:
   provider: github
-  repository: Wolf3s/wOPL
+  repository: Wolf3s/aOPL
   repositoryId: '1176939580'
 repository:
   archived: false
   defaultBranch: wOPL-base
   stars: 3
   forks: 0
-  lastCommit: '2026-08-03T10:07:17Z'
+  lastCommit: '2026-12-16T02:55:33Z'
 latestRelease:
   tag: latest
-  name: Latest beta - Double Unofficial OPL v1.2-beta-466
+  name: Latest beta - Double Unofficial OPL v1.2-beta-471
   publishedAt: '2026-08-03T10:07:21Z'
-  url: 'https://github.com/Wolf3s/wOPL/releases/tag/latest'
+  url: 'https://github.com/Wolf3s/aOPL/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-13T16:27:27.368Z'
+  lastSynchronized: '2026-12-17T16:38:20.024Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2ab07128b352cd38c9979e34b6abd3f1180589d2c8f21d860dcea7f7ea74b9f"
-    releasesEtag: W/"91fe0d664fe6d94bc40f42388d347a9b67cf249f980d5aea75dd9178e7db884a"
+    repoEtag: W/"668438a1c3ce21d0f775b3d8496e817529c54217246f3c3e7f70faa6c57b7ebd"
+    releasesEtag: W/"ee10304e58445827a70bd39ead79ebfb86e2bf25d52c7830b4397713e245db0b"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

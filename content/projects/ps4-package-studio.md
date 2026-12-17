@@ -19,19 +19,23 @@ source:
   url: 'https://github.com/Laudadio93/ps4-package-studio'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-19T20:43:00Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.0
+  name: PS4 Package Studio for Windows
+  publishedAt: '2026-11-19T20:41:59Z'
+  url: 'https://github.com/Laudadio93/ps4-package-studio/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-19T20:58:49.736Z'
+  lastSynchronized: '2026-12-17T16:37:52.365Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5e66256ce3abac876efd6b57f1de751b2f65b2ddc84c330bfba9e03cc78af38d"
+    releasesEtag: W/"31b1110ce0d2046134a03b8dde4b7b853a0ce94d9713596f68cb03ed5fed546d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -44,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

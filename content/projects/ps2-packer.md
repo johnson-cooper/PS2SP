@@ -21,7 +21,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 83
-  forks: 35
+  forks: 34
   lastCommit: '2026-10-08T12:30:01Z'
 latestRelease:
   tag: 1.1.0
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2-packer/releases/tag/1.1.0'
 activity:
   lastChecked: '2026-09-29T00:27:09.228Z'
-  lastSynchronized: '2026-11-13T16:26:32.345Z'
+  lastSynchronized: '2026-12-17T16:37:23.163Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"abf74209d55ed9aa0fe958a3dada8371fd543fbcfdffa94c1b4e02f04d15b33c"
-    releasesEtag: W/"fdb05b06d534666aaf1c5af130ef4efdabab76132f47381500b5b78c105932ff"
+    repoEtag: W/"8f3ccd143379e407fddb61dda9bc80c0ff3cf44aae9854ee2eee6c30051e7851"
+    releasesEtag: W/"caffa2986e73356283c3891f2a96382789b1b3e87d3e9cd669741213966fba48"
 discovery:
   method: curated
   confidence: 100

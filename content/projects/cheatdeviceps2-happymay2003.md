@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:24:17.637Z'
+  lastSynchronized: '2026-12-17T16:35:07.294Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"762f8b77de17b393b6ff544523cdb1a4461cd9da2828dcac7fa588fd47577500"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"b4324509f7283f7649a4c7a3ecd46119ea329e69e6fcc2f8255f613da3525db6"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:israpps/CheatDevicePS2'
   confidence: 100

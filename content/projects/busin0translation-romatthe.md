@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:24:13.399Z'
+  lastSynchronized: '2026-12-17T16:35:03.262Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6c1c50c5caa2b421a061ab48ac448eab870537b7621f937bd60fb7f9e66108a"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"bd7ee38f76670567aee91818d2eb1f6cf4310f826d33442813549fc0f7c79a1c"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:Fabulu/Busin0Translation'
   confidence: 100

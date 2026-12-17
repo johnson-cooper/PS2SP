@@ -21,16 +21,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-09T20:32:55Z'
+  lastCommit: '2026-12-16T21:28:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0-rc1
+  name: Hokuto no Ken (PS2) - English RC1
+  publishedAt: '2026-12-16T21:16:11Z'
+  url: >-
+    https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-17T16:35:40.521Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"09850ca806d8e6a9dc146a23fb2a0d10395d694205afea8e65290aa36727e594"
+    releasesEtag: W/"7c0f00de1e3efe90ad34d23ce28ff9c7ce2640ce42735d4a5a7511905e1589d3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -42,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

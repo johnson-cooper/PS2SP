@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2023-07-30T22:03:25Z'
   url: 'https://github.com/xTVaser/jak-project/releases/tag/v0.3.7'
 activity:
-  lastSynchronized: '2026-11-13T16:25:04.501Z'
+  lastSynchronized: '2026-12-17T16:35:53.265Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"12adc13f37264169fcbc104ec43bed8531c3e2d7107161dcda6c2a1f08782f83"
-    releasesEtag: W/"266be928988f5343f149ba55be158e0e0fe04326dd0eb0c5b2004010fe8a49de"
+    repoEtag: W/"e0a0b8b801a81f1489d5e9b092ae75e0700adecf7751b471b2c1790206d6ad38"
+    releasesEtag: W/"0a733a1477f5af74cb09c03baa90cc86d9f6489072692e8959a4cf9e5630522f"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

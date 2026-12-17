@@ -25,7 +25,7 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-10-26T09:38:22Z'
+  lastCommit: '2026-12-08T12:25:35Z'
 latestRelease:
   tag: v28-meter-economy
   name: 'v28 - ki, the combat windows, effects and the match clock'
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/Saupernova13/pcsx2-bt3-60fps/releases/tag/v28-meter-economy
 activity:
   lastChecked: '2026-09-29T16:39:19.086Z'
-  lastSynchronized: '2026-11-13T16:25:47.513Z'
+  lastSynchronized: '2026-12-17T16:36:34.356Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"30975563226eadf7a85cd0cd8074eefd904c1140141274da4acb83e25581d511"
-    releasesEtag: W/"bd6acdabdfcfc12d1a648227d1d759100ee98bb1910036ce0aa624b4304dc122"
+    repoEtag: W/"777a9c988d40a015859a908eb93d26ec94ca6444168315b3a8911fb01e2bada2"
+    releasesEtag: W/"7583a32d5115aa06c397f5fddc70bfd38055f4d1dc9128c5e095f339bf23399c"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

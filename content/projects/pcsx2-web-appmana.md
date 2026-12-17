@@ -13,7 +13,7 @@ license: GPL-3.0
 homepage: 'https://pcsx2.net'
 source:
   provider: github
-  repository: AppMana/pcsx2-web
+  repository: AppMana/forks-pcsx2-web
   repositoryId: '1354097606'
 repository:
   archived: false
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:26:05.909Z'
+  lastSynchronized: '2026-12-17T16:36:52.406Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a9b7c4cfa800d6469755f3a8ac4e5c45c30e245694ecea58c2f187f0e647be5d"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"73c8d27170357660acdd1fcf1c485a813b8ddcd26a47e7732d8a02cd95add01a"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -23,21 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: port/halo-ce-universal-remake
-  stars: 3
+  stars: 2
   forks: 0
-  lastCommit: '2026-11-12T01:06:40Z'
+  lastCommit: '2026-12-02T00:45:41Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:24:48.579Z'
+  lastSynchronized: '2026-12-17T16:35:37.911Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7bb27727126bab73b09c2e32eabac890791c7847affdc3dcc81d377d3e3611a6"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"5bedb445ce9d536b433b429d8eaf22abbecbf40d8a140067e8f4333e39273ee0"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

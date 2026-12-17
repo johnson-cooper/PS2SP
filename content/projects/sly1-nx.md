@@ -14,8 +14,8 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
-homepage: null
+license: CC0-1.0
+homepage: 'https://discord.gg/58HZCCvxHh'
 source:
   provider: github
   repository: SlyC00per/sly1-nx
@@ -23,19 +23,23 @@ source:
   url: 'https://github.com/SlyC00per/sly1-nx'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-04T01:03:00Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.0
+  name: sly1-nx 1.0.0
+  publishedAt: '2026-11-26T02:39:14Z'
+  url: 'https://github.com/SlyC00per/sly1-nx/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
+  lastSynchronized: '2026-12-17T16:38:06.807Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3e532bd7c7581a3556c2e5c3104a7f04b9ef8ffc96713d4ca2bf1b94b06e212a"
+    releasesEtag: W/"e19c4b43ce984af8a812b2877c15b6571b6bac4c7855e8a63c6dc40b586a5b96"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70
@@ -48,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-01T02:34:11Z'
+  lastCommit: '2026-12-11T15:50:40Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-17T16:38:17.843Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"412943cc059e50d4937a00b06473f19f3793a99ca014729313436d29f9743b47"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:ppeltriaux/virtua-racing-extended'
   confidence: 95
@@ -50,5 +53,4 @@ relationships:
   forkOf: ppeltriaux/virtua-racing-extended
   source: ppeltriaux/virtua-racing-extended
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

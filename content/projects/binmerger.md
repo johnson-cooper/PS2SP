@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 13
+  stars: 14
   forks: 1
   lastCommit: '2024-05-24T14:40:42Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-09-21T18:41:00Z'
   url: 'https://github.com/israpps/BinMerger/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-11-13T16:24:11.386Z'
+  lastSynchronized: '2026-12-17T16:35:01.503Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"321edecdbee08c351ea2e1de0ab447b18766d093bcaad0a5a52047aad0242782"
-    releasesEtag: W/"c317ef71e7aeac2547bb31ac3c7e758390cc90cc8f1dc766c633f1217fb91e04"
+    repoEtag: W/"a64ec234407e3a934d558556e62cfec9ecce73a1d8cff60fd323340f2d79489b"
+    releasesEtag: W/"8c68a444bab7112c942edba43afaff873f13984224909d1e109b1ca79b130173"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

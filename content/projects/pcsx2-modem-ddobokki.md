@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-05-24T15:11:15Z'
   url: 'https://github.com/ddobokki/pcsx2_modem/releases/tag/pcsx2_modem_v1.0.2'
 activity:
-  lastSynchronized: '2026-11-13T16:25:54.182Z'
+  lastSynchronized: '2026-12-17T16:36:39.784Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"50a79d8de52a01fdcef143367aa16b4b33c4112fce7c11f656dbf93f466c11b6"
-    releasesEtag: W/"f8afef6828758a597157dcfcee9d02b3414527d7412e92afd70bc32c288a638d"
+    repoEtag: W/"db0f62ea84e86925c4713a2784034a9736af59ee7d5ecca6ceaef106e86c033d"
+    releasesEtag: W/"d34b61cf4a7bb211a08c20031611b414b852287d2eece8bc24ad5602d4022d9d"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

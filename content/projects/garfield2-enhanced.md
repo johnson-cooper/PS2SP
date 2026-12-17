@@ -12,7 +12,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/farmarcs/Garfield2-Enhanced'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-01T05:10:40Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0-beta.1
+  name: Garfield 2 — Enhanced & Reimagined | World Expansion VI v1.0-beta.1
+  publishedAt: '2026-12-01T05:09:31Z'
+  url: 'https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
+  lastSynchronized: '2026-12-17T16:35:28.963Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a1bb907b87574a2b6f4d24672055184cc69ea6acbf89cd6b0e0120692c4dc6c5"
+    releasesEtag: W/"67cb671ddbc9caab2bf223ef3185d94b4a0fbe7c7d722a72b50468c802026c03"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

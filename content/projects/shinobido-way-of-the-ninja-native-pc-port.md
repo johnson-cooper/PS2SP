@@ -29,19 +29,24 @@ source:
   url: 'https://github.com/umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
-  forks: 0
-  lastCommit: null
+  defaultBranch: main
+  stars: 13
+  forks: 1
+  lastCommit: '2026-11-17T22:39:21Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: 1.6.29
+  name: 1.6.29
+  publishedAt: '2026-11-17T22:39:21Z'
+  url: >-
+    https://github.com/umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port/releases/tag/1.6.29
 activity:
   lastChecked: '2026-11-17T22:40:05.664Z'
+  lastSynchronized: '2026-12-17T16:38:05.527Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d2dbf9e9981c686faa791894af7b0cac1ad7609e94c9ee9ebe9518ee0b1144d3"
+    releasesEtag: W/"80b59cc11862dd0f31bb5df6cee1d94bf519ea6ee534687009af47d0b2fcc7fa"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -54,5 +59,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

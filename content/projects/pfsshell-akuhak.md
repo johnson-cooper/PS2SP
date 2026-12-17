@@ -21,19 +21,19 @@ repository:
   defaultBranch: master
   stars: 2
   forks: 1
-  lastCommit: '2026-08-31T21:07:50Z'
+  lastCommit: '2026-12-15T17:54:55Z'
 latestRelease:
   tag: latest
   name: Latest development builds
   publishedAt: '2026-08-23T08:23:50Z'
   url: 'https://github.com/AKuHAK/pfsshell/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-13T16:26:10.472Z'
+  lastSynchronized: '2026-12-17T16:36:56.279Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d83960602d53257ce1f6e10a6e9dc6dbf234e4c71041a5a508559fedc4b9717d"
-    releasesEtag: W/"3283eb2d9a1eb2e862e4cc15d0ae4d3b1f5daec27dd40bdc2dd4782a47c6db44"
+    repoEtag: W/"befa7c78772454e6d8dd457d6943245f740062c8e5ea214e104d4d2925c8b5ed"
+    releasesEtag: W/"e92dd5d3246595db035b26b8c94b292ece3c9e2fdfd8d1dd0e5d6922224b9e95"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

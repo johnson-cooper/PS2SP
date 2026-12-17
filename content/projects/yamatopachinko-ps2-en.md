@@ -26,9 +26,12 @@ latestRelease:
   publishedAt: '2026-12-08T05:25:44Z'
   url: 'https://github.com/shadwolf-labs/yamatopachinko-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-08T08:36:21.177Z'
+  lastSynchronized: '2026-12-17T16:38:21.179Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e5d50339f454d63da12e3b42fdcb675a880883d50047d69ccf36de4d8a538488"
+    releasesEtag: W/"7a7e7dc79a55372ebfc55bdb4e041f9b30b97e5ac008437c99ef62a27d267a8e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

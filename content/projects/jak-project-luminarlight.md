@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2023-04-01T14:29:55Z'
   url: 'https://github.com/LuminarLight/jak-project/releases/tag/funi-2023-v0.1.0'
 activity:
-  lastSynchronized: '2026-11-13T16:24:57.861Z'
+  lastSynchronized: '2026-12-17T16:35:47.593Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e39963b544ad32cd68e0ab28067341f10a523d2721497a62692695a29dbc4fe"
-    releasesEtag: W/"9fa71af82597afb0733a6c7eb509963fafc241f5d2ea801d5196d826009bf80b"
+    repoEtag: W/"9b0abdb4fe8084a4b8f33447a3cf80247565325e220ca78f174a697b43643ce1"
+    releasesEtag: W/"7fe9c7a5ea32e0590dca91c93196dffccdb8e95f7eaf5023ea178aa46b16001e"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

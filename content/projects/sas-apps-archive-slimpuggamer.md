@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-13T16:27:12.380Z'
+  lastSynchronized: '2026-12-17T16:38:03.618Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd8995d49724cbc135241b69750ef28ef9f2b4b4a03ab83d134f4e67b0faf0c9"
-    releasesEtag: '"c860a5f2100fe46f5711e544746ea011128e29c67c3451c8240bf64027fba2bd"'
+    repoEtag: W/"2efda3c8758e8f46ac919d5a36ea50fa68998d64911c34c2b57aaee6ab130dc3"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:ps2wiki/sas-apps-archive'
   confidence: 95

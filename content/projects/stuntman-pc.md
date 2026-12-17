@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 28
+  stars: 36
   forks: 1
   lastCommit: '2026-11-07T21:55:47Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/LAB0ULANGE/stuntman-pc/releases/tag/v0.2.0-alpha'
 activity:
   lastChecked: '2026-10-29T22:00:32.843Z'
-  lastSynchronized: '2026-11-13T16:27:18.442Z'
+  lastSynchronized: '2026-12-17T16:38:10.456Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f8e9bbb0f581e38b6caa7d39c685cd53304f76a992d94e23f18d46673b43f9a7"
-    releasesEtag: W/"146a948f342afd3d150152be54703e45195f1b24b47503be7fc369aee7d4d170"
+    repoEtag: W/"e3bce912b8bf3f0554cebe99685328f892547005b3c7894c2d76567ac2794f9a"
+    releasesEtag: W/"d585495fb631d21e81c7e869cd03ff71b192118b183e287751dc2fa4ff5ac078"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

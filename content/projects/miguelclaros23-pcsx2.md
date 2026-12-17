@@ -21,16 +21,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-27T17:36:33Z'
+  lastCommit: '2026-12-04T07:55:23Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-27T22:57:23.095Z'
+  lastSynchronized: '2026-12-17T16:36:05.485Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b37bb585dad1626954fdc19abd1a334fdfb00dd4c9a6c38f8d1d7342675b610a"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

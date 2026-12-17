@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-14T14:54:29Z'
   url: 'https://github.com/jrodales-dev/PS2Recomp/releases/tag/assets-v1'
 activity:
-  lastSynchronized: '2026-11-13T16:26:45.842Z'
+  lastSynchronized: '2026-12-17T16:37:37.880Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c82b25a9b018d77ced531674fc3e86a883e61e88c44992cd4b05304fd7f9693a"
-    releasesEtag: W/"868df5120cbce14a6286dd4e1c1443e0b18c4f2947b757760e6c221e5c1c33b9"
+    repoEtag: W/"663df19ed891bbbafbd71392136c82d0e4da2d8ffd7b8714335171f817f82c47"
+    releasesEtag: W/"cce5b3bbb918a1d9fef330248492bb9d2646fb9a88bdb022a314a7a278a9a16d"
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-12T05:43:37Z'
   url: 'https://github.com/L10N37/PS2-HDD-Manager/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-11-13T16:26:28.246Z'
+  lastSynchronized: '2026-12-17T16:37:19.474Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"244414bac0249d675d3bfe5ebef94b13cd41b735e2b29f2e722474568f57dad5"
-    releasesEtag: W/"23fa7a51ef567b223e9c0e446d9f8f6f70515ec464d55d430a50ea0159379c9f"
+    repoEtag: W/"9a9e1359867cf7701ea2178f423e0fc0d477b26ef0639740e6dfeaae620648e7"
+    releasesEtag: W/"df702f1a65c5ed7aa76e06e40ca43d33fee58e577be4ecbdc13ce12428c258ca"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

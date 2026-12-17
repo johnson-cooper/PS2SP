@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2023-01-12T21:26:47Z'
   url: 'https://github.com/ahmedmoselhi/HDL-Batch-installer/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-11-13T16:24:50.168Z'
+  lastSynchronized: '2026-12-17T16:35:39.241Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df34d5dde9fee19b7e79fc47ff8a65626ad706d8d045c8abbdb6d390ab56c8ea"
-    releasesEtag: W/"2cbb1859340fb215b557377ef6d062dc23b3f2a607a78e10bb04a3cad2f6f470"
+    repoEtag: W/"506f3ee755d77a52ef1e72e5f2a585efcee3139bad1d700cc97fdffbf9cbc198"
+    releasesEtag: W/"306dca149aeed18d2ec5fce9e3f8ab1d78405a9185431cc0d76d9381f5fd087c"
 discovery:
   method: 'fork-network:israpps/HDL-Batch-installer'
   confidence: 95

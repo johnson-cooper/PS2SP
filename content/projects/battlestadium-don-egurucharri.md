@@ -34,9 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T17:59:08.973Z'
+  lastSynchronized: '2026-12-17T16:35:00.828Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e1ae316f02efdeb8acde87895e063ff8e83dfe4a7383a2c054aad684debe0328"
+    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
 discovery:
   method: 'fork-network:dvilelaf/battlestadium-don'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: dvilelaf/battlestadium-don
   source: dvilelaf/battlestadium-don
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

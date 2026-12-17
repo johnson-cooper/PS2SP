@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-10-24T15:23:56Z'
   url: 'https://github.com/Killertamagotchi/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-13T16:25:28.118Z'
+  lastSynchronized: '2026-12-17T16:36:15.981Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"421dd58b8af481547d18d794fc0aedba721352ae6f0b2d12ed82f24ff91a0919"
-    releasesEtag: W/"952153c3097124343e5095b7d2f6d4e367d601f84f5b54272f79be3eaf619fb2"
+    repoEtag: W/"470069d762e04daf3873fd9fcb78227039c568077f71ea9a4783559b79a3ba1a"
+    releasesEtag: W/"ef9e072e5c0eca264faab764060cd2d90f5d73fd63560b8e150115655b386f60"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

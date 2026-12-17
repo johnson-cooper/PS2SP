@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-03T04:41:22Z'
   url: 'https://github.com/SlimDread/pcsx2-reliquary/releases/tag/v0.0.2'
 activity:
-  lastSynchronized: '2026-11-13T16:26:02.508Z'
+  lastSynchronized: '2026-12-17T16:36:47.178Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"234c9c98564448a6c3d2baad21d0e7245dd3954cd6078ae27fac99dc6002cd63"
-    releasesEtag: W/"cd6f301a9fbfd8a7c0426f706f06e74a5bc9e347e027b0599721024094244663"
+    repoEtag: W/"f80c029f2e4da91306cbe285e3e2660482ad7d7573fadae71c892f7fd909aa88"
+    releasesEtag: W/"8d1f94a8f9a629fb9701ca4d504a2be82088ca136abe6863e47c2d112ed166e4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

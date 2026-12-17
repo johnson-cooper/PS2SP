@@ -24,7 +24,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-10T16:00:29Z'
+  lastCommit: '2026-11-17T08:37:00Z'
 latestRelease:
   tag: v0.8.0
   name: Sunrise World War English v0.8.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/retro-trans/Sunrise-World-War/releases/tag/v0.8.0'
 activity:
   lastChecked: '2026-11-10T17:18:05.976Z'
-  lastSynchronized: '2026-11-13T16:27:19.157Z'
+  lastSynchronized: '2026-12-17T16:38:11.083Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c6a48b0adccca74d08e92e3f626005251b2305fcf7778a6f215f564899880b4"
-    releasesEtag: W/"5876b0868aba9f0a80ce4315a1e012f4801a9678e9a0d14d4915154cf56db648"
+    repoEtag: W/"1ddee20c07420f04f45730a71a784a2226d0cec12e1b3ce534dfdde5bc3d88a2"
+    releasesEtag: W/"f77b204c190af74618f350b4627b167ff6eb371aecc181a9f9d1aaab26bc3a53"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
