@@ -1,0 +1,16 @@
+{
+  "repository": "kirillginko/OpenWRCEvolved",
+  "repositoryId": "1500895203",
+  "url": "https://github.com/kirillginko/OpenWRCEvolved",
+  "description": "Native recompile of Wrc Evolved (Ps2)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-17T16:57:04.248Z",
+  "checkedAt": "2026-12-17T16:57:04.248Z"
+}

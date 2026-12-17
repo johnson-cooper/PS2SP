@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-17T10:34:34.474Z"
+        "lastScannedAt": "2026-12-17T16:57:04.248Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-17T10:34:34.474Z",
-    "finishedAt": "2026-12-17T10:37:14.285Z",
+    "startedAt": "2026-12-17T16:57:04.248Z",
+    "finishedAt": "2026-12-17T16:59:30.833Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 4,
-    "queued": 3,
-    "ignored": 140,
+    "published": 5,
+    "queued": 4,
+    "ignored": 135,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8991,7 +8991,19 @@
       "friedeas/dual-mode-guitar",
       "moattic/dutyfree2000",
       "silxyst/pcs5",
-      "afkarxyz/pcsx2-3d-ripper"
+      "afkarxyz/pcsx2-3d-ripper",
+      "haozeke/fortran-code-on-github",
+      "retro-trans/gunparade-orchestra-white-chapter",
+      "shihnaz/libsmb2",
+      "appmana/forks-pcsx2-web",
+      "anwortho/ps2",
+      "julianohomega/omegaps2store",
+      "antpln/restreet2",
+      "noah-81/rompagnons",
+      "willyalfine/shana-mod-engine",
+      "gu12lherme/twinpocket",
+      "wolf3s/aopl",
+      "beliveforever/woplay_armsx2-nx"
     ]
   }
 }
