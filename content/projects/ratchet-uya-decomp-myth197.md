@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-10T09:40:58.340Z'
+  lastSynchronized: '2026-12-17T09:53:57.385Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ec9de1130b93643597833a5656510d955f095c4b2ff423b2aad1ca5cec23e27"
-    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
+    repoEtag: W/"c1ffd773999944ad04ba005a62caed70fec589f49c6e9f13e368faa37cce4d43"
+    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
 discovery:
   method: 'fork-network:vetusmagnus/ratchet-uya-decomp'
   confidence: 95

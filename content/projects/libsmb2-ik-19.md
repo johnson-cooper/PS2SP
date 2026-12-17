@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2019-05-21T01:02:26Z'
   url: 'https://github.com/ik-19/libsmb2/releases/tag/2019-05-20'
 activity:
-  lastSynchronized: '2026-12-10T09:39:12.677Z'
+  lastSynchronized: '2026-12-17T09:52:03.714Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a1e8013be3c6f4661cfdb2e37d640cac62afff163e6c901efb12cb6edd1fdc8"
-    releasesEtag: W/"11d500f56b58c4d0fe364bf1f3a11dd7aba9f5c9f6f8fc276ff795decb38f202"
+    repoEtag: W/"4aa22ea154014e2f388f174d20289f946418d5c82e189ea4a67acff3b47ce04f"
+    releasesEtag: W/"f2c34f3ce6e8d1f20aced7ad667f1ff20b270ee9c7763214aa019b164d6c18d5"
 discovery:
   method: 'fork-network:sahlberg/libsmb2'
   confidence: 95

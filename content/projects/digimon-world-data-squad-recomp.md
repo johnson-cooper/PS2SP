@@ -31,9 +31,12 @@ latestRelease:
   url: >-
     https://github.com/lorransouzaaguiar/Digimon-World-Data-Squad-Recomp/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-17T09:51:22.774Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1897d3d7cf5d37f4ecc1a14bf87ffe564acf5dbcae4976a7bffbb5e9be178aa0"
+    releasesEtag: W/"7c78acf1251603ff410c69e5358e0bbf4b39018e6775476cebc4396d1c47df50"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

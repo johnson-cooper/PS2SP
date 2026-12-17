@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-02T00:30:25Z'
   url: 'https://github.com/SumavisionQ5/NJEMU-PS2/releases/tag/0.1'
 activity:
-  lastSynchronized: '2026-12-10T09:39:22.450Z'
+  lastSynchronized: '2026-12-17T09:52:14.912Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d1014bd0c2b34d1837cfb4941273aeae1da4a238f56423c4482376ea7198567"
-    releasesEtag: W/"d2a18c899d728c036bfb724c16556c883fac0206721e479d95e48c9c3a55884c"
+    repoEtag: W/"dee413bf81639ee40a502e8f8d7fe96e8e8ad768b82e85c4abd69853cf17aa43"
+    releasesEtag: W/"f459b2dc9e85677594caa90b73b29f449b4baa494f836065188ce53c04de7b96"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

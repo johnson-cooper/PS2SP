@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-10T09:41:00.491Z'
+  lastSynchronized: '2026-12-17T09:53:59.819Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cf7a63c4308f6b9f15cfb6987f4a9151c8c28fb4a709a349dbe513539c7cbf6c"
-    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
+    repoEtag: W/"4486d3a1735a996da4cabe578df6f0050e85496fb70b0f4770122eb53cc14392"
+    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
 discovery:
   method: 'fork-network:Phenra/RoadTripAdventure-AP'
   confidence: 100

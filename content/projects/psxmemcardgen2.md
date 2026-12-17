@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-07-18T07:07:37Z'
   url: 'https://github.com/gamebitfunx/PSxMemCardGen2/releases/tag/1.2.1'
 activity:
-  lastSynchronized: '2026-12-10T09:40:55.021Z'
+  lastSynchronized: '2026-12-17T09:53:53.683Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aa44325ca3dc7b46c9a37165e8d661f240042fbb149050bcb94aac659e7f8fc4"
-    releasesEtag: W/"00c4fd8a8809b0f70b6f911b58e26be393532a949eb0382c57a1cdd8e8918082"
+    repoEtag: W/"3b0b3d73bb0b12123984173e1cd729a04a2a5dedf2dc6775042d8e140d26817e"
+    releasesEtag: W/"86c0667a891687d7179400552a2514c7b5d0b9fc2d397d96960de8b5686bb6ae"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

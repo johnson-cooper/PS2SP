@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/friedeas/dual-mode-guitar'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-17T00:22:55Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.0
+  name: v1.0.0 – First release (Raspberry Pi Pico 2)
+  publishedAt: '2026-12-16T23:57:47Z'
+  url: 'https://github.com/friedeas/dual-mode-guitar/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-12-17T02:49:59.228Z'
+  lastSynchronized: '2026-12-17T09:51:26.259Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"020fbe5037dbebc664e194ca244e78b8d19b3ba399ce6448e8ac2e429b7b412b"
+    releasesEtag: W/"42eabd2bf2a66e0ae8528e3c20286b5846f1d308876aeee50f9897cc1703b0a1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-10T09:41:08.349Z'
+  lastSynchronized: '2026-12-17T09:54:08.242Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1b756d4f811825208c416c29fb1d056447f215e831276cb86c331e1eb9d9c1e5"
-    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
+    repoEtag: W/"385f6a8392e0704dfa9872c7fe4baae39de3b69f1aafdf81b917dde29b070742"
+    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
 discovery:
   method: 'fork-network:TabStationToo/TabStationToo'
   confidence: 100

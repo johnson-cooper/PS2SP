@@ -20,19 +20,19 @@ repository:
   defaultBranch: romp
   stars: 2
   forks: 0
-  lastCommit: '2026-12-09T19:00:34Z'
+  lastCommit: '2026-12-16T01:11:15Z'
 latestRelease:
-  tag: core-20261209-93d7a820f2
-  name: 'ARMSX2 libretro core, 93d7a820f2'
-  publishedAt: '2026-12-09T19:00:35Z'
-  url: 'https://github.com/RompEmu/ARMSX2/releases/tag/core-20261209-93d7a820f2'
+  tag: core-20261216-991477fdfb
+  name: 'ARMSX2 libretro core, 991477fdfb'
+  publishedAt: '2026-12-16T01:11:16Z'
+  url: 'https://github.com/RompEmu/ARMSX2/releases/tag/core-20261216-991477fdfb'
 activity:
-  lastSynchronized: '2026-12-10T09:38:18.152Z'
+  lastSynchronized: '2026-12-17T09:51:01.511Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c3ce310f220ebe7803290f6cc0394a8d4277a228e70c7bace62100bd5088708"
-    releasesEtag: W/"0fc88eaeb1bb96e915b10577b99530b778fd85d9921694167a1b88944c46ad74"
+    repoEtag: W/"1b951c0d0d6d55af72e16c39787b7c1216880e4798d73a6c3a2b63bc12e10240"
+    releasesEtag: W/"bd9c3522506fa9449f1e05aaf4bdeb6ea38b41127ee04ce2c53f43356d536034"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

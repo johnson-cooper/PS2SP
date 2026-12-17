@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-10T09:38:29.577Z'
+  lastSynchronized: '2026-12-17T09:51:14.434Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9d10313d45997224e152bbbaf07d999f0810c9045e00dce163879fb0a812a81b"
-    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
+    repoEtag: W/"1d67955bc1afb907d8ae7a574315d37abe1a0b877efc479300878babe5cf825f"
+    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
 discovery:
   method: 'fork-network:fasipe/Castlevania-COD-QOL'
   confidence: 100

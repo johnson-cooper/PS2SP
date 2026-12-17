@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-10T09:39:04.972Z'
+  lastSynchronized: '2026-12-17T09:51:55.501Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"54506338b06d115d273e1a5fd567700006e58e7d6637ee894272b28e5d3cddfd"
-    releasesEtag: '"c0bfb0a33d4bd84e96358b2847993381694404d25c1fd71be50fb6f653d942b1"'
+    repoEtag: W/"3c65054252a4f83e4fcaae882050b0e0a95a31971d011725b7ace2bbf9ee2f86"
+    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
 discovery:
   method: 'fork-network:LuminarLight/jak-project'
   confidence: 95
