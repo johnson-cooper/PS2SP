@@ -3449,6 +3449,19 @@
         ]
       },
       {
+        "name": "jacobmix/pcsx2_patches — branch: Sly-2",
+        "url": "https://github.com/jacobmix/pcsx2_patches/tree/Sly-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jacobmix/pcsx2_patches",
+          "Sly-2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/binutils-gdb — branch: binutils-arc-20080908-branch",
         "url": "https://github.com/Jay-Jay-OPL/binutils-gdb/tree/binutils-arc-20080908-branch",
         "keywords": [
@@ -3953,6 +3966,19 @@
           "repository",
           "jusefn/opl-mmce",
           "mmce_support"
+        ]
+      },
+      {
+        "name": "kamfretoz/pcsx2_patches — branch: suponjibobu-movie",
+        "url": "https://github.com/kamfretoz/pcsx2_patches/tree/suponjibobu-movie",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kamfretoz/pcsx2_patches",
+          "suponjibobu-movie"
         ]
       },
       {
