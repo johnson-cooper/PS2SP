@@ -4502,6 +4502,32 @@
         ]
       },
       {
+        "name": "Lunya-dev/pcsx2_patches — branch: main",
+        "url": "https://github.com/Lunya-dev/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Lunya-dev/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "MackdannyTwitch/pcsx2_patches — branch: MGS2skateboard",
+        "url": "https://github.com/MackdannyTwitch/pcsx2_patches/tree/MGS2skateboard",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MackdannyTwitch/pcsx2_patches",
+          "MGS2skateboard"
+        ]
+      },
+      {
         "name": "Mafiacoding/Gekko2 — branch: codex/beta12-24-downloads",
         "url": "https://github.com/Mafiacoding/Gekko2/tree/codex/beta12-24-downloads",
         "keywords": [
@@ -4616,6 +4642,19 @@
           "repository",
           "Masamune3210/pcsx2",
           "note-working/psbbn-jit-reiserfs-mmu-witness-20261020"
+        ]
+      },
+      {
+        "name": "Masamune3210/pcsx2_patches — branch: ci-cleanup",
+        "url": "https://github.com/Masamune3210/pcsx2_patches/tree/ci-cleanup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Masamune3210/pcsx2_patches",
+          "ci-cleanup"
         ]
       },
       {
@@ -4941,6 +4980,19 @@
           "repository",
           "mommysgoodpuppy/pcsx2",
           "pcsx2_0.9.2"
+        ]
+      },
+      {
+        "name": "MrWrightyLC/pcsx2_patches — branch: Urban",
+        "url": "https://github.com/MrWrightyLC/pcsx2_patches/tree/Urban",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MrWrightyLC/pcsx2_patches",
+          "Urban"
         ]
       },
       {

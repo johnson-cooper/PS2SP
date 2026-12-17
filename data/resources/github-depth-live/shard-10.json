@@ -5295,6 +5295,19 @@
         ]
       },
       {
+        "name": "michaelx333/pcsx2_patches — branch: main",
+        "url": "https://github.com/michaelx333/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "michaelx333/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
         "name": "mklod/libsmb2 — branch: ps3",
         "url": "https://github.com/mklod/libsmb2/tree/ps3",
         "keywords": [
@@ -5370,6 +5383,32 @@
           "repository",
           "mpamxl/NetherSX2-patch",
           "main"
+        ]
+      },
+      {
+        "name": "mpfeffer-diff/pcsx2_patches — branch: ci-update",
+        "url": "https://github.com/mpfeffer-diff/pcsx2_patches/tree/ci-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mpfeffer-diff/pcsx2_patches",
+          "ci-update"
+        ]
+      },
+      {
+        "name": "mpfeffer-diff/pcsx2_patches — branch: Digital-Devil-Saga",
+        "url": "https://github.com/mpfeffer-diff/pcsx2_patches/tree/Digital-Devil-Saga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mpfeffer-diff/pcsx2_patches",
+          "Digital-Devil-Saga"
         ]
       },
       {

@@ -4775,6 +4775,19 @@
         ]
       },
       {
+        "name": "Masamune3210/pcsx2_patches — branch: ci-update",
+        "url": "https://github.com/Masamune3210/pcsx2_patches/tree/ci-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Masamune3210/pcsx2_patches",
+          "ci-update"
+        ]
+      },
+      {
         "name": "mathewbeall/firmware — branch: develop",
         "url": "https://github.com/mathewbeall/firmware/tree/develop",
         "keywords": [
@@ -5032,6 +5045,19 @@
           "repository",
           "MoPanda106/pcsx2_p2io_android",
           "p2io_android"
+        ]
+      },
+      {
+        "name": "mpfeffer-diff/pcsx2_patches — branch: fix-midnight-club-2-pal-60fps-speed",
+        "url": "https://github.com/mpfeffer-diff/pcsx2_patches/tree/fix-midnight-club-2-pal-60fps-speed",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mpfeffer-diff/pcsx2_patches",
+          "fix-midnight-club-2-pal-60fps-speed"
         ]
       },
       {

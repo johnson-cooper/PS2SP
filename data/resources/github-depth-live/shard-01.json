@@ -4086,6 +4086,19 @@
         ]
       },
       {
+        "name": "Kinglink/pcsx2_patches — branch: main",
+        "url": "https://github.com/Kinglink/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Kinglink/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
         "name": "knight-ryu12/ps2toolchain-ee — branch: main",
         "url": "https://github.com/knight-ryu12/ps2toolchain-ee/tree/main",
         "keywords": [
@@ -5240,6 +5253,32 @@
           "repository",
           "momo-AUX1/athenaenv",
           "main"
+        ]
+      },
+      {
+        "name": "mpfeffer-diff/pcsx2_patches — branch: main",
+        "url": "https://github.com/mpfeffer-diff/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mpfeffer-diff/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "murkzuk/pcsx2_patches — branch: ci-cleanup",
+        "url": "https://github.com/murkzuk/pcsx2_patches/tree/ci-cleanup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "murkzuk/pcsx2_patches",
+          "ci-cleanup"
         ]
       },
       {
