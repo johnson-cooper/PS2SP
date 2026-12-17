@@ -8142,6 +8142,32 @@
         ]
       },
       {
+        "name": "Souzooka/pcsx2_patches — branch: main",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "Souzooka/pcsx2_patches — branch: rt_widescreen_cull",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/rt_widescreen_cull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "rt_widescreen_cull"
+        ]
+      },
+      {
         "name": "Soxforrow/neutrino — branch: agent-J-iop-preloader",
         "url": "https://github.com/Soxforrow/neutrino/tree/agent-J-iop-preloader",
         "keywords": [
@@ -8451,6 +8477,19 @@
           "repository",
           "StrawFox64/libsmb2",
           "master"
+        ]
+      },
+      {
+        "name": "strikersix23/pcsx2_patches — branch: main",
+        "url": "https://github.com/strikersix23/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "strikersix23/pcsx2_patches",
+          "main"
         ]
       },
       {
@@ -8880,6 +8919,19 @@
           "repository",
           "uaehappy/libsmb2",
           "ioctl"
+        ]
+      },
+      {
+        "name": "Ultranova7658/Personal-pcsx2-patch-repository — branch: patch-7",
+        "url": "https://github.com/Ultranova7658/Personal-pcsx2-patch-repository/tree/patch-7",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Ultranova7658/Personal-pcsx2-patch-repository",
+          "patch-7"
         ]
       },
       {

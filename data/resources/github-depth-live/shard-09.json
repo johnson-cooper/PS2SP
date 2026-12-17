@@ -8467,6 +8467,32 @@
         ]
       },
       {
+        "name": "Snake356/pcsx2_patches — branch: patch-10",
+        "url": "https://github.com/Snake356/pcsx2_patches/tree/patch-10",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Snake356/pcsx2_patches",
+          "patch-10"
+        ]
+      },
+      {
+        "name": "Snake356/pcsx2_patches — branch: patch-3",
+        "url": "https://github.com/Snake356/pcsx2_patches/tree/patch-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Snake356/pcsx2_patches",
+          "patch-3"
+        ]
+      },
+      {
         "name": "soaresden/pcsx2 — branch: rc_0.9.6",
         "url": "https://github.com/soaresden/pcsx2/tree/rc_0.9.6",
         "keywords": [
@@ -8529,6 +8555,32 @@
           "repository",
           "songqiying/libsmb2",
           "master"
+        ]
+      },
+      {
+        "name": "Souzooka/pcsx2_patches — branch: smugglers_run_60fps",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/smugglers_run_60fps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "smugglers_run_60fps"
+        ]
+      },
+      {
+        "name": "Souzooka/pcsx2_patches — branch: theme_park_world",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/theme_park_world",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "theme_park_world"
         ]
       },
       {
@@ -9321,6 +9373,19 @@
           "branch",
           "repository",
           "velikijzhuk/PSxMemCardGen2",
+          "main"
+        ]
+      },
+      {
+        "name": "VelpaChallenger/pcsx2_patches — branch: main",
+        "url": "https://github.com/VelpaChallenger/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VelpaChallenger/pcsx2_patches",
           "main"
         ]
       },

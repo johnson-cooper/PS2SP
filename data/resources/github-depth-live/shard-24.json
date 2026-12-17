@@ -7934,6 +7934,19 @@
         ]
       },
       {
+        "name": "Souzooka/pcsx2_patches — branch: tccz/no-guncon-flash",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/tccz/no-guncon-flash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "tccz/no-guncon-flash"
+        ]
+      },
+      {
         "name": "Soxforrow/neutrino — branch: agent-K-real-preloader",
         "url": "https://github.com/Soxforrow/neutrino/tree/agent-K-real-preloader",
         "keywords": [
@@ -8281,6 +8294,19 @@
           "branch",
           "repository",
           "supanic/NetherSX2-patch",
+          "main"
+        ]
+      },
+      {
+        "name": "SuperSamus/pcsx2_patches — branch: main",
+        "url": "https://github.com/SuperSamus/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SuperSamus/pcsx2_patches",
           "main"
         ]
       },
@@ -8633,6 +8659,19 @@
           "repository",
           "txntixnz/ARMSX2-for-iOS-16",
           "ios16-stable-v25-a15"
+        ]
+      },
+      {
+        "name": "Ultranova7658/Personal-pcsx2-patch-repository — branch: patch-8",
+        "url": "https://github.com/Ultranova7658/Personal-pcsx2-patch-repository/tree/patch-8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Ultranova7658/Personal-pcsx2-patch-repository",
+          "patch-8"
         ]
       },
       {

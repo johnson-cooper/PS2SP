@@ -7739,6 +7739,19 @@
         ]
       },
       {
+        "name": "Souzooka/pcsx2_patches — branch: sports-copter-deinterlacing",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/sports-copter-deinterlacing",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "sports-copter-deinterlacing"
+        ]
+      },
+      {
         "name": "SpiceDev/binutils-gdb — branch: binutils-2_27-branch",
         "url": "https://github.com/SpiceDev/binutils-gdb/tree/binutils-2_27-branch",
         "keywords": [
@@ -8425,6 +8438,19 @@
           "repository",
           "uaehappy/libsmb2",
           "ps2ips"
+        ]
+      },
+      {
+        "name": "udon01/pcsx2_patches — branch: main",
+        "url": "https://github.com/udon01/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "udon01/pcsx2_patches",
+          "main"
         ]
       },
       {

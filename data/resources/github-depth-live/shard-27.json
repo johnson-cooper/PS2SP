@@ -7765,6 +7765,19 @@
         ]
       },
       {
+        "name": "Snake356/pcsx2_patches — branch: patch-9",
+        "url": "https://github.com/Snake356/pcsx2_patches/tree/patch-9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Snake356/pcsx2_patches",
+          "patch-9"
+        ]
+      },
+      {
         "name": "soaresden/pcsx2 — branch: chd-cue",
         "url": "https://github.com/soaresden/pcsx2/tree/chd-cue",
         "keywords": [
@@ -7801,6 +7814,32 @@
           "repository",
           "SolveSoul/ps2sdk",
           "optimize-ps2cam-extract-frame"
+        ]
+      },
+      {
+        "name": "Souzooka/pcsx2_patches — branch: project-minerva-pro-ntsc",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/project-minerva-pro-ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "project-minerva-pro-ntsc"
+        ]
+      },
+      {
+        "name": "Souzooka/pcsx2_patches — branch: skyscraper-widescreen",
+        "url": "https://github.com/Souzooka/pcsx2_patches/tree/skyscraper-widescreen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Souzooka/pcsx2_patches",
+          "skyscraper-widescreen"
         ]
       },
       {
