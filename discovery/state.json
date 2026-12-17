@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-17T02:49:59.228Z"
+        "lastScannedAt": "2026-12-17T10:34:34.474Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-17T02:49:59.228Z",
-    "finishedAt": "2026-12-17T02:52:00.627Z",
+    "startedAt": "2026-12-17T10:34:34.474Z",
+    "finishedAt": "2026-12-17T10:37:14.285Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 5,
-    "queued": 2,
-    "ignored": 141,
+    "published": 4,
+    "queued": 3,
+    "ignored": 140,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8985,7 +8985,13 @@
       "ayhamameralj/ps2-ayham-emulator-",
       "haisom/ps2-to-wii-recomp",
       "emuforge/ps2emu",
-      "dhverso/rogue-galaxy-ps2-ptbr"
+      "dhverso/rogue-galaxy-ps2-ptbr",
+      "havaianasdestruido/3dpinball-ps2",
+      "ekinbasarkomur/bevy-ps2",
+      "friedeas/dual-mode-guitar",
+      "moattic/dutyfree2000",
+      "silxyst/pcs5",
+      "afkarxyz/pcsx2-3d-ripper"
     ]
   }
 }
