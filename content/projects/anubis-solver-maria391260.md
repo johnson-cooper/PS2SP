@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T21:44:37.678Z'
+  lastSynchronized: '2026-12-17T21:13:44.994Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93e7a4505a4a047c6af35485dde2b045a5fd6cc5e5449aaa18f049124e10fb90"
-    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
+    repoEtag: W/"d932e358cab6b481fc0db0b92c1409a3b43f777de8b62774dfc427cd586db97e"
+    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
 discovery:
   method: 'fork-network:celikfana-lab/anubis-solver'
   confidence: 95

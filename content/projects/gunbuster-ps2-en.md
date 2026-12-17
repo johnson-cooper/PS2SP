@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-16T04:22:19Z'
+  lastCommit: '2026-12-17T05:06:48Z'
 latestRelease:
   tag: v1.1
   name: Aim for the Top! GunBuster English v1.1
   publishedAt: '2026-12-16T04:22:11Z'
   url: 'https://github.com/shadwolf-labs/gunbuster-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-16T21:45:18.612Z'
+  lastSynchronized: '2026-12-17T21:14:28.803Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4c1a583532e77bb9003cf0da158461de31c0d0b3c0701bcf924564fd6ed4f07"
-    releasesEtag: W/"ab4a29b81f8e036ea998b04386652c5ae7ddd41ef957bc4a254880bf182025e1"
+    repoEtag: W/"7d4054735c3d70b47f44e97ef3d511ecf3d679b9ee6591c6aed4fabc9e9fe0df"
+    releasesEtag: W/"be60a16dfef5bf18f7a26bc5bed7c1e62508285af1f173e7a2683a209f5cdb67"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

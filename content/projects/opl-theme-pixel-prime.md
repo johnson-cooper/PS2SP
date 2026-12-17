@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/releases/tag/v1.4.0'
 activity:
   lastChecked: '2026-09-29T00:27:27.083Z'
-  lastSynchronized: '2026-12-16T21:46:04.729Z'
+  lastSynchronized: '2026-12-17T21:15:21.345Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bf417671b9692acc6ba1e8853f6c5d45fbc13dd580b5f69072d7bd5d7eed7e98"
-    releasesEtag: W/"1bb63f1a50b569b0580677421e473c4b963d1e809785896981050db946b8444f"
+    repoEtag: W/"61924d3ba6575d828cac1a657b67341522afb3cea375c7941733af424ad839f4"
+    releasesEtag: W/"dd23a8635dfdf18186a36160a39d7dc5e0b5a23f662f4d0fa7201e717c6f279d"
 discovery:
   method: github-search
   confidence: 100

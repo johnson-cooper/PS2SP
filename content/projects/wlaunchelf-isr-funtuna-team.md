@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2021-06-02T12:57:51Z'
   url: 'https://github.com/FunTuna-Team/wLaunchELF_ISR/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-16T21:47:51.837Z'
+  lastSynchronized: '2026-12-17T21:17:19.890Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bbf984d182f25f932af48627678e86974c37f0dff793c2513f844676ff5bdfb1"
-    releasesEtag: W/"6266bc2d69c79a5d46909679f28f306d073b6a146adb13e790198217899b656b"
+    repoEtag: W/"6caee85043efc527add1bc2d6cdff2a4ffdec025b8251c9334ba47f3cf65c892"
+    releasesEtag: W/"962c83c47b1911fcd41c036203349fc2aff312f7bd8dbd2f13093f4f955e5f15"
 discovery:
   method: 'fork-network:israpps/wLaunchELF_ISR'
   confidence: 100

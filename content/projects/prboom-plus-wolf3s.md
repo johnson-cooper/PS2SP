@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-12-21T00:12:54Z'
   url: 'https://github.com/Wolf3s/prboom-plus/releases/tag/1.0.0.1'
 activity:
-  lastSynchronized: '2026-12-16T21:46:35.845Z'
+  lastSynchronized: '2026-12-17T21:15:54.324Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c05ff3f9c91642e8758863d63e9a2489dfec459523f0652ecde1f60ff15fc7e"
-    releasesEtag: W/"c5e22d6629f34c5661324cb141f3164d3894ce012a1a9f0405ed14ca66cf93ba"
+    repoEtag: W/"f4c30c5b10bf882bf2d5959da7db1a2532c145bb8cadfb50d7a0c85ab9616476"
+    releasesEtag: W/"7b976a158a421ac35dee28057cb6a047e569f62a0fbc6ba813365f986939c323"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

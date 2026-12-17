@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2024-07-30T02:41:13Z'
   url: 'https://github.com/uyjulian/ps2client/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-16T21:47:01.611Z'
+  lastSynchronized: '2026-12-17T21:16:22.922Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"71be3acd77cc9b7182b46903792a027fc8b2cd02a9cc9df1dbf725e5d33adcc3"
-    releasesEtag: W/"4caf488a8ed863ad877c8d14930b8ef5316927198afe6a50e8a0c0af6d5bd83f"
+    repoEtag: W/"b0ceea3fb4272101b7aaef27f7ec1d02a0366fbfb39f6ab1f08b0d26ecfcb40f"
+    releasesEtag: W/"aeda407ca585a2b2bb4aab71c7dac9a1bb94159efd831af1b8c0c591156f39e8"
 discovery:
   method: 'fork-network:ps2dev/ps2client'
   confidence: 95

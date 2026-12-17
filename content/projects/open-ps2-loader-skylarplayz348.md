@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-10-13T17:39:15Z'
   url: 'https://github.com/fuzzyghosty/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-16T21:45:57.701Z'
+  lastSynchronized: '2026-12-17T21:15:14.066Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"088d048c69c60ca30157435855cb9f4f89b6dfaed80de3aea8eeb09053304028"
-    releasesEtag: W/"bcd9a7efeff43d1813f6c2f043f322a2fcaeca32b453b7e0ecf5a9428641f8b3"
+    repoEtag: W/"32cc28beff23b6295b32c76342dd3653ad799f82bcb6dc62ae16c163e16d885a"
+    releasesEtag: W/"f36ab7b21527c86b2fc98f99568ee300b1ec1724c15456025e80685d50d40187"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

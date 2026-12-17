@@ -20,7 +20,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 40
-  forks: 10
+  forks: 9
   lastCommit: '2026-12-10T16:40:48Z'
 latestRelease:
   tag: v1.4
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-10T16:46:37Z'
   url: 'https://github.com/danielnuld/nuld/releases/tag/v1.4'
 activity:
-  lastSynchronized: '2026-12-16T21:46:46.894Z'
+  lastSynchronized: '2026-12-17T21:16:06.625Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a7a817b63dd56b2f722ec390cd56d363794be83d0fa290c389466b358780a995"
-    releasesEtag: W/"be077ad14b336e2ebd1f7195d421cc740b83c96c6cfb4fa0386aaf23bea244ee"
+    repoEtag: W/"e5b8ac235b224e7476fd748b5f7251de419febd51a8b3107fb446fe39fa399c4"
+    releasesEtag: W/"121f7357d120c8242522c908880f2982f6c8c9ecf5521374bd4e4906f9a3bc8a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-07T16:52:47Z'
   url: 'https://github.com/rflpazini/OrbitPS2-Manager/releases/tag/nightly-rc'
 activity:
-  lastSynchronized: '2026-12-16T21:46:05.948Z'
+  lastSynchronized: '2026-12-17T21:15:22.789Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"87ddd23db9fd9f2ff1ca498e0063742e2c492b833a28b0681e11167f379f8030"
-    releasesEtag: W/"5973cd6ce581fea48cbc97093b285e64fd001e9c3b520ff7cad609fd1409be8b"
+    repoEtag: W/"08e9d35b9dff7d66ff1b4b3f58bf1f090da89dc3cf3c1f58942a755d4d6d0bad"
+    releasesEtag: W/"62debf16dd67673e56c2ba54b671e7efb7391a6ed1973f4681ff1e9c5e5cc6f6"
 discovery:
   method: 'fork-network:Luden02/OrbitPS2-Manager'
   confidence: 95

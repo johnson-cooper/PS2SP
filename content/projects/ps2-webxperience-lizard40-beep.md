@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T21:46:59.787Z'
+  lastSynchronized: '2026-12-17T21:16:20.707Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52b0be5e407b322d61d68558fe87ecf0fdcfd06f53229740cef182eb47f72ccf"
-    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
+    repoEtag: W/"b68dd097b3d0ca3025e40e5ca023b196383e1620feacc1dd4acb810a29debfa3"
+    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
 discovery:
   method: 'fork-network:Quincunx33/PS2-WebXperience'
   confidence: 100

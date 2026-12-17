@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-06-29T08:59:27Z'
   url: 'https://github.com/MREC7/NetherSX2-patch/releases/tag/1.9'
 activity:
-  lastSynchronized: '2026-12-16T21:45:45.928Z'
+  lastSynchronized: '2026-12-17T21:14:59.513Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"677b434cdc3cc29230e276473f6c6628b905d77b73443da3fb077b68f63572b0"
-    releasesEtag: W/"e5ed43b555bc1283ab0ef759a91fc3c6734973ee1b6f21912ce1a9a70f45e197"
+    repoEtag: W/"0acaaa53a8a2ff863a51eced18714d580018eeffefe6dccd4b644060eb146729"
+    releasesEtag: W/"c30a39955359b3829d2cbadafe2ceb9a33e14317be8b06e89b8bf9c2dc0a8402"
 discovery:
   method: 'fork-network:Trixarian/NetherSX2-patch'
   confidence: 95

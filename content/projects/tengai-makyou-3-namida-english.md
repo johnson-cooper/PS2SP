@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/second-save/tengai-makyou-3-namida-english/releases/tag/v1.0
 activity:
   lastChecked: '2026-11-26T03:07:38.081Z'
-  lastSynchronized: '2026-12-16T21:47:42.911Z'
+  lastSynchronized: '2026-12-17T21:17:09.705Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"21164c5e0970f0ac2cef5cd95b894e261b9bff0eb2382c064cbeb322cb2c6252"
-    releasesEtag: W/"2a7743b042613961ea78a41c97f912a5d23babec2cce8205ed200b9c05ba19b7"
+    repoEtag: W/"d8e5ca29d9b370b9bf3b1a2287227d629339bfd492da78caed6be64f38c527e0"
+    releasesEtag: W/"e7ac1e5e3970ecca914eb8a3538b3dc1dc51ca99216a854e871a00c568c53318"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

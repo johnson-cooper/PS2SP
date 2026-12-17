@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/M5Devs/OpenROM/releases/tag/v4.5.0'
 activity:
   lastChecked: '2026-09-29T00:28:24.384Z'
-  lastSynchronized: '2026-12-16T21:46:02.804Z'
+  lastSynchronized: '2026-12-17T21:15:19.390Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fed8e1d0cb1f094cc09f84ba936015eb91e0781840ceac669ca2bee993d23474"
-    releasesEtag: W/"f0aa6ee1c3a042979a24c355ba29d49df4b1eaa1e4d42195d7380f6b6fa8bd16"
+    repoEtag: W/"29bb0fd14aa1968337de9da4c06bb23a534865f706b236b78699392592f40fbd"
+    releasesEtag: W/"1092d3918b44c0ac000dfa986a798b8c08514321b1ac92cc267ea22e3644376f"
 discovery:
   method: github-search
   confidence: 100

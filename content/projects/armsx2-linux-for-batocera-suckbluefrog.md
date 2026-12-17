@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/suckbluefrog/ARMSX2-LINUX-FOR-BATOCERA/releases/tag/MacOSv2.6.0
 activity:
-  lastSynchronized: '2026-12-16T21:44:40.393Z'
+  lastSynchronized: '2026-12-17T21:13:47.968Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b1109bc4a86d2ecb551435339d12ac58778b9f561bf9b178158e41a9bb428396"
-    releasesEtag: W/"e5521f46ac143a9749493b2507b63b90bf3b4280269c224a255c453aaa34e94f"
+    repoEtag: W/"ee4b8e222f23452df376b30e2688d6115ff454d09ab2e2dc64d0e610c4d3bfab"
+    releasesEtag: W/"8c531ec7c48b13c6f3be3abab9f8416d3b5ce9b463b7e034c054238b96d37d7b"
 discovery:
   method: 'fork-network:MaSieS4Fun/ARMSX2'
   confidence: 95

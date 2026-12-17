@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T21:45:38.242Z'
+  lastSynchronized: '2026-12-17T21:14:50.219Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82b66dcf56394e79f1009f041245bbcc5fabb8a4ee1a2ed40f5611d8c8f2a3ff"
-    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
+    repoEtag: W/"c124a43c96c354199fa0e192bd39aca587d96dfc1aeff2ce7e543cb463d3beb7"
+    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
 discovery:
   method: 'fork-network:lineage-shell/lineage-ps2-for-ps5'
   confidence: 100

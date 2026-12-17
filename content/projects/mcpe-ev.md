@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2026-12-16T21:45:18Z'
   url: 'https://github.com/erluza/MCPE-EV/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-16T21:56:32.501Z'
+  lastSynchronized: '2026-12-17T21:14:52.318Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d619a463392a62bd36d996a214a387c72f762450ebc449dd38459ba22c32d07b"
+    releasesEtag: W/"44ebe5e4b7ef792431ba3a013dae98a919eabba3e4c455c2e87d9dd61817dd2b"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

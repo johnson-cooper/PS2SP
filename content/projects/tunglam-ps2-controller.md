@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-02T07:22:06Z'
   url: 'https://github.com/Tunglam0605/TungLam-PS2-Controller/releases/tag/v0.4.1'
 activity:
-  lastSynchronized: '2026-12-16T21:47:45.654Z'
+  lastSynchronized: '2026-12-17T21:17:12.964Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad36e96e940b64cb1fb6812326101b4491bece9d726fb0d4506bc823dd616794"
-    releasesEtag: W/"2de80c7206fd785d649d649e2ebab510a8b5411205284a50dc0dee6a74784149"
+    repoEtag: W/"dcc96c7b3ef1238278b952cddc8d3c7c77db8a709cc7b53b250fe48ca7e754ae"
+    releasesEtag: W/"72c6fca9ab095b14cf0e8fac78f029fba3dc6259e05204edb51b79d654074d93"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

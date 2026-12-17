@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T21:45:10.079Z'
+  lastSynchronized: '2026-12-17T21:14:20.133Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a73e41e30f893a67f0e0ce9ef3dcf1aa25f367bec4ac4ee60dbc6ee67f3a6af"
-    releasesEtag: '"64741c5b818433a1ae419d200b8b0266ec2b424530a6df1b4bef8406d1284aa3"'
+    repoEtag: W/"2b5069e167fca5f7a2683b2c9243db0e2bf3c3755be00a6b57d29f0452e24f75"
+    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
 discovery:
   method: 'fork-network:desrdev/ghidra-fr60'
   confidence: 95
