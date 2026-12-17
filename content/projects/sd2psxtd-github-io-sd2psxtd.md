@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-09-27T14:21:55Z'
   url: 'https://github.com/sd2psXtd/sd2psXtd.github.io/releases/tag/sc2'
 activity:
-  lastSynchronized: '2026-12-13T02:58:15.480Z'
+  lastSynchronized: '2026-12-17T02:28:43.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"751a49bdb613d3c101f8b87376cdecf282a755e87dde77772aa1dafbb7b09c34"
-    releasesEtag: W/"4d88d703cb84d3adfea1573883f5fbf175f0bdfda82d3dc48bc79863a56a34c2"
+    repoEtag: W/"ed71b49ec617dcc385d69106fccd48e1e1a961504fae159f35962cad5e1d9b3c"
+    releasesEtag: W/"689974adfe1d5d4276302dda0ebf9565e429257e910ba75f462df19917d63689"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -14,7 +14,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -23,19 +23,23 @@ source:
   url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 3
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-16T10:35:19Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.3
+  name: Tokyo Xtreme Racer Drift 2 Recomp v0.1.3
+  publishedAt: '2026-12-16T10:35:19Z'
+  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2/releases/tag/v0.1.3'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-17T02:28:55.679Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"62b4cd0a47566dd9fbf1fa887a3dfa75892ade0fb350af17eaa70c72df1c6402"
+    releasesEtag: W/"73628260911392fd30b7737a4716419842fc7e567b4fa442e7ddef78839a5f8d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -48,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

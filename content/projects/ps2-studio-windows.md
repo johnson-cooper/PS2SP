@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/kiikoo1995-ops/ps2-studio-windows/releases/tag/v0.4.0-rc.1
 activity:
-  lastSynchronized: '2026-12-13T02:57:36.524Z'
+  lastSynchronized: '2026-12-17T02:28:01.951Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e5756d251c7d4ae16dc5f51c05c257f61897c41f604db115b96313bddc81689"
-    releasesEtag: W/"6026861ba90b780ddb7840375f0002c4ed4e6677904443370ffdcad22a3bda1f"
+    repoEtag: W/"da674612fd3a331ac2ed729d4416cd5e783dc18a90fb76c726a192deede50682"
+    releasesEtag: W/"e1ce0c3672e373ca367f266c1a7cef03aeaab1a3eeba1d0ec8f9664c24a52ceb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

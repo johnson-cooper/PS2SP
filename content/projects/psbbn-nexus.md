@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-05T04:49:43Z'
   url: 'https://github.com/Project-KOVA/psbbn-Nexus/releases/tag/psbbn-nexus-rc8'
 activity:
-  lastSynchronized: '2026-12-13T02:58:03.787Z'
+  lastSynchronized: '2026-12-17T02:28:31.170Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"376e3bb55238392e3904bc7f6a5c30ef3168b3b54127a94602458bffe63b26d8"
-    releasesEtag: W/"87bd34293cc433566b873a6f5c1f42594912d3c8300cf093427a28a14b52c378"
+    repoEtag: W/"b1a447dde054d58e5ab065ee96047346e1d6a3c8c2b217d110847dbb0b8b4b26"
+    releasesEtag: W/"6abaf322aba3bb8b15c52c4e3e830a46e36379899423d74c34a4324976cc506c"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

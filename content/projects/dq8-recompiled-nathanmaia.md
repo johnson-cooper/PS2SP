@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-15T04:34:12Z'
+  lastCommit: '2026-12-17T02:16:23Z'
 latestRelease:
   tag: nightly-6eee07a
   name: DQ8Recomp Nightly (6eee07a)
   publishedAt: '2026-12-14T16:41:49Z'
   url: 'https://github.com/NathanMaia/DQ8-Recompiled/releases/tag/nightly-6eee07a'
 activity:
-  lastSynchronized: '2026-12-15T05:41:11.389Z'
+  lastSynchronized: '2026-12-17T02:26:07.047Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2fd8c5058b0090d9c9a0e1d00003836da3323a736a2d4c87ff9fca92efeb2e4b"
+    releasesEtag: W/"58b459a11fa5ce7e50e6d10fc4ed34bdc420f0f438c3bb5d63074bbd28bc1371"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: Sinan-Karakaya/DQ8-Recompiled
   source: Sinan-Karakaya/DQ8-Recompiled
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

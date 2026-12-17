@@ -25,19 +25,19 @@ repository:
   defaultBranch: dreamcast
   stars: 0
   forks: 0
-  lastCommit: '2026-12-11T21:55:24Z'
+  lastCommit: '2026-12-13T14:28:51Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T02:55:48.500Z'
+  lastSynchronized: '2026-12-17T02:26:20.827Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cf8a4a6e72a14a139011fe19d7a237d7c434ad5ba0a4628cd2c0a7eb9c523e34"
-    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
+    repoEtag: W/"9204803cd3c25123ded0678cc8b5c18963f2d3b65005ee24634dc89230ce2759"
+    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

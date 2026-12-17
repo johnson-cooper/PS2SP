@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/saildot4k/PlayStation2-Basic-BootLoader-Extended/releases/tag/v2.0.0
 activity:
-  lastSynchronized: '2026-12-13T02:57:21.017Z'
+  lastSynchronized: '2026-12-17T02:27:46.377Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3ceb96f22961c41c1b90cb4a2ed56d5c5d9f30ba3ff1809a70728b7454ad33ee"
-    releasesEtag: W/"dbb4f92488e2e34376329a3298b71a6aaed6ead32b48f72cfeac2b842dd8591f"
+    repoEtag: W/"7eec41fa84a79fbdcaea34fad2d7cfeea42425cb8a51ce9ece24d78e9f49fa33"
+    releasesEtag: W/"dc2d19b9c0ec9786d52ea5e5872f65ca6cd2d638d56f6b38d7b28761c5c61479"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

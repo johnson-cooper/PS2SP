@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.12'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-12-13T02:55:43.069Z'
+  lastSynchronized: '2026-12-17T02:26:16.234Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6409deff8a66344d852877f579a52994f3eaa5a7658d8ec954b13d179bc04e6f"
-    releasesEtag: W/"de2bd56d55453149500f52275a8e360323974e810c829d51764428f3e2c5dd08"
+    repoEtag: W/"7ef5bc4f4cc1f1fe97288f306abb6c8f0b8b590dc8067c8bb4825d2ebf748bb4"
+    releasesEtag: W/"2fab0525fddb64c6d3ec614611f260d057cb2a9fa289ccaee5fea8a02457845e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

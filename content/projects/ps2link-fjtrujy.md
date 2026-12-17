@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2020-05-21T10:40:34Z'
   url: 'https://github.com/fjtrujy/ps2link/releases/tag/v0.0.3'
 activity:
-  lastSynchronized: '2026-12-13T02:57:45.041Z'
+  lastSynchronized: '2026-12-17T02:28:10.723Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"794ccf797ba535bc2f5d323f2dfc143f4b56d0077dd3ba6299f0d8dd1095cf9d"
-    releasesEtag: W/"72997e47bdd65ab4c803aee795510032a1b53fe9e02490000a3b69102b432885"
+    repoEtag: W/"c73eba2d290617feddcfa61eee462bf8c0dd583def18f391c86b50cf0c72dbcf"
+    releasesEtag: W/"5982fa402386ca2370dcb283aea4e1da25fc331ae04a8870333c096c71553d0b"
 discovery:
   method: 'fork-network:ps2dev/ps2link'
   confidence: 100

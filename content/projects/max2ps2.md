@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ThecangShengdance/Max2Ps2/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-11-06T07:24:38.594Z'
-  lastSynchronized: '2026-12-13T02:56:04.246Z'
+  lastSynchronized: '2026-12-17T02:26:33.977Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"79c652b7c6a8643f6677366efe49781eafc00ffaccdd890c9477657c625b0fc4"
-    releasesEtag: W/"4d0659757e884da628c5b6c126a23e0b5c903fc0554ad358d8661f99bae0ed2f"
+    repoEtag: W/"2c2ed5926892f62b1b87163bc410c92a37763a234e529b763db09f7e030686b8"
+    releasesEtag: W/"82a05586a91618cba8161ce4a5c4bb1a373464ddf2a39b31755580e2bf771ab7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

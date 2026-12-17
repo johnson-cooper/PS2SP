@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-03T15:04:40Z'
   url: 'https://github.com/gw2/PS2VR/releases/tag/v0.2.2'
 activity:
-  lastSynchronized: '2026-12-13T02:58:01.173Z'
+  lastSynchronized: '2026-12-17T02:28:28.738Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6ad4704859595c4190f6ac42ce9984ff15ea6d6d135705b1b4fd4f2002b624be"
-    releasesEtag: W/"5f793602be32178cbe43041873ae1cc4df566aa85f797a726e1d0240153edd2c"
+    repoEtag: W/"f3f7d91b5ac1e68158781bfa22f9b75c5653d57455c8fc4d0f58a2cef74101a4"
+    releasesEtag: W/"43e167b30b665d78a9b2814ff60eb73b0b1e5df2759f357331913bfef118d185"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

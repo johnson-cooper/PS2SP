@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-05-04T08:58:04Z'
   url: 'https://github.com/PixeliGer/OPL-Theme-Ominence/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-13T02:56:42.837Z'
+  lastSynchronized: '2026-12-17T02:27:08.383Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b8e3d7bd95cd1c80558d19d5c51849bd272eb08d720c90b2c872ae9591ca7c58"
-    releasesEtag: W/"29e2ebd64a5aee8155d1ff30ef0d9188e712b6e01230d38e2555fea2e468d588"
+    repoEtag: W/"c71d2a4546cca4fe5dae0288439e92e90037636301678d349f27abbaec56b7be"
+    releasesEtag: W/"2d06120e78008c689ad52fd97b7a5cfa384a4b05a271febc634428857bf26e9d"
 discovery:
   method: pending-recheck
   confidence: 100

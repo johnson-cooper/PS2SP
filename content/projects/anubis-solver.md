@@ -24,7 +24,7 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 1
-  lastCommit: '2026-12-12T11:37:46Z'
+  lastCommit: '2026-12-16T14:35:42Z'
 latestRelease:
   tag: v2.95
   name: >-
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/celikfana-lab/anubis-solver/releases/tag/v2.95'
 activity:
   lastChecked: '2026-12-05T19:30:23.867Z'
-  lastSynchronized: '2026-12-13T02:55:05.628Z'
+  lastSynchronized: '2026-12-17T02:25:40.373Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e6c3f3e0078eb2d2068acd07ca15798799e4e8c2f9cfa4465873993edf429a52"
-    releasesEtag: W/"cb99ec8e96daa3b46ed3b2a4e4f39f98a1fba57e712b61fbeb6027d3a6ef88b2"
+    repoEtag: W/"3ef8e2e7407098eb91fae9eadad06673858bdd46c3419b5a1640f26cddd81b91"
+    releasesEtag: W/"f4dc71729367bdbdef7b7aa75c32d177ed283afdd9d485d580be6bdc01aa34b8"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

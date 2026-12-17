@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-22T12:19:01Z'
   url: 'https://github.com/blueyonder1234/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-13T02:56:18.237Z'
+  lastSynchronized: '2026-12-17T02:26:44.818Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"33037eea1998869d661b9c9305674c3da4108255a9d9dc244171cb825a452c89"
-    releasesEtag: W/"1a68851150217d45ea2a392a9194f55fd516f3a306cb95efc406ee6b75768560"
+    repoEtag: W/"5f286e9e0f2bfccde7824108edd216a88631386ef8c95ef239c9aa3f97c7f252"
+    releasesEtag: W/"9007b0caf25b80d2a38dc29294d990b616c9854a3bdc8efa0ab38b6a14c6748b"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2021-02-19T00:19:50Z'
   url: 'https://github.com/ps2homebrew/opentuna-RLE/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-13T02:56:39.769Z'
+  lastSynchronized: '2026-12-17T02:27:05.421Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bf3c4ca5086e8c331f1b7beaa95002a4e55e7333527027f2ed2dec2f2badd96b"
-    releasesEtag: W/"1f21405e7e1299e82fe3e1f25955e639a08db4efd2fe9091613c01bb8b0ef88d"
+    repoEtag: W/"9f0e98647a0b8f11a20919dd8f286cb8b1afd99983971d2e3b660f0a9a1f87e4"
+    releasesEtag: W/"3bdf945c0a65bec9a7750bdab3a5f11a66a73b9391cddd7b68a6c6b1dbff3885"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2026-09-29T19:18:23Z'
   url: 'https://github.com/SumavisionQ5/launcHER/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-13T02:55:56.083Z'
+  lastSynchronized: '2026-12-17T02:26:28.025Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"621f8a149966c28d596c833bf0d4073f6c0d7a398375c8050500441a95f986a9"
-    releasesEtag: W/"e3a1c12fde88a0fcde633ba526ffb720ac6f8449bdc74cd1601720ba53e61128"
+    repoEtag: W/"2ab6f5f5b02dee6524f73c38fde90f640bbfb4cd173ff837cb3393392b27d5cb"
+    releasesEtag: W/"bbf1d7b58b078b289a5defde5d2eb26e344f8d263f4af39f12a91cf9d5556cd9"
 discovery:
   method: 'fork-network:NathanNeurotic/launcHER'
   confidence: 100

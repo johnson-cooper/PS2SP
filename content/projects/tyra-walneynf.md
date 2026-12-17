@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T02:58:31.103Z'
+  lastSynchronized: '2026-12-17T02:28:59.109Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0147c19bfcd4bc43ba1883c20464c8e04d009971f48214d9ff5a3d9c573fd80c"
-    releasesEtag: '"724bd567ed0595fcc76db36b262bda905111a741b226fd8c1895c38108a5287f"'
+    repoEtag: W/"98e06516e6bcd872a122d51ebfaf8ace4debb0acba979859b2e560604c05d34c"
+    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
 discovery:
   method: 'fork-network:h4570/tyra'
   confidence: 100
