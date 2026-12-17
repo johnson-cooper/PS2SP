@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-16T21:56:32.501Z"
+        "lastScannedAt": "2026-12-17T02:49:59.228Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-16T21:56:32.501Z",
-    "finishedAt": "2026-12-16T21:58:53.698Z",
+    "startedAt": "2026-12-17T02:49:59.228Z",
+    "finishedAt": "2026-12-17T02:52:00.627Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 11,
+    "published": 5,
     "queued": 2,
-    "ignored": 126,
+    "ignored": 141,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8972,7 +8972,20 @@
       "pipeknight/tokyo-xtreme-racer-drift",
       "pipeknight/tokyo-xtreme-racer-zero",
       "abbaschouhan2005-png/unemployed_ps2",
-      "mythrax-sdk/amberlith"
+      "mythrax-sdk/amberlith",
+      "aruantec/aes_ps2",
+      "guipolezi/downhill-revived-splitscreen",
+      "hajimbo04/downhill-revived-splitscreen",
+      "zyzalfors/eaps2savechecksumfixer",
+      "aleatoreo22/god-hand-rearmed-bibi",
+      "jyy2luck/grandia3-openskies",
+      "lomp795/guitar-hero-1-psp",
+      "erluza/mcpe-ev",
+      "padrosum/necrom",
+      "ayhamameralj/ps2-ayham-emulator-",
+      "haisom/ps2-to-wii-recomp",
+      "emuforge/ps2emu",
+      "dhverso/rogue-galaxy-ps2-ptbr"
     ]
   }
 }

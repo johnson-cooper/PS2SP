@@ -1,0 +1,16 @@
+{
+  "repository": "openkumite/ok_soulcalibur2_converter",
+  "repositoryId": "1500004254",
+  "url": "https://github.com/openkumite/ok_soulcalibur2_converter",
+  "description": "Soulcalibur II US PlayStation 2 resource extractor and offline HTML5 gallery for OpenKumite. Bring your own disc.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-17T02:49:59.228Z",
+  "checkedAt": "2026-12-17T02:49:59.228Z"
+}
