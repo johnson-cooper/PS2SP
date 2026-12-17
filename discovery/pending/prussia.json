@@ -1,0 +1,17 @@
+{
+  "repository": "ramide1/prussia",
+  "repositoryId": "1501001951",
+  "url": "https://github.com/ramide1/prussia",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "README identifies PS2 homebrew"
+  ],
+  "origin": "incremental:\"PS2 homebrew\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-17T21:30:49.931Z",
+  "checkedAt": "2026-12-17T21:30:49.931Z"
+}

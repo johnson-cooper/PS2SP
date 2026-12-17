@@ -1,0 +1,16 @@
+{
+  "repository": "Fahze/Worms3D-Recomp-PS2",
+  "repositoryId": "1500701303",
+  "url": "https://github.com/Fahze/Worms3D-Recomp-PS2",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "repository name explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-17T21:30:49.931Z",
+  "checkedAt": "2026-12-17T21:30:49.931Z"
+}
