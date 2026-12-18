@@ -120809,6 +120809,21 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — ps2xRuntime/vita/module",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "wallmasterr/Fceumm-PS2coverflow@master — fceux-2.6.6/gfceu",
         "url": "https://github.com/wallmasterr/Fceumm-PS2coverflow/tree/master/fceux-2.6.6/gfceu",
         "keywords": [

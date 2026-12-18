@@ -120365,6 +120365,51 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port@runtime-menuclock — ps2xRuntime",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime-menuclock/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime-menuclock",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@runtime-menuclock — ps2xRuntime/vita/module",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime-menuclock/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime-menuclock",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — ps2xAnalyzer",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "warmenhoven/parallel-gs@main — analog",
         "url": "https://github.com/warmenhoven/parallel-gs/tree/main/analog",
         "keywords": [

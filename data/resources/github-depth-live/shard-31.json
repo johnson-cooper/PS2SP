@@ -121153,6 +121153,36 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port@main — tools",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "main",
+          "tools"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "WalneyNF/AthenaEnv@main — src/quickjs/examples",
         "url": "https://github.com/WalneyNF/AthenaEnv/tree/main/src/quickjs/examples",
         "keywords": [

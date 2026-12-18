@@ -9546,6 +9546,19 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port — branch: switch",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch"
+        ]
+      },
+      {
         "name": "wako69420/iso-compressor — branch: master",
         "url": "https://github.com/wako69420/iso-compressor/tree/master",
         "keywords": [
@@ -121768,6 +121781,36 @@
           "Virtua64/parallel-gs",
           "vram-copy-rewrite",
           "sandbox"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@runtime — ps2xRecomp/tools",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@runtime-menuclock — ps2xTest",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime-menuclock/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime-menuclock",
+          "ps2xTest"
         ]
       },
       {

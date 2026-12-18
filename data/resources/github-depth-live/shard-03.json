@@ -118994,6 +118994,36 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port@main — docs",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/main/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "main",
+          "docs"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@runtime — ps2xIOP/src/modules",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "wallmasterr/Fceumm-PS2coverflow@master — fceux-2.6.6/src/lua",
         "url": "https://github.com/wallmasterr/Fceumm-PS2coverflow/tree/master/fceux-2.6.6/src/lua",
         "keywords": [

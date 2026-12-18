@@ -120632,6 +120632,36 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — android",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "android"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — ps2xRecomp",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "wangzhangzhang/libsmb2@master — cmake/Modules",
         "url": "https://github.com/wangzhangzhang/libsmb2/tree/master/cmake/Modules",
         "keywords": [

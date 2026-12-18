@@ -9182,6 +9182,19 @@
         ]
       },
       {
+        "name": "Waffle565/God-Of-War-Native-Port — branch: runtime",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/runtime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Waffle565/God-Of-War-Native-Port",
+          "runtime"
+        ]
+      },
+      {
         "name": "WalneyNF/tyra — branch: master",
         "url": "https://github.com/WalneyNF/tyra/tree/master",
         "keywords": [
@@ -121489,6 +121502,21 @@
           "WadeWinningWilson/dmc3-decomp",
           "main",
           "src/lib/sdk"
+        ]
+      },
+      {
+        "name": "Waffle565/God-Of-War-Native-Port@switch — ps2xRecomp/tools",
+        "url": "https://github.com/Waffle565/God-Of-War-Native-Port/tree/switch/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Waffle565/God-Of-War-Native-Port",
+          "switch",
+          "ps2xRecomp/tools"
         ]
       },
       {
