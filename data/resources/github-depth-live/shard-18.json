@@ -4502,6 +4502,19 @@
         ]
       },
       {
+        "name": "jpd002/Play- — branch: teknoparrot",
+        "url": "https://github.com/jpd002/Play-/tree/teknoparrot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jpd002/Play-",
+          "teknoparrot"
+        ]
+      },
+      {
         "name": "jsrandomdudelol/Minecraft-PlayStation-2-Edition — branch: main",
         "url": "https://github.com/jsrandomdudelol/Minecraft-PlayStation-2-Edition/tree/main",
         "keywords": [
@@ -6657,6 +6670,19 @@
           "repository",
           "o1line/tyracraft",
           "master"
+        ]
+      },
+      {
+        "name": "Okeanos86/BDMAssault — branch: udpfs",
+        "url": "https://github.com/Okeanos86/BDMAssault/tree/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Okeanos86/BDMAssault",
+          "udpfs"
         ]
       },
       {
@@ -65946,6 +65972,216 @@
         ]
       },
       {
+        "name": "jpd002/Play-@commandos — Source/gs/GSH_Direct3D9",
+        "url": "https://github.com/jpd002/Play-/tree/commandos/Source/gs/GSH_Direct3D9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "commandos",
+          "Source/gs/GSH_Direct3D9"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — Source/ee",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/Source/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "Source/ee"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — tools/PsfPlayer",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/tools/PsfPlayer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "tools/PsfPlayer"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — tools/PsfPlayer/Source",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/tools/PsfPlayer/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "tools/PsfPlayer/Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — Source/app_shared",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/Source/app_shared",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "Source/app_shared"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — Source/gs/GSH_OpenGL",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/Source/gs/GSH_OpenGL",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "Source/gs/GSH_OpenGL"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — Source/gs/GSH_Vulkan",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/Source/gs/GSH_Vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "Source/gs/GSH_Vulkan"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — tools",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "tools"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@lego_investigation — Source/ui_ios",
+        "url": "https://github.com/jpd002/Play-/tree/lego_investigation/Source/ui_ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "lego_investigation",
+          "Source/ui_ios"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@lego_investigation — tools/PsfPlayer/Source/SH_OpenAL",
+        "url": "https://github.com/jpd002/Play-/tree/lego_investigation/tools/PsfPlayer/Source/SH_OpenAL",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "lego_investigation",
+          "tools/PsfPlayer/Source/SH_OpenAL"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@linux_analog_debug — tools/PsfPlayer/Source/ios_ui",
+        "url": "https://github.com/jpd002/Play-/tree/linux_analog_debug/tools/PsfPlayer/Source/ios_ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "linux_analog_debug",
+          "tools/PsfPlayer/Source/ios_ui"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@teknoparrot — Source",
+        "url": "https://github.com/jpd002/Play-/tree/teknoparrot/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "teknoparrot",
+          "Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4_redux — Source/gs",
+        "url": "https://github.com/jpd002/Play-/tree/wildarms4_redux/Source/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "wildarms4_redux",
+          "Source/gs"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4_redux — tools/PsfPlayer/Source/ui_aot",
+        "url": "https://github.com/jpd002/Play-/tree/wildarms4_redux/tools/PsfPlayer/Source/ui_aot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "wildarms4_redux",
+          "tools/PsfPlayer/Source/ui_aot"
+        ]
+      },
+      {
         "name": "jrandis/ps2sdk-ports@master — lua",
         "url": "https://github.com/jrandis/ps2sdk-ports/tree/master/lua",
         "keywords": [
@@ -88793,6 +89029,21 @@
           "Okeanos86/BDMAssault",
           "bdm_udpfs",
           "__bdm_udp_fs_assault"
+        ]
+      },
+      {
+        "name": "Okeanos86/BDMAssault@udpfs — __bdm_assault",
+        "url": "https://github.com/Okeanos86/BDMAssault/tree/udpfs/__bdm_assault",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Okeanos86/BDMAssault",
+          "udpfs",
+          "__bdm_assault"
         ]
       },
       {
@@ -127864,6 +128115,21 @@
           "port/wave/port3-R7",
           "port/wave/port3-T2",
           "port/wave/port-pr18"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@teknoparrot — submodule: deps/CodeGen",
+        "url": "https://github.com/EmiMidnight/Play--CodeGen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "jpd002/Play-",
+          "teknoparrot",
+          "deps/CodeGen",
+          "https://github.com/EmiMidnight/Play--CodeGen.git"
         ]
       },
       {

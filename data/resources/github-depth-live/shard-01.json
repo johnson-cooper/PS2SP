@@ -3943,6 +3943,19 @@
         ]
       },
       {
+        "name": "jpd002/Play- — branch: master",
+        "url": "https://github.com/jpd002/Play-/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jpd002/Play-",
+          "master"
+        ]
+      },
+      {
         "name": "jrandis/ps2gdb — branch: master",
         "url": "https://github.com/jrandis/ps2gdb/tree/master",
         "keywords": [
@@ -66314,6 +66327,246 @@
           "JoseAaronLopezGarcia/Open-PS2-Loader",
           "master",
           "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@commandos — Source/gs",
+        "url": "https://github.com/jpd002/Play-/tree/commandos/Source/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "commandos",
+          "Source/gs"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — Source/ui_qt/DebugSupport",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/Source/ui_qt/DebugSupport",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "Source/ui_qt/DebugSupport"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — tools/NamcoSys147NANDTools",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/tools/NamcoSys147NANDTools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "tools/NamcoSys147NANDTools"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — tools/PsfPlayer/Source/ui_win32",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/tools/PsfPlayer/Source/ui_win32",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "tools/PsfPlayer/Source/ui_win32"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@experimental/gta_vc — Source/ee",
+        "url": "https://github.com/jpd002/Play-/tree/experimental/gta_vc/Source/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "experimental/gta_vc",
+          "Source/ee"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@experimental/gta_vc — tools/PsfPlayer/Source/unix_ui",
+        "url": "https://github.com/jpd002/Play-/tree/experimental/gta_vc/tools/PsfPlayer/Source/unix_ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "experimental/gta_vc",
+          "tools/PsfPlayer/Source/unix_ui"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — tools/PsfPlayer/Source/ui_aot",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/tools/PsfPlayer/Source/ui_aot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "tools/PsfPlayer/Source/ui_aot"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@linux_analog_debug — Source/ui_libretro",
+        "url": "https://github.com/jpd002/Play-/tree/linux_analog_debug/Source/ui_libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "linux_analog_debug",
+          "Source/ui_libretro"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@master — Source/sound/SH_OpenAL",
+        "url": "https://github.com/jpd002/Play-/tree/master/Source/sound/SH_OpenAL",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "master",
+          "Source/sound/SH_OpenAL"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@max_payne — Source",
+        "url": "https://github.com/jpd002/Play-/tree/max_payne/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "max_payne",
+          "Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@mobile_multidir_dpad — Source/gs/GSH_OpenGLWin32",
+        "url": "https://github.com/jpd002/Play-/tree/mobile_multidir_dpad/Source/gs/GSH_OpenGLWin32",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "mobile_multidir_dpad",
+          "Source/gs/GSH_OpenGLWin32"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@rogue_myna — js/psfplayer_node",
+        "url": "https://github.com/jpd002/Play-/tree/rogue_myna/js/psfplayer_node",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "rogue_myna",
+          "js/psfplayer_node"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@spu_dma_throttle — js/play_browser",
+        "url": "https://github.com/jpd002/Play-/tree/spu_dma_throttle/js/play_browser",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "spu_dma_throttle",
+          "js/play_browser"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@spu_dma_throttle — Source",
+        "url": "https://github.com/jpd002/Play-/tree/spu_dma_throttle/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "spu_dma_throttle",
+          "Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@vu0_callms_improvs — Source/ee",
+        "url": "https://github.com/jpd002/Play-/tree/vu0_callms_improvs/Source/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "vu0_callms_improvs",
+          "Source/ee"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4_redux — tools/PsfPlayer/Source/ui_js",
+        "url": "https://github.com/jpd002/Play-/tree/wildarms4_redux/tools/PsfPlayer/Source/ui_js",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "wildarms4_redux",
+          "tools/PsfPlayer/Source/ui_js"
         ]
       },
       {

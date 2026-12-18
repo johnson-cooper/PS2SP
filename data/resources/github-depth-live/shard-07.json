@@ -65584,6 +65584,186 @@
         ]
       },
       {
+        "name": "jpd002/Play-@commandos — Source/ui_ios",
+        "url": "https://github.com/jpd002/Play-/tree/commandos/Source/ui_ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "commandos",
+          "Source/ui_ios"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@commandos — Source/ui_libretro",
+        "url": "https://github.com/jpd002/Play-/tree/commandos/Source/ui_libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "commandos",
+          "Source/ui_libretro"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@eternal_poison — Source/gs/GSH_Vulkan",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/Source/gs/GSH_Vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "Source/gs/GSH_Vulkan"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — tools/PsfPlayer/Source",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/tools/PsfPlayer/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "tools/PsfPlayer/Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@lego_investigation — Source/gs/GSH_Direct3D9",
+        "url": "https://github.com/jpd002/Play-/tree/lego_investigation/Source/gs/GSH_Direct3D9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "lego_investigation",
+          "Source/gs/GSH_Direct3D9"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@linux_analog_debug — Source/iop",
+        "url": "https://github.com/jpd002/Play-/tree/linux_analog_debug/Source/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "linux_analog_debug",
+          "Source/iop"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@linux_analog_debug — tools/PsfPlayer",
+        "url": "https://github.com/jpd002/Play-/tree/linux_analog_debug/tools/PsfPlayer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "linux_analog_debug",
+          "tools/PsfPlayer"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@max_payne — tools/PsfPlayer/Source/win32_ui",
+        "url": "https://github.com/jpd002/Play-/tree/max_payne/tools/PsfPlayer/Source/win32_ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "max_payne",
+          "tools/PsfPlayer/Source/win32_ui"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@mobile_multidir_dpad — tools/McServTest",
+        "url": "https://github.com/jpd002/Play-/tree/mobile_multidir_dpad/tools/McServTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "mobile_multidir_dpad",
+          "tools/McServTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@tekken_arcade_improvs — js/psfplayer_browser",
+        "url": "https://github.com/jpd002/Play-/tree/tekken_arcade_improvs/js/psfplayer_browser",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "tekken_arcade_improvs",
+          "js/psfplayer_browser"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@tekken_arcade_improvs — tools/GsAreaTest",
+        "url": "https://github.com/jpd002/Play-/tree/tekken_arcade_improvs/tools/GsAreaTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "tekken_arcade_improvs",
+          "tools/GsAreaTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@tekken_arcade_improvs — tools/PsfPlayer/Source/ui_win32",
+        "url": "https://github.com/jpd002/Play-/tree/tekken_arcade_improvs/tools/PsfPlayer/Source/ui_win32",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "tekken_arcade_improvs",
+          "tools/PsfPlayer/Source/ui_win32"
+        ]
+      },
+      {
         "name": "jrandis/ps2-packer@master — stub/ucl",
         "url": "https://github.com/jrandis/ps2-packer/tree/master/stub/ucl",
         "keywords": [
@@ -88869,6 +89049,36 @@
           "Okeanos86/BDMAssault",
           "bdm_udpfs",
           "usbd"
+        ]
+      },
+      {
+        "name": "Okeanos86/BDMAssault@udpfs — libbdm",
+        "url": "https://github.com/Okeanos86/BDMAssault/tree/udpfs/libbdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Okeanos86/BDMAssault",
+          "udpfs",
+          "libbdm"
+        ]
+      },
+      {
+        "name": "Okeanos86/BDMAssault@udpfs_test — __usbd_bd_assault",
+        "url": "https://github.com/Okeanos86/BDMAssault/tree/udpfs_test/__usbd_bd_assault",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Okeanos86/BDMAssault",
+          "udpfs_test",
+          "__usbd_bd_assault"
         ]
       },
       {

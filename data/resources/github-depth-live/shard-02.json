@@ -4164,6 +4164,19 @@
         ]
       },
       {
+        "name": "jpd002/Play- — branch: mobile_multidir_dpad",
+        "url": "https://github.com/jpd002/Play-/tree/mobile_multidir_dpad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jpd002/Play-",
+          "mobile_multidir_dpad"
+        ]
+      },
+      {
         "name": "jrandis/ps2link — branch: master",
         "url": "https://github.com/jrandis/ps2link/tree/master",
         "keywords": [
@@ -66372,6 +66385,231 @@
         ]
       },
       {
+        "name": "jpd002/Play-@eternal_poison — tools/McServTest",
+        "url": "https://github.com/jpd002/Play-/tree/eternal_poison/tools/McServTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "eternal_poison",
+          "tools/McServTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@experimental/gta_vc — Source/gs/GSH_Direct3D9",
+        "url": "https://github.com/jpd002/Play-/tree/experimental/gta_vc/Source/gs/GSH_Direct3D9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "experimental/gta_vc",
+          "Source/gs/GSH_Direct3D9"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@experimental/naked_block_test — tools/PsfPlayer/Source/ios_ui",
+        "url": "https://github.com/jpd002/Play-/tree/experimental/naked_block_test/tools/PsfPlayer/Source/ios_ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "experimental/naked_block_test",
+          "tools/PsfPlayer/Source/ios_ui"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — Source/ui_qt/DebugSupport",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/Source/ui_qt/DebugSupport",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "Source/ui_qt/DebugSupport"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@goemon — tools/VuTest",
+        "url": "https://github.com/jpd002/Play-/tree/goemon/tools/VuTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "goemon",
+          "tools/VuTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@jaws — tools/AutoTest",
+        "url": "https://github.com/jpd002/Play-/tree/jaws/tools/AutoTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "jaws",
+          "tools/AutoTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@js_fullscreen — tools/AutoTest",
+        "url": "https://github.com/jpd002/Play-/tree/js_fullscreen/tools/AutoTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "js_fullscreen",
+          "tools/AutoTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@master — Source/gs/GSH_OpenGLWin32",
+        "url": "https://github.com/jpd002/Play-/tree/master/Source/gs/GSH_OpenGLWin32",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "master",
+          "Source/gs/GSH_OpenGLWin32"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@mobile_multidir_dpad — Source",
+        "url": "https://github.com/jpd002/Play-/tree/mobile_multidir_dpad/Source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "mobile_multidir_dpad",
+          "Source"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@namco_system_147 — tools/AutoTest",
+        "url": "https://github.com/jpd002/Play-/tree/namco_system_147/tools/AutoTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "namco_system_147",
+          "tools/AutoTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@rogue_myna — Source/ui_ios",
+        "url": "https://github.com/jpd002/Play-/tree/rogue_myna/Source/ui_ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "rogue_myna",
+          "Source/ui_ios"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@spu_dma_throttle — tools/SpuTest",
+        "url": "https://github.com/jpd002/Play-/tree/spu_dma_throttle/tools/SpuTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "spu_dma_throttle",
+          "tools/SpuTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@vu0_callms_improvs — Source/gs/GSH_Direct3D9",
+        "url": "https://github.com/jpd002/Play-/tree/vu0_callms_improvs/Source/gs/GSH_Direct3D9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "vu0_callms_improvs",
+          "Source/gs/GSH_Direct3D9"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4 — tools/AutoTest",
+        "url": "https://github.com/jpd002/Play-/tree/wildarms4/tools/AutoTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "wildarms4",
+          "tools/AutoTest"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4_redux — Source/ui_qt",
+        "url": "https://github.com/jpd002/Play-/tree/wildarms4_redux/Source/ui_qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jpd002/Play-",
+          "wildarms4_redux",
+          "Source/ui_qt"
+        ]
+      },
+      {
         "name": "jrandis/ps2sdk-ports@master — aalib/test",
         "url": "https://github.com/jrandis/ps2sdk-ports/tree/master/aalib/test",
         "keywords": [
@@ -92216,6 +92454,21 @@
           "pedropinball/Open-PS2-Loader",
           "master",
           "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "Pelangi-Repo/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/Pelangi-Repo/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Pelangi-Repo/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
         ]
       },
       {
@@ -126808,6 +127061,39 @@
           "third-party/directx/DirectX-Headers",
           "https://github.com/microsoft/DirectX-Headers.git",
           "master"
+        ]
+      },
+      {
+        "name": "jpd002/Play-@wildarms4 — submodule: deps/libchdr",
+        "url": "https://github.com/jpd002/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "jpd002/Play-",
+          "commandos",
+          "deps/libchdr",
+          "https://github.com/jpd002/libchdr.git",
+          "eternal_poison",
+          "experimental/underclock_test",
+          "goemon",
+          "jaws",
+          "js_fullscreen",
+          "lego_investigation",
+          "linux_analog_debug",
+          "master",
+          "mobile_multidir_dpad",
+          "namco_system_147",
+          "ogl_fb_sample",
+          "rogue_myna",
+          "spu_dma_throttle",
+          "tekken_arcade_improvs",
+          "teknoparrot",
+          "vu0_callms_improvs",
+          "wildarms4_redux",
+          "wildarms4"
         ]
       },
       {
