@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-18T19:16:29.471Z"
+        "lastScannedAt": "2026-12-18T23:05:48.862Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-18T19:16:29.471Z",
-    "finishedAt": "2026-12-18T19:18:45.297Z",
+    "startedAt": "2026-12-18T23:05:48.862Z",
+    "finishedAt": "2026-12-18T23:07:55.450Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 7,
-    "queued": 7,
-    "ignored": 131,
+    "published": 4,
+    "queued": 0,
+    "ignored": 139,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9040,7 +9040,24 @@
       "potatorecomp/hctp-ps2recomp",
       "laurorual/ps2-osd-xmb-art-fetcher",
       "asepbaso690-bot/ps2recomp",
-      "zzred255/ys6-ps2-voices"
+      "zzred255/ys6-ps2-voices",
+      "unbalanced69/bozoengine",
+      "chrisvjrooyen/drakan2pc",
+      "aleph-void/av-ghidra-sleigh-sony-emotionengine",
+      "villain2991/gta-iii-recomp-ps2",
+      "narakitty/gta-sa-ps2-recompiled",
+      "maddendeluxe/madden-deluxe-launcher",
+      "deltadork/missing-blue-pc",
+      "tarsiusdev/nusaps2",
+      "xmtlxy/pcsx2-for-windows-7",
+      "os-mar21/pcsx2",
+      "295min/pcsx2-stereoscopic",
+      "huhhhhhghhghh/ps2-web-dmc",
+      "passs0/recvx-macos",
+      "mathisto/xenosaga-hd",
+      "pilzprinz/drakan2pc",
+      "wesker89/drakan2pc",
+      "pkrakmo/drakan2pc"
     ]
   }
 }
