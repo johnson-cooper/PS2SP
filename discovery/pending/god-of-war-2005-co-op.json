@@ -1,0 +1,16 @@
+{
+  "repository": "godofwar-mmd/god-of-war-2005-Co_Op",
+  "repositoryId": "1501852235",
+  "url": "https://github.com/godofwar-mmd/god-of-war-2005-Co_Op",
+  "description": "Two-player local co-op mod for God of War (PS2) on PCSX2. A second Kratos on controller 2, with shared upgrades, revives and boss fights for two. Needs your own US copy (SCUS-97399).",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-18T14:25:32.810Z",
+  "checkedAt": "2026-12-18T14:25:32.810Z"
+}

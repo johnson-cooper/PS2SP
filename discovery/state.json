@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-18T07:14:02.780Z"
+        "lastScannedAt": "2026-12-18T14:25:32.810Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-18T07:14:02.780Z",
-    "finishedAt": "2026-12-18T07:16:16.518Z",
+    "startedAt": "2026-12-18T14:25:32.810Z",
+    "finishedAt": "2026-12-18T14:27:52.792Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 2,
-    "queued": 3,
-    "ignored": 144,
+    "published": 5,
+    "queued": 5,
+    "ignored": 139,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9025,7 +9025,14 @@
       "ps2max32/mmceman",
       "arcosianizehakai/ps2-port-engine",
       "isaaki87/tekken5nativerecomp",
-      "walmstudio/vniko"
+      "walmstudio/vniko",
+      "dancingdeadboysclub/ps1-ps2-disc-art",
+      "olovorgo-discord/age-of-empires-2-decomp",
+      "namdireview-jpg/classicube",
+      "hikari1965/hikari-openps2bios",
+      "garickbox/igruxa2",
+      "arcosianizehakai/pcsx2",
+      "betax24/persona-3-fes-native-android-port"
     ]
   }
 }
