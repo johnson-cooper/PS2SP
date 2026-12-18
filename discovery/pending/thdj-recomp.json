@@ -1,0 +1,16 @@
+{
+  "repository": "RexxColder/THDJ-Recomp",
+  "repositoryId": "1498462516",
+  "url": "https://github.com/RexxColder/THDJ-Recomp",
+  "description": "Native PC port of Tony Hawk's Downhill Jam (PS2, SLUS-21456): EE/VU/IOP AOT recompiled, bring your own disc (MIT)",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-18T01:00:35.282Z",
+  "checkedAt": "2026-12-18T01:00:35.282Z"
+}

@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-17T21:30:49.931Z"
+        "lastScannedAt": "2026-12-18T01:00:35.282Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-17T21:30:49.931Z",
-    "finishedAt": "2026-12-17T21:33:05.603Z",
+    "startedAt": "2026-12-18T01:00:35.282Z",
+    "finishedAt": "2026-12-18T01:02:49.489Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 1,
-    "queued": 4,
-    "ignored": 142,
+    "published": 4,
+    "queued": 5,
+    "ignored": 143,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9011,7 +9011,10 @@
       "kattlizr/pcsx2-advanced",
       "margaale/pcsx2",
       "bananafuzzbuddy/prism-ps3",
-      "damon-daemon/sangokushi-9-puk-ps2-english"
+      "damon-daemon/sangokushi-9-puk-ps2-english",
+      "destinity13/crystal-engine",
+      "skzezo-ksa/games-to-pkg-ps3",
+      "axc97c/open-ps2-loader"
     ]
   }
 }

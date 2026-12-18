@@ -1,0 +1,16 @@
+{
+  "repository": "MoAttic/CakeUnbakeFramework",
+  "repositoryId": "1500003758",
+  "url": "https://github.com/MoAttic/CakeUnbakeFramework",
+  "description": "Console-agnostic matching decompilation framework with vertical phases, source recreation guardrails, and N64/PS2 plugins.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-18T01:00:35.282Z",
+  "checkedAt": "2026-12-18T01:00:35.282Z"
+}
