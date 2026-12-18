@@ -24,8 +24,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 16
-  forks: 9
+  stars: 18
+  forks: 10
   lastCommit: '2026-11-18T21:09:19Z'
 latestRelease:
   tag: v0.7.0
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2026-10-15T11:13:33Z'
   url: 'https://github.com/danielgomesvieira2000/ps2-port-engine/releases/tag/v0.7.0'
 activity:
-  lastSynchronized: '2026-12-06T00:06:30.624Z'
+  lastSynchronized: '2026-12-18T00:39:23.077Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c4becd138783369a4d1f9e484b87322c8649257da21ba83eb44b6e47b9ff47f"
-    releasesEtag: W/"2a531fd7642506dc01c1831469fc35a8420aa8333eb376d499e9e1382724a24f"
+    repoEtag: W/"12b6eec9f91c0791cfc6b87174c95dee29d56106490e560028b77a2a4325f312"
+    releasesEtag: W/"30ee4f678a5121679624df6001820814a47cb7296bc15da9ec5192b21a0aee0e"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 95

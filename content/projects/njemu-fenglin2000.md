@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-14T20:08:18Z'
   url: 'https://github.com/FENGLIN2000/NJEMU/releases/tag/development'
 activity:
-  lastSynchronized: '2026-12-06T00:05:31.963Z'
+  lastSynchronized: '2026-12-18T00:38:18.878Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f77ee302a28c751b7a5c08b78bac05c37d260a737024ee654add7ef82aad94da"
-    releasesEtag: W/"24e9581a368c0cf54854266ce84fb03bded7de18aeb003c7411b3ae8038f8818"
+    repoEtag: W/"932fa2eb727535f76df07f6c658bf5a45154d96798ddf51843f1dd7accacb0cc"
+    releasesEtag: W/"4e5ab117c5bc374cc43a987f69e645d6456ef3d37592728fa928b6787b9a2dda"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

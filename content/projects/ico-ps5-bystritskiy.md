@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-26T16:52:57Z'
   url: 'https://github.com/bystritskiy/ico-ps5/releases/tag/01.001.000'
 activity:
-  lastSynchronized: '2026-12-06T00:05:04.467Z'
+  lastSynchronized: '2026-12-18T00:37:50.932Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98df7e39e11e90cd86ead3a9dcc5ab52eff03f6949ac57c9deccff1297c0f4d0"
-    releasesEtag: W/"45e061a82d53f14e558c686c48b63709cffd0dc8315ae08bbeae20214e6be8ef"
+    repoEtag: W/"2f1ac40f696904ad32f1ed2a1651f12642d1a1330eabab7022143c5be577a0b9"
+    releasesEtag: W/"1aad4a14c0feb61f67f30e5b0e5135a14e0eec48a60ad5055d59fce5cc73af02"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

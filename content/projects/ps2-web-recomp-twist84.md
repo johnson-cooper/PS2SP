@@ -17,25 +17,25 @@ homepage: null
 source:
   provider: github
   repository: twist84/ps2-web-recomp
-  repositoryId: '1447489798'
+  repositoryId: '1492947111'
 repository:
   archived: false
-  defaultBranch: SDBZ
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-15T13:55:13Z'
+  lastCommit: '2026-12-13T16:15:32Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T00:06:37.290Z'
+  lastSynchronized: '2026-12-18T00:39:30.410Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"507aac8c608ec7d42da5099f5c8df6f135cae40568e7c1cb7faabe887770e3ae"
-    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
+    repoEtag: W/"3cdc3da41c88fa74a11548583385bedd311953762e9db0b4697bf72904b79c98"
+    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

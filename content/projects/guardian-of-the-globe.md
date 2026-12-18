@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-25T14:04:13Z'
+  lastCommit: '2026-12-17T13:21:52Z'
 latestRelease:
-  tag: v0.1.0
-  name: Guardian of the Globe v0.1.0
-  publishedAt: '2026-11-25T14:21:36Z'
-  url: 'https://github.com/EliasM108/guardian-of-the-globe/releases/tag/v0.1.0'
+  tag: v1.1.0
+  name: 'v1.1.0 - Smaller download, fewer false flags'
+  publishedAt: '2026-12-17T13:28:59Z'
+  url: 'https://github.com/EliasM108/guardian-of-the-globe/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-11-24T01:20:59.707Z'
-  lastSynchronized: '2026-12-06T00:05:02.542Z'
+  lastSynchronized: '2026-12-18T00:37:49.149Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18d0abd8fba6bb270eb60e9e77cb00f870c0c17ec6177b6ef9ece0b7f88ae889"
-    releasesEtag: W/"827ed48d696324a16816f84d4fe5ddb9e1193d6559a7e3d3fafad2f3bf44479d"
+    repoEtag: W/"60d9c933caf28350d9039777c8210667b7c64d58471678de89ced7eaa1dce6d6"
+    releasesEtag: W/"8fdabe526f7894acbd715bea16ff9f438bccb5dff34f75bd349f0b5136ff7b41"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

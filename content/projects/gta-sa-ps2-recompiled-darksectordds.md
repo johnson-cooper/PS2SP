@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-18T00:37:48.592Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3d7639cf487a938fc97df68d42f28abc893a3d839e9ab8a38167dd24a9137082"
+    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
 discovery:
   method: 'fork-network:batinium/gta-sa-ps2-recompiled'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: batinium/gta-sa-ps2-recompiled
   source: batinium/gta-sa-ps2-recompiled
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

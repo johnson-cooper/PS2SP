@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 2
-  lastCommit: '2026-11-14T09:21:27Z'
+  lastCommit: '2026-12-11T12:54:11Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: v0.1.0
+  publishedAt: '2026-12-11T12:36:18Z'
+  url: 'https://github.com/idiazraz/ufe3-recomp/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-06T00:07:26.254Z'
+  lastSynchronized: '2026-12-18T00:40:21.186Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"030053097f93318d3a37da947c20667d591a4eede8b0f222cb4bfd83011e594d"
-    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
+    repoEtag: W/"35f7a9c0c34ad6a5c64902b018c6b87f23db5e46efd9f28a77c30bdb83874ff2"
+    releasesEtag: W/"fb52dbb4971d6f3c9e8af42b3b3e69565e0debad4084ed55828aebf2983849db"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -23,20 +23,20 @@ repository:
   archived: false
   defaultBranch: main
   stars: 4
-  forks: 1
-  lastCommit: '2026-12-02T18:26:44Z'
+  forks: 0
+  lastCommit: '2026-12-07T16:17:16Z'
 latestRelease:
-  tag: v1.1.2
-  name: PSMemoMan 1.1.2
-  publishedAt: '2026-12-02T18:27:53Z'
-  url: 'https://github.com/frankyfife/psmemoman/releases/tag/v1.1.2'
+  tag: v1.2.0
+  name: PSMemoMan 1.2.0
+  publishedAt: '2026-12-07T16:18:41Z'
+  url: 'https://github.com/frankyfife/psmemoman/releases/tag/v1.2.0'
 activity:
-  lastSynchronized: '2026-12-06T00:07:00.385Z'
+  lastSynchronized: '2026-12-18T00:39:54.088Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0ab6a86f02dac327897544401e025d3e7dde6e53f591f3feddb3cec9c6e123d4"
-    releasesEtag: W/"34ddd300c481dd189d46f50d6325754533d5bddb16c9e58ea4808a6eddd2767b"
+    repoEtag: W/"8f7444d2a740a4bd38c05e2cc92abb90bb315d4416239705974c97d012ce8881"
+    releasesEtag: W/"1e701ecfeb2351fc4784886164acdb0fde9c075e5dce88dcdd53ccb5b4e0f808"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

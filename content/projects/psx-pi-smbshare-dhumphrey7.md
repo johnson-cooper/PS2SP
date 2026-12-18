@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T00:07:01.463Z'
+  lastSynchronized: '2026-12-18T00:39:55.225Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f983865e583c0333667ba2b5c8cb1cf0af9446973510dec6752f7db64c32572f"
-    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
+    repoEtag: W/"f15786f667019ca4a353cee23cd043a4e45d23775c45b4deef3a87aa13cb64b3"
+    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
 discovery:
   method: 'fork-network:toolboc/psx-pi-smbshare'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T00:05:29.595Z'
+  lastSynchronized: '2026-12-18T00:38:16.598Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2e5eace607065da2d3e9060d574011da30a9809d39814a2485d1dd6243db7d03"
-    releasesEtag: '"61e799c97955e41cfd3cdbfd8194780223acedcf05f500c326289ca8a0af1697"'
+    repoEtag: W/"7790d6260ea33778ad555ca618f797fad712c9ff782edee2234423b386c65827"
+    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
 discovery:
   method: 'fork-network:ZloiKILLER/nfshp2-port-win'
   confidence: 100
