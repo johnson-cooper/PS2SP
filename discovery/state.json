@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-18T14:25:32.810Z"
+        "lastScannedAt": "2026-12-18T19:16:29.471Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-18T14:25:32.810Z",
-    "finishedAt": "2026-12-18T14:27:52.792Z",
+    "startedAt": "2026-12-18T19:16:29.471Z",
+    "finishedAt": "2026-12-18T19:18:45.297Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 5,
-    "queued": 5,
-    "ignored": 139,
+    "published": 7,
+    "queued": 7,
+    "ignored": 131,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9032,7 +9032,15 @@
       "hikari1965/hikari-openps2bios",
       "garickbox/igruxa2",
       "arcosianizehakai/pcsx2",
-      "betax24/persona-3-fes-native-android-port"
+      "betax24/persona-3-fes-native-android-port",
+      "douggle/baldr-force-exe-ps2-english",
+      "ivagluri/decomp.anything",
+      "thebabyhippo303/eye-of-providence",
+      "hajhantimur-cmd/gta-sa-ps2-recompiled",
+      "potatorecomp/hctp-ps2recomp",
+      "laurorual/ps2-osd-xmb-art-fetcher",
+      "asepbaso690-bot/ps2recomp",
+      "zzred255/ys6-ps2-voices"
     ]
   }
 }

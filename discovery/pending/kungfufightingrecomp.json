@@ -1,0 +1,16 @@
+{
+  "repository": "unbalanced69/KungFuFightingRecomp",
+  "repositoryId": "1502316826",
+  "url": "https://github.com/unbalanced69/KungFuFightingRecomp",
+  "description": "Native Windows build of Kung Fu Fighting (USA) (Proto) (2001-04-30) for the PlayStation 2, made by statically recompiling the game's EE executable to C++ with BozoEngine and linking it against BozoEngine's runtime, which answers the game's library calls natively (no PS2 hardware is emulated).",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-18T19:16:29.471Z",
+  "checkedAt": "2026-12-18T19:16:29.471Z"
+}

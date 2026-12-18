@@ -1,0 +1,16 @@
+{
+  "repository": "LexouDuck/SotCrip",
+  "repositoryId": "1494167541",
+  "url": "https://github.com/LexouDuck/SotCrip",
+  "description": "A model extractor/converter tool for Shadow of the Colossus (PS2)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-18T19:16:29.471Z",
+  "checkedAt": "2026-12-18T19:16:29.471Z"
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "R00tApt-hostile/OPLStudioPS2",
+  "repositoryId": "1502220256",
+  "url": "https://github.com/R00tApt-hostile/OPLStudioPS2",
+  "description": "OPL Studio prepares PS2 game libraries for Open PS2 Loader on USB, MX4SIO SD cards, etc...",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-18T19:16:29.471Z",
+  "checkedAt": "2026-12-18T19:16:29.471Z"
+}

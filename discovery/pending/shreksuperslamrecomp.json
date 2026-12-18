@@ -1,0 +1,16 @@
+{
+  "repository": "unbalanced69/ShrekSuperSlamRecomp",
+  "repositoryId": "1502317346",
+  "url": "https://github.com/unbalanced69/ShrekSuperSlamRecomp",
+  "description": "Native Windows build of DreamWorks Shrek SuperSlam (PS2, USA, SLUS-21197), made by statically recompiling the game's MIPS executable to C++ and linking it against BozoEngine's runtime. It is not an emulator. No game data is in this repository: you build it from your own copy of the game.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-18T19:16:29.471Z",
+  "checkedAt": "2026-12-18T19:16:29.471Z"
+}
