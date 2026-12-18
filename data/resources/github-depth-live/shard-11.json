@@ -758,6 +758,19 @@
         ]
       },
       {
+        "name": "arthizniwueu-jpg/ARMSX2 — branch: gs-tile-renderer",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer"
+        ]
+      },
+      {
         "name": "ashrafmaroc/Open-PS2-Loader — branch: master",
         "url": "https://github.com/ashrafmaroc/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -4030,6 +4043,19 @@
           "branch",
           "repository",
           "katherineex/PCSX2",
+          "main"
+        ]
+      },
+      {
+        "name": "KernelPanic667/ps2-web-recomp — branch: main",
+        "url": "https://github.com/KernelPanic667/ps2-web-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KernelPanic667/ps2-web-recomp",
           "main"
         ]
       },
@@ -19749,6 +19775,96 @@
           "arobins/PlayStation2-Basic-BootLoader",
           "exfat",
           "embed"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@b2-catalog — 3rdparty/plutosvg",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/b2-catalog/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "b2-catalog",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/plutovg/examples",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/rapidjson",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — 3rdparty/imgui",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — pcsx2-gsrunner",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — 3rdparty/libchdr",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "3rdparty/libchdr"
         ]
       },
       {

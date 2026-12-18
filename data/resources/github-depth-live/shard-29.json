@@ -19603,6 +19603,141 @@
         ]
       },
       {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/soundtouch",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/ccc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-sw-exactness — 3rdparty/libzip/lib",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-sw-exactness/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-sw-exactness",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@libretro-static-deps — 3rdparty/zydis",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/libretro-static-deps/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "libretro-static-deps",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — 3rdparty/libzip",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — pcsx2",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@nightly-channel-versioning — 3rdparty/glad",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/nightly-channel-versioning/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "nightly-channel-versioning",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "ArtifaxTech/sly1@execution/KAN-1032/port-game-code-from-sly1-to-sly1-unity — doxygen-awesome-css",
         "url": "https://github.com/ArtifaxTech/sly1/tree/execution/KAN-1032/port-game-code-from-sly1-to-sly1-unity/doxygen-awesome-css",
         "keywords": [
@@ -113766,6 +113901,21 @@
           "thorskin6657-sudo/ARMSX2DS",
           "master",
           "3rdparty/plutosvg/examples"
+        ]
+      },
+      {
+        "name": "TiagoSSGaspar/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/TiagoSSGaspar/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TiagoSSGaspar/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
         ]
       },
       {

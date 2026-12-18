@@ -4190,6 +4190,19 @@
         ]
       },
       {
+        "name": "jpeumesmo/ps2-web-recomp — branch: main",
+        "url": "https://github.com/jpeumesmo/ps2-web-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jpeumesmo/ps2-web-recomp",
+          "main"
+        ]
+      },
+      {
         "name": "jrandis/quake1_ps2 — branch: master",
         "url": "https://github.com/jrandis/quake1_ps2/tree/master",
         "keywords": [
@@ -20228,6 +20241,141 @@
           "Arntzen-Software/parallel-gs",
           "vram-copy-rewrite",
           "sandbox"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/discord-rpc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/plutosvg",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@b2-catalog — 3rdparty/lzma",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/b2-catalog/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "b2-catalog",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/vixl",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — 3rdparty/rcheevos",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@libretro-static-deps — 3rdparty/plutovg",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/libretro-static-deps/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "libretro-static-deps",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — tests/ctest/core/gs",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@nightly-channel-versioning — 3rdparty/libchdr",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/nightly-channel-versioning/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "nightly-channel-versioning",
+          "3rdparty/libchdr"
         ]
       },
       {

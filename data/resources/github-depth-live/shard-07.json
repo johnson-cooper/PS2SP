@@ -20024,6 +20024,216 @@
         ]
       },
       {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/libchdr",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@astc-texture-packs — 3rdparty/rapidjson",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/astc-texture-packs/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "astc-texture-packs",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@astc-texture-packs — 3rdparty/simpleini",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/astc-texture-packs/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "astc-texture-packs",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@astc-texture-packs — pcsx2",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/astc-texture-packs/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "astc-texture-packs",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/demangler",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/libretro",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/rapidyaml",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/glad",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/soundtouch",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-sw-exactness — 3rdparty/lzma",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-sw-exactness/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-sw-exactness",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@libretro-static-deps — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/libretro-static-deps/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "libretro-static-deps",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@nightly-channel-versioning — 3rdparty/discord-rpc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/nightly-channel-versioning/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "nightly-channel-versioning",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@nightly-channel-versioning — 3rdparty/plutosvg",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/nightly-channel-versioning/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "nightly-channel-versioning",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
         "name": "ArtifaxTech/sly1@main — disc",
         "url": "https://github.com/ArtifaxTech/sly1/tree/main/disc",
         "keywords": [
@@ -125904,7 +126114,7 @@
     "description": "Git submodules discovered inside PS2 repositories and their branches, including cross-host dependencies and repositories nested inside repositories.",
     "links": [
       {
-        "name": "arunoruto/ARMSX2@mvu-clamp-resident-bounds — submodule: subprojects/dlg",
+        "name": "arthizniwueu-jpg/ARMSX2@nightly-channel-versioning — submodule: subprojects/dlg",
         "url": "https://github.com/nyorain/dlg",
         "keywords": [
           "PS2",
@@ -126020,7 +126230,15 @@
           "ps2v",
           "RompEmu/ARMSX2",
           "romp",
-          "arunoruto/ARMSX2"
+          "arunoruto/ARMSX2",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "astc-texture-packs",
+          "b2-catalog",
+          "gs-classic-tiler",
+          "gs-sw-exactness",
+          "libretro-static-deps",
+          "nightly-channel-versioning"
         ]
       },
       {

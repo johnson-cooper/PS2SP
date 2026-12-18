@@ -745,6 +745,19 @@
         ]
       },
       {
+        "name": "arthizniwueu-jpg/ARMSX2 — branch: b2-catalog",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/b2-catalog",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "arthizniwueu-jpg/ARMSX2",
+          "b2-catalog"
+        ]
+      },
+      {
         "name": "ArtifaxTech/sly1 — branch: gh-pages",
         "url": "https://github.com/ArtifaxTech/sly1/tree/gh-pages",
         "keywords": [
@@ -19405,6 +19418,171 @@
           "Arntzen-Software/parallel-gs",
           "tri-quad-uv-rounding-shenanigans",
           "sandbox"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/ccc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@astc-texture-packs — 3rdparty/demangler",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/astc-texture-packs/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "astc-texture-packs",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@b2-catalog — 3rdparty/rcheevos",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/b2-catalog/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "b2-catalog",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@b2-catalog — 3rdparty/zydis",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/b2-catalog/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "b2-catalog",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/freesurround",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/rapidyaml",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — pcsx2-gsrunner",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-sw-exactness — 3rdparty/libretro",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-sw-exactness/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-sw-exactness",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@libretro-static-deps — 3rdparty/plutosvg",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/libretro-static-deps/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "libretro-static-deps",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@libretro-static-deps — 3rdparty/rapidjson",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/libretro-static-deps/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "libretro-static-deps",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "platforms/android/app/src/main/cpp"
         ]
       },
       {
@@ -65406,6 +65584,21 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "KernelPanic667/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/KernelPanic667/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KernelPanic667/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
         ]
       },
       {

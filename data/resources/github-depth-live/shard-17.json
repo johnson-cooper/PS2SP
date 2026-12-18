@@ -19897,6 +19897,171 @@
         ]
       },
       {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/libzip/lib",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@android-settings-sections — 3rdparty/winwil",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/android-settings-sections/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "android-settings-sections",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@astc-texture-packs — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/astc-texture-packs/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "astc-texture-packs",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@dynamic-ee-cyclerate — 3rdparty/fmt",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "dynamic-ee-cyclerate",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/discord-rpc",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — 3rdparty/freesurround",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-classic-tiler — tests/ctest/core/gs",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-classic-tiler/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-classic-tiler",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — 3rdparty/vulkan",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — pcsx2/ps2/Iop",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@gs-tile-renderer — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/gs-tile-renderer/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "gs-tile-renderer",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "arthizniwueu-jpg/ARMSX2@master — 3rdparty/rainterface",
+        "url": "https://github.com/arthizniwueu-jpg/ARMSX2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "arthizniwueu-jpg/ARMSX2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
         "name": "ArtifaxTech/sly1@main — include/sdk",
         "url": "https://github.com/ArtifaxTech/sly1/tree/main/include/sdk",
         "keywords": [
