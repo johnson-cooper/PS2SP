@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:27:28.497Z'
+  lastSynchronized: '2026-12-18T13:54:45.897Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e0a874dbc7bca46d4737caecaf3e5fcd3de823c4a60bfee73ce261dd6194db6c"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"6acb9fb2bc6c935708c65fa338c7c7db5ad01b3f2fd821c39f99ab02544c20d0"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:Radioo/pcsx2-reliquary'
   confidence: 100

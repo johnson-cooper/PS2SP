@@ -10,7 +10,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -19,19 +19,23 @@ source:
   url: 'https://github.com/DahSidiAbdallah/dorgenark'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
-  forks: 0
-  lastCommit: null
+  defaultBranch: main
+  stars: 43
+  forks: 1
+  lastCommit: '2026-12-18T12:52:55Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.6.0
+  name: Dorgenark 0.6.0 Beta
+  publishedAt: '2026-12-18T03:47:17Z'
+  url: 'https://github.com/DahSidiAbdallah/dorgenark/releases/tag/v0.6.0'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-18T13:53:29.133Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"63dee73ef23ca2c5619dafee4364fc219494d72132983bf7a777846c21b5eb2c"
+    releasesEtag: W/"fb0652ecf7bac9f13d21079fa854bdce93ee19df026d75a3029efb495ce5e601"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -44,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

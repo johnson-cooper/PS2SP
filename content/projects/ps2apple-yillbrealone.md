@@ -22,16 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-09T06:04:35Z'
+  lastCommit: '2026-12-09T18:27:12Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-18T13:55:13.658Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"17ea0e8b1746c044eeaabe3db24adab7ea2b5c4fbdb62eae0fb7219f8a4980c5"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: royilkom-alt/PS2Apple
   source: royilkom-alt/PS2Apple
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

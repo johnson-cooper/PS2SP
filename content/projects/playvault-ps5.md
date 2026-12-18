@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Cyb3rMeth0d/PlayVault-PS5/releases/tag/Homebrew'
 activity:
   lastChecked: '2026-11-08T16:20:16.333Z'
-  lastSynchronized: '2026-12-03T13:27:43.618Z'
+  lastSynchronized: '2026-12-18T13:55:00.108Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd87c23c1c4b1eb93fba4ec244311dfa7e9f5dfc5e191f8369ea0ec9f54365d7"
-    releasesEtag: W/"61a167dbbc93fc7f6a1299a0b880715c2af6e7454fc0af7227d7df94bcaec8b8"
+    repoEtag: W/"4fedaa1ccd3baaec97be9228cd0289aebd0c50f2e17ec64a65735d120783bb53"
+    releasesEtag: W/"1799a4754095e81bbe3c4f5292c72ed1b945f12c7c71f6eab97ef11bdec06615"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

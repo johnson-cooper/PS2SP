@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-03T04:05:05Z'
+  lastCommit: '2026-12-07T05:02:08Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T09:29:15.213Z'
+  lastSynchronized: '2026-12-18T13:53:02.720Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"642d5e12f9dc1478d8d83b96fe5a009a797cddc9e1dac2d3dc731cbe017f6f1c"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:Open-Ape/ae3-decomp'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: Open-Ape/ae3-decomp
   source: Open-Ape/ae3-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

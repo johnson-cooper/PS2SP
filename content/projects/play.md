@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2742
-  forks: 420
-  lastCommit: '2026-10-26T15:17:40Z'
+  stars: 2746
+  forks: 426
+  lastCommit: '2026-12-17T21:20:03Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:27:42.455Z'
+  lastSynchronized: '2026-12-18T13:54:58.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc77c7d6a47be1ca5a1050e1ea3536a6831a2b9803d5317afc0484fa00182187"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"76151debd8d8d8dec42a75fa501564d86daeb80328bd6f7310d27b3e6b646f1b"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'incremental:topic:playstation-2'
   confidence: 100

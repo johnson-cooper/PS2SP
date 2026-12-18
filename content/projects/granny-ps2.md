@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-10T14:49:42Z'
   url: 'https://github.com/PS2HomeDeveloper/Granny-PS2/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-03T13:26:08.084Z'
+  lastSynchronized: '2026-12-18T13:53:38.636Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1782d2bef53099dc6c54bf345482d69e607464efec2bf4c1af808622f120c421"
-    releasesEtag: W/"5f053f7d2d7e885fad92da7c865408c165a7539fb9b6012abf400438d468f22b"
+    repoEtag: W/"0f189e2dad4e9221a63b213247614ee363980180f435b67b8e750e99107976ab"
+    releasesEtag: W/"21e01b84161c2abc1a742988388935938ad2fb31d28c7c15287bf3a8acda0687"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-03T00:43:19Z'
+  lastCommit: '2026-12-04T22:00:33Z'
 latestRelease:
   tag: v0.127.0
   name: Berwick Workshop 0.127.0
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/OneTrueHeir-Valentine/BerwickWorkshop/releases/tag/v0.127.0
 activity:
   lastChecked: '2026-11-20T02:36:46.064Z'
-  lastSynchronized: '2026-12-03T13:25:43.786Z'
+  lastSynchronized: '2026-12-18T13:53:14.277Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d2537b93ffdee69217edf4a03517e52c9ea639247b11229874ab1aa495de65ef"
-    releasesEtag: W/"fbc1839f87da7a20a4ec643a89ce54f8f3cb0f84ee5335968c617af7c6c85c5d"
+    repoEtag: W/"d990cf2860f442c34bd69c6391eebe8d398e8cfe8bac451d09c8b16de8e572f5"
+    releasesEtag: W/"18afd75b192c9f00fc135681f5cacdcc68f2d021788ad1e6acc91b6130a218cb"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

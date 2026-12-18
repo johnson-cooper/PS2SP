@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-02T02:26:47Z'
+  lastCommit: '2026-12-08T21:27:00Z'
 latestRelease:
   tag: v2026.11.29.33
   name: PS2Recomp v2026.11.29.33
@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/batatinhafcbatatinha-pixel/PS2Recomp/releases/tag/v2026.11.29.33
 activity:
-  lastSynchronized: '2026-12-03T13:28:07.728Z'
+  lastSynchronized: '2026-12-18T13:55:22.070Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f3c11b5253d3038ff2c0f35845266d364c600d08304fea4dc5cfd72341817724"
-    releasesEtag: W/"7d5143fdb528a708f0a5ca4a5ced94d7e6f213a4346d9bcb00c30e644d3b3f5a"
+    repoEtag: W/"72eb90c7c18b6599e92970a65ef17b702187e97e3a9d1cad1ee3504e3816c8ba"
+    releasesEtag: W/"569238243c43528ceeaba970a728475d2aa7976a853df3cc6e25ddd6ff199fad"
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

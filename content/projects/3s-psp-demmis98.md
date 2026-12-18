@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 105
+  stars: 106
   forks: 4
   lastCommit: '2026-05-03T04:25:02Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-04-19T22:57:15Z'
   url: 'https://github.com/demmis98/3s-psp/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-12-03T13:25:28.838Z'
+  lastSynchronized: '2026-12-18T13:53:01.091Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0072b4c0c764a833610f4e51de0bb82421a6556d3465f0db5b1bd3d793fa164b"
-    releasesEtag: W/"0426219c92ae15a9fe6089f9ce0bce0a6c340cb67f508ba0b84cdd3a02e348ef"
+    repoEtag: W/"566b22c45e24a371ee3036a737c6fe352e245d938c7f1bb36cb47dce57e910a3"
+    releasesEtag: W/"ac9b0f142bf53842fda49c942a9ff0468836d29d5fb97ba828e3cfd807360afc"
 discovery:
   method: 'fork-network:crowded-street/3s-decomp'
   confidence: 95

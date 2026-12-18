@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:27:05.153Z'
+  lastSynchronized: '2026-12-18T13:54:26.116Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"05c94089f1258ba7896726dd3593a2c416586100d4fd21edff263194eda723ac"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"4c21435cc32239592bd88ffdade1c5e72e618e6ba10822b70cb84cba8db1da62"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:amxcs/OpenGate'
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/johanderohan/suikoden-iii-traduccion-es/releases/tag/v1.0.5
 activity:
   lastChecked: '2026-11-07T07:47:24.766Z'
-  lastSynchronized: '2026-12-03T13:28:39.100Z'
+  lastSynchronized: '2026-12-18T13:55:49.951Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0bd7fb6124e35e4894d54a30d6eaf08df9c71920707f05076e63437ab81ab11"
-    releasesEtag: W/"6693f8c05b16be2ca58b0090ce9d5378e29625d09a7c6bbdce2fcb67752f83af"
+    repoEtag: W/"f14f115468f0d3f235e9dc6d5be69a69a8343b1b510f11a00304ef2652ef9f68"
+    releasesEtag: W/"3813d5fb3baf58428e1a15b3c558900dcf52266ec52dbf1a1d0b095a0f72bbb3"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

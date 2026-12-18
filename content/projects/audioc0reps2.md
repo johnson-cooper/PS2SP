@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-10T21:36:46Z'
   url: 'https://github.com/MexrlDev/AudioC0rePS2/releases/tag/V.1.0'
 activity:
-  lastSynchronized: '2026-12-03T13:25:43.088Z'
+  lastSynchronized: '2026-12-18T13:53:13.693Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc01113b2d44a89763c0b03d49f85e69d92e967b9ce783a968fc15dd1aa412a8"
-    releasesEtag: W/"6082825b3e5cf3d0df5d48dec78e37b83cc3cb84f6c20b1b4097f084f4d44987"
+    repoEtag: W/"28d2a33f12d13f54ad2b9b9f37d2efe3fd7e2ae23c25e801ea87a822a48e5c91"
+    releasesEtag: W/"30d7c837a85265982465e80df496cd78dcea5c26c7c68288d9facc6cce6c56d5"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:27:11.755Z'
+  lastSynchronized: '2026-12-18T13:54:31.251Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2f0b3c2d177f3a7c4f9ede08f9b7b4e9475dc264cc6c67ed3929598d9426b354"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"9f0b7e9040ad02deb4030d47c7b09efa89cc34fc2e9306c07d256f434bc714e5"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:Iarm-t/sotc-vibe-pc'
   confidence: 100

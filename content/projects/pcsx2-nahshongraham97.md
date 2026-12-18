@@ -13,7 +13,7 @@ license: GPL-3.0
 homepage: 'https://pcsx2.net'
 source:
   provider: github
-  repository: nahshongraham97/pcsx2
+  repository: arcosianIzeHakai/pcsx2
   repositoryId: '1430529387'
 repository:
   archived: false
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:27:22.001Z'
+  lastSynchronized: '2026-12-18T13:54:40.772Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8f023f116fba861f5a308800768cf96efa819c25a0de62c53abbf1a4b1f27784"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"07a0c722eccf4d221902716351d330eddfa00cae9efac453dbce057d90e871e8"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

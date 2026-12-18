@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-01T01:01:07Z'
   url: 'https://github.com/Warksmith/LUNA/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-03T13:26:35.883Z'
+  lastSynchronized: '2026-12-18T13:54:02.355Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2fec6a21496d405fbfc2c74d4e7b5542284037f1190f2e58f4285520e9cf1b7a"
-    releasesEtag: W/"84a1e70b84246fc40335b4a6ffc36af6e239abbd0fa49d4bed394cb92856875e"
+    repoEtag: W/"1def0f34696cc9e19a137a900d8a307fd32bf84f94a4fca2f65f60b15c17de59"
+    releasesEtag: W/"d5760cebfbac917b4056abaad7fc8e258d97dd31ee255a272c64da5379a9c623"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

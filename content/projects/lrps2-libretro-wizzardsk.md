@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-11T07:31:28Z'
+  lastCommit: '2026-12-15T17:36:38Z'
 latestRelease:
   tag: lrps2-bisect
   name: LRPS2 bisect cores (Linux x86_64)
   publishedAt: '2026-09-19T19:11:30Z'
   url: 'https://github.com/WizzardSK/lrps2-libretro/releases/tag/lrps2-bisect'
 activity:
-  lastSynchronized: '2026-12-03T13:26:34.425Z'
+  lastSynchronized: '2026-12-18T13:54:01.512Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b6ce1815129e0978e929cc579146bb40780f61bced0b8e22d5283982bdadcc49"
-    releasesEtag: W/"1e5b8799712fcc861550837be9402bfe30389f196fceb41260bd848fa97cfca0"
+    repoEtag: W/"1d92854c58601569c3a40dad14d6f7875c6165f643a33ad23d5a9f1051c26e4a"
+    releasesEtag: W/"f83bc33a48349ea5f0568aed8171a226fa983c9fc0717f14e639005d5cf5bcd4"
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 95

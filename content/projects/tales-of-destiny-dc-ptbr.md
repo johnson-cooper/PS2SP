@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/RyukiSTZ/tales-of-destiny-dc-ptbr/releases/tag/v1.1'
 activity:
   lastChecked: '2026-11-17T13:53:37.544Z'
-  lastSynchronized: '2026-12-03T13:28:41.045Z'
+  lastSynchronized: '2026-12-18T13:55:52.086Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9efa2115f571f65f6bf744a5bd28b647a7009163d493440cd919af19ccabd567"
-    releasesEtag: W/"a1fa67c0c8ee919ecb86560bf71e801b056a364c26736781fdc1be3aa4bfadba"
+    repoEtag: W/"dc9d51dc35fe0e2a474de0a395252508e68ad05af5fa2d3b17ae5f4ea282beee"
+    releasesEtag: W/"0028e23fd04c5847dc7df578229e719c53f324739028f0a6b700e001ba3fd9eb"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

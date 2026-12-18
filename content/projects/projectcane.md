@@ -24,8 +24,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 413
-  forks: 15
+  stars: 423
+  forks: 17
   lastCommit: '2026-10-22T08:06:07Z'
 latestRelease:
   tag: decompilation
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/theclub654/ProjectCane/releases/tag/decompilation'
 activity:
   lastChecked: '2026-10-10T22:56:45.140Z'
-  lastSynchronized: '2026-12-03T13:27:45.666Z'
+  lastSynchronized: '2026-12-18T13:55:02.276Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2eced9e2bc69c710873e1a4d25ce31e6623834c8a367dc2d9de1e7610e40220e"
-    releasesEtag: W/"ccadeaf5fe004c9b7892da3ef8203311cbc0a482bc06f2d7689dbc45ddbdcf9c"
+    repoEtag: W/"368e8744f7bd11a1b528b550d4346b8d63ca403447b5c51848522b46a3b0e8d8"
+    releasesEtag: W/"8f65a75d8b96100732f15987172dccea37bc45c768bd5786fad97bf8a76ed6df"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

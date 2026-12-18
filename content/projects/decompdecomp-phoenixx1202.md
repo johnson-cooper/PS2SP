@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T13:25:55.065Z'
+  lastSynchronized: '2026-12-18T13:53:26.934Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c3b1f09776dc5c7fceb386eb0b62c7c101ff88540f5764dc393e2e760e2b38d5"
-    releasesEtag: '"9785a8f6b543d9b235d293c2aca9ea3f68f7fc55f8d43b10430c3ca403ace79e"'
+    repoEtag: W/"51a051ce3f43783556e11baa5fda83360a50fa65acda6fbc4919c8176bbeda36"
+    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
 discovery:
   method: 'fork-network:n-delic/decomp.wtf'
   confidence: 95

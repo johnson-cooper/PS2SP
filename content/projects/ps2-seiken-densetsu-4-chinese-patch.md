@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
   lastCommit: '2026-12-06T16:42:47Z'
 latestRelease:
@@ -27,9 +27,12 @@ latestRelease:
   url: >-
     https://github.com/Huai328/PS2-Seiken-Densetsu-4-Chinese-Patch/releases/tag/v1.0
 activity:
-  lastSynchronized: '2026-12-06T18:16:32.202Z'
+  lastSynchronized: '2026-12-18T13:55:10.384Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"286b6e2b9e1e2505b1570ca4ea043cccb2015b64b2036e3d9a150da8f4f6e8ad"
+    releasesEtag: W/"f860fe6f321afa8de1347e28c5a52931ca25e300ab075c1231fce459045c6951"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

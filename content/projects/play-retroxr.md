@@ -20,19 +20,19 @@ repository:
   defaultBranch: retroxr
   stars: 0
   forks: 0
-  lastCommit: '2026-11-17T14:07:11Z'
+  lastCommit: '2026-12-18T10:32:14Z'
 latestRelease:
   tag: retroxr-play-libretro-v4
   name: retroXR Play! (libretro) retroxr-play-libretro-v4
   publishedAt: '2026-11-17T17:26:47Z'
   url: 'https://github.com/RetroXR/Play-/releases/tag/retroxr-play-libretro-v4'
 activity:
-  lastSynchronized: '2026-12-03T13:27:39.648Z'
+  lastSynchronized: '2026-12-18T13:54:56.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d9ac6fdceb9413115ba80eeb34dea5d8d8ce14da20e9a4b28b90a2222f64518"
-    releasesEtag: W/"09e6b86d7de720f91625d69770df13f0c3118c5015b98a19d92ab9b2534e0b56"
+    repoEtag: W/"c8c1cdf69807544ec799d603051dc26bf2790907c8994ad1b2b6d0c498e66a08"
+    releasesEtag: W/"984f61a5db7ece8bb1a1ecd36379d4a3619075eac5e40741b92d727f94a760bf"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

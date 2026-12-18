@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-08-13T04:09:59Z'
   url: 'https://github.com/refresh50/MidnightClub3DUBRemixPS2PTBR/releases/tag/V3.0'
 activity:
-  lastSynchronized: '2026-12-03T13:26:37.151Z'
+  lastSynchronized: '2026-12-18T13:54:03.591Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"afd4fc2735a554fcbf8730fe0dd42dd1d103159d71eb05ae65ee5dbd208afc64"
-    releasesEtag: W/"89687bf6dce347a106ba2c5887daa45bc623d0245a311e5f29ea3628d7f771a4"
+    repoEtag: W/"198b05be9e683d5af4c910247f66eb51d993ae82d58150436176317746390c48"
+    releasesEtag: W/"03c9099e4dae56093ace553b83422ef8f17cabe003936b06a274ba332df4ff54"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

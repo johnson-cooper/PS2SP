@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-09-23T11:57:24Z'
   url: 'https://github.com/calos9999/wLaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-03T13:28:47.530Z'
+  lastSynchronized: '2026-12-18T13:55:58.350Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5062b470d2f9684527a7d59b1101881fc2baa1cbdde15cbb960279f2eb95632"
-    releasesEtag: W/"dd9f84f621ce08afbaaae233e69515f582da81495a6ecea90ba22d2f655f44a8"
+    repoEtag: W/"0b228c6c132690481c88b75f82d4d40ab6c12f21bb994ee82f5f07d0ce67f0ec"
+    releasesEtag: W/"a0de588f378952dbe7e759d9b537c45bb7a15b24e0434a9bf3f7cc034f2044ef"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

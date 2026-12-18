@@ -11,7 +11,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -20,19 +20,24 @@ source:
   url: 'https://github.com/pkiesshauer/warriors-orochi-recomp-cook'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 3
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-14T15:59:09Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.5.1
+  name: Warriors Orochi recipe v1.5.1
+  publishedAt: '2026-12-13T14:43:04Z'
+  url: >-
+    https://github.com/pkiesshauer/warriors-orochi-recomp-cook/releases/tag/v1.5.1
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-18T13:55:56.452Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2a3cb4af18c491e159a506f6b21c6ef82b23dd99bd624bdc3fc6d2066f2b07dc"
+    releasesEtag: W/"8e0adf345b3fb94705432880ff93a9bb4121d6282c0eb601c5b6ebc80e64556f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -45,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

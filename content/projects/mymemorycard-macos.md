@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/AldersTech/MyMemorycard-MacOS/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-18T13:27:32.696Z'
-  lastSynchronized: '2026-12-03T13:26:40.708Z'
+  lastSynchronized: '2026-12-18T13:54:06.745Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"48776c4713d8641b7a9e56bacd32edccf3359b2e3a23da020b810b863c96359c"
-    releasesEtag: W/"d425a5f83c0887de4e72b3f92390cf5f1f115d74dcc4877e41ffc1e5563a38e3"
+    repoEtag: W/"b126a41adaa1f32774491b2a8bfab86999d56adedda37216e07e743749c47525"
+    releasesEtag: W/"22b4deab2a0d1d15b994073403bdac573cf64f26032a1eea72c1900ea4270f4f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

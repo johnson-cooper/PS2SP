@@ -25,20 +25,20 @@ repository:
   defaultBranch: master
   stars: 3
   forks: 2
-  lastCommit: '2026-11-09T20:31:55Z'
+  lastCommit: '2026-12-05T04:49:38Z'
 latestRelease:
-  tag: 1.0.3
-  name: ClassiClient 1.0.3
-  publishedAt: '2026-11-09T20:26:19Z'
-  url: 'https://github.com/Hayden1204/ClassiClient/releases/tag/1.0.3'
+  tag: 1.1.0
+  name: ClassiClient 1.1.0
+  publishedAt: '2026-12-05T04:49:38Z'
+  url: 'https://github.com/Hayden1204/ClassiClient/releases/tag/1.1.0'
 activity:
   lastChecked: '2026-11-09T00:05:01.022Z'
-  lastSynchronized: '2026-12-03T13:25:49.492Z'
+  lastSynchronized: '2026-12-18T13:53:21.039Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7eac725f774a97f3792c2f9368d2d63a5ac18da797ecce1ac3e287ba9bb1c337"
-    releasesEtag: W/"f7c57a2bef17e0173f0c1c5e47ea4246eeefc5ac7bd20fbea93814ee09d9ceed"
+    repoEtag: W/"3496e5ef2519665788fc7add5d59a88d74f592fc70e050c3f560980f7aa13522"
+    releasesEtag: W/"352368938e1ee2664761c7a31a21159e85f2e0d9b3f41bf4917d3779c36b0d12"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

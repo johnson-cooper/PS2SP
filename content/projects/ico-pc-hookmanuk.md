@@ -25,7 +25,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-11-12T17:28:58Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-12T17:30:11Z'
   url: 'https://github.com/hookmanuk/ico-pc/releases/tag/v0.11.4-vr-0.1'
 activity:
-  lastSynchronized: '2026-12-03T13:26:14.843Z'
+  lastSynchronized: '2026-12-18T13:53:44.153Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"864194d5b7fa3130a95cd893d7c81b2a570ee32494918bc3609e760d06fea3f1"
-    releasesEtag: W/"40fbb4c8892d79f992729bb055b4bdc08850123b119f40a31e257a60897cdc3b"
+    repoEtag: W/"8726c3b04799a0a38196c4ff3bb998fe0f69fcba22c33d1ad439e21ba3d011c5"
+    releasesEtag: W/"982a5edc793b354b072f856cbf2d1ac83a6a8291d7a01cd6681fa293ff51833c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

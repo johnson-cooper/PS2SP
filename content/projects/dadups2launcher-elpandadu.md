@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-08T06:42:03Z'
   url: 'https://github.com/ElPanDadu/DaduPs2Launcher/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-08T08:36:21.177Z'
+  lastSynchronized: '2026-12-18T13:53:25.001Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2e6ad6d213d33cb77961a3a15403e571fe9a675a04802b761d970c86b14655c3"
+    releasesEtag: W/"329570c311d4522e7ccd9ac71d0b88dc178f4aeef46af73da14298bedb770779"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: Irfanlesnar/PS2-Launcher
   source: Irfanlesnar/PS2-Launcher
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -36,12 +36,12 @@ latestRelease:
   url: 'https://github.com/NathanNeurotic/launcHER/releases/tag/v1.0'
 activity:
   lastChecked: '2026-09-29T00:27:04.651Z'
-  lastSynchronized: '2026-12-03T13:26:25.512Z'
+  lastSynchronized: '2026-12-18T13:53:53.182Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b9084e788b0974e3e0ea103ecae8dbbef3c14ef076d24fbf4a80be8b8c16630c"
-    releasesEtag: W/"b21229b6102d8323c3274580e5dee56ccd0809238c927dfa988ea76c4f91ecf1"
+    repoEtag: W/"a6391a537c0345f34ba5f70b6ba70686bb58850e20ac170b85cb5ed36ce88f55"
+    releasesEtag: W/"f61676a8152a477767998204cf835fe5d6715f455a3365299afaab17bca54759"
 discovery:
   method: curated
   confidence: 100
