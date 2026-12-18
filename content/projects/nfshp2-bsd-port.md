@@ -15,7 +15,7 @@ tags:
   - fork
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -24,10 +24,10 @@ source:
   url: 'https://github.com/Renkoto/NFSHP2_BSD_Port'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-17T02:17:42Z'
 latestRelease:
   tag: null
   name: null
@@ -35,8 +35,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-04T11:17:25.694Z'
+  lastSynchronized: '2026-12-18T18:55:55.082Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"88055bfaa45e59395095c2868b293dcceb938b8afb72a1c207724c94017e077c"
+    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -52,5 +56,4 @@ relationships:
   forkOf: Romalu86/NFSHP2_NativePS2Port
   source: Romalu86/NFSHP2_NativePS2Port
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

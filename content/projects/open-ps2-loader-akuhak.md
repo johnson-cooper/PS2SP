@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-03-14T21:02:42Z'
   url: 'https://github.com/AKuHAK/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-28T18:58:42.196Z'
+  lastSynchronized: '2026-12-18T18:55:59.524Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ee7d23ad50a0bbd2346ed1d54effaf170bb23cad8856dcf9726d872487281412"
-    releasesEtag: W/"69498119ef573f5e75b57429ec5eef2399279b0c082c5fce94b5fa7df4e2df90"
+    repoEtag: W/"14eea5e7fa92ef7ce15722aba695de81052eea1513c0c253cff9d2dc0b47f84d"
+    releasesEtag: W/"c8ed8dc74425942051b6843130c327a4566f00571c7e4af14eb1cba543dad22e"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

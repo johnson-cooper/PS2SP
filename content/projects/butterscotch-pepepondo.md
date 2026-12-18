@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-11T02:46:07Z'
   url: 'https://github.com/PepePondo/Butterscotch/releases/tag/porthub-3'
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-18T18:55:09.600Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3e8f5507e83ade0c3a744ad0fa3f1a52443549ede00949217cd10fc285a4dd6e"
+    releasesEtag: W/"f9154bf4dd7e1e8b03452591c3eea92742d3c17bd076127d3929f404ea5341ce"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
@@ -51,5 +54,4 @@ relationships:
   forkOf: ButterscotchRunner/Butterscotch
   source: ButterscotchRunner/Butterscotch
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

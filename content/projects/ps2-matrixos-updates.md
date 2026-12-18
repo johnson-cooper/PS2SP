@@ -21,17 +21,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-06T22:44:54Z'
+  lastCommit: '2026-12-14T13:51:04Z'
 latestRelease:
-  tag: v0.0.19
-  name: MatrixOS v0.0.19 — complete offline USB installer
-  publishedAt: '2026-12-06T19:30:08Z'
+  tag: v0.1.28
+  name: MatrixOS v0.1.28 — Dashboard and cover loading
+  publishedAt: '2026-12-14T00:40:22Z'
   url: >-
-    https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.19
+    https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.28
 activity:
-  lastSynchronized: '2026-12-07T00:39:59.201Z'
+  lastSynchronized: '2026-12-18T18:57:02.244Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f8c3f43608346812266ea2e9b56c152ebec6de148fc9c4540f399a989bf6240a"
+    releasesEtag: W/"e0a8fd370590e64f4fe5c3fe81a5d2b37a5533603d11482c62f948ba79da8a8c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

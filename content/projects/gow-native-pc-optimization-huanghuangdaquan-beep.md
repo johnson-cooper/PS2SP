@@ -36,12 +36,12 @@ latestRelease:
   url: >-
     https://github.com/huanghuangdaquan-beep/gow-native-pc-optimization/releases/tag/gow-native-pc-optimization
 activity:
-  lastSynchronized: '2026-11-28T18:58:21.411Z'
+  lastSynchronized: '2026-12-18T18:55:30.020Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3ae66686c245a8e65eaa26ee6f0ad3f637caa0b54379241e62a122ad15a8a5d8"
-    releasesEtag: W/"9e1644297b0b65dfba8451e2d237f6375b24bf807bdfd4bbcc41015f69f407ff"
+    repoEtag: W/"e08ed18b90d54c093fd0dc3f3531189bc5ac572bed06095a9e20c7e3d9fcc24d"
+    releasesEtag: W/"46d0153f954a488fca0092a692c88dc4053db0a2ea2351f250cba636cb888ac0"
 discovery:
   method: 'fork-network:Vnnc1/gow-native-pc'
   confidence: 95

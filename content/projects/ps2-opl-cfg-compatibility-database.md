@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2024-07-16T23:06:53Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/GDX-X/PS2-OPL-CFG-Compatibility-Database/releases/tag/Latest
 activity:
-  lastSynchronized: '2026-11-28T18:59:34.451Z'
+  lastSynchronized: '2026-12-18T18:57:04.111Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93203d50cb2f1007c071fa9c3db4dca5d2eeccfc059089158b486a9e07d7769c"
-    releasesEtag: W/"f21208d52fc6826af6f3c24944ac26409849b25f1ec14ccacdb753e207c5a42c"
+    repoEtag: W/"af481fb9d2066d4768dad2bf66d75e68f029dd16c9e6d969944380abc6c23946"
+    releasesEtag: W/"7208b392146e0743d79fe449cee2a88dd4a134e6178d2ec410c7c25c7cc66af7"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T19:00:08.196Z'
+  lastSynchronized: '2026-12-18T18:57:48.767Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c95b4d60c88b64b863ca5aa32f4615957baa1183bc5a7429cf0fe92a8fb02b1"
-    releasesEtag: '"4b3e631a2f87fc2d5fae449eef5c0bacbd56eec7bd81896f30fca423484c7ecf"'
+    repoEtag: W/"aa0f1535e228125cb69b93ec936d67d6a9f2b547842c684cf762100a478244ff"
+    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
 discovery:
   method: 'fork-network:ReyFxck/SNESstation-Decomp'
   confidence: 100

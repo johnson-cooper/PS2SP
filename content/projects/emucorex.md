@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 252
-  forks: 25
-  lastCommit: '2026-11-27T12:43:44Z'
+  stars: 265
+  forks: 28
+  lastCommit: '2026-12-18T14:39:05Z'
 latestRelease:
-  tag: v0.6.3
-  name: v0.6.3
-  publishedAt: '2026-11-26T21:53:27Z'
-  url: 'https://github.com/sashkinbro/EmuCoreX/releases/tag/v0.6.3'
+  tag: v0.6.6
+  name: v0.6.6
+  publishedAt: '2026-12-18T12:36:44Z'
+  url: 'https://github.com/sashkinbro/EmuCoreX/releases/tag/v0.6.6'
 activity:
-  lastSynchronized: '2026-11-28T18:58:13.095Z'
+  lastSynchronized: '2026-12-18T18:55:18.947Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a32de9ef22e0167a9cdcd100ed31bd489e90358401a20605290253a010b633c5"
-    releasesEtag: W/"02d5f03458f843982b259818f0f6e113aa7ae179fcfdd66df9dbbe6054b931a1"
+    repoEtag: W/"e037dcc33ad2d36fd1afb5361a251bdac0d78cba9d8db235f2df3216ff74d7a3"
+    releasesEtag: W/"104df2f031eb0f9c411e856a33f62ed70d29defba403bcc46985b3ff310d553b"
 discovery:
   method: pending-recheck
   confidence: 100

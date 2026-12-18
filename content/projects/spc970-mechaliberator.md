@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Libbers/SPC970-MechaLIBerator/releases/tag/v0.1.0-beta.1'
 activity:
   lastChecked: '2026-09-29T00:27:55.629Z'
-  lastSynchronized: '2026-11-28T19:00:10.603Z'
+  lastSynchronized: '2026-12-18T18:57:50.891Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ee5ed1555f970f539e4a7e36ed3c5e8c64ee99d5c1f671c53ae6524317471b18"
-    releasesEtag: W/"51a3a2fe157c00422a3b669774fe3e37eabb4a508adbe46ccc3b4a3c03c6d8eb"
+    repoEtag: W/"e0e25178aaa661363c66895fc6a994a2a9fdd9a970c02dbdc2c2472eddf562a6"
+    releasesEtag: W/"d204dcaeb32e470c6e9e925956154057a71aa6ca8312f3aeb5fc68199f854719"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

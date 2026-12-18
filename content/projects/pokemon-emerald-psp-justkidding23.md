@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: psp
-  stars: 3
+  stars: 4
   forks: 0
   lastCommit: '2026-10-25T04:51:31Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-28T18:59:24.182Z'
+  lastSynchronized: '2026-12-18T18:56:51.294Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb33310b9b820a755a915591bd82427ebc3ae9e946859d1929f12b86cbbec315"
-    releasesEtag: '"4b3e631a2f87fc2d5fae449eef5c0bacbd56eec7bd81896f30fca423484c7ecf"'
+    repoEtag: W/"7f26c3bc6a89bb0cfa203e00b9082a6ceb8062be7f342290dda56587968a6c79"
+    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

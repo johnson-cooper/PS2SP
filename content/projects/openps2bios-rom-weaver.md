@@ -22,17 +22,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-15T07:11:58Z'
+  lastCommit: '2026-12-17T23:03:37Z'
 latestRelease:
-  tag: rom-weaver-memory-cards-3a19dd2
-  name: OpenPS2BIOS 0.8 with memory card modules (3a19dd2)
-  publishedAt: '2026-12-15T07:11:59Z'
+  tag: rom-weaver-memory-cards-b20bb7a
+  name: OpenPS2BIOS 0.8 with memory card and controller modules (b20bb7a)
+  publishedAt: '2026-12-17T22:01:29Z'
   url: >-
-    https://github.com/rom-weaver/OpenPS2BIOS/releases/tag/rom-weaver-memory-cards-3a19dd2
+    https://github.com/rom-weaver/OpenPS2BIOS/releases/tag/rom-weaver-memory-cards-b20bb7a
 activity:
-  lastSynchronized: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-18T18:56:11.152Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"947f6d9fb48ec8337677eccec409c40c0fc750875ce01800d9e2e77f37980dd0"
+    releasesEtag: W/"d26cf2d0d3e73599ffb1c3ec93b302c9180c7e07b1d4f5739ce8308c6934d6e4"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: TamaribaEmu/OpenPS2BIOS
   source: TamaribaEmu/OpenPS2BIOS
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

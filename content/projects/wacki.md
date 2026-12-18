@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 54
+  stars: 55
   forks: 6
   lastCommit: '2026-09-23T21:03:36Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/mszula/wacki/releases/tag/v1.2.4'
 activity:
   lastChecked: '2026-09-29T00:28:55.301Z'
-  lastSynchronized: '2026-11-28T19:00:15.641Z'
+  lastSynchronized: '2026-12-18T18:57:55.682Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0b21b10ba17932e782ac3f25cdbcb710f5f1d7e67cba6c52bbf2b80a78c556b1"
-    releasesEtag: W/"d13450014ea67d61f89b3b7eb40da93a8dc0cda3f8e0760ecab773a4889f7c7e"
+    repoEtag: W/"df8c8af2c7badddc358fd641f0e6f85fd42b6e5593d8ca75f6e86d9ba2225107"
+    releasesEtag: W/"16fc9c082f3666f3147a354390f87e99a9d01f53b9568739841664fc7fcaa70c"
 discovery:
   method: github-search
   confidence: 100
