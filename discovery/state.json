@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-18T01:00:35.282Z"
+        "lastScannedAt": "2026-12-18T07:14:02.780Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-18T01:00:35.282Z",
-    "finishedAt": "2026-12-18T01:02:49.489Z",
+    "startedAt": "2026-12-18T07:14:02.780Z",
+    "finishedAt": "2026-12-18T07:16:16.518Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 4,
-    "queued": 5,
-    "ignored": 143,
+    "published": 2,
+    "queued": 3,
+    "ignored": 144,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9014,7 +9014,18 @@
       "damon-daemon/sangokushi-9-puk-ps2-english",
       "destinity13/crystal-engine",
       "skzezo-ksa/games-to-pkg-ps3",
-      "axc97c/open-ps2-loader"
+      "axc97c/open-ps2-loader",
+      "kouichi0115/armsx2",
+      "hab3x/crash-tag-team-racing-mac",
+      "kasugaayumu67/twinsanity-evolved-android-port",
+      "hab3x/crash-wrath-of-cortex-mac",
+      "glampert/ember",
+      "awtomi/hotpursuit2pc",
+      "aliasgprime/gta-ps-2-dualscreen",
+      "ps2max32/mmceman",
+      "arcosianizehakai/ps2-port-engine",
+      "isaaki87/tekken5nativerecomp",
+      "walmstudio/vniko"
     ]
   }
 }
