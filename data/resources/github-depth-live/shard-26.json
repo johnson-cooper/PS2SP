@@ -20895,6 +20895,21 @@
         ]
       },
       {
+        "name": "BeeLTL/Tenkaichi3Decomp@main — docs/port",
+        "url": "https://github.com/BeeLTL/Tenkaichi3Decomp/tree/main/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BeeLTL/Tenkaichi3Decomp",
+          "main",
+          "docs/port"
+        ]
+      },
+      {
         "name": "belek666/ps2sdk-ports@master — expat",
         "url": "https://github.com/belek666/ps2sdk-ports/tree/master/expat",
         "keywords": [
@@ -67695,6 +67710,21 @@
         ]
       },
       {
+        "name": "koleskyline777-git/PS2-Launcher@main — labs/genvmclab",
+        "url": "https://github.com/koleskyline777-git/PS2-Launcher/tree/main/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "koleskyline777-git/PS2-Launcher",
+          "main",
+          "labs/genvmclab"
+        ]
+      },
+      {
         "name": "Komasia/ProjectCane-QOL-Features-@pc-enhancements — Libraries/include/imgui/dirent",
         "url": "https://github.com/Komasia/ProjectCane-QOL-Features-/tree/pc-enhancements/Libraries/include/imgui/dirent",
         "keywords": [
@@ -86619,6 +86649,591 @@
         ]
       },
       {
+        "name": "NathanNeurotic/Simple-Media-System@checkpoint-2026-07-11-post-audit — iop/SMSMAP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/checkpoint-2026-07-11-post-audit/iop/SMSMAP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "checkpoint-2026-07-11-post-audit",
+          "iop/SMSMAP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@checkpoint-2026-07-11-pre-compression — iop/SMSTCPIP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/checkpoint-2026-07-11-pre-compression/iop/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "checkpoint-2026-07-11-pre-compression",
+          "iop/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@checkpoint-2026-07-12-full-stack — iop/SMSUMS",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/checkpoint-2026-07-12-full-stack/iop/SMSUMS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "checkpoint-2026-07-12-full-stack",
+          "iop/SMSUMS"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@chore/no-ai-attribution — iop/USBD",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/chore/no-ai-attribution/iop/USBD",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "chore/no-ai-attribution",
+          "iop/USBD"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@chore/no-ai-attribution — tools/mpeg_motion_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/chore/no-ai-attribution/tools/mpeg_motion_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "chore/no-ai-attribution",
+          "tools/mpeg_motion_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/issue-fixes-2026-10-27 — iop/SMSMAP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/issue-fixes-2026-10-27/iop/SMSMAP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/issue-fixes-2026-10-27",
+          "iop/SMSMAP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/issue-fixes-2026-10-27 — iop/SMSUdpfs/ministack",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/issue-fixes-2026-10-27/iop/SMSUdpfs/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/issue-fixes-2026-10-27",
+          "iop/SMSUdpfs/ministack"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/issue-fixes-2026-10-27 — tools/mpeg_color_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/issue-fixes-2026-10-27/tools/mpeg_color_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/issue-fixes-2026-10-27",
+          "tools/mpeg_color_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/project-thread-18ywmc — iop/SMSSMB",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/project-thread-18ywmc/iop/SMSSMB",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/project-thread-18ywmc",
+          "iop/SMSSMB"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/project-thread-iqx1hs — docs/investigations/2026-11-11-handoff/samples",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/project-thread-iqx1hs/docs/investigations/2026-11-11-handoff/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/project-thread-iqx1hs",
+          "docs/investigations/2026-11-11-handoff/samples"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/project-thread-lwfjqa-usb-readahead — iop/smbman-sms",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/project-thread-lwfjqa-usb-readahead/iop/smbman-sms",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/project-thread-lwfjqa-usb-readahead",
+          "iop/smbman-sms"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@claude/project-thread-o4thds — iop/smsnet",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/claude/project-thread-o4thds/iop/smsnet",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "claude/project-thread-o4thds",
+          "iop/smsnet"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/artwork-grid — iop/SMSMAP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/artwork-grid/iop/SMSMAP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/artwork-grid",
+          "iop/SMSMAP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/artwork-grid — iop/SMSUdpfs/ministack",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/artwork-grid/iop/SMSUdpfs/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/artwork-grid",
+          "iop/SMSUdpfs/ministack"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/artwork-grid — tools/mpeg_color_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/artwork-grid/tools/mpeg_color_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/artwork-grid",
+          "tools/mpeg_color_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/browser-navigation-allocation — iop/USBD",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/browser-navigation-allocation/iop/USBD",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/browser-navigation-allocation",
+          "iop/USBD"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/browser-navigation-allocation — tools/mpeg_motion_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/browser-navigation-allocation/tools/mpeg_motion_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/browser-navigation-allocation",
+          "tools/mpeg_motion_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/browser-reload-redraw — docs",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/browser-reload-redraw/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/browser-reload-redraw",
+          "docs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/converter-geometry — iop/SMSMAP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/converter-geometry/iop/SMSMAP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/converter-geometry",
+          "iop/SMSMAP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/converter-geometry — iop/SMSUdpfs/ministack",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/converter-geometry/iop/SMSUdpfs/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/converter-geometry",
+          "iop/SMSUdpfs/ministack"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/converter-geometry — tools/mpeg_color_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/converter-geometry/tools/mpeg_color_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/converter-geometry",
+          "tools/mpeg_color_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/converter-seekable-size — iop/SMSDev9",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/converter-seekable-size/iop/SMSDev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/converter-seekable-size",
+          "iop/SMSDev9"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/converter-seekable-size — iop/SMSPWROFF",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/converter-seekable-size/iop/SMSPWROFF",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/converter-seekable-size",
+          "iop/SMSPWROFF"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/disable-history-writes — iop/SMSUdpfs/udpfs",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/disable-history-writes/iop/SMSUdpfs/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/disable-history-writes",
+          "iop/SMSUdpfs/udpfs"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/gop-guidance — iop",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/gop-guidance/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/gop-guidance",
+          "iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@codex/playback-regression-followup — iop/SMSUMS",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/codex/playback-regression-followup/iop/SMSUMS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "codex/playback-regression-followup",
+          "iop/SMSUMS"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@docs/ps2sp-project-link — iop/SMSUdpfs/smap",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/docs/ps2sp-project-link/iop/SMSUdpfs/smap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "docs/ps2sp-project-link",
+          "iop/SMSUdpfs/smap"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@docs/ps2sp-project-link — patches",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/docs/ps2sp-project-link/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "docs/ps2sp-project-link",
+          "patches"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@feature/sms-media-converter — utils/Loader",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/feature/sms-media-converter/utils/Loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "feature/sms-media-converter",
+          "utils/Loader"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@fix/open-issues-2026-11 — docs/investigations/2026-11-11-handoff/findings",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/fix/open-issues-2026-11/docs/investigations/2026-11-11-handoff/findings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "fix/open-issues-2026-11",
+          "docs/investigations/2026-11-11-handoff/findings"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@fix/spanish-accents — docs-site",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/fix/spanish-accents/docs-site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "fix/spanish-accents",
+          "docs-site"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@fix/udpfs-exit-quiesce — iop",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/fix/udpfs-exit-quiesce/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "fix/udpfs-exit-quiesce",
+          "iop"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@gemini-audit-findings — docs/investigations/2026-11-11-handoff/samples",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/gemini-audit-findings/docs/investigations/2026-11-11-handoff/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "gemini-audit-findings",
+          "docs/investigations/2026-11-11-handoff/samples"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@master — iop/USBD",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/master/iop/USBD",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "master",
+          "iop/USBD"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@master — tools/mpeg_motion_probe",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/master/tools/mpeg_motion_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "master",
+          "tools/mpeg_motion_probe"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@pre-kimi-checkpoint — iop/SMSTCPIP",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/pre-kimi-checkpoint/iop/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "pre-kimi-checkpoint",
+          "iop/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@sable/audit-finals-2026-11 — iop/SMSDev9",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/sable/audit-finals-2026-11/iop/SMSDev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "sable/audit-finals-2026-11",
+          "iop/SMSDev9"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@sable/audit-finals-2026-11 — iop/SMSPWROFF",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/sable/audit-finals-2026-11/iop/SMSPWROFF",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "sable/audit-finals-2026-11",
+          "iop/SMSPWROFF"
+        ]
+      },
+      {
+        "name": "NathanNeurotic/Simple-Media-System@style/neutral-documentation-palette-20261114 — iop/smbman-sms",
+        "url": "https://github.com/NathanNeurotic/Simple-Media-System/tree/style/neutral-documentation-palette-20261114/iop/smbman-sms",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NathanNeurotic/Simple-Media-System",
+          "style/neutral-documentation-palette-20261114",
+          "iop/smbman-sms"
+        ]
+      },
+      {
         "name": "NathanNeurotic/ssb-decomp-re@ci/pikachu-alt-freeze-gbi — tools/splat",
         "url": "https://github.com/NathanNeurotic/ssb-decomp-re/tree/ci/pikachu-alt-freeze-gbi/tools/splat",
         "keywords": [
@@ -87646,6 +88261,36 @@
           "noahbaxter/PS2Recomp",
           "main",
           "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "nobodyxyran/pcsx2@feature/3d-screenshot — 3rdparty/fast_float",
+        "url": "https://github.com/nobodyxyran/pcsx2/tree/feature/3d-screenshot/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nobodyxyran/pcsx2",
+          "feature/3d-screenshot",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "nobodyxyran/pcsx2@feature/3d-screenshot — pcsx2/GS",
+        "url": "https://github.com/nobodyxyran/pcsx2/tree/feature/3d-screenshot/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nobodyxyran/pcsx2",
+          "feature/3d-screenshot",
+          "pcsx2/GS"
         ]
       },
       {
@@ -105829,6 +106474,188 @@
           "siramok/ARMSX2",
           "master",
           "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@combat-framework — docs/port",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/combat-framework/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "combat-framework",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@combat-framework — tools",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/combat-framework/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "combat-framework",
+          "tools"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fishing-bait-fix — port/android",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fishing-bait-fix/port/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fishing-bait-fix",
+          "port/android"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fishing-bait-fix — port/android/app",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fishing-bait-fix/port/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fishing-bait-fix",
+          "port/android/app"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fishing-bait-fix — ps2",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fishing-bait-fix/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fishing-bait-fix",
+          "ps2"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fix-exit-text — tools/textpack",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fix-exit-text/tools/textpack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fix-exit-text",
+          "tools/textpack"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fix-interior-camera — scripts/port",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fix-interior-camera/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fix-interior-camera",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fix/compiler-warnings — port/src/game",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fix/compiler-warnings/port/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fix/compiler-warnings",
+          "port/src/game"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fix/fishing-float-nan-port — port",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fix/fishing-float-nan-port/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fix/fishing-float-nan-port",
+          "port"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@fix/options-hand — scripts/port",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/fix/options-hand/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "fix/options-hand",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@item-framework — port/src/tests",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/item-framework/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "item-framework",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "SirFancyBacon/Chronicle@item-framework — tools/kazarov",
+        "url": "https://github.com/SirFancyBacon/Chronicle/tree/item-framework/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirFancyBacon/Chronicle",
+          "item-framework",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
         ]
       },
       {
