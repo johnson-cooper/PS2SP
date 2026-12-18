@@ -9312,6 +9312,19 @@
         ]
       },
       {
+        "name": "wxvu/pcsx2_patches — branch: gow",
+        "url": "https://github.com/wxvu/pcsx2_patches/tree/gow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "wxvu/pcsx2_patches",
+          "gow"
+        ]
+      },
+      {
         "name": "xCENTx/Memdusa — branch: master",
         "url": "https://github.com/xCENTx/Memdusa/tree/master",
         "keywords": [
@@ -9452,6 +9465,19 @@
           "repository",
           "yayalaressa/ps2-covers",
           "main"
+        ]
+      },
+      {
+        "name": "ygordreyer/pcsx2_patches — branch: ci-cleanup",
+        "url": "https://github.com/ygordreyer/pcsx2_patches/tree/ci-cleanup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ygordreyer/pcsx2_patches",
+          "ci-cleanup"
         ]
       },
       {

@@ -9572,6 +9572,19 @@
         ]
       },
       {
+        "name": "Virtua64/pstoo_patches — branch: dpatch-actions",
+        "url": "https://github.com/Virtua64/pstoo_patches/tree/dpatch-actions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Virtua64/pstoo_patches",
+          "dpatch-actions"
+        ]
+      },
+      {
         "name": "volehuy1998/libsmb2 — branch: builtin-ntlmssp",
         "url": "https://github.com/volehuy1998/libsmb2/tree/builtin-ntlmssp",
         "keywords": [
@@ -9975,6 +9988,19 @@
         ]
       },
       {
+        "name": "ygordreyer/pcsx2_patches — branch: topic/handheld-dev",
+        "url": "https://github.com/ygordreyer/pcsx2_patches/tree/topic/handheld-dev",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ygordreyer/pcsx2_patches",
+          "topic/handheld-dev"
+        ]
+      },
+      {
         "name": "yocxy2/god-of-war-recomp — branch: codex/intro-camera-observer",
         "url": "https://github.com/yocxy2/god-of-war-recomp/tree/codex/intro-camera-observer",
         "keywords": [
@@ -10167,6 +10193,19 @@
           "repository",
           "zschwendi/jak-pad",
           "v/fix-portable"
+        ]
+      },
+      {
+        "name": "zzamizz/pcsx2_patches — branch: main",
+        "url": "https://github.com/zzamizz/pcsx2_patches/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "zzamizz/pcsx2_patches",
+          "main"
         ]
       }
     ]
