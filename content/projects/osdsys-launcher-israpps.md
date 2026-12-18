@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2023-08-06T04:05:50Z'
   url: 'https://github.com/israpps/OSDSYS-Launcher/releases/tag/isra1'
 activity:
-  lastSynchronized: '2026-11-30T22:37:18.361Z'
+  lastSynchronized: '2026-12-18T22:50:04.522Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b654b62992ac939ff5a1c990a7d7ee5ef2269a6b5f822b65314afe0bf3c0802"
-    releasesEtag: W/"fd553d1db7f16d60acf753546793211d07f52a52be065361b0f506aa69548a28"
+    repoEtag: W/"810e1bf6aa3240c5ca39a48cd182359a3ee496d3d3ca6270de046ca997e923fc"
+    releasesEtag: W/"73be9c9491bee9e9cbfd37f05f243053bbcced9ce5badf35366eb1d01336a8d7"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

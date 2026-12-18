@@ -20,7 +20,7 @@ repository:
   defaultBranch: master
   stars: 5
   forks: 0
-  lastCommit: '2026-11-30T17:46:57Z'
+  lastCommit: '2026-12-18T06:47:16Z'
 latestRelease:
   tag: v0.1.3
   name: v0.1.3
@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/Tatsh/pppps2pc/releases/tag/v0.1.3'
 activity:
   lastChecked: '2026-09-29T00:28:23.273Z'
-  lastSynchronized: '2026-11-30T22:37:51.652Z'
+  lastSynchronized: '2026-12-18T22:50:40.370Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52d7d254752ded8b14a1455adccbda5c50c14e25ef8199af0f08b7808843771c"
-    releasesEtag: W/"ef9f471d8ff0329f0c043eedc8f59f8d85b46b393bb44a46b3a0c54f720b36b2"
+    repoEtag: W/"688967f0b9cf1db9ea8206e6c4a1d0ce90a6273b93289d70ad76eefc74f57d1c"
+    releasesEtag: W/"57f618cb6f253c114d800114b94728630c358ecf9663ee1be72ce77a993abd61"
 discovery:
   method: github-search
   confidence: 100

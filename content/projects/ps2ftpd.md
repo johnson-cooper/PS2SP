@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/ps2ftpd/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:27:10.917Z'
-  lastSynchronized: '2026-11-30T22:38:15.663Z'
+  lastSynchronized: '2026-12-18T22:51:03.473Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ae69828e23c4eca92aae02ecc267889b77558f2606f5edc881e591ef07b2d06e"
-    releasesEtag: W/"6c42c26cca0d26ce90056518eb36f0e7439efd5a06d568021a84b61e4d45d5a4"
+    repoEtag: W/"a59fc0155af777bbad1cb7ee48ea5bc428bae85d77d6b85025d6ea9d61e9488c"
+    releasesEtag: W/"ca22e0f322cffadfb9d50cefc1ecb7b40bb467e9e822866b6505f660546d8e51"
 discovery:
   method: curated
   confidence: 100

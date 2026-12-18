@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-08T20:52:51.158Z'
+  lastSynchronized: '2026-12-18T22:49:42.546Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ec1e8fd7e92645baeb58807757a0daf4746235a59fd1c91d955f91f00c6cc5dc"
+    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: bmdhacks/malisx2
   source: bmdhacks/malisx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-10-15T04:07:26Z'
   url: 'https://github.com/HAB3X/Crash-Wrath-of-Cortex-Mac/releases/tag/v0.1.4'
 activity:
-  lastSynchronized: '2026-12-18T01:00:35.282Z'
+  lastSynchronized: '2026-12-18T22:49:02.935Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"148b944d17f7d4602073903b58b9f5a336769051719cea1e94ca0f52c4768a68"
+    releasesEtag: W/"71095ec4242d5d962afc78a0ce80c2d94b7c299a66a08ddb32c8433c225071a1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

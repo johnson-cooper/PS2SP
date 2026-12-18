@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-21T22:01:07Z'
   url: 'https://github.com/Seugildinho/warriors-orochi-ptbr/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-30T22:38:59.821Z'
+  lastSynchronized: '2026-12-18T22:51:49.445Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bbe0c9359ed30d319d15d4e39514b42f2a73e08ad039d852490e64d5a0892ef1"
-    releasesEtag: W/"8e065e70b05b09fa206c86669c21b4216242a59462ab2d0d73602cf9b0126f99"
+    repoEtag: W/"b6aaa20dd4da45ffd67a178fbc0054ba392914085acbf4e10554f66873b12cf0"
+    releasesEtag: W/"e7d85d2c6f852ae962e48688a48ee07ed0bfefe1ad6416268268d41826226987"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

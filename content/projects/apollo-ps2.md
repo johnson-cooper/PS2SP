@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 118
+  stars: 117
   forks: 6
-  lastCommit: '2026-11-30T14:17:42Z'
+  lastCommit: '2026-12-18T22:23:17Z'
 latestRelease:
-  tag: v1.5.0
-  name: Apollo Save Tool v1.5.0
-  publishedAt: '2026-11-28T12:00:29Z'
-  url: 'https://github.com/bucanero/apollo-ps2/releases/tag/v1.5.0'
+  tag: v2.0.0
+  name: Apollo Save Tool v2.0.0
+  publishedAt: '2026-12-12T11:29:09Z'
+  url: 'https://github.com/bucanero/apollo-ps2/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-11-30T22:35:58.167Z'
+  lastSynchronized: '2026-12-18T22:48:37.798Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c66bbf63f97185956a9b58c9b3307d55822b3fbf7f42bc12d51fe10f61e98d4"
-    releasesEtag: W/"d44d7e2e71421cfc5bd78ed605f7d2e409d7b04c16001bf863be9b843ab617da"
+    repoEtag: W/"0f03e0b5aed34b171a1e183c57b75f9e7dd192bd4298a99fc2f1a450a1c2f903"
+    releasesEtag: W/"7edd321e1047828545a25d030548a21b70dda2eba446ae2080e792b3ea6166eb"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

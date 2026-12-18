@@ -17,28 +17,28 @@ license: GPL-3.0
 homepage: 'https://christophervr.github.io/Drakan2PC/'
 source:
   provider: github
-  repository: ChristopherVR/Drakan2PC
+  repository: chrisvjrooyen/Drakan2PC
   repositoryId: '1436831481'
   url: 'https://github.com/ChristopherVR/Drakan2PC'
 repository:
   archived: false
   defaultBranch: main
-  stars: 24
-  forks: 2
-  lastCommit: '2026-11-30T22:02:30Z'
+  stars: 34
+  forks: 3
+  lastCommit: '2026-12-18T12:46:12Z'
 latestRelease:
-  tag: v0.1.58
-  name: Drakan PC v0.1.58
-  publishedAt: '2026-11-30T07:01:16Z'
-  url: 'https://github.com/ChristopherVR/Drakan2PC/releases/tag/v0.1.58'
+  tag: v0.1.97
+  name: Drakan PC v0.1.97
+  publishedAt: '2026-12-18T12:46:12Z'
+  url: 'https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.97'
 activity:
   lastChecked: '2026-10-28T13:32:49.340Z'
-  lastSynchronized: '2026-11-30T22:36:30.591Z'
+  lastSynchronized: '2026-12-18T22:49:11.695Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"46c1acfe9cd282ff306e85a6ef9d0faea95516739b2d65be61cc230a46d293fe"
-    releasesEtag: W/"d6ffb9dcb64ad0f673f74e58c606dc0fddabb41f5a2e3d701f37c47cf003d493"
+    repoEtag: W/"3a08f0493d09b9b007afeb17f743e65a0af9a3b278a54cc83db3a916b95101c4"
+    releasesEtag: W/"15dac814a642bc3c880f6ebab04e4fbf86dbd1c04b88ebc6c115b6a75b113888"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

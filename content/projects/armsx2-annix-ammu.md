@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2
+  stars: 3
   forks: 0
-  lastCommit: '2026-11-30T12:54:13Z'
+  lastCommit: '2026-12-18T06:49:56Z'
 latestRelease:
-  tag: iOS_release
-  name: IOS_Release (test)
-  publishedAt: '2026-11-30T11:20:04Z'
-  url: 'https://github.com/ANNIX-AMMU/ANNUMSX2/releases/tag/iOS_release'
+  tag: v0.1.2beta6
+  name: Repair update
+  publishedAt: '2026-12-09T14:41:56Z'
+  url: 'https://github.com/ANNIX-AMMU/ANNUMSX2/releases/tag/v0.1.2beta6'
 activity:
-  lastSynchronized: '2026-11-30T22:36:00.430Z'
+  lastSynchronized: '2026-12-18T22:48:39.170Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b6f070ae87588bd65ea09b2188c6211e6ab6790c1f8832b2d52ce93cc08c3370"
-    releasesEtag: W/"26b0bb60d276e72edc75798d5ae0276f7837bd21235b481e4802d82da2a37a3e"
+    repoEtag: W/"fd8b8bc4e5a8b65da371d5415560ab951a4bc16c823fabcbe8af14c895852a67"
+    releasesEtag: W/"445d6b3f578b765a10caff0631b94e04e1bced7f748796dc63804f745a05c714"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

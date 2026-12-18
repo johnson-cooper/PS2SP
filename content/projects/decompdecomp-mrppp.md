@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T18:09:28Z'
+  lastCommit: '2026-12-04T22:03:27Z'
 latestRelease:
   tag: v1.0.9-rr.2-mrppp.1
   name: decompdecomp 1.0.9-rr.2 (mrppp fork)
   publishedAt: '2026-11-18T10:03:43Z'
   url: 'https://github.com/mrppp/decompdecomp/releases/tag/v1.0.9-rr.2-mrppp.1'
 activity:
-  lastSynchronized: '2026-11-30T22:36:27.935Z'
+  lastSynchronized: '2026-12-18T22:49:08.127Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a88521d973eb1b4e88ff1becb9dacde6e7423664b2a61aa46bb424c59650c91"
-    releasesEtag: W/"c614a4d3f02e0a9d2a3a845de289fffb440ada0627bbf72fdb1e2197c13fd49a"
+    repoEtag: W/"209e321c75183091bbd7297fdabba3aba27439240d3d25acabdf350f0fd2551d"
+    releasesEtag: W/"39b888779687872be34adefd8c411f87da0bea515dc96baaf374958da987d561"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

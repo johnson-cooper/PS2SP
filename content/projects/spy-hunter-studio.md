@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T20:20:58Z'
+  lastCommit: '2026-12-12T05:08:25Z'
 latestRelease:
-  tag: v1.11.4
-  name: Spy Hunter Studio 1.11.4
-  publishedAt: '2026-11-30T20:20:59Z'
-  url: 'https://github.com/SpecMyDec/Spy-Hunter-Studio/releases/tag/v1.11.4'
+  tag: v1.26.0
+  name: Satcom 1.26.0
+  publishedAt: '2026-12-12T05:08:31Z'
+  url: 'https://github.com/SpecMyDec/Spy-Hunter-Studio/releases/tag/v1.26.0'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
-  lastSynchronized: '2026-11-30T22:38:53.184Z'
+  lastSynchronized: '2026-12-18T22:51:42.726Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"befda3d76a389e908abf42d20711e23102e7f8c148e41e1e381e618d952faecc"
-    releasesEtag: W/"340d6454ade6427443608c9d9565471095deec73731b7b66bf3c1a5d93cf0c18"
+    repoEtag: W/"5027e934a10dfd49ebdebd95dcc230d373e67028c4b6929bf9c97677bc3dc351"
+    releasesEtag: W/"1fed4b17fececff81ffe1714fa2420f10c378f2e93a9015caf499df9fa6da93b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

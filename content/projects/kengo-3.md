@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T06:26:23Z'
+  lastCommit: '2026-12-09T10:29:40Z'
 latestRelease:
-  tag: v0.8.0
-  name: Kengo 3 English — v0.8.0
-  publishedAt: '2026-11-28T05:08:20Z'
-  url: 'https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.0'
+  tag: v0.8.1
+  name: Kengo 3 English — v0.8.1
+  publishedAt: '2026-12-09T10:29:40Z'
+  url: 'https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.1'
 activity:
-  lastSynchronized: '2026-11-30T22:36:51.696Z'
+  lastSynchronized: '2026-12-18T22:49:35.368Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7d8e3c6baf5367dc478cb595519541ff3d06df1e04086eb5480e435fcd8307b"
-    releasesEtag: W/"bb6e7252132dc3d5c02cae07f0fdca48b4434de66a6b8158bde927f01577124a"
+    repoEtag: W/"181b3fee716257af3c54fa1e1f14d879710a1163bcad8ee74a3cbb8fb9e8aeb8"
+    releasesEtag: W/"9e551c7b6ed0052a5cc0b5e8d032253b47e350dd29e4c42d6312ada357658de9"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

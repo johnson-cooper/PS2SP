@@ -19,7 +19,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: RDU800/Ani-driver-fork-of-malisx-
+  repository: RDU800/Ani-driver
   repositoryId: '1457406040'
 repository:
   archived: false
@@ -28,18 +28,17 @@ repository:
   forks: 0
   lastCommit: '2026-11-20T01:47:33Z'
 latestRelease:
-  tag: ani-driver-build-5-run32
-  name: ani-driver build 5
-  publishedAt: '2026-11-18T06:48:04Z'
-  url: >-
-    https://github.com/RDU800/Ani-driver-fork-of-malisx-/releases/tag/ani-driver-build-5-run32
+  tag: ani-driver-build-8-run66
+  name: ani-driver build 8
+  publishedAt: '2026-11-20T01:47:34Z'
+  url: 'https://github.com/RDU800/Ani-driver/releases/tag/ani-driver-build-8-run66'
 activity:
-  lastSynchronized: '2026-11-30T22:36:57.331Z'
+  lastSynchronized: '2026-12-18T22:49:42.079Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6ad2a7ffc24d53393ea693788150d02883ff5146fb12b00f15fae8e5939720a7"
-    releasesEtag: W/"445b3e36ea224bd3c751e741378e7c696746d3695509487e2773f4b3f69b46a2"
+    repoEtag: W/"7dd54c3bdb85753506f7e628177ce167649e2fb03f0ad81394f67de7553bcb8d"
+    releasesEtag: W/"e4dbf541ee5192a47918d76afd8472a57c4202fa5ae95c5dee3efc4773a4c1c1"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

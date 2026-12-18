@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-07T05:09:48Z'
+  lastCommit: '2026-12-13T17:28:23Z'
 latestRelease:
-  tag: v1.1
-  name: '1.1'
-  publishedAt: '2026-12-07T05:09:34Z'
-  url: 'https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.1'
+  tag: v1.4
+  name: '1.4'
+  publishedAt: '2026-12-13T17:13:10Z'
+  url: 'https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.4'
 activity:
-  lastSynchronized: '2026-12-07T08:57:59.144Z'
+  lastSynchronized: '2026-12-18T22:51:54.673Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"140ebd351dfc5f597fe131186d9ff4038104f3b812ab683319b7aa4df3fe90e4"
+    releasesEtag: W/"03787ddb2604e35b58ee2851454d31b298c20a99a79ea3397f8d92243b50d1c3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

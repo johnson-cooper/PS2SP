@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 120
+  stars: 123
   forks: 14
   lastCommit: '2026-11-11T10:19:17Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/therealdreg/okhi/releases/tag/v9'
 activity:
   lastChecked: '2026-09-29T19:41:17.144Z'
-  lastSynchronized: '2026-11-30T22:37:03.647Z'
+  lastSynchronized: '2026-12-18T22:49:49.827Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a1c5719a1dd75e013476ba3bfa3193a3aa432c9e96847512e2c108eec916739"
-    releasesEtag: W/"2e4504a048bc6dbdfcf8cc5be34dad0558c3888da1de0143e5d41d1d8919e0d9"
+    repoEtag: W/"e771183468d8a317bafaf05a23c3ac25ac8aaf3c5e16c2ec24ba853ccd62359a"
+    releasesEtag: W/"fb0f4ead1a32faa06d5f8aebe1c56c8d52f749147a306d88478e928ef9d6939c"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-15T23:51:00Z'
+  lastCommit: '2026-12-18T21:25:07Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:34:40.756Z'
+  lastSynchronized: '2026-12-18T22:51:32.749Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1610180c0dba0af3994f4fcca6b022ef250e76286766a63582b261d2ad5fddab"
+    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

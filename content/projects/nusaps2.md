@@ -16,7 +16,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: tarisusdev/NusaPS2
+  repository: tarsiusdev/NusaPS2
   repositoryId: '1447726909'
 repository:
   archived: false
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T22:37:02.572Z'
+  lastSynchronized: '2026-12-18T22:49:48.080Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27bfa3d61c037e0d928e1e3ff188ff035eb0a963e0917986ca6209f687b5b656"
-    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
+    repoEtag: W/"09453f49ab8a9f6cda6837fb1bece6e323e4fdc237be605de8e8d712e3c17c32"
+    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 95

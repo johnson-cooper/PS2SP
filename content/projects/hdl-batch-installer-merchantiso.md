@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-30T22:36:44.745Z'
+  lastSynchronized: '2026-12-18T22:49:27.748Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba7459a35209d4232e1bf1503372e2c9621ce19361e3bf601f25bb1b86b6e094"
-    releasesEtag: '"d723722c4d3000af5240000c7cbe2fb1f7c790af12a07fc4e4eac3a929a23c5e"'
+    repoEtag: W/"3a61fcc32bb6d68181f376a3e969ad46e5a8690225e175e544fd40ca86789068"
+    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
 discovery:
   method: 'fork-network:israpps/HDL-Batch-installer'
   confidence: 95

@@ -21,22 +21,25 @@ homepage: 'https://ps2homebrew.github.io/Open-PS2-Loader/'
 source:
   provider: github
   repository: rouagmohamadadam2011-afk/Open-PS2-Loader
-  repositoryId: '1498186673'
+  repositoryId: '1499473322'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-16T12:19:19Z'
+  lastCommit: '2026-12-17T18:26:12Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-18T22:49:57.258Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0f4e07c0f0f790a91933f6980021ba069f268b90ecacdde0d7ac5e8e9adac86a"
+    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: ps2homebrew/Open-PS2-Loader
   source: ps2homebrew/Open-PS2-Loader
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Rix565/ClassiCube/releases/tag/v0.2'
 activity:
   lastChecked: '2026-11-13T23:55:51.512Z'
-  lastSynchronized: '2026-11-30T22:36:21.514Z'
+  lastSynchronized: '2026-12-18T22:48:59.685Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17b5c5531f6461567ac8e5f0dfedec22226ff4a46553b021a7dc41ec081236c0"
-    releasesEtag: W/"7a53c6767384180973a99a0fb3d551412275c3a48d6b399936e140aed9c30c49"
+    repoEtag: W/"8ba2396325b0c29c518f93bb9397f3587dc2b249bfe12f9acbee35068b44982c"
+    releasesEtag: W/"eb5942c008b96487397abe100e999e560099d1ce182f3739e6eb7769f09aae4f"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

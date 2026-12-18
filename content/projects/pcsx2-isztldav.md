@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-05T17:45:19Z'
   url: 'https://github.com/isztldav/pcsx2/releases/tag/v0.2.5'
 activity:
-  lastSynchronized: '2026-11-30T22:37:23.917Z'
+  lastSynchronized: '2026-12-18T22:50:10.552Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"feae2f0ed588a3085e4f1159a198f7354d76e4380095c6d24a013fe6e83c3d16"
-    releasesEtag: W/"9546c7c868ee15e1e622f69be6806923ba13c70986ba4873f8239bc0ea956301"
+    repoEtag: W/"9d81e23bf7af0ba6c2677e3184c99202e003e858662032abc1f55c301f4198f6"
+    releasesEtag: W/"19f1f4e72f59bc8d9270703f6833d7814f1dfcb9679a155f9204c82cfe2ca4ab"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

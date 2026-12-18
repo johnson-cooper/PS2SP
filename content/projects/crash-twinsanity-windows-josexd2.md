@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: android
-  stars: 1
+  stars: 0
   forks: 0
   lastCommit: '2026-11-24T13:45:14Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/Lumi-Porting-Stuff/Crash-Twinsanity-Android/releases/tag/v0.1.0
 activity:
-  lastSynchronized: '2026-11-30T22:36:23.374Z'
+  lastSynchronized: '2026-12-18T22:49:02.459Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f00904104484d172cf4e67ae9bf2d4d74ed46f1998a4b9eb0c90de53bb59512e"
-    releasesEtag: W/"040336540fb4d53a4f26e7955c43782f94f8f28697abe15b06755fcef98f9257"
+    repoEtag: W/"08ddcd69380cbeb8af2c6c280c0aafe23ffc2e0f4053517fe540473034580fdc"
+    releasesEtag: W/"35a74b88632c86ed0d4de930557e26ce4b25943263caa0b742cae7b1ef4b5116"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

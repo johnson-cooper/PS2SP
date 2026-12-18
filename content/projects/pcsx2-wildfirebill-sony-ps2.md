@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-03-16T07:48:22Z'
   url: 'https://github.com/wildfirebill-sony-ps2/pcsx2/releases/tag/v2.6.3'
 activity:
-  lastSynchronized: '2026-11-30T22:37:37.071Z'
+  lastSynchronized: '2026-12-18T22:50:23.738Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d74de762845173ec393705cad13f1fb409dca8561a077dd22a24a9e0044fa98"
-    releasesEtag: W/"cb1d40c814d1cdd4b6f113eb44635f7853ba938164ccfbc512ce58c278f5cb51"
+    repoEtag: W/"4ed9a25618573499b4b85d815ea8f68963dc6302e43169c9df5ccb06ceadd10e"
+    releasesEtag: W/"a3ee5455686c8f452adc8fd521b0a9c03c672889cd28bc6f9d54150fc9fa3fca"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

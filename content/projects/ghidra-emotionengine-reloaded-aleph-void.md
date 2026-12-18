@@ -14,7 +14,7 @@ license: Apache-2.0
 homepage: null
 source:
   provider: github
-  repository: aleph-void/ghidra-emotionengine-reloaded
+  repository: aleph-void/AV-Ghidra-SLEIGH-Sony-EmotionEngine
   repositoryId: '1435758341'
 repository:
   archived: false
@@ -27,14 +27,14 @@ latestRelease:
   name: ghidra-rare-v1.0.0
   publishedAt: '2026-10-27T13:21:02Z'
   url: >-
-    https://github.com/aleph-void/ghidra-emotionengine-reloaded/releases/tag/ghidra-rare-v1.0.0
+    https://github.com/aleph-void/AV-Ghidra-SLEIGH-Sony-EmotionEngine/releases/tag/ghidra-rare-v1.0.0
 activity:
-  lastSynchronized: '2026-11-30T22:36:42.108Z'
+  lastSynchronized: '2026-12-18T22:49:23.360Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2a3023c343c6db76cb4d6bfac276c8981945cc371f4d095b4375e3e1a84b3b9"
-    releasesEtag: W/"5de8745f3c67739b3b81383567a32fa8b0a558132fa9c46baba749c320e0ccac"
+    repoEtag: W/"d3368fb7834aea946a2316a9c059124d4dcc6fbc7e0249354277458adcb958ff"
+    releasesEtag: W/"62b1e07cbdfc3fbb34dc40b4de3a0718ed88ffaae341d96b7ddb4d2ec0f10549"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
