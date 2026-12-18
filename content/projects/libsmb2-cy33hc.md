@@ -23,19 +23,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 1
-  lastCommit: '2025-06-03T23:53:49Z'
+  lastCommit: '2026-12-13T07:08:26Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:04:39.082Z'
+  lastSynchronized: '2026-12-18T06:37:17.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"70fe01a4cce1849a79593c83eccdafdec742611641914dcaf22e06f642a78ab6"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"5aaa81bace06c98cb629588ce31d66b7dea278b680cf6ad7b93607cc816604eb"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:sahlberg/libsmb2'
   confidence: 95

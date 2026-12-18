@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 249
-  forks: 20
-  lastCommit: '2026-10-14T16:56:41Z'
+  stars: 256
+  forks: 19
+  lastCommit: '2026-12-01T01:12:51Z'
 latestRelease:
   tag: Latest
   name: Latest Package
-  publishedAt: '2026-08-02T00:01:13Z'
+  publishedAt: '2026-12-01T01:12:51Z'
   url: 'https://github.com/PS2-Widescreen/OPL-Widescreen-Cheats/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-11-24T06:05:15.454Z'
+  lastSynchronized: '2026-12-18T06:37:54.931Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd5372726b89e59885627093f79e122625397dfa053297b54901173b275b3bb6"
-    releasesEtag: W/"d86588bc2c598c5cbca9ab593c865545af85d8a41652ab8c3cb7a73d4754dd47"
+    repoEtag: W/"c1cca344f544a65a15ffa65c41f41ac2bcb3f2a6326f7c16735941ec8f332136"
+    releasesEtag: W/"5e83681370274b00fc843e2653032c77d7c01f78bc044c81b01ed55ce2a496ba"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

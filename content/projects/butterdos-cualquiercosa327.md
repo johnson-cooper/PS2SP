@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:03:48.181Z'
+  lastSynchronized: '2026-12-18T06:36:26.814Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"35110e12ee7337ec68eedaa8b6e8a2e4a9236d7606b5b56c7d913ad85a64dc0c"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"dc2798c4b6196c497e36e0d88eff3666db26a54a1ecb530f4a81f9af6713c322"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:wtjwtjwtjwtj/ButterDOS'
   confidence: 95

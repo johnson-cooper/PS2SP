@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-18T20:17:24Z'
+  lastCommit: '2026-11-29T17:22:05Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:07:02.338Z'
+  lastSynchronized: '2026-12-18T06:39:41.171Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb69097286f7736485c891ea4dae53bc0489dc1f599b3c4e2921e6ddee237ec8"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"bd377ae16c7c4bcb00dcbadfa00c4d8f519d4689e8ec5e6213af6a41573bd3fc"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

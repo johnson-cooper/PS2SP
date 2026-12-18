@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/JidouGhost-TL/libspu2-rs/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-11-24T04:59:15.384Z'
-  lastSynchronized: '2026-11-24T06:04:45.795Z'
+  lastSynchronized: '2026-12-18T06:37:23.626Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a7e6532f9d0d529df877a9edfe79bde13a074df6e84a757f1a25e5a1cb8b76ed"
-    releasesEtag: W/"caaa79a271ea34d2aab5f570ce589a225f419e877b538c4cbe70cd2cd8a9aaf2"
+    repoEtag: W/"c0045c4fff24f7d03d7c9c06eebc0ce3d3e04402e5596e552e85de1c52bc7560"
+    releasesEtag: W/"991e195aba0c95a2460cc84b043acd80b211c334c1b317342307669548b38aeb"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

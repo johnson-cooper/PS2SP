@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:04:04.254Z'
+  lastSynchronized: '2026-12-18T06:36:42.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"24ddd477af6e53d8bf8cc3e534e4babbd957412bf4abef7657908d833f462b9d"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"4f85b5f90f2bf1aa5ebff58377b5f0e3e84e5181af06d61f7d742eb0703ec0cd"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:DKWDRV/DKWDRV'
   confidence: 95

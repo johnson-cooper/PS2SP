@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 9
   forks: 0
-  lastCommit: '2026-12-12T11:22:18Z'
+  lastCommit: '2026-12-13T22:01:27Z'
 latestRelease:
-  tag: v1.0.0
-  name: Kessen II PC 1.0.0
-  publishedAt: '2026-12-12T11:22:10Z'
-  url: 'https://github.com/nacholuver1/Kessen2-Recomp/releases/tag/v1.0.0'
+  tag: v1.0.3
+  name: Kessen II PC 1.0.3
+  publishedAt: '2026-12-13T22:05:06Z'
+  url: 'https://github.com/nacholuver1/Kessen2-Recomp/releases/tag/v1.0.3'
 activity:
-  lastSynchronized: '2026-12-12T11:30:39.274Z'
+  lastSynchronized: '2026-12-18T06:37:13.121Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ecc7c54dd3fd8a7302b6540e5e6c82d73c5e19276377b742e18d78a6079308e4"
+    releasesEtag: W/"9b6b0125328a29d486f786b743b5511b70fd641624336d1d8da390ad07208b4e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

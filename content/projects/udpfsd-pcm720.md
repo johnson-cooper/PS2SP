@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 42
+  stars: 46
   forks: 10
   lastCommit: '2026-10-24T16:53:53Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-08-04T21:32:58Z'
   url: 'https://github.com/pcm720/udpfsd/releases/tag/v0.1.7'
 activity:
-  lastSynchronized: '2026-11-24T06:07:17.507Z'
+  lastSynchronized: '2026-12-18T06:39:58.282Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c30f87099fef5e4abda9e18146e1c7184a29748eeadacf6614e959c4777144c3"
-    releasesEtag: W/"489a406b5cf7242bb411ba692e11b38ea9fd51beca6cb0703cfae675bda8a924"
+    repoEtag: W/"4256f43c7d8ca39ed3245fbafc12aafdd35c9441c7661b99e23eb82b076a051b"
+    releasesEtag: W/"71935b4d3e962b4cfe2c764f166f71a7e5cefc112d5225078fb59b45aeb0fd86"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

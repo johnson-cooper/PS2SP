@@ -23,10 +23,10 @@ source:
   url: 'https://github.com/hughesyadaddy/scooby-doo-mystery-mayhem-pc'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-13T16:36:42Z'
 latestRelease:
   tag: null
   name: null
@@ -34,8 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-11T21:26:41.532Z'
+  lastSynchronized: '2026-12-18T06:39:40.444Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"818b5196d77bf6cfeaaa09eb2800ca2a4795f83fcbe4631bb46708e155cdea86"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -51,5 +55,4 @@ relationships:
   forkOf: Campfirecrucifix/scooby-doo-mystery-mayhem-pc
   source: Campfirecrucifix/scooby-doo-mystery-mayhem-pc
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

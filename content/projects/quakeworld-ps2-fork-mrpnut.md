@@ -28,9 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T22:35:59.439Z'
+  lastSynchronized: '2026-12-18T06:39:33.838Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"42a3c21348ea5f9ebdb4cbf383088d91f7cf468c07d2762b23fed9f904e8cc6c"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: glampert/quake-ps2
   source: glampert/quake-ps2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

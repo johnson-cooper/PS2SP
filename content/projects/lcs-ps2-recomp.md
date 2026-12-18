@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 112
+  stars: 177
   forks: 0
-  lastCommit: '2026-11-22T20:54:43Z'
+  lastCommit: '2026-12-03T12:20:09Z'
 latestRelease:
-  tag: v0.2.4
-  name: LCS Recomp Beta 0.2.4 – HUD Fixes & Rendering Updates
-  publishedAt: '2026-11-21T22:41:14Z'
-  url: 'https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.2.4'
+  tag: v0.3.0
+  name: LCS Recomp v0.3.0 - Performance & Quality of Life Update
+  publishedAt: '2026-11-24T20:21:31Z'
+  url: 'https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.0'
 activity:
-  lastSynchronized: '2026-11-24T06:04:35.908Z'
+  lastSynchronized: '2026-12-18T06:37:14.729Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8fefbcb57e8a2a4fc245224a969b6542f14456e09c02ff6441908c50c42348d"
-    releasesEtag: W/"08086cfff21a87a3d10294156ded7e7777a6cf60cd14acad4fd3b7b7f253ed7e"
+    repoEtag: W/"712fdff1575a83c16ab36779e4c6c6033fef302ca6e882dd6ffd5ae86696645d"
+    releasesEtag: W/"7ebe0e5a6f161f8a798cdf5f520eb26cd38a5b5dbc1d85ae39d36e73876b5db2"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

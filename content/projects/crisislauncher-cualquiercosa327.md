@@ -33,9 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-18T06:36:36.549Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5777f6aee831ac5c4f112e0e66c1044464aa237fc005a5bc92b02df40b6d3300"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:projectedan/CrisisLauncher'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: projectedan/CrisisLauncher
   source: projectedan/CrisisLauncher
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

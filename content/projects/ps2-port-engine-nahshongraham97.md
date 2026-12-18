@@ -20,7 +20,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: nahshongraham97/ps2-port-engine
+  repository: arcosianIzeHakai/ps2-port-engine
   repositoryId: '1431592598'
 repository:
   archived: false
@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:06:07.124Z'
+  lastSynchronized: '2026-12-18T06:38:46.257Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6df15ee252e07fb68218cb9b32f6f17a199307fb237baafa9ead9b5dd96033d"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"40143da9d44fb33831372bc23130737f421bdc232d794c86c934a944ec940033"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

@@ -15,23 +15,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: awtocl/HotPursuit2PC
+  repository: awtomi/HotPursuit2PC
   repositoryId: '1453810120'
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
-  lastCommit: '2026-11-27T12:55:37Z'
+  lastCommit: '2026-12-13T01:06:33Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.5.10
+  name: v0.5.10
+  publishedAt: '2026-12-13T01:04:44Z'
+  url: 'https://github.com/awtomi/HotPursuit2PC/releases/tag/v0.5.10'
 activity:
-  lastSynchronized: '2026-11-27T14:21:44.584Z'
+  lastSynchronized: '2026-12-18T06:37:02.247Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"325453b42ac13e4a0b4a915ba778258c67a62481bd73e22f1f49bc479c3063d9"
+    releasesEtag: W/"51f9622f1bb8771b3692d567a3c3f6f8960c44e94498735abf82b0086e11425c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

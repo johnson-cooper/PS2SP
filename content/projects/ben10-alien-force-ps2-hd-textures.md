@@ -19,17 +19,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-29T20:12:58Z'
+  lastCommit: '2026-12-02T15:33:21Z'
 latestRelease:
-  tag: v0.1
-  name: v0.1 - WIP (775 texturas)
-  publishedAt: '2026-11-29T19:33:22Z'
+  tag: v0.3
+  name: v0.3 - Fase 3 completa e início da fase 4
+  publishedAt: '2026-12-02T02:06:37Z'
   url: >-
-    https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/tag/v0.1
+    https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/tag/v0.3
 activity:
-  lastSynchronized: '2026-11-29T20:55:22.739Z'
+  lastSynchronized: '2026-12-18T06:36:25.179Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"41a61fa63d7f9232d0f25106c02c511aedc095980d1385f8f53a52ee13e23edf"
+    releasesEtag: W/"3804375916dd75066aaf3db3f32396806d50bfe4ba80b4b943043171309cc3ec"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

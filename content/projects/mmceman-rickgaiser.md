@@ -16,26 +16,26 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: rickgaiser/mmceman
+  repository: ps2max32/mmceman
   repositoryId: '921366615'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
-  forks: 0
-  lastCommit: '2025-06-02T20:10:31Z'
+  forks: 1
+  lastCommit: '2026-12-12T21:03:21Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:04:49.788Z'
+  lastSynchronized: '2026-12-18T06:37:29.479Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"902fd6192428a76324b4131fbe03098814153a36a51f7a7f44dbc3ebe96dc187"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"0d0c4179b1e12395176f6df726b366f6f9c62e6597417b82d486cd7c8b275a1a"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:ps2-mmce/mmceman'
   confidence: 95

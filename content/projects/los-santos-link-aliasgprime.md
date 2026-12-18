@@ -16,23 +16,26 @@ license: GPL-3.0
 homepage: 'https://armsx2.net/'
 source:
   provider: github
-  repository: AliasGprime/Los-Santos-Link
+  repository: AliasGprime/GTA-PS-2-DualScreen
   repositoryId: '1486498795'
 repository:
   archived: false
   defaultBranch: los-santos-link
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T05:14:28Z'
+  lastCommit: '2026-12-15T10:13:14Z'
 latestRelease:
-  tag: v1.0.3
-  name: Los Santos Link v1.0.3
-  publishedAt: '2026-12-07T05:14:28Z'
-  url: 'https://github.com/AliasGprime/Los-Santos-Link/releases/tag/v1.0.3'
+  tag: v1.3.0
+  name: GTA - PS 2 DualScreen v1.3.0
+  publishedAt: '2026-12-09T22:24:39Z'
+  url: 'https://github.com/AliasGprime/GTA-PS-2-DualScreen/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-07T08:57:59.144Z'
+  lastSynchronized: '2026-12-18T06:37:26.517Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f0cc8bbe48faff7ae44c8e005a05a023acdc0a1219e69e7b8bcef041fafb73d4"
+    releasesEtag: W/"4e2b9028d0863b055381ca28a022b3c5cbec46bb1d02ea14c418faa6a05ed992"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

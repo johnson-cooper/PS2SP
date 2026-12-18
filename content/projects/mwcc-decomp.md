@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-11-26T11:55:51Z'
+  stars: 1
+  forks: 1
+  lastCommit: '2026-12-07T19:31:15Z'
 latestRelease:
-  tag: mwccps2-b119-v1.0.0
-  name: mwccps2-b119-v1.0.0
-  publishedAt: '2026-11-26T11:49:56Z'
-  url: 'https://github.com/sozud/mwcc-decomp/releases/tag/mwccps2-b119-v1.0.0'
+  tag: mwccps2-v1.0.2
+  name: mwccps2-v1.0.2
+  publishedAt: '2026-11-30T14:57:21Z'
+  url: 'https://github.com/sozud/mwcc-decomp/releases/tag/mwccps2-v1.0.2'
 activity:
-  lastSynchronized: '2026-11-26T13:10:16.139Z'
+  lastSynchronized: '2026-12-18T06:37:30.692Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"71ba88cf34ab8daf8118f8070e6c5583eb3a3d7e8b2a44fc7ac4b55e1edca378"
+    releasesEtag: W/"bf2478a303ffad1fbf57bf8d6940df383ffc868f4f27c60c4d2271f2c8d9443d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

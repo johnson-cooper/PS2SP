@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-18T06:36:46.326Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"14fc054ca4294a1cc04036cd50339d7f868dbd4a2ed6c259404be9194c506637"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: SlyCooperReloadCoded/esgc_ps2_hostfs_db
   source: SlyCooperReloadCoded/esgc_ps2_hostfs_db
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

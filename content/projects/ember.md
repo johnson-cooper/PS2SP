@@ -10,7 +10,7 @@ tags:
 features: []
 authors: []
 license: NOASSERTION
-homepage: null
+homepage: 'https://gageformer.github.io/Ember/'
 source:
   provider: github
   repository: Gageformer/Ember
@@ -18,22 +18,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 103
+  stars: 141
   forks: 0
-  lastCommit: '2026-10-07T03:39:39Z'
+  lastCommit: '2026-11-27T17:24:08Z'
 latestRelease:
-  tag: Beta-2
-  name: Ember Beta 2
-  publishedAt: '2026-09-26T19:44:09Z'
-  url: 'https://github.com/Gageformer/Ember/releases/tag/Beta-2'
+  tag: v0.8
+  name: Ember v0.8
+  publishedAt: '2026-11-24T18:27:06Z'
+  url: 'https://github.com/Gageformer/Ember/releases/tag/v0.8'
 activity:
   lastChecked: '2026-09-29T00:28:03.014Z'
-  lastSynchronized: '2026-11-24T06:04:06.669Z'
+  lastSynchronized: '2026-12-18T06:36:45.312Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e724fc9677d748a5d21fd69e4d6fda06a673eb2c810418132d29c974ee2afc06"
-    releasesEtag: W/"cf72645961b75307536b4e63b9fc400f65ba99971f25e411ca65db5c82e6471c"
+    repoEtag: W/"c95037a4438c6bcbef793cb1f82ea0ecdd21e0b8429fe732e73a98d3392f508e"
+    releasesEtag: W/"b55eaa0e3c243dac2a86a5ebcfc04cd293c6e7196e89639eede235d84aac5ae0"
 discovery:
   method: github-search
   confidence: 100

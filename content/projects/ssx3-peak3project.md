@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-18T06:39:49.775Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0d19cbc8df605e31ada92cd76b0cf1515405bf1a77483563423b221b8d424a25"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:DevvyDont/ssx3'
   confidence: 95
@@ -48,5 +51,4 @@ relationships:
   forkOf: DevvyDont/ssx3
   source: ssxdecomp/ssx3
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

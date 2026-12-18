@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 12
-  forks: 1
-  lastCommit: '2026-11-16T13:52:06Z'
+  stars: 17
+  forks: 2
+  lastCommit: '2026-12-12T15:56:41Z'
 latestRelease:
-  tag: 1.3.6
-  name: 'Patch: QS v1.3.6'
-  publishedAt: '2026-11-16T13:52:06Z'
-  url: 'https://github.com/Gandorfin/Tales-of-Destiny-2/releases/tag/1.3.6'
+  tag: 1.3.9
+  name: 'Patch: QS v1.3.9'
+  publishedAt: '2026-12-12T15:56:41Z'
+  url: 'https://github.com/Gandorfin/Tales-of-Destiny-2/releases/tag/1.3.9'
 activity:
-  lastSynchronized: '2026-11-24T06:07:11.218Z'
+  lastSynchronized: '2026-12-18T06:39:52.138Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"02546e3099ca1c6d4d24f392d0549e2707efddb8cfc0bce904f141e05f21bffb"
-    releasesEtag: W/"a395d6d7e3244f511831bd8a9b857e459020b1c6d42fedde92c2894e7a01b005"
+    repoEtag: W/"f737e058376a18381a7e375dcbe019891358989e1456f368c076a70996826157"
+    releasesEtag: W/"603285cd66569e47000459a01b47908165232dea8d60a4e689b0212e83f54e33"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

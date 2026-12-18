@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/dwzg/pulsedash/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-10-04T01:00:16.356Z'
-  lastSynchronized: '2026-11-24T06:06:54.690Z'
+  lastSynchronized: '2026-12-18T06:39:32.001Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f13d0d962fe9741e3c7e7a01b32570a74276569b27e81e43afaf3c584ba5888"
-    releasesEtag: W/"a1511ebba80e71c8e66b70076e165fdda00b30f78e586c9e95ba6a280b405e19"
+    repoEtag: W/"0e022b91292e3fe65f0cde46cf296cad14f0d42464cecf207c4d79a6ff18555d"
+    releasesEtag: W/"b5ec8cd0ca36e7561b3840615985f40da1f1af6d4afd95695fd88725cfcf5dba"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

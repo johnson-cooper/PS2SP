@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:06:01.356Z'
+  lastSynchronized: '2026-12-18T06:38:40.788Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"21a639b596e8afd511fde57b0b1d7af1ddf14142a0d71b5c55cf5dc0f3c1a512"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"4f5b05aeeb7a969849d4fc0b496f44f4b7941c90c9fb478bb42850af2bc26739"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:VTSTech/PS2-OPL-CFG'
   confidence: 100

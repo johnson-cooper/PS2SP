@@ -17,22 +17,25 @@ homepage: null
 source:
   provider: github
   repository: Shad0wrend/PS2Recomp
-  repositoryId: '1450330003'
+  repositoryId: '1470352939'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-14T09:37:40Z'
+  lastCommit: '2026-10-23T14:39:54Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-14T23:23:33.165Z'
+  lastSynchronized: '2026-12-18T06:39:09.492Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ce0a937d3d7bac7edee9502b104fec3b9c1e3764f0f8eedfd291edb4c4ecf2eb"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: ran-j/PS2Recomp
   source: ran-j/PS2Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

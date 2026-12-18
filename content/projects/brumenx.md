@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 14
   forks: 0
   lastCommit: '2026-11-23T22:16:42Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-23T22:14:15Z'
   url: 'https://github.com/KayJannOnGit/BrumeNX/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-24T06:03:46.927Z'
+  lastSynchronized: '2026-12-18T06:36:25.739Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"97496c652dd4fabd242bc0947e359d7bfc9db18117040cfbef38b31db92f6ec3"
-    releasesEtag: W/"6f88815c622b61995b9bab5e9fb790e6fda9b3af2f26ac1ac4e0c5f8174bb94d"
+    repoEtag: W/"d18af3b142ff8d34e318e2a8f5db5f5cad6b1eb68dc7eebeeea0d91dfb891c99"
+    releasesEtag: W/"6faea20d0593fe619ef01c39134889d333a7ddaee97e2c02b457d64cf0356d5b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

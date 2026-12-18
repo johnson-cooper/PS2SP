@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T12:36:44.217Z'
+  lastSynchronized: '2026-12-18T06:38:28.035Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"206acdc9cd3f347953df872638adc0dd542f2935603396ad5ee431fad78ade40"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:EmiMidnight/Play-'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: EmiMidnight/Play-
   source: jpd002/Play-
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

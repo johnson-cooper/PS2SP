@@ -21,19 +21,24 @@ source:
   url: 'https://github.com/JimmyMcThiccus/Shadow-Hearts-2001-Randomizer'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-27T19:47:03Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.2.1
+  name: Shadow Hearts Randomizer v1.2.1
+  publishedAt: '2026-11-27T19:47:03Z'
+  url: >-
+    https://github.com/JimmyMcThiccus/Shadow-Hearts-2001-Randomizer/releases/tag/v1.2.1
 activity:
   lastChecked: '2026-11-25T01:05:51.309Z'
+  lastSynchronized: '2026-12-18T06:39:43.247Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f677d0782037be9f11daa9523f705fd1db8df42d62071e66df1640e1ecf88f15"
+    releasesEtag: W/"904d9b7a88852ce89fde7166170724e7102c5e103c3085778bf6f72f6363e4db"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

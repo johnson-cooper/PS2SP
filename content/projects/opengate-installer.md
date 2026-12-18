@@ -19,18 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 8
   forks: 0
-  lastCommit: '2026-12-02T20:26:28Z'
+  lastCommit: '2026-12-10T10:43:08Z'
 latestRelease:
-  tag: v0.1-beta
-  name: v0.1 beta
-  publishedAt: '2026-12-02T20:06:01Z'
-  url: 'https://github.com/amxcs/OpenGate-Installer/releases/tag/v0.1-beta'
+  tag: v0.3-beta
+  name: v0.3 beta
+  publishedAt: '2026-12-10T10:43:09Z'
+  url: 'https://github.com/amxcs/OpenGate-Installer/releases/tag/v0.3-beta'
 activity:
-  lastSynchronized: '2026-12-02T22:03:09.053Z'
+  lastSynchronized: '2026-12-18T06:37:51.291Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"87de34005d7fb6ea4e00794da96bce93872580f3477bf5068ae35bf6c57eabb3"
+    releasesEtag: W/"d51105b4304687a758c5c16153d5467857e618f3a011709fc3be16f139879f30"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

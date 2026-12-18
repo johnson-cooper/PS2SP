@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-04-01T16:55:58Z'
   url: 'https://github.com/moonmagian/Play-imas/releases/tag/imas-release'
 activity:
-  lastSynchronized: '2026-11-24T06:05:43.196Z'
+  lastSynchronized: '2026-12-18T06:38:22.506Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c307659de062d3bf1c1d4c8454b5eaa21a3f6f1d9719510d7fe15f39eaea7539"
-    releasesEtag: W/"0f23751464296851bf4c47392316a9c04ed153097c172d632509998fa9155d9e"
+    repoEtag: W/"1104335e942cd07d4f3032bb96143d5fa24ac60937d4b921c2ee89afa7f16e6f"
+    releasesEtag: W/"dee90ed10c9ca876d3c202a5209e4ab9e42a46fc2dffc90f56bd3cdb6bdf8c5f"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

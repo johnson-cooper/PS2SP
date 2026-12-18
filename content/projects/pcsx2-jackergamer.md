@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 1
-  lastCommit: '2026-11-24T04:54:11Z'
+  lastCommit: '2026-12-07T06:58:18Z'
 latestRelease:
   tag: main-20261122-707e1d32b
   name: PCSX2 main build 707e1d32b
   publishedAt: '2026-11-22T09:08:23Z'
   url: 'https://github.com/JackerGamer/PCSX2/releases/tag/main-20261122-707e1d32b'
 activity:
-  lastSynchronized: '2026-11-24T06:05:23.600Z'
+  lastSynchronized: '2026-12-18T06:38:03.642Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0b0c17ca1b4a2e116e1bbc0c90c221f02001f8192060a20b480b1f8841d53202"
-    releasesEtag: W/"b666a51842b678f59bca1c477249fdb49b0271f8f055f58f867d11221f453bf2"
+    repoEtag: W/"2db66e0cf9b5ebdb860f12e2bbb195ab4136925dd897782145c9284d84e307c0"
+    releasesEtag: W/"a4b67d730b76aa5fa6e5591efbe8d1fe812577ac79847588472a498ffd8b2a5b"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

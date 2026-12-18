@@ -23,21 +23,21 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-23T21:38:20Z'
+  lastCommit: '2026-12-11T01:07:05Z'
 latestRelease:
-  tag: v0.9.2
-  name: v0.9.2 (beta)
-  publishedAt: '2026-11-12T01:52:03Z'
+  tag: v0.9.3
+  name: v0.9.3 (beta)
+  publishedAt: '2026-12-11T01:07:06Z'
   url: >-
-    https://github.com/damon-daemon/taiko-risshiden-4-english/releases/tag/v0.9.2
+    https://github.com/damon-daemon/taiko-risshiden-4-english/releases/tag/v0.9.3
 activity:
   lastChecked: '2026-11-10T22:32:01.296Z'
-  lastSynchronized: '2026-11-24T06:07:10.415Z'
+  lastSynchronized: '2026-12-18T06:39:51.527Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d68bc6206e4188218322ac9694f54162b692fac90c393bd14d3b9836bb1dfe6d"
-    releasesEtag: W/"7944839b001b304d558ba575c66efa32990c2015d4433f72eeb1117ef33a706a"
+    repoEtag: W/"9dd7ed09207680041c8a3417e7e0c35486b49453307a0723936f5a2b5ccdeb6f"
+    releasesEtag: W/"2cac32770d6d366c6db29f6fb28a212979339d775378d067c9bcc094f40fc6e5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

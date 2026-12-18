@@ -28,9 +28,12 @@ latestRelease:
   publishedAt: '2026-12-08T11:12:59Z'
   url: 'https://github.com/LamarcKz/jak2-traducao-ptbr/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-08T20:52:51.158Z'
+  lastSynchronized: '2026-12-18T06:37:11.903Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a1b9a1ed2c4b829db8682fe72b1c35d7aeddd0aabb18dc185fd2ad36be228761"
+    releasesEtag: W/"2d230b225db7fc069df7036f192c2dd7a4b0f53ce47a712de2c4b8e09716ae9b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

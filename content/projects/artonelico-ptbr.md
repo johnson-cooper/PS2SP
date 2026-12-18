@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-14T21:59:26Z'
+  lastCommit: '2026-12-12T22:50:34Z'
 latestRelease:
-  tag: v0.9.0-beta
-  name: v0.9.0-beta
-  publishedAt: '2026-11-12T21:53:29Z'
-  url: 'https://github.com/Daniel-Leite-hub/ArTonelico_PTBR/releases/tag/v0.9.0-beta'
+  tag: v0.9.1-beta
+  name: Ar tonelico PT-BR v0.9.1-beta • Patch xdelta para AT1 Undub
+  publishedAt: '2026-12-12T22:41:40Z'
+  url: 'https://github.com/Daniel-Leite-hub/ArTonelico_PTBR/releases/tag/v0.9.1-beta'
 activity:
-  lastSynchronized: '2026-11-24T06:03:44.040Z'
+  lastSynchronized: '2026-12-18T06:36:22.762Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"556c636b8100d6be9c271914d8a661f473d6fdd7f1c9e46f611e570797aea541"
-    releasesEtag: W/"a748b3e90dc1920e0128130927e9718662093d9127582d913d4f9a004f9cf785"
+    repoEtag: W/"b64e4d4c7c414cef386a83d0c8eb267266ef6a4fba69a380f38ad6ede04fb1c7"
+    releasesEtag: W/"043c68bc6d5302f97cb83d5532ba8652948b2044b413765bfb404ae564be1850"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

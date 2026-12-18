@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-23T13:58:29Z'
+  lastCommit: '2026-12-02T13:12:56Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:03:56.207Z'
+  lastSynchronized: '2026-12-18T06:36:34.619Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"03056f9b4c6536f65fad0c956835f0cb52c027ea39800fffcb4e353554415a95"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"801f10985c9e714b66e7ad59c905af7bc39e0bdcc783dee78989208a87ed6407"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

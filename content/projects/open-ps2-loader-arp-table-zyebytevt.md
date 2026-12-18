@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-12-26T15:37:38Z'
   url: 'https://github.com/zyebytevt/Open-PS2-Loader-ARP-Table/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-24T06:04:59.383Z'
+  lastSynchronized: '2026-12-18T06:37:39.583Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0c389aa8f5f2312c9d2fdd7af821147fd2413b551fecb9093bbfe3751043d7d"
-    releasesEtag: W/"f7839ef9521ad7c959fa4f802bf1b1c2b6d1b4d466c54aee8f8f2942b7453747"
+    repoEtag: W/"19b33a4af511dea05af2493891e61d1c85fc658e413f46d38e5bee66f339d259"
+    releasesEtag: W/"7ddb86426b6b2dfd5721d8a380a05b27e55fe33e7e51a7f3563422886dea67fe"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

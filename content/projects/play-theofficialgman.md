@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-24T06:05:47.238Z'
+  lastSynchronized: '2026-12-18T06:38:27.431Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0c3b6c5b2392d69a109f5d27318785244ff38b370455a22ded24bf332fb8445"
-    releasesEtag: '"1225e3926759f2117b9a830704182986e371cb3e544c44a80269ecddea7b4787"'
+    repoEtag: W/"477ee029893bf2a9bcff0c1d9be28c21e06dcf389ffb450712d2b09242ff0288"
+    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
 discovery:
   method: 'fork-network:SildurFX/Play-'
   confidence: 100

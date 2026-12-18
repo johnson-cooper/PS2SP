@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/Andiweli/OPL-Theme-PS2pops/releases/tag/v0.4'
 activity:
   lastChecked: '2026-09-29T00:27:34.118Z'
-  lastSynchronized: '2026-11-24T06:05:14.817Z'
+  lastSynchronized: '2026-12-18T06:37:54.435Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ccff4f4306dc3b74903549ac9596a8ba1da9c681b1fb4ffa737742ceab8037ee"
-    releasesEtag: W/"8dd6a94e8e1b3235ef2121e0ff251f92335a553d07d04e37b603e5f0d80ba557"
+    repoEtag: W/"ca141a2272e18f12a7f02c986be2ca3d0e43e09712eda8d5bbabdc6947d1b1b9"
+    releasesEtag: W/"a74dbb15de5ff4523025baf04980ec50a8481626fb02e7d69eed4471022670cd"
 discovery:
   method: github-search
   confidence: 100
