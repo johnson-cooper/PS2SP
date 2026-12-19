@@ -199,6 +199,32 @@
         ]
       },
       {
+        "name": "aaei924/pcsx2 — branch: pcsx2_0.9.1",
+        "url": "https://github.com/aaei924/pcsx2/tree/pcsx2_0.9.1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "aaei924/pcsx2",
+          "pcsx2_0.9.1"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2 — branch: rc_0.9.6",
+        "url": "https://github.com/aaei924/pcsx2/tree/rc_0.9.6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "aaei924/pcsx2",
+          "rc_0.9.6"
+        ]
+      },
+      {
         "name": "aap/ICOview — branch: master",
         "url": "https://github.com/aap/ICOview/tree/master",
         "keywords": [
@@ -742,6 +768,19 @@
           "repository",
           "AthenaENV-PS2-GAMES/AthenaEnv",
           "modular"
+        ]
+      },
+      {
+        "name": "Auglyn/pcsx2 — branch: gs_mipmapnonsense",
+        "url": "https://github.com/Auglyn/pcsx2/tree/gs_mipmapnonsense",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Auglyn/pcsx2",
+          "gs_mipmapnonsense"
         ]
       },
       {
@@ -11479,6 +11518,531 @@
         ]
       },
       {
+        "name": "362053534/pcsx2@0.9.8 — plugins/CDVDnull",
+        "url": "https://github.com/362053534/pcsx2/tree/0.9.8/plugins/CDVDnull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "0.9.8",
+          "plugins/CDVDnull"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@0.9.8 — plugins/FWnull/Windows",
+        "url": "https://github.com/362053534/pcsx2/tree/0.9.8/plugins/FWnull/Windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "0.9.8",
+          "plugins/FWnull/Windows"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@0.9.8 — plugins/spu2-x/src",
+        "url": "https://github.com/362053534/pcsx2/tree/0.9.8/plugins/spu2-x/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "0.9.8",
+          "plugins/spu2-x/src"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.0 — 3rdparty/bzip2",
+        "url": "https://github.com/362053534/pcsx2/tree/1.0/3rdparty/bzip2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.0",
+          "3rdparty/bzip2"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.0 — plugins/CDVDiso/src/Linux",
+        "url": "https://github.com/362053534/pcsx2/tree/1.0/plugins/CDVDiso/src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.0",
+          "plugins/CDVDiso/src/Linux"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.2.x — plugins/CDVDlinuz/Src",
+        "url": "https://github.com/362053534/pcsx2/tree/1.2.x/plugins/CDVDlinuz/Src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.2.x",
+          "plugins/CDVDlinuz/Src"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.4.x — plugins/PadNull",
+        "url": "https://github.com/362053534/pcsx2/tree/1.4.x/plugins/PadNull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.4.x",
+          "plugins/PadNull"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.6.x — plugins/GSdx",
+        "url": "https://github.com/362053534/pcsx2/tree/1.6.x/plugins/GSdx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.6.x",
+          "plugins/GSdx"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@1.6.x — plugins/zerospu2",
+        "url": "https://github.com/362053534/pcsx2/tree/1.6.x/plugins/zerospu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "1.6.x",
+          "plugins/zerospu2"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@2.0.x — 3rdparty/lzma",
+        "url": "https://github.com/362053534/pcsx2/tree/2.0.x/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "2.0.x",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@2.2.x — 3rdparty/discord-rpc",
+        "url": "https://github.com/362053534/pcsx2/tree/2.2.x/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "2.2.x",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@2.2.x — 3rdparty/libchdr",
+        "url": "https://github.com/362053534/pcsx2/tree/2.2.x/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "2.2.x",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@2.6.x — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/362053534/pcsx2/tree/2.6.x/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "2.6.x",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@2.6.x — 3rdparty/winwil",
+        "url": "https://github.com/362053534/pcsx2/tree/2.6.x/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "2.6.x",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@dma_gifbackpressure — 3rdparty/vixl",
+        "url": "https://github.com/362053534/pcsx2/tree/dma_gifbackpressure/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@dma_gifbackpressure — tools",
+        "url": "https://github.com/362053534/pcsx2/tree/dma_gifbackpressure/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "dma_gifbackpressure",
+          "tools"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_align2 — 3rdparty/freesurround",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_align2/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_align2",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_align2 — 3rdparty/rapidjson",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_align2/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_align2",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_align2 — 3rdparty/simpleini",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_align2/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_align2",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_align2 — tests/ctest/core/GS",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_align2/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_align2",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_auto_render_rework — 3rdparty/lzma",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_auto_render_rework/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_auto_render_rework",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_delayclutreload — 3rdparty/fmt",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_delayclutreload/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_delayclutreload",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_dx11_ds_as_rt_less_copies — pcsx2-gsrunner",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_dx11_ds_as_rt_less_copies/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_dx11_ds_as_rt_less_copies",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_mipmapnonsense — 3rdparty/cpuinfo",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_mipmapnonsense/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_mipmapnonsense — 3rdparty/libzip",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_mipmapnonsense/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_mipmapnonsense — pcsx2",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_mipmapnonsense/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_mipmapnonsense",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_roundspritetest — 3rdparty/rainterface",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_roundspritetest/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_roundspritetest",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_rt_ds_combined_blit — 3rdparty/googletest",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_rt_ds_combined_blit/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_shader_copy_rect — pcsx2/GS",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_shader_copy_rect/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_shader_copy_rect",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_shader_copy_rect — tests/ctest/core",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_shader_copy_rect/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_shader_copy_rect",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_shader_copy_rect — updater",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_shader_copy_rect/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_shader_copy_rect",
+          "updater"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@gs_wrchacking — pcsx2-qt/Tools",
+        "url": "https://github.com/362053534/pcsx2/tree/gs_wrchacking/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "gs_wrchacking",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@master — 3rdparty/glad",
+        "url": "https://github.com/362053534/pcsx2/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@memory-card-destroyer-9000 — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/362053534/pcsx2/tree/memory-card-destroyer-9000/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "memory-card-destroyer-9000",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "362053534/pcsx2@memory-card-destroyer-9000 — 3rdparty/winwil",
+        "url": "https://github.com/362053534/pcsx2/tree/memory-card-destroyer-9000/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "362053534/pcsx2",
+          "memory-card-destroyer-9000",
+          "3rdparty/winwil"
+        ]
+      },
+      {
         "name": "362053534/POPSLoader@backup/master-before-beta12-force-20260522-180947 — iop/embed/BDMASSAULT_MX4SIO",
         "url": "https://github.com/362053534/POPSLoader/tree/backup/master-before-beta12-force-20260522-180947/iop/embed/BDMASSAULT_MX4SIO",
         "keywords": [
@@ -13426,6 +13990,186 @@
           "aaaaaaaaaaway/chulip-decomp",
           "main",
           "include/game"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@1.0 — 3rdparty/SDL-1.3.0-5387/Xcode-iPhoneOS/Test",
+        "url": "https://github.com/aaei924/pcsx2/tree/1.0/3rdparty/SDL-1.3.0-5387/Xcode-iPhoneOS/Test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "1.0",
+          "3rdparty/SDL-1.3.0-5387/Xcode-iPhoneOS/Test"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@1.0 — pcsx2/ps2/Iop",
+        "url": "https://github.com/aaei924/pcsx2/tree/1.0/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "1.0",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@1.0 — plugins/FWnull",
+        "url": "https://github.com/aaei924/pcsx2/tree/1.0/plugins/FWnull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "1.0",
+          "plugins/FWnull"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@1.4.x — locales",
+        "url": "https://github.com/aaei924/pcsx2/tree/1.4.x/locales",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "1.4.x",
+          "locales"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@1.4.x — tools",
+        "url": "https://github.com/aaei924/pcsx2/tree/1.4.x/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "1.4.x",
+          "tools"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@2.2.x — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/aaei924/pcsx2/tree/2.2.x/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "2.2.x",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@2.2.x — 3rdparty/winwil",
+        "url": "https://github.com/aaei924/pcsx2/tree/2.2.x/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "2.2.x",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@2.4.x — 3rdparty/lzma",
+        "url": "https://github.com/aaei924/pcsx2/tree/2.4.x/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "2.4.x",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@2.6.x — 3rdparty/discord-rpc",
+        "url": "https://github.com/aaei924/pcsx2/tree/2.6.x/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "2.6.x",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@2.6.x — 3rdparty/libchdr",
+        "url": "https://github.com/aaei924/pcsx2/tree/2.6.x/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "2.6.x",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@aaei924-patch-1 — 3rdparty/glad",
+        "url": "https://github.com/aaei924/pcsx2/tree/aaei924-patch-1/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "aaei924-patch-1",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "aaei924/pcsx2@chd-cue — 3rdparty/fmt",
+        "url": "https://github.com/aaei924/pcsx2/tree/chd-cue/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aaei924/pcsx2",
+          "chd-cue",
+          "3rdparty/fmt"
         ]
       },
       {
@@ -90828,6 +91572,36 @@
         ]
       },
       {
+        "name": "open-goal/jak-project@dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26 — custom_assets",
+        "url": "https://github.com/open-goal/jak-project/tree/dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26/custom_assets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26",
+          "custom_assets"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26 — goal_src/jak2/engine/game",
+        "url": "https://github.com/open-goal/jak-project/tree/dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26/goal_src/jak2/engine/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26",
+          "goal_src/jak2/engine/game"
+        ]
+      },
+      {
         "name": "open-goal/jak-project@jx/cleanup — goal_src/jak1/examples",
         "url": "https://github.com/open-goal/jak-project/tree/jx/cleanup/goal_src/jak1/examples",
         "keywords": [
@@ -91365,6 +92139,471 @@
           "open-goal/jak-project",
           "v/update-fmt",
           "goal_src/jak2/engine/game"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@v/zed-docs — goal_src/jak2/tools",
+        "url": "https://github.com/open-goal/jak-project/tree/v/zed-docs/goal_src/jak2/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "v/zed-docs",
+          "goal_src/jak2/tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@v/zydis-update — common/global_profiler",
+        "url": "https://github.com/open-goal/jak-project/tree/v/zydis-update/common/global_profiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "v/zydis-update",
+          "common/global_profiler"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/bsp-vis — goal_src/jak2/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/bsp-vis/goal_src/jak2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/bsp-vis",
+          "goal_src/jak2/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/collide-j2 — game/sound",
+        "url": "https://github.com/open-goal/jak-project/tree/w/collide-j2/game/sound",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/collide-j2",
+          "game/sound"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/collide-j2 — goal_src/jak1/levels/demo",
+        "url": "https://github.com/open-goal/jak-project/tree/w/collide-j2/goal_src/jak1/levels/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/collide-j2",
+          "goal_src/jak1/levels/demo"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/collide-j2 — goal_src/jak3/engine/game",
+        "url": "https://github.com/open-goal/jak-project/tree/w/collide-j2/goal_src/jak3/engine/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/collide-j2",
+          "goal_src/jak3/engine/game"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/compiler-repl-structure — goal_src/pc",
+        "url": "https://github.com/open-goal/jak-project/tree/w/compiler-repl-structure/goal_src/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/compiler-repl-structure",
+          "goal_src/pc"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/dumb — tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/dumb/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/dumb",
+          "tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/fbx — tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/fbx/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/fbx",
+          "tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/fcs-debug-vis — game",
+        "url": "https://github.com/open-goal/jak-project/tree/w/fcs-debug-vis/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/fcs-debug-vis",
+          "game"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/fcs-debug-vis — goal_src/levels/demo",
+        "url": "https://github.com/open-goal/jak-project/tree/w/fcs-debug-vis/goal_src/levels/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/fcs-debug-vis",
+          "goal_src/levels/demo"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/fix-silly-merc-typo — goal_src/jak2/levels/city/port",
+        "url": "https://github.com/open-goal/jak-project/tree/w/fix-silly-merc-typo/goal_src/jak2/levels/city/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/fix-silly-merc-typo",
+          "goal_src/jak2/levels/city/port"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/frame-limiter-tweaks — common/global_profiler",
+        "url": "https://github.com/open-goal/jak-project/tree/w/frame-limiter-tweaks/common/global_profiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/frame-limiter-tweaks",
+          "common/global_profiler"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/gfx-blurry-fixes — game/mips2c",
+        "url": "https://github.com/open-goal/jak-project/tree/w/gfx-blurry-fixes/game/mips2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/gfx-blurry-fixes",
+          "game/mips2c"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/gfx-blurry-fixes — goal_src/jak2/levels/demo",
+        "url": "https://github.com/open-goal/jak-project/tree/w/gfx-blurry-fixes/goal_src/jak2/levels/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/gfx-blurry-fixes",
+          "goal_src/jak2/levels/demo"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/j3-engine-pt14-debug — game/mips2c",
+        "url": "https://github.com/open-goal/jak-project/tree/w/j3-engine-pt14-debug/game/mips2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/j3-engine-pt14-debug",
+          "game/mips2c"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/j3-engine-pt14-debug — goal_src/jak2/levels/demo",
+        "url": "https://github.com/open-goal/jak-project/tree/w/j3-engine-pt14-debug/goal_src/jak2/levels/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/j3-engine-pt14-debug",
+          "goal_src/jak2/levels/demo"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/jak1-mega-name — goal_src/jak2/levels/city/port",
+        "url": "https://github.com/open-goal/jak-project/tree/w/jak1-mega-name/goal_src/jak2/levels/city/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/jak1-mega-name",
+          "goal_src/jak2/levels/city/port"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/jak1-naming — common",
+        "url": "https://github.com/open-goal/jak-project/tree/w/jak1-naming/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/jak1-naming",
+          "common"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/jak3-eye-fix — scripts/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/jak3-eye-fix/scripts/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/jak3-eye-fix",
+          "scripts/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/jak3-eye-fix — tools/level_tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/jak3-eye-fix/tools/level_tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/jak3-eye-fix",
+          "tools/level_tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/jak3-minimap-tex — game",
+        "url": "https://github.com/open-goal/jak-project/tree/w/jak3-minimap-tex/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/jak3-minimap-tex",
+          "game"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/old_compiler — test",
+        "url": "https://github.com/open-goal/jak-project/tree/w/old_compiler/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/old_compiler",
+          "test"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/parent-method — goal_src/jak2/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/parent-method/goal_src/jak2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/parent-method",
+          "goal_src/jak2/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/progress-plus-fixes — test/game",
+        "url": "https://github.com/open-goal/jak-project/tree/w/progress-plus-fixes/test/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/progress-plus-fixes",
+          "test/game"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/progress-plus-fixes — tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/progress-plus-fixes/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/progress-plus-fixes",
+          "tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/speedup-decomp — scripts/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/speedup-decomp/scripts/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/speedup-decomp",
+          "scripts/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/speedup-decomp — tools/level_tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/speedup-decomp/tools/level_tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/speedup-decomp",
+          "tools/level_tools"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/splitscreen-hack — goal_src/jak2/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/splitscreen-hack/goal_src/jak2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/splitscreen-hack",
+          "goal_src/jak2/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/stack-vars — scripts/examples",
+        "url": "https://github.com/open-goal/jak-project/tree/w/stack-vars/scripts/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/stack-vars",
+          "scripts/examples"
+        ]
+      },
+      {
+        "name": "open-goal/jak-project@w/stack-vars — tools/level_tools",
+        "url": "https://github.com/open-goal/jak-project/tree/w/stack-vars/tools/level_tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "open-goal/jak-project",
+          "w/stack-vars",
+          "tools/level_tools"
         ]
       },
       {
@@ -128368,22 +129607,7 @@
         ]
       },
       {
-        "name": "Radioo/pcsx2-reliquary@master — submodule: pcsx2/GS/parallel-gs",
-        "url": "https://github.com/Radioo/parallel-gs",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Radioo/pcsx2-reliquary",
-          "master",
-          "pcsx2/GS/parallel-gs",
-          "https://github.com/Radioo/parallel-gs.git"
-        ]
-      },
-      {
-        "name": "ZornTaov/jak-project@z/extract-upgrades-test — submodule: cmake/sanitizers-cmake",
+        "name": "open-goal/jak-project@w/xdelta3-as-lib — submodule: cmake/sanitizers-cmake",
         "url": "https://github.com/arsenm/sanitizers-cmake",
         "keywords": [
           "PS2",
@@ -128585,7 +129809,23 @@
           "sync-from-jak",
           "ZornTaov/jak-project",
           "z/extract-upgrades",
-          "z/extract-upgrades-test"
+          "z/extract-upgrades-test",
+          "dependabot/github_actions/hendrikmuhs/ccache-action-1.2.26"
+        ]
+      },
+      {
+        "name": "Radioo/pcsx2-reliquary@master — submodule: pcsx2/GS/parallel-gs",
+        "url": "https://github.com/Radioo/parallel-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Radioo/pcsx2-reliquary",
+          "master",
+          "pcsx2/GS/parallel-gs",
+          "https://github.com/Radioo/parallel-gs.git"
         ]
       }
     ]
