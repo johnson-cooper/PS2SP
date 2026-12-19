@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/ffgriever-pl/PS2-ECC-Memory-Card-Converter/releases/tag/v1.0.1
 activity:
-  lastSynchronized: '2026-12-17T02:27:55.485Z'
+  lastSynchronized: '2026-12-19T02:13:08.653Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ce04ea7ebf9fbbf7ee65ca4961df158974e7d9508a0f412c3b95d30649ae1fff"
-    releasesEtag: W/"99fe8a0e241809636d94a28fbfc492dd585a163c5a62e4d45bcd85e9747fce47"
+    repoEtag: W/"e30b3d7295ba3eec433ca23c29f78a2acf6fab1f60e9360583ab13b81af2f25d"
+    releasesEtag: W/"2d0669ee8fce3e456d2bb3b074deeabde4f9b0029bea2cde8b8eb23ffa9a391f"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

@@ -39,12 +39,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T02:28:45.813Z'
+  lastSynchronized: '2026-12-19T02:13:51.889Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c9abbbb58023adbab7ffef6f9657de81b4a7c22851210cc4c3d2ebc7a39a2366"
-    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
+    repoEtag: W/"b174d5abc34e3d8e0c4a19cd35862bc261779741d28d36383ff2d132bb734a20"
+    releasesEtag: '"e7179c1103ba3f83b721cfe502943116b2f5ef4f2b6d2d94f1571bc9c1f44d37"'
 discovery:
   method: 'fork-network:umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port'
   confidence: 100

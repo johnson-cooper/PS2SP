@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T02:26:02.421Z'
+  lastSynchronized: '2026-12-19T02:11:23.304Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82cdb5d505ff4afa60861ba0ce1670c4b6699d32a274fdbd3cb6acfbf29e282c"
-    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
+    repoEtag: W/"12dc8923e3061b6b73deb8c1f31952c85fa79cdbc39d42197494f3d54302baa3"
+    releasesEtag: '"e7179c1103ba3f83b721cfe502943116b2f5ef4f2b6d2d94f1571bc9c1f44d37"'
 discovery:
   method: 'fork-network:nekomancer01/DarkSoulsPS2'
   confidence: 100

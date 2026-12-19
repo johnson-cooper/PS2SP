@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T02:26:15.646Z'
+  lastSynchronized: '2026-12-19T02:11:35.679Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9acd79b117de565a76aa5368c2913b0951566c53c9aa847d2dd61d2307e185fe"
-    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
+    repoEtag: W/"2308f6847773a0f1e17e1f9b3ff6e46b707e59103e7474311371173ada829fc2"
+    releasesEtag: '"e7179c1103ba3f83b721cfe502943116b2f5ef4f2b6d2d94f1571bc9c1f44d37"'
 discovery:
   method: 'fork-network:God-Hand-Rearmed/God-Hand-Rearmed'
   confidence: 100

@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T02:16:23Z'
+  lastCommit: '2026-12-17T04:57:19Z'
 latestRelease:
-  tag: nightly-6eee07a
-  name: DQ8Recomp Nightly (6eee07a)
-  publishedAt: '2026-12-14T16:41:49Z'
-  url: 'https://github.com/NathanMaia/DQ8-Recompiled/releases/tag/nightly-6eee07a'
+  tag: aa84ff2
+  name: DQ8Recomp aa84ff2
+  publishedAt: '2026-12-17T04:57:19Z'
+  url: 'https://github.com/NathanMaia/DQ8-Recompiled/releases/tag/aa84ff2'
 activity:
-  lastSynchronized: '2026-12-17T02:26:07.047Z'
+  lastSynchronized: '2026-12-19T02:11:28.368Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2fd8c5058b0090d9c9a0e1d00003836da3323a736a2d4c87ff9fca92efeb2e4b"
-    releasesEtag: W/"58b459a11fa5ce7e50e6d10fc4ed34bdc420f0f438c3bb5d63074bbd28bc1371"
+    repoEtag: W/"dd94bc66bd13a2baee1d5e461227d6954b284e8bdb835d307aff9c955c50d479"
+    releasesEtag: W/"c05ec20e81ab1e13fef3644643343bbcd48b471125c01c4b2021ffe2a8231daf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

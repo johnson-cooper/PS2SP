@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-15T16:30:59Z'
   url: 'https://github.com/crashbashash/DW4orge/releases/tag/v0.9.0'
 activity:
-  lastSynchronized: '2026-12-17T02:26:07.651Z'
+  lastSynchronized: '2026-12-19T02:11:28.926Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b7fe0535fc0c926fd6bc498d048299a051004f9bdb445b01443469887ca1c893"
-    releasesEtag: W/"e4c28fada80429a9ba069a0e0c51be6906fd3cd33d27ddd94ca43a3362452590"
+    repoEtag: W/"a210304947063dce97ac78ad830eccb163a7536ebe4e560b94521185672c8694"
+    releasesEtag: W/"dbf1c410822f2f5ca0add4d1718fdbe50028053dfda4018e98ed3411cc0db224"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -9,7 +9,7 @@ tags:
   - auto-discovered
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 57
   forks: 7
-  lastCommit: '2026-12-07T15:55:04Z'
+  lastCommit: '2026-12-18T00:55:03Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T02:26:03.004Z'
+  lastSynchronized: '2026-12-19T02:11:23.914Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6e5c9e14dba481c6de33df9970d31c63c600dcd4f2acf90576aaef3d3bea9760"
-    releasesEtag: '"c52e5850e7671e2dc3b545c76df2a7ed8865ae75803e5a47d01c983b563e4480"'
+    repoEtag: W/"4a73feee0e66d721606f82ce4b473928819091c6fd09b882aa8eb59310c4eb81"
+    releasesEtag: '"e7179c1103ba3f83b721cfe502943116b2f5ef4f2b6d2d94f1571bc9c1f44d37"'
 discovery:
   method: pending-recheck
   confidence: 100

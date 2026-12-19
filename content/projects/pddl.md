@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Padrosum/necrom/releases/tag/v0.4.0'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
-  lastSynchronized: '2026-12-17T02:27:34.031Z'
+  lastSynchronized: '2026-12-19T02:12:48.887Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0bc55a1c9ddaacf3f614dec67fd6839831d96cbd9a39187d8cd8e6b4c3e4e49"
-    releasesEtag: W/"088a500c3046664cd2e1bbbc07bd0d9007b018674079700f2e95d3041d4086ec"
+    repoEtag: W/"78eeac123a5d1b155fbaab0a3ec7e4ba372faf2bebfc57289a560ad62f381ffd"
+    releasesEtag: W/"9e3e07dc742c384d01aa211aa287eb3227a4c32f3533e38b74187241136a4be7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

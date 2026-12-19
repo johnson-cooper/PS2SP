@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/berlint-hub/Yadokari/releases/tag/nightly-ccr-58e2fb45-44q4qa
 activity:
-  lastSynchronized: '2026-12-17T02:29:08.996Z'
+  lastSynchronized: '2026-12-19T02:14:12.422Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4cbfd1b912f17206cd68b2d3c3e6f6a36cdd36d08af9748a6dedfaaa21d68c42"
-    releasesEtag: W/"1d721621bfd5d1608961dcab3ce8312c327ee96a664df398ffe2d6fcfb09da9d"
+    repoEtag: W/"d514a7f3166576f727082ce3f09c3fce5ef6a915312a2b122f575440d54d8910"
+    releasesEtag: W/"fe21cb36e56520c8ba1ff788393006fb2bf6a6adf17eff49ab531ccd89cde962"
 discovery:
   method: 'fork-network:PalindromicBreadLoaf/ARMSX2-NX'
   confidence: 95

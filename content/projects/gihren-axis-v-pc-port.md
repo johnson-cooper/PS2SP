@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
   lastCommit: '2026-12-04T03:42:26Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-12-04T01:42:58Z'
   url: 'https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.1.3'
 activity:
-  lastSynchronized: '2026-12-17T02:26:14.986Z'
+  lastSynchronized: '2026-12-19T02:11:35.072Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd8625bdd2eba32b56f52ecc78cd129f68996d16eba9ee3e83db7d2bd349b77c"
-    releasesEtag: W/"b372303757fdd5e41b0b16b555e1c0e329ea34b121c32d99348ff8a5369c1e01"
+    repoEtag: W/"33b2cab7c1fc0d579217e4eee8e3631d446aa6d66b17f5a7ee626d468011c158"
+    releasesEtag: W/"eb1b3f1b8281c1fdc456612ca3ed11494d8f6e8f47a9cf8c93ff7684c5ade30d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

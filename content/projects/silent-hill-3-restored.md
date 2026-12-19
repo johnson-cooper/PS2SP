@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-04T03:34:48Z'
   url: 'https://github.com/akm7d/Silent-Hill-3-Restored/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-17T02:28:46.479Z'
+  lastSynchronized: '2026-12-19T02:13:52.451Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be89db09d13b9798a5ac2aada7a1d10770471a65d66586f5f1d69953cb1e9236"
-    releasesEtag: W/"860171aef83dd3bb745b8bb0fb1bc36d10703cb8a7a0316dc135ec8a1d76b0a1"
+    repoEtag: W/"a9c7399a6015b340213453076d15cf074acf6650c724ec3cae0d551f8706cc6a"
+    releasesEtag: W/"c828c185e7a945a38843bcdaf4bcf5b0410608fe5091cb5150a1af9044609697"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

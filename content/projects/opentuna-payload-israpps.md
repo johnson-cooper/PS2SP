@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-08-25T01:43:08Z'
   url: 'https://github.com/israpps/opentuna-payload/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-17T02:27:04.746Z'
+  lastSynchronized: '2026-12-19T02:12:22.040Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"159531b355c6cc1008a48ae376d463bf20f289f9c922fab68a3c42c30621eb9f"
-    releasesEtag: W/"a4f4dfd46655f279df33f1bee923e5893b32483cdfb758838c0d72cfdde6c746"
+    repoEtag: W/"988bd84be27c2fdbe51ec8e513510f837515500d7aacdebfbe5efcfba189ac8e"
+    releasesEtag: W/"b0d01c8d98fbc1e0387cbf4aa7f01c2609385346dbd02f97b597fc61a4bdbb94"
 discovery:
   method: 'fork-network:blckbearx/opentuna-payload'
   confidence: 95
