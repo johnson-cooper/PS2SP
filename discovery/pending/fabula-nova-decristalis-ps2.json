@@ -1,0 +1,16 @@
+{
+  "repository": "Dynamon91/Fabula-Nova-Decristalis-ps2",
+  "repositoryId": "1503432380",
+  "url": "https://github.com/Dynamon91/Fabula-Nova-Decristalis-ps2",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "repository name explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-19T18:51:25.760Z",
+  "checkedAt": "2026-12-19T18:51:25.760Z"
+}

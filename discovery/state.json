@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-19T14:40:51.278Z"
+        "lastScannedAt": "2026-12-19T18:51:25.760Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-19T14:40:51.278Z",
-    "finishedAt": "2026-12-19T14:42:56.357Z",
+    "startedAt": "2026-12-19T18:51:25.760Z",
+    "finishedAt": "2026-12-19T18:53:29.387Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 7,
-    "queued": 3,
-    "ignored": 136,
+    "published": 6,
+    "queued": 4,
+    "ignored": 137,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9075,7 +9075,15 @@
       "anonymodgh/stim-link",
       "jessigodsibb/xenosaga3pythonextractor",
       "theandromedacat/xerabora",
-      "kovrolin/yakuza-ps2-localization-toolkit"
+      "kovrolin/yakuza-ps2-localization-toolkit",
+      "sldrug/black-psp",
+      "mendesguibson972-tech/downhill-revived",
+      "quacksonwelfare/gta56-ingame-console-snes-ps1-ps2",
+      "tucokk/guitar-hero-brazucas-iv",
+      "nabilgames/njemu-projet-1",
+      "jokdgboia/ps2recomp",
+      "cb2136427-debug/tyra",
+      "alpine-retro/xf86-video-ps2"
     ]
   }
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "Karloninis/PS-Vita-Native-GT4",
+  "repositoryId": "1503370498",
+  "url": "https://github.com/Karloninis/PS-Vita-Native-GT4",
+  "description": "Gran Turismo 4 running natively on the PS Vita. Static recompilation plus VitaGS, a PS2 graphics engine on sceGxm. No game files included, you need your own disc.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-19T18:51:25.760Z",
+  "checkedAt": "2026-12-19T18:51:25.760Z"
+}
