@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 19
+  stars: 20
   forks: 4
   lastCommit: '2022-06-02T10:20:45Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/HDDChecker/releases/tag/v0.964'
 activity:
   lastChecked: '2026-09-29T00:27:03.255Z'
-  lastSynchronized: '2026-10-30T14:09:17.883Z'
+  lastSynchronized: '2026-12-19T14:11:35.499Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"daf7358cfb719b814cc3779df08856def90dc8265a4ddedd4dcd28403eeb0e95"
-    releasesEtag: W/"584adc37b6287c92e78909274fb33b1a26a46a80b303194c02d4a8cf1646eed3"
+    repoEtag: W/"eb521781c6a1c6d3db916ae6c9441dac521cdd2cdcb8e8207fa300ed6570bf89"
+    releasesEtag: W/"e827892e0d103309042b8008b0d326981c7e18c09679c86896934e528ace5788"
 discovery:
   method: curated
   confidence: 100

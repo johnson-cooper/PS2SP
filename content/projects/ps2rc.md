@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 86
-  forks: 11
+  stars: 134
+  forks: 15
   lastCommit: '2026-10-27T23:00:39Z'
 latestRelease:
   tag: v0.2.1
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/SandstoneDev/PS2RC/releases/tag/v0.2.1'
 activity:
   lastChecked: '2026-10-20T05:18:56.651Z'
-  lastSynchronized: '2026-10-30T14:10:44.415Z'
+  lastSynchronized: '2026-12-19T14:13:21.221Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b6819ccf0ad2acdd8fa08d80abb5c28b7ac6471405ac9b0b8a1a4a5a2e4a387"
-    releasesEtag: W/"cac282e0f7d83b5ad0964ccda20185fe42d5699cf817d27bc4148d61c2919384"
+    repoEtag: W/"484551d55fbde43c0be4a265b947b4dc01f992aa70c996432f29b1193e048df1"
+    releasesEtag: W/"0e3a68d7489bfd554c1c296e2419a0a0963107d2f80d38865af3b6176268ba83"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75

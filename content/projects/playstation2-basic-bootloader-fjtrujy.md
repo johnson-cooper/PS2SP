@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2022-11-27T00:34:44Z'
   url: 'https://github.com/fjtrujy/PlayStation2-Basic-BootLoader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-10-30T14:10:19.837Z'
+  lastSynchronized: '2026-12-19T14:12:54.485Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d94aef810edbe1fd2a395b34d3cc07ca93639fe8a866825db8bbe11674ae54fe"
-    releasesEtag: W/"ecd00600f7b8ab4351e3d03620ed6e928c6eaba4177eb4bc2a062e0f15fb7f06"
+    repoEtag: W/"ddcba5137ca38add6cc8699a8c28040596c58084eed7982bd4b5fdbbc0f05b03"
+    releasesEtag: W/"351886b8c38dd34b8ae8b2af1fc37b1ebac3ada408d7e3e00334bb45ec775d8c"
 discovery:
   method: 'fork-network:israpps/PlayStation2-Basic-BootLoader'
   confidence: 100

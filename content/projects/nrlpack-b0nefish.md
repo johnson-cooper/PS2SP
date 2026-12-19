@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-10-30T14:09:44.272Z'
+  lastSynchronized: '2026-12-19T14:12:06.941Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c285015770a4d939990e40c7e6feedcf6431ce0e9bb083b0a6d63cd72ff4222"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"2cde2226bdda7a62a3eedf124424f3161c9ad77dd249eaa73eef379af746e528"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:hitchhikr/nrlpack'
   confidence: 100

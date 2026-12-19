@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/koraxial/Xbox-2-PlayStation-Emulator-AlFa/releases/tag/SAS
 activity:
-  lastSynchronized: '2026-10-30T14:11:18.940Z'
+  lastSynchronized: '2026-12-19T14:14:01.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b554115795b4c8fa5ef7ba990e661039c5f2b46033b949e9c208f61e24bcae1"
-    releasesEtag: W/"7a47ac6f48cc0e65e634a86b36e5542c8c186a48dd6a4c3a67eddacd9f58a567"
+    repoEtag: W/"026a554886702d0be585ef37b37a6a251db266c129bc9ad0338cacd703bf11f9"
+    releasesEtag: W/"6df4d11898cae2573ee7f3e2798fdf71bc9607b2d469a6f34878c572da2aa1a1"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

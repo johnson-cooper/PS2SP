@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-01T19:54:13.519Z'
+  lastSynchronized: '2026-12-19T14:13:38.326Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"02a05177ebc52a0c3bfb7cdc152f5178012944105602aa5f9a9d1ef0ab64c982"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -48,5 +51,4 @@ relationships:
   forkOf: vitordeser99-cmd/PS2xbox
   source: ran-j/PS2Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -27,19 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2025-02-02T21:12:05Z'
+  lastCommit: '2026-12-03T11:19:43Z'
 latestRelease:
   tag: latest
   name: Latest development build
   publishedAt: '2024-12-05T14:00:25Z'
   url: 'https://github.com/AKuHAK/neutrino/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-10-30T14:09:42.404Z'
+  lastSynchronized: '2026-12-19T14:12:03.634Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d3dc8390afa7374c876d22df2cb11c970613b620e65fb5b708a5f79d1527ac8"
-    releasesEtag: W/"8dfe8fa52e9be9d75b162cdff7c6fee31716b87d516320ffaab66431c113338a"
+    repoEtag: W/"1949b4e6533998d65218f878f6512d469d00d863672250a89f5a06aa69b369de"
+    releasesEtag: W/"9e6b9bcf9988166565898b572b0188632bc784a34deb759ae1f547a2c204da8e"
 discovery:
   method: 'fork-network:ps2max32/neutrino'
   confidence: 95

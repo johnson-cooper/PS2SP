@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 8
-  forks: 1
-  lastCommit: '2026-10-29T20:21:00Z'
+  stars: 18
+  forks: 2
+  lastCommit: '2026-12-13T20:17:29Z'
 latestRelease:
-  tag: v0.1.0-alpha
-  name: v0.1.0-alpha — NOT PLAYABLE
-  publishedAt: '2026-10-15T19:29:40Z'
-  url: 'https://github.com/Gui-Tora/dmc-recomp/releases/tag/v0.1.0-alpha'
+  tag: footage-2026-12-04
+  name: DMC-Recomp — First Gameplay Footage (December 2026)
+  publishedAt: '2026-12-04T20:12:19Z'
+  url: 'https://github.com/Gui-Tora/dmc-recomp/releases/tag/footage-2026-12-04'
 activity:
-  lastSynchronized: '2026-10-30T14:09:01.345Z'
+  lastSynchronized: '2026-12-19T14:11:16.010Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a17b51107101ac88e8f7d6d32e94fa67e3ebe2f792f7234baedc2b3402f9b742"
-    releasesEtag: W/"baed0d548684990bc4bb460b6c8f6acaeb08656a07f0c77ef2ecdd8bd9275e9e"
+    repoEtag: W/"414bc5e1f436a49dee7c146da2ce58f0761e48f21c73be8bc8c1a5926e8d79cd"
+    releasesEtag: W/"dfebbee09e2992d3533d4bff2ceb60af197e08d8c4f3f508dd511ff17c10dc76"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

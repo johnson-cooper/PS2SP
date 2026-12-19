@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 0
   forks: 0
   lastCommit: '2026-12-06T18:50:53Z'
 latestRelease:
@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-19T14:11:31.142Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"689a76a2718ecf519e4eff2b99bdb0112c7b6a1750fa4d3c2f7326ff4899ff18"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:anthoo582/golden-eye-007-ps2'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: anthoo582/golden-eye-007-ps2
   source: anthoo582/golden-eye-007-ps2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

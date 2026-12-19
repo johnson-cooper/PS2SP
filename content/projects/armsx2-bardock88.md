@@ -28,9 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Bardock88/ARMSX2/releases/tag/com.nanodata.armsx2-nightly-1.0.4-20251111-0947
 activity:
-  lastSynchronized: '2026-11-04T01:40:14.557Z'
+  lastSynchronized: '2026-12-19T14:10:48.850Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"00031becf5eb507104e573d66aeeaa392a9129f3291288d329c1ef0d212a3e81"
+    releasesEtag: W/"682644509875bdd34d636e2e7103b44064a71db7cab2821bd42e81c981112a28"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

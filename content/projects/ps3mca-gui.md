@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Tunederuz/ps2-memory-card-manager/releases/tag/v0.4.0'
 activity:
   lastChecked: '2026-10-20T19:35:24.428Z'
-  lastSynchronized: '2026-10-30T14:10:59.454Z'
+  lastSynchronized: '2026-12-19T14:13:38.820Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6651f70822650e19a906ea23cb9b3f1786ad518b8c0ed604e592b7aeabeb7b10"
-    releasesEtag: W/"3d0870de5858c5f93c0ca5bb49da1135e40dd7bd392a5ed791f539891b503877"
+    repoEtag: W/"6a691da4684981e49735ad3f42fdf822043cf050b5aaa14c9654a19dbc420d5c"
+    releasesEtag: W/"34452baac0af3668694abecb7aec1a2e968fde61553ca2ee1ecfd96591af6d74"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

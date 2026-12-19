@@ -23,20 +23,20 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-30T10:01:04Z'
+  lastCommit: '2026-12-06T21:39:04Z'
 latestRelease:
-  tag: android-v0.1.8
-  name: Chronicle Two 0.1.8 (Android)
-  publishedAt: '2026-10-30T10:01:04Z'
+  tag: android-v0.1.50
+  name: Chronicle Two 0.1.50 (Android)
+  publishedAt: '2026-12-06T17:57:40Z'
   url: >-
-    https://github.com/LessUnderRated/ChronicleTwo-rs/releases/tag/android-v0.1.8
+    https://github.com/LessUnderRated/ChronicleTwo-rs/releases/tag/android-v0.1.50
 activity:
-  lastSynchronized: '2026-10-30T14:08:54.643Z'
+  lastSynchronized: '2026-12-19T14:11:05.658Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5fea18c1d1fbe90edbf07d8c17de6bf72e4b9d999a8d0cb0fe4379135cc4bcc4"
-    releasesEtag: W/"c0c2bb3aa6c1da89036345bd8ab16608f408a8afe79c90c053a30832a8481866"
+    repoEtag: W/"b08d79f395e905b872588de01e0825e42650b8b8d4522f2a74cbfff61b05db2a"
+    releasesEtag: W/"854848999f7e42190897a53c5906aabe8dc2c8b9d4f22a6c00ee725779f8d7b4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

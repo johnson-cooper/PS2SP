@@ -21,19 +21,26 @@ source:
   url: 'https://github.com/krixsan/Sengoku-Basara-2-Heroes-Port-PC'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 20
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-17T03:18:23Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.2.1
+  name: >-
+    Sengoku Basara 2: Heroes — Native PC Port v1.2.1 (Texture Pack Performance,
+    Smooth Analog & Fullscreen Default)
+  publishedAt: '2026-12-17T03:18:23Z'
+  url: >-
+    https://github.com/krixsan/Sengoku-Basara-2-Heroes-Port-PC/releases/tag/v1.2.1
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-19T14:13:50.573Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"85ed24ad7129687949fdd6658066592310efd883d6aecf3486fec9f49c025f84"
+    releasesEtag: W/"6edf17d3959c128c3e7bd107195dd4e75c5cd3915f0db5ff167f7f54ba78cb88"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 90
@@ -46,5 +53,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2021-07-22T12:09:14Z'
   url: 'https://github.com/Jay-Jay-OPL/ps2link/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-10-30T14:10:43.810Z'
+  lastSynchronized: '2026-12-19T14:13:19.512Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"db33e37d1fb84fdaae33f8cdb89ae50235f0d563f54db73b86c631e9183b3d69"
-    releasesEtag: W/"171ab5a0947504d933a7baf9a4f016e46a62607b4d2ac6fba984757b61724e59"
+    repoEtag: W/"86a8486dbe36fc721fab4b7e2e2fb6a7818c8b03a56b12331cae0c8175dfe561"
+    releasesEtag: W/"01c15c2572d163a2395e6a934d02f9b0230bc189df3516b6ccf8e1f9e28c271d"
 discovery:
   method: 'fork-network:ps2dev/ps2link'
   confidence: 100

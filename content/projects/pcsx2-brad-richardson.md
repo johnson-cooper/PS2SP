@@ -16,7 +16,7 @@ source:
   repository: brad-richardson/armsx2
   repositoryId: '1390775304'
 repository:
-  archived: false
+  archived: true
   defaultBranch: master
   stars: 0
   forks: 0
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-10-30T14:10:05.637Z'
+  lastSynchronized: '2026-12-19T14:12:30.332Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0234214810d1abce191847cca01c3e6d4dc00376fd0d3fa2ba8d875c6cfc1f7b"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"32d9425d21f42814971b7290a1d6790a87e9acabd57f252f570b5c84ad8f9a85"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 49
-  forks: 7
-  lastCommit: '2026-10-30T01:49:46Z'
+  stars: 331
+  forks: 32
+  lastCommit: '2026-12-17T19:15:04Z'
 latestRelease:
-  tag: v0.3.0
-  name: malisx2 0.3.0
-  publishedAt: '2026-10-28T23:10:43Z'
-  url: 'https://github.com/bmdhacks/malisx2/releases/tag/v0.3.0'
+  tag: v0.7.2
+  name: malisx2 0.7.2
+  publishedAt: '2026-12-17T18:07:10Z'
+  url: 'https://github.com/bmdhacks/malisx2/releases/tag/v0.7.2'
 activity:
   lastChecked: '2026-09-30T16:31:42.278Z'
-  lastSynchronized: '2026-10-30T14:08:42.307Z'
+  lastSynchronized: '2026-12-19T14:10:49.399Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a22c6e1d6655d11ff3d56605b10641a9aad1d4e4dba4f5eb65cf596e6f9e849"
-    releasesEtag: W/"3d0f347e26b6ed6fe5e435cc84e1bb59778c5dae9ca5e26ff1aacf2174f18af9"
+    repoEtag: W/"fb9d090f0ad2f9b4d85191742619bfb94b1dd88c5dcb08608b7eb6e87670343c"
+    releasesEtag: W/"7945ca09586ae595effaf5c83d6596d8caae103d22a74933346c0dc01e2f63ca"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

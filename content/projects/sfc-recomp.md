@@ -22,18 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-12-09T03:32:50Z'
+  stars: 4
+  forks: 1
+  lastCommit: '2026-12-17T18:30:56Z'
 latestRelease:
-  tag: v0.4.0
-  name: v0.4.0
-  publishedAt: '2026-12-09T03:39:32Z'
-  url: 'https://github.com/freeze-man-1/SFC-Recomp/releases/tag/v0.4.0'
+  tag: v0.8.0
+  name: v0.8.0
+  publishedAt: '2026-12-17T18:39:10Z'
+  url: 'https://github.com/freeze-man-1/SFC-Recomp/releases/tag/v0.8.0'
 activity:
-  lastSynchronized: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-19T14:13:51.068Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8adad57f71c9aef3f940bfbf1b10c0ff7c185c9621679dd52660e4186e0535c1"
+    releasesEtag: W/"d328a3c8b885ad33a50aa2eeaa8aab99dc8cc0e33dedb5d66ccd82717525fe6c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

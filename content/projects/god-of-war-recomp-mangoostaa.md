@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-10-30T14:09:14.517Z'
+  lastSynchronized: '2026-12-19T14:11:30.510Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc6edaacc4636d2c1272b99ff8466859d85e43f1e88a8969636e41ce71911f35"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"b7fe84e2a8aa865467108d07bff84d119814814549b7bdb33eea31d02615222e"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:KIexster/god-of-war-recomp'
   confidence: 100

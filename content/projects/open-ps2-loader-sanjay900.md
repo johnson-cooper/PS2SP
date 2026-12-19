@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-12-10T21:36:36Z'
   url: 'https://github.com/sanjay900/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-10-30T14:09:54.605Z'
+  lastSynchronized: '2026-12-19T14:12:18.587Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"efda7bccaf9b7dddf6c4f49ad24e1bcd9ec9ce76c23b60efb0c213d3cb9b1b42"
-    releasesEtag: W/"521c3e47c78e669def3bc481db9f237c79c3c0db1c7294adde54a38d422e17b0"
+    repoEtag: W/"afddf4bd027d088146db32ee8c3f0fbe7c8f0eb7c4190b091e1717cd177a4f20"
+    releasesEtag: W/"1b6553de7a41ef9c2f2d807e5da0e57acadd2863bbf97dbb7062222bc4d30f21"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

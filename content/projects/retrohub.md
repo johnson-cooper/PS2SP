@@ -27,20 +27,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-30T02:31:07Z'
+  lastCommit: '2026-12-13T00:03:11Z'
 latestRelease:
-  tag: v1.29.23
-  name: RetroHub v1.29.23
-  publishedAt: '2026-10-30T02:31:21Z'
-  url: 'https://github.com/fatty8me2/retrohub/releases/tag/v1.29.23'
+  tag: v1.49.0
+  name: RetroHub 1.49.0
+  publishedAt: '2026-12-13T00:03:14Z'
+  url: 'https://github.com/fatty8me2/retrohub/releases/tag/v1.49.0'
 activity:
   lastChecked: '2026-10-25T05:19:15.478Z'
-  lastSynchronized: '2026-10-30T14:11:09.309Z'
+  lastSynchronized: '2026-12-19T14:13:48.150Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3327e32758396024a71c77491248c430bef29777390c2ce4141f381d904942d2"
-    releasesEtag: W/"d2fffa60899ddbd992d48f0d5930f15a88c6eb0f2ca01332db8a987f00083a68"
+    repoEtag: W/"4e23b78fe1ef95b5af25ce68164f2f5c9dfe07558d818a8389751ee100cade77"
+    releasesEtag: W/"f21ff21938f773d1f0b8835f5e776bdfeed3d49b53fa8025b4faf895dee047cb"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

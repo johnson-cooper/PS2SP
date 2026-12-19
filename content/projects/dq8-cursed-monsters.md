@@ -20,9 +20,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-10-26T15:30:40Z'
+  lastCommit: '2026-11-20T14:04:58Z'
 latestRelease:
   tag: v1.0
   name: 'v1.0: Journey of the Cursed Monsters'
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PauloAxcel/dq8-cursed-monsters/releases/tag/v1.0'
 activity:
   lastChecked: '2026-10-20T19:35:24.428Z'
-  lastSynchronized: '2026-10-30T14:09:02.687Z'
+  lastSynchronized: '2026-12-19T14:11:17.171Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"72e4584bbd01a0b14b63e8c8ccd0fe5b4e97abeaffd0e897e52ce8a87ac7d7e6"
-    releasesEtag: W/"0ef7e67d3242da6c0c6750cbeb34d57228de0f970b54ad5bd1f77dbefecd28e6"
+    repoEtag: W/"ba99463110fe66ba2932367d0d611741e5e7363f586d58a81e62e1e4b9f7d9d5"
+    releasesEtag: W/"d0565b95240b6fe125f3d07521b4626b44bbc5f7a90bd075cd00313da53bec66"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

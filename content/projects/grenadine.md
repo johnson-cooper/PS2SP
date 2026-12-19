@@ -12,8 +12,8 @@ tags:
   - active-unreleased
 features: []
 authors: []
-license: null
-homepage: null
+license: MIT
+homepage: 'https://projects.ethanaldrich.net/fruit-basket/grenadine/'
 source:
   provider: github
   repository: 0x000NULL/grenadine
@@ -21,10 +21,10 @@ source:
   url: 'https://github.com/0x000NULL/grenadine'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-16T06:03:52Z'
 latestRelease:
   tag: null
   name: null
@@ -32,8 +32,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-19T14:11:32.100Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0f29be2f6384b5bd56ff46eb2cdcd99b2d47c5a6d2b46229f0c700ebfd909a96"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'pending-promotion:incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 90
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -18,23 +18,23 @@ source:
   repository: drakolordx7/KillzoneRecomp
   repositoryId: '1398817675'
 repository:
-  archived: false
+  archived: true
   defaultBranch: master
-  stars: 160
-  forks: 5
-  lastCommit: '2026-10-28T13:26:25Z'
+  stars: 189
+  forks: 6
+  lastCommit: '2026-11-16T13:42:23Z'
 latestRelease:
-  tag: v0.1.5-alpha
-  name: Killzone PC v0.1.5 alpha
-  publishedAt: '2026-10-25T08:20:36Z'
-  url: 'https://github.com/drakolordx7/KillzoneRecomp/releases/tag/v0.1.5-alpha'
+  tag: v0.1.7-alpha
+  name: v0.1.7-alpha
+  publishedAt: '2026-11-04T18:57:26Z'
+  url: 'https://github.com/drakolordx7/KillzoneRecomp/releases/tag/v0.1.7-alpha'
 activity:
-  lastSynchronized: '2026-10-30T14:09:25.070Z'
+  lastSynchronized: '2026-12-19T14:11:45.816Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b210935322b6927bcb56c8828126526c45f1d988bfee86f46d0945e40e2d5883"
-    releasesEtag: W/"d69e40525bb745833ad8efc3d35902b75c4d87e89da68236ba25c7a94feffe16"
+    repoEtag: W/"3842f4aa189efcb5468ea8c6500695cfe6c8c867cd305eb0599a54a23f3b9d1f"
+    releasesEtag: W/"2077885baa5150ef8e5a057afd0e690caf91c806e2c8ff98559e825b7f58f5ac"
 discovery:
   method: pending-recheck
   confidence: 100

@@ -25,20 +25,20 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-29T13:26:35Z'
+  lastCommit: '2026-12-16T01:47:19Z'
 latestRelease:
-  tag: v1.5.2
-  name: OpenWirelessMC v1.5.2
-  publishedAt: '2026-10-29T22:19:08Z'
-  url: 'https://github.com/Schickacka/OpenWirelessMC/releases/tag/v1.5.2'
+  tag: v1.6.0
+  name: OpenWirelessMC v1.6.0
+  publishedAt: '2026-12-16T01:47:35Z'
+  url: 'https://github.com/Schickacka/OpenWirelessMC/releases/tag/v1.6.0'
 activity:
   lastChecked: '2026-10-15T06:27:26.444Z'
-  lastSynchronized: '2026-10-30T14:09:58.733Z'
+  lastSynchronized: '2026-12-19T14:12:23.286Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f515a739f0e626f15237d60c8010528a484eff442b0d9d45f3211db222889eb"
-    releasesEtag: W/"7e7f2f122b9412c2d3b1116b630738b71cb02480a480415b9bda2bfc4a9d851d"
+    repoEtag: W/"b8ca41ac6f2eb07fe0300e528c4b36e7e6d5a8f220e2e3b2bbc7b8668c772752"
+    releasesEtag: W/"230e2aa333a517a9ce72354270cce894bb47322c6cbea2d44a49527065039ba5"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

@@ -22,19 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-11-25T00:58:14Z'
+  stars: 1
+  forks: 1
+  lastCommit: '2026-12-16T06:13:54Z'
 latestRelease:
-  tag: ps5-2026.11.24-657743534
-  name: Frequency PS5 2026-11-24 (signed updates)
-  publishedAt: '2026-11-25T00:28:09Z'
+  tag: v1.0.0
+  name: Frequency 1.0.0
+  publishedAt: '2026-12-11T18:25:39Z'
   url: >-
-    https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/ps5-2026.11.24-657743534
+    https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-25T01:05:51.309Z'
+  lastSynchronized: '2026-12-19T14:11:27.302Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b9a02a1d48fd39f1eb2e74a70c2d8e1086f043b40c825ea9d90234ffeedd2e4b"
+    releasesEtag: W/"fa07cf12e56bc5c95794fc402ee6f84e8e35e1dc6bf502f5667e692ec284e19b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -49,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

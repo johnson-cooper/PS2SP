@@ -12,8 +12,8 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
-homepage: null
+license: AGPL-3.0
+homepage: 'https://Noneawe.github.io/SingPlayer/'
 source:
   provider: github
   repository: Noneawe/SingPlayer
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/Noneawe/SingPlayer'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-16T09:56:21Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: SingPlayer 0.1.0 (early Linux prototype)
+  publishedAt: '2026-12-16T09:56:23Z'
+  url: 'https://github.com/Noneawe/SingPlayer/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-19T14:13:52.190Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"c5518e81596bacb780f6554a7094573d97b7f28a333bc59018b67daab2743b30"
+    releasesEtag: W/"62a2fdea2a5273a83aff176c8d75d3f98781962216d0bdf56eec6b454feec8b8"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

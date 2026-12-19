@@ -22,18 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 7
   forks: 0
-  lastCommit: '2026-11-23T06:20:07Z'
+  lastCommit: '2026-11-27T23:24:14Z'
 latestRelease:
-  tag: rc01
-  name: RC 1
-  publishedAt: '2026-11-23T06:12:49Z'
-  url: 'https://github.com/Nrlemo/shining-wind-en/releases/tag/rc01'
+  tag: rc02
+  name: RC 2 — HOTFIX (re-patch if you used the first RC 2 file)
+  publishedAt: '2026-11-23T17:27:03Z'
+  url: 'https://github.com/Nrlemo/shining-wind-en/releases/tag/rc02'
 activity:
-  lastSynchronized: '2026-11-23T08:14:50.675Z'
+  lastSynchronized: '2026-12-19T14:13:51.633Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a44165a9c67d4cf122171bc150440f381f86f5868f8622e0e2dd1e252b6e15a8"
+    releasesEtag: W/"a212aac2aa3e8641501e02982aa6e8da59a7a8ecd851882a859bcfa9f1c70f18"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

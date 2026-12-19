@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-29T20:55:22.739Z'
+  lastSynchronized: '2026-12-19T14:12:22.261Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3d5a39411b0e09fe5f8efa478dbd5465bdf18f4cb080287ff6055c7f34d5ecd3"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:amxcs/OpenGate'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: amxcs/OpenGate
   source: sd2psx/firmware
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

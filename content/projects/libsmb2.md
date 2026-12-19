@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 433
-  forks: 212
-  lastCommit: '2026-10-29T23:03:59Z'
+  stars: 440
+  forks: 222
+  lastCommit: '2026-12-17T22:31:18Z'
 latestRelease:
-  tag: libsmb2-6.3
-  name: libsmb2-6.3
-  publishedAt: '2026-10-21T22:10:48Z'
-  url: 'https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-6.3'
+  tag: libsmb2-7.0.0
+  name: libsmb2-7.0.0
+  publishedAt: '2026-11-19T05:26:44Z'
+  url: 'https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0'
 activity:
   lastChecked: '2026-09-29T00:27:41.566Z'
-  lastSynchronized: '2026-10-30T14:09:34.130Z'
+  lastSynchronized: '2026-12-19T14:11:53.937Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e0f3dfc18e1518941b073661801e9a1f3d00850c495f37d055ebadf238b0056"
-    releasesEtag: W/"5a6a4af55bfd888ea00a7f8258c320b94431471c99f5518095030c1686554224"
+    repoEtag: W/"d228ba03093dcba52d454fe5f0f63ddec1b52123fc6cb2926572ff3d1201bda8"
+    releasesEtag: W/"c155f47f45243100f70f38feeb9e49c8396fdf08abde2bc975c61ef2cee6b854"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 100

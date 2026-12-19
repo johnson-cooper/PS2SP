@@ -11,7 +11,7 @@ tags:
   - homebrew
 features: []
 authors: []
-license: null
+license: GPL-2.0
 homepage: null
 source:
   provider: github
@@ -22,7 +22,7 @@ repository:
   defaultBranch: master
   stars: 2
   forks: 2
-  lastCommit: '2016-12-10T22:11:31Z'
+  lastCommit: '2026-11-13T17:09:14Z'
 latestRelease:
   tag: null
   name: null
@@ -30,12 +30,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-09-29T00:27:14.143Z'
-  lastSynchronized: '2026-10-30T14:11:05.005Z'
+  lastSynchronized: '2026-12-19T14:13:43.759Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f21128ba1c32df68427bd735fafbc18ac9e74b55976d38122566464be3be49a8"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"d16219e48181d8c33f92853e36ae290b5083948b79574708ee671a5ac59dd610"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: curated
   confidence: 100

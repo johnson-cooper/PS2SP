@@ -22,7 +22,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-25T17:23:47Z'
+  lastCommit: '2026-11-21T16:44:39Z'
 latestRelease:
   tag: v0.1.0
   name: DDR Online v0.1.0
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PSChuze/steppies-extreme/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-25T00:31:44.133Z'
-  lastSynchronized: '2026-10-30T14:11:12.759Z'
+  lastSynchronized: '2026-12-19T14:13:54.306Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7dada40445adacc4d632896447478b3afb0c0084c84cbd67d944318d4657bf50"
-    releasesEtag: W/"7cb9c353b93c1e2bcec3e6c97735311b90e7ec01c106df6a2ff90ab2bfd3dc09"
+    repoEtag: W/"aaca452cd20c4635eb315426523879fbb2a499436847d24646e6cd938b1bc885"
+    releasesEtag: W/"6c2ef24ca8a591a6f5ecfa4afee4059754b6da047e58678ef173a41ef3401ca8"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

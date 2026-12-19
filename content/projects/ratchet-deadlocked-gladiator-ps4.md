@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/NickPlexus/ratchet-deadlocked-gladiator-ps4/releases/tag/v1.0.0
 activity:
   lastChecked: '2026-10-20T05:18:56.651Z'
-  lastSynchronized: '2026-10-30T14:11:08.217Z'
+  lastSynchronized: '2026-12-19T14:13:46.437Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d82b76bc4bcb09be947aeff7316fbdbf474664a7ff1d96236713ca201b6ab25b"
-    releasesEtag: W/"b8f940df11b0eca1222bc8647470d21b97337da102c2ccb8270c9662c8c9c10e"
+    repoEtag: W/"b9e4d27093915ffa78e3eb023ac7e21d084aaeacbc7f5e2d6174797c2fc0daf5"
+    releasesEtag: W/"5e8b769861041827fd9acf678f87abbf8e001007f3eb24fb1ac309859d216412"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-17T16:20:35Z'
+  lastCommit: '2026-12-19T03:48:38Z'
 latestRelease:
-  tag: v1.3.0
-  name: mymcXTRA v1.3.0
-  publishedAt: '2026-12-17T15:07:52Z'
-  url: 'https://github.com/PS2OldGamer/mymcXTRA/releases/tag/v1.3.0'
+  tag: v1.4.0
+  name: mymcXTRA v1.4.0
+  publishedAt: '2026-12-19T03:20:55Z'
+  url: 'https://github.com/PS2OldGamer/mymcXTRA/releases/tag/v1.4.0'
 activity:
-  lastSynchronized: '2026-12-17T16:57:04.248Z'
+  lastSynchronized: '2026-12-19T14:12:00.879Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"49b8ff5684219c1ce18f68a4015090407f342d11b50b6b7acafb435a0cd1d7a6"
+    releasesEtag: W/"20cc4dc3fbed400ebc1babe88f75296d6e869edbe6f1d5b6347f2fd3419b69ee"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

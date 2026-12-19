@@ -15,7 +15,7 @@ tags:
   - fork
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -24,10 +24,10 @@ source:
   url: 'https://github.com/BinDumps/NFSHP2_NativePS2Port'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-20T14:40:18Z'
 latestRelease:
   tag: null
   name: null
@@ -35,8 +35,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-11-20T18:50:24.323Z'
+  lastSynchronized: '2026-12-19T14:12:05.340Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"fe50d245a046b904ea7850af660dae5b51d9e49dff90fbf55f967805f5cda1ad"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -52,5 +56,4 @@ relationships:
   forkOf: Romalu86/NFSHP2_NativePS2Port
   source: Romalu86/NFSHP2_NativePS2Port
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

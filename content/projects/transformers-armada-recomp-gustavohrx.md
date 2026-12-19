@@ -26,16 +26,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-17T02:40:37Z'
+  lastCommit: '2026-11-28T03:13:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-20T18:50:24.323Z'
+  lastSynchronized: '2026-12-19T14:13:56.162Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4e8c6b65aee691d9fe6a71519fc32ba583821d9963dcdfbb9c4aa95bfd664742"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:kayliox/transformers-armada-recomp'
   confidence: 100
@@ -54,5 +57,4 @@ relationships:
   forkOf: kayliox/transformers-armada-recomp
   source: kayliox/transformers-armada-recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

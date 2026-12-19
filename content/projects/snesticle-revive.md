@@ -19,24 +19,24 @@ source:
   repository: ReyFxck/SNESticleRevive
   repositoryId: '1251724306'
 repository:
-  archived: true
+  archived: false
   defaultBranch: main
-  stars: 36
-  forks: 10
-  lastCommit: '2026-10-03T16:53:21Z'
+  stars: 42
+  forks: 12
+  lastCommit: '2026-12-18T21:23:06Z'
 latestRelease:
   tag: 1.1.1
-  name: 'SNESTICLE REVIVE 1.1.1 [STABLE]'
+  name: 'SNESTICLE REVIVE 1.1.1 [ULTRA UNSTABLE]'
   publishedAt: '2026-10-03T02:26:21Z'
   url: 'https://github.com/ReyFxck/SNESticleRevive/releases/tag/1.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:15.092Z'
-  lastSynchronized: '2026-10-30T14:11:11.509Z'
+  lastSynchronized: '2026-12-19T14:13:53.272Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e3b54480f94e5a8b96899ea98e65f8dfa8f371e1e4d81696acbaacc46dd26312"
-    releasesEtag: W/"14b4c99b3cc38db27700ff85ed8fc9a64b1d54a95f5ca66e3dd7bd523aaaa5ac"
+    repoEtag: W/"c771b3678989fda4dbac7573d01f64eca9471513d1f6407a3f32122f035a5983"
+    releasesEtag: W/"2d450e715a2df1475b582371ac698614a779092b2f0f1d8dfff99acea7aec10b"
 discovery:
   method: curated
   confidence: 100

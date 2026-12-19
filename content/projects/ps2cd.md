@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/jonnypaes/ps2cd/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:33.671Z'
-  lastSynchronized: '2026-10-30T14:10:36.383Z'
+  lastSynchronized: '2026-12-19T14:13:12.201Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51d66e48a4cabff0298d5625ffc5365f5d79fc88da162464076a5cd85b3624b1"
-    releasesEtag: W/"9029c38e54576a9f5b04e8ea80fe1e2796c14765ffdae7986528c5f28876867b"
+    repoEtag: W/"0d002b43ba0ee44452ca2146413b7bd3e3f793699f8f872fac070e2d3ac1b22f"
+    releasesEtag: W/"c2a4db89676ccc16e385646e69503f169cf1ec07d0cd2abd23688ea255cbddd4"
 discovery:
   method: github-search
   confidence: 100

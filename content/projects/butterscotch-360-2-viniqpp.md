@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-15T05:12:50Z'
+  lastCommit: '2026-11-17T03:45:51Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-15T11:30:30.229Z'
+  lastSynchronized: '2026-12-19T14:11:01.578Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a095445b39e9a2fea6377a8bea4ac6da4d84bcce6bc19ab2810fe5f9b5ac36e4"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: ceilingtilefan/Butterscotch-360
   source: ButterscotchRunner/Butterscotch
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

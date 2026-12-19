@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T21:26:41.532Z'
+  lastSynchronized: '2026-12-19T14:11:28.918Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"80c40e2f67b90b38954cdd2e1851917af58939b25f25177322c6d069feb7568a"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:desrdev/ghidra-fr60'
   confidence: 95
@@ -49,5 +52,4 @@ relationships:
   forkOf: desrdev/ghidra-fr60
   source: desrdev/ghidra-fr60
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

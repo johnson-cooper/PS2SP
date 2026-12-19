@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 2
   forks: 0
-  lastCommit: '2026-12-13T01:48:51Z'
+  lastCommit: '2026-12-19T03:47:19Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: New Moon v0.1.0
+  publishedAt: '2026-12-18T00:46:47Z'
+  url: 'https://github.com/timftw21/p3fes-recompilation/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-19T14:12:28.853Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b845c3d6fef6d4a21daf70cc21f4f2664a49dc1d8853a482bc3c14fc1143d419"
+    releasesEtag: W/"948c7ade6692f026598f345443a88dc80a2945e1ed1099e08ea6b77c2d21a35e"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

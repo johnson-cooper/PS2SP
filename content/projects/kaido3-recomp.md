@@ -20,19 +20,22 @@ source:
   repositoryId: '1477433608'
 repository:
   archived: false
-  defaultBranch: kaido3-work
+  defaultBranch: native-port
   stars: 0
   forks: 0
-  lastCommit: '2026-12-01T13:33:57Z'
+  lastCommit: '2026-12-18T21:14:58Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T22:03:09.053Z'
+  lastSynchronized: '2026-12-19T14:11:43.077Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"49edf91adb478b3b7847064f60fb796a52479f4d2d309ad731b45a9ea50bfda1"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

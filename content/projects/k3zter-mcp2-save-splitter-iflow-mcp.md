@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-10-30T14:09:23.881Z'
+  lastSynchronized: '2026-12-19T14:11:42.595Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd750f7af19a212996615c2f03ebf655f1b559856bc150959b76197e2dd65234"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"2a3bd2780730a5c0d11d10b9251f11e47c39c9a6d68e1ceb9176da27cbd59382"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:K3zter/mcp2-save-splitter'
   confidence: 95

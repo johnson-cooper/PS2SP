@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-19T14:11:00.504Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"038e26af187d5e45f70a05010e8d08a5a096ae3b2a9b662001b3258447a42851"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:oric212/BT2-Recomp'
   confidence: 95
@@ -48,5 +51,4 @@ relationships:
   forkOf: oric212/BT2-Recomp
   source: oric212/BT2-Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

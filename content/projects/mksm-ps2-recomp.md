@@ -10,29 +10,29 @@ tags:
 features: []
 authors: []
 license: GPL-3.0
-homepage: null
+homepage: 'https://github.com/joaodvalexandre/wushi-recomp/releases/latest'
 source:
   provider: github
-  repository: joaodvalexandre/mksm-ps2-recomp
+  repository: joaodvalexandre/wushi-recomp
   repositoryId: '1436270673'
 repository:
   archived: false
-  defaultBranch: master
-  stars: 0
+  defaultBranch: vu1-native
+  stars: 1
   forks: 0
-  lastCommit: '2026-10-28T19:03:01Z'
+  lastCommit: '2026-12-19T00:52:33Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.1
+  name: Wu Shi Recomp v0.1.1
+  publishedAt: '2026-12-11T18:15:59Z'
+  url: 'https://github.com/joaodvalexandre/wushi-recomp/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-10-30T14:09:37.116Z'
+  lastSynchronized: '2026-12-19T14:11:57.806Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b4757e5e3f04f5a91a84e37fcb28d78bca013993e0189f97713945c71bd328a5"
-    releasesEtag: '"000355bbf274101e0048ce4960e43564dcb66510c0b66a35418a5215ce1cc384"'
+    repoEtag: W/"2eb671d32f3adf8892494531512b2c9d6458ab3aeaf7bf3545a44e853c7cf5c5"
+    releasesEtag: W/"7feb0aa01b138c325fe96cee29bd8384a93eb7e148125c0410faf416e82978aa"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

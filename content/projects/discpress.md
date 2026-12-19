@@ -15,7 +15,7 @@ tags:
 features: []
 authors: []
 license: BSD-3-Clause
-homepage: null
+homepage: 'https://powerbeef.github.io/discpress/'
 source:
   provider: github
   repository: PowerBeef/discpress
@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-10-26T22:59:38Z'
+  stars: 3
+  forks: 1
+  lastCommit: '2026-12-18T21:32:16Z'
 latestRelease:
-  tag: v1.8.1
-  name: Discpress v1.8.1
-  publishedAt: '2026-10-26T22:59:38Z'
-  url: 'https://github.com/PowerBeef/discpress/releases/tag/v1.8.1'
+  tag: v2.1.1
+  name: Discpress v2.1.1
+  publishedAt: '2026-12-18T21:32:17Z'
+  url: 'https://github.com/PowerBeef/discpress/releases/tag/v2.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:59.402Z'
-  lastSynchronized: '2026-10-30T14:09:00.849Z'
+  lastSynchronized: '2026-12-19T14:11:14.585Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0cd26363823d515adda190d279413307dcc881f34b55031a63fbf03fdcb9765"
-    releasesEtag: W/"6433c34a3d8cf69547b90a71088d17eca1545fa4b602f5fc75f4474e1c249876"
+    repoEtag: W/"5223b6891ed357182bb58fc647eaa61af2f6be4291a91b2885ae341415aa1ee8"
+    releasesEtag: W/"c5662daadf009daf193baccbfd4fc7d0c2476cb0b3a7a14dbfab3210a3a9cbd8"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 85

@@ -12,7 +12,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -21,19 +21,24 @@ source:
   url: 'https://github.com/AC9892/PSX-Disc-File-Compressor'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-11-26T20:14:11Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0-beta.4
+  name: PSX Disc File Compressor v0.1.0 Beta 4 — Universal Collections
+  publishedAt: '2026-11-26T20:11:28Z'
+  url: >-
+    https://github.com/AC9892/PSX-Disc-File-Compressor/releases/tag/v0.1.0-beta.4
 activity:
   lastChecked: '2026-11-26T22:35:59.439Z'
+  lastSynchronized: '2026-12-19T14:13:40.917Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"48c879d73b786f39e3dd965d94f5fb6418f4428916fec70894661eef0fbd60b9"
+    releasesEtag: W/"b728336d621a6e19c2b3292e33b7fe994121cd1cd22e3376e03bd57eb954abad"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90
@@ -46,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

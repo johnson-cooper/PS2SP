@@ -23,19 +23,23 @@ source:
   url: 'https://github.com/rams95blue/rawdanger-recomp'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 12
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-18T02:18:42Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.10.29
+  name: v0.10.29
+  publishedAt: '2026-12-18T02:14:47Z'
+  url: 'https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.29'
 activity:
   lastChecked: '2026-11-25T20:12:12.988Z'
+  lastSynchronized: '2026-12-19T14:13:47.023Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f42cbf8e0462530ecfce103e9ec87a5915ad51548cb23a3f0b1da70b657c2b02"
+    releasesEtag: W/"9435e13ee05a85b15316f39c37017fe00b2d79c64810a14cfd8de20a6940faf4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -48,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

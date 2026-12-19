@@ -21,16 +21,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-11T17:17:59Z'
+  lastCommit: '2026-12-01T05:55:57Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.9.1-beta
+  name: Ephemeral Fantasia PT-BR (Versao Beta v0.9.1)
+  publishedAt: '2026-12-01T05:43:57Z'
+  url: >-
+    https://github.com/Kasszs/ephemeral-fantasia-ps2-Ptbr/releases/tag/v0.9.1-beta
 activity:
-  lastSynchronized: '2026-11-11T18:03:48.531Z'
+  lastSynchronized: '2026-12-19T14:11:18.286Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5bceef50336c47f015bd30fee46648582f290c7dbc9495b7937e0452cfda99ab"
+    releasesEtag: W/"5158bc4f89520b285f554577971b3e92a340dbf788ffc7b5ea985a2007459d18"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -42,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

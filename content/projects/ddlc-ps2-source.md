@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
+  stars: 8
   forks: 0
   lastCommit: '2024-11-12T04:38:21Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-11-12T04:38:21Z'
   url: 'https://github.com/d3vsaurio/DDLC-PS2-Source/releases/tag/v0.1.5-beta'
 activity:
-  lastSynchronized: '2026-10-30T14:08:58.400Z'
+  lastSynchronized: '2026-12-19T14:11:11.861Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"05ea4c958a8e9bd277f37b26e6f695e23df82968e92b63ac81244feaa069600c"
-    releasesEtag: W/"33ffdb6dba227da97773707af7b43a9379b502a106d4a61468f82bba925287a7"
+    repoEtag: W/"11aa719e5a4fd0f491bd5b910376043984142d45cedd517382426effe9c2cf00"
+    releasesEtag: W/"17357ed406c1b84c12b7581eebd250008547d56e768d72a4b7a76dcecd225170"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

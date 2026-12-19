@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-02T17:26:42.913Z'
+  lastSynchronized: '2026-12-19T14:13:21.696Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1f70ea2a7f08d5c319069cebe90b16afaf8aab805e0e9a913e525e1cf82df135"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:SandstoneDev/PS2RC'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: SandstoneDev/PS2RC
   source: SandstoneDev/PS2RC
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

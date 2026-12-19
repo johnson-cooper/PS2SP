@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/richard1222/SpongeBob-SquarePants-movie-game-ps2-cheat-codes/releases/tag/v0.4
 activity:
-  lastSynchronized: '2026-10-30T14:11:12.143Z'
+  lastSynchronized: '2026-12-19T14:13:53.761Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be7f8eddd243b82a74d090a8f309828f9b5435aa3c9512bb923010ff8637af67"
-    releasesEtag: W/"21813a4742a83ee9d6be35a8575f3ef911d2f4039d9a8ea469780e28422b639f"
+    repoEtag: W/"65613999c54d1cabce665f4f9bef6c60862627d7bcd78d45386615186209beac"
+    releasesEtag: W/"b70fba729faaa4950ff6165b686d29230c9638ecd0d7eabcbd85ca570796a3d0"
 discovery:
   method: pending-recheck
   confidence: 95

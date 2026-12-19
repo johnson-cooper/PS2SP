@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-23T08:14:50.675Z'
+  lastSynchronized: '2026-12-19T14:12:07.476Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"63f39e268156e079888a2e6bb723d8c96502fa126f182b7a08eb1e6de8452c43"
+    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
 discovery:
   method: 'fork-network:danielnuld/nuld'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: danielnuld/nuld
   source: danielnuld/nuld
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
