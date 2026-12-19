@@ -558,17 +558,17 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-19T18:51:25.760Z"
+        "lastScannedAt": "2026-12-19T22:33:22.027Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-19T18:51:25.760Z",
-    "finishedAt": "2026-12-19T18:53:29.387Z",
+    "startedAt": "2026-12-19T22:33:22.027Z",
+    "finishedAt": "2026-12-19T22:35:24.639Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 6,
-    "queued": 4,
+    "published": 7,
+    "queued": 3,
     "ignored": 137,
     "rechecked": 3,
     "stoppedForRateLimit": true,
@@ -9083,7 +9083,13 @@
       "nabilgames/njemu-projet-1",
       "jokdgboia/ps2recomp",
       "cb2136427-debug/tyra",
-      "alpine-retro/xf86-video-ps2"
+      "alpine-retro/xf86-video-ps2",
+      "burrrrr1s/atv-offroad-fury-2-recomp",
+      "0ben1/captain-tsubasa-ps2-tools",
+      "joparoxxx/nexus",
+      "m2h22/ps2-rpc-discord",
+      "princefagundes/ps2-virtual-keyboard",
+      "slopinator99/sh2dc-decomp"
     ]
   }
 }

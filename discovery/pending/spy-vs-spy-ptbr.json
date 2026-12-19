@@ -1,0 +1,16 @@
+{
+  "repository": "GabrielUaren18/spy-vs-spy-ptbr",
+  "repositoryId": "1503655718",
+  "url": "https://github.com/GabrielUaren18/spy-vs-spy-ptbr",
+  "description": "Traducao nao oficial PT-BR para Spy vs. Spy (PS2) - ferramentas, patch e documentacao",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-19T22:33:22.027Z",
+  "checkedAt": "2026-12-19T22:33:22.027Z"
+}
