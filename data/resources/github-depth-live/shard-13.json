@@ -5529,6 +5529,32 @@
         ]
       },
       {
+        "name": "MetalGooseSolid/pcsx2 — branch: 2.4.x",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.4.x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MetalGooseSolid/pcsx2",
+          "2.4.x"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2 — branch: pcsx2-playground-legacy",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/pcsx2-playground-legacy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MetalGooseSolid/pcsx2",
+          "pcsx2-playground-legacy"
+        ]
+      },
+      {
         "name": "mihawk-99/PS5_LRPS2 — branch: main",
         "url": "https://github.com/mihawk-99/PS5_LRPS2/tree/main",
         "keywords": [
@@ -80732,6 +80758,21 @@
         ]
       },
       {
+        "name": "marcosvictor060812-ops/pcsx2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcosvictor060812-ops/pcsx2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
         "name": "MarcPique/PCSX2-with-Neural-Rendering@master — 3rdparty/vixl",
         "url": "https://github.com/MarcPique/PCSX2-with-Neural-Rendering/tree/master/3rdparty/vixl",
         "keywords": [
@@ -81887,6 +81928,36 @@
         ]
       },
       {
+        "name": "MarkusVolk/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/MarkusVolk/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MarkusVolk/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "MarkusVolk/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/MarkusVolk/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MarkusVolk/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "maruf4767/PlayStation2-Basic-BootLoader@system2x6 — embed",
         "url": "https://github.com/maruf4767/PlayStation2-Basic-BootLoader/tree/system2x6/embed",
         "keywords": [
@@ -82734,6 +82805,36 @@
         ]
       },
       {
+        "name": "matosdm/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/matosdm/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matosdm/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "matosdm/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/matosdm/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matosdm/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@master — goal_src/jak1/examples",
         "url": "https://github.com/mattib1/jak-project/tree/master/goal_src/jak1/examples",
         "keywords": [
@@ -83063,6 +83164,36 @@
           "Mc-muffin/sly1",
           "splat",
           "test/game"
+        ]
+      },
+      {
+        "name": "mcodilla/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/mcodilla/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mcodilla/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "mcodilla/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/mcodilla/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mcodilla/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
         ]
       },
       {
@@ -83501,6 +83632,636 @@
         ]
       },
       {
+        "name": "MetalGooseSolid/pcsx2@0.9.8 — plugins/SPU2null",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/0.9.8/plugins/SPU2null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "0.9.8",
+          "plugins/SPU2null"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@0.9.8 — tools/bin2cpp",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/0.9.8/tools/bin2cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "0.9.8",
+          "tools/bin2cpp"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.0 — plugins/CDVDiso/src",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.0/plugins/CDVDiso/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.0",
+          "plugins/CDVDiso/src"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.4.x — plugins/SPU2null",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.4.x/plugins/SPU2null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.4.x",
+          "plugins/SPU2null"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.4.x — tools/bin2cpp",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.4.x/tools/bin2cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.4.x",
+          "tools/bin2cpp"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.6.x — 3rdparty/libpng",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.6.x/3rdparty/libpng",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.6.x",
+          "3rdparty/libpng"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.6.x — plugins",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.6.x/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.6.x",
+          "plugins"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@1.6.x — plugins/GSnull",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/1.6.x/plugins/GSnull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "1.6.x",
+          "plugins/GSnull"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.0.x — 3rdparty/rcheevos",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.0.x/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.0.x",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.0.x — tests/ctest",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.0.x/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.0.x",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.2.x — 3rdparty/googletest",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.2.x/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.2.x",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.2.x — common",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.2.x/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.2.x",
+          "common"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.2.x — updater",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.2.x/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.2.x",
+          "updater"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.6.x — pcsx2/ps2/Iop",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.6.x/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.6.x",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@2.6.x — tests/ctest/common",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/2.6.x/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "2.6.x",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@chd-cue — 3rdparty/freesurround",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/chd-cue/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "chd-cue",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@flathub-manualdispatch — 3rdparty/freesurround",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/flathub-manualdispatch/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "flathub-manualdispatch",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@flatpak-ci-fix-yay — 3rdparty/ccc",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@flatpak-ci-fix-yay — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_aggressive_fb_opt — 3rdparty/zydis",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_aggressive_fb_opt/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_aggressive_fb_opt",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_align2 — 3rdparty/vixl",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_align2/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_align2",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_align2 — pcsx2-gsrunner",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_align2/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_align2",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_delayclutreload — 3rdparty/libchdr",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_delayclutreload/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_delayclutreload",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_mipmapnonsense — 3rdparty/googletest",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_mipmapnonsense/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_mipmapnonsense — common",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_mipmapnonsense/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_mipmapnonsense",
+          "common"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_mipmapnonsense — updater",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_mipmapnonsense/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_mipmapnonsense",
+          "updater"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_roundspritetest — 3rdparty/rapidyaml",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_roundspritetest/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_roundspritetest",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_roundspritetest — pcsx2/GS",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_roundspritetest/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_roundspritetest",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_rt_ds_combined_blit — 3rdparty/libzip",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_rt_ds_combined_blit/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_rt_ds_combined_blit — pcsx2",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_rt_ds_combined_blit/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_shader_copy_rect — 3rdparty/glad",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_shader_copy_rect/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_shader_copy_rect",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_shader_copy_rect — pcsx2-qt/Tools",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_shader_copy_rect/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_shader_copy_rect",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_wrchacking — 3rdparty/rcheevos",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_wrchacking/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_wrchacking — 3rdparty/zlib",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_wrchacking/3rdparty/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/zlib"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@gs_wrchacking — tests/ctest",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/gs_wrchacking/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "gs_wrchacking",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@memory-card-destroyer-9000 — 3rdparty/zydis",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/memory-card-destroyer-9000/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "memory-card-destroyer-9000",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@misc_auto_blend — 3rdparty/cubeb",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/misc_auto_blend/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "misc_auto_blend",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@misc_auto_blend — 3rdparty/imgui",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/misc_auto_blend/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "misc_auto_blend",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@misc_auto_blend — tools",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/misc_auto_blend/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "misc_auto_blend",
+          "tools"
+        ]
+      },
+      {
+        "name": "MetalGooseSolid/pcsx2@qt_rovbarriers_vk — 3rdparty/soundtouch",
+        "url": "https://github.com/MetalGooseSolid/pcsx2/tree/qt_rovbarriers_vk/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MetalGooseSolid/pcsx2",
+          "qt_rovbarriers_vk",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
         "name": "MicroChipTecnology/Open-PS2-Loader@master — modules/network/SMSTCPIP",
         "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/modules/network/SMSTCPIP",
         "keywords": [
@@ -83603,6 +84364,36 @@
           "MiKE41/Open-PS2-Loader-RetroGem",
           "master",
           "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "Mikey63083/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/Mikey63083/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mikey63083/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "Mikey63083/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/Mikey63083/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mikey63083/pcsx2",
+          "master",
+          "tests/ctest/common"
         ]
       },
       {
@@ -83963,6 +84754,51 @@
           "mlaux/libsmb2",
           "dcerpc",
           "examples"
+        ]
+      },
+      {
+        "name": "mmvest/pcsx2@debugger-instrumentation — 3rdparty/rainterface",
+        "url": "https://github.com/mmvest/pcsx2/tree/debugger-instrumentation/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mmvest/pcsx2",
+          "debugger-instrumentation",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "mmvest/pcsx2@debugger-instrumentation — 3rdparty/rapidjson",
+        "url": "https://github.com/mmvest/pcsx2/tree/debugger-instrumentation/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mmvest/pcsx2",
+          "debugger-instrumentation",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "mmvest/pcsx2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/mmvest/pcsx2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mmvest/pcsx2",
+          "master",
+          "3rdparty/d3d12memalloc"
         ]
       },
       {
@@ -86500,6 +87336,21 @@
           "Nanobass/ps2sdk",
           "master",
           "ee/mpeg/samples"
+        ]
+      },
+      {
+        "name": "nanosgarage/pcsx2@feature/mainWindowFullScreenFromGUI — 3rdparty/lzma",
+        "url": "https://github.com/nanosgarage/pcsx2/tree/feature/mainWindowFullScreenFromGUI/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nanosgarage/pcsx2",
+          "feature/mainWindowFullScreenFromGUI",
+          "3rdparty/lzma"
         ]
       },
       {
@@ -93042,6 +93893,36 @@
         ]
       },
       {
+        "name": "nikoparia/pcsx2@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/nikoparia/pcsx2/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nikoparia/pcsx2",
+          "master",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "nikoparia/pcsx2@master — pcsx2-qt",
+        "url": "https://github.com/nikoparia/pcsx2/tree/master/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nikoparia/pcsx2",
+          "master",
+          "pcsx2-qt"
+        ]
+      },
+      {
         "name": "ninisan/Open-PS2-Loader_NewLogo@master — modules/network/httpclient",
         "url": "https://github.com/ninisan/Open-PS2-Loader_NewLogo/tree/master/modules/network/httpclient",
         "keywords": [
@@ -93162,6 +94043,81 @@
         ]
       },
       {
+        "name": "nkarl7/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/nkarl7/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nkarl7/pcsx2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "nkohysn-creator/pcsx2@experimental-sse2-batch-prep — 3rdparty/libchdr",
+        "url": "https://github.com/nkohysn-creator/pcsx2/tree/experimental-sse2-batch-prep/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nkohysn-creator/pcsx2",
+          "experimental-sse2-batch-prep",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "nkohysn-creator/pcsx2@experimental-sse2-v2.8.2 — 3rdparty/soundtouch",
+        "url": "https://github.com/nkohysn-creator/pcsx2/tree/experimental-sse2-v2.8.2/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nkohysn-creator/pcsx2",
+          "experimental-sse2-v2.8.2",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "nkohysn-creator/pcsx2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/nkohysn-creator/pcsx2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nkohysn-creator/pcsx2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "nkohysn-creator/pcsx2@master — tests/ctest",
+        "url": "https://github.com/nkohysn-creator/pcsx2/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nkohysn-creator/pcsx2",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
         "name": "noahbaxter/PS2Recomp@ghrecomp — ps2xIOP/src/modules",
         "url": "https://github.com/noahbaxter/PS2Recomp/tree/ghrecomp/ps2xIOP/src/modules",
         "keywords": [
@@ -93222,6 +94178,21 @@
         ]
       },
       {
+        "name": "NoTjugotre/pcsx2-dbg@master — pcsx2/GS",
+        "url": "https://github.com/NoTjugotre/pcsx2-dbg/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "NoTjugotre/pcsx2-dbg",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
         "name": "notqualifiedguy/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/D",
         "url": "https://github.com/notqualifiedguy/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/D",
         "keywords": [
@@ -93264,6 +94235,36 @@
           "notqualifiedguy/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/H"
+        ]
+      },
+      {
+        "name": "Notusu/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/Notusu/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Notusu/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "Notusu/pcsx2@master — tests/ctest/core/GS",
+        "url": "https://github.com/Notusu/pcsx2/tree/master/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Notusu/pcsx2",
+          "master",
+          "tests/ctest/core/GS"
         ]
       },
       {
@@ -94452,6 +95453,21 @@
         ]
       },
       {
+        "name": "obedalex/pcsx2@master — 3rdparty/lzma",
+        "url": "https://github.com/obedalex/pcsx2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "obedalex/pcsx2",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
         "name": "obiot/NeoCD-PS2@main — src/cdrom/iop",
         "url": "https://github.com/obiot/NeoCD-PS2/tree/main/src/cdrom/iop",
         "keywords": [
@@ -94467,6 +95483,21 @@
         ]
       },
       {
+        "name": "obvirm/LumineSX2@lumine-sx2 — lumine-sx2/examples",
+        "url": "https://github.com/obvirm/LumineSX2/tree/lumine-sx2/lumine-sx2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "obvirm/LumineSX2",
+          "lumine-sx2",
+          "lumine-sx2/examples"
+        ]
+      },
+      {
         "name": "octopod-daydreamer/3s-decomp@main — include/sf33rd/Source/Game",
         "url": "https://github.com/octopod-daydreamer/3s-decomp/tree/main/include/sf33rd/Source/Game",
         "keywords": [
@@ -94479,6 +95510,21 @@
           "octopod-daydreamer/3s-decomp",
           "main",
           "include/sf33rd/Source/Game"
+        ]
+      },
+      {
+        "name": "odevpedro/pcsx2@master — 3rdparty/libchdr",
+        "url": "https://github.com/odevpedro/pcsx2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odevpedro/pcsx2",
+          "master",
+          "3rdparty/libchdr"
         ]
       },
       {
@@ -95516,6 +96562,36 @@
           "onjpo/Open-PS2-Loader",
           "v1.1.z",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "oosakadayo/pcsx2@master — 3rdparty/demangler",
+        "url": "https://github.com/oosakadayo/pcsx2/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oosakadayo/pcsx2",
+          "master",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "oosakadayo/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/oosakadayo/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oosakadayo/pcsx2",
+          "master",
+          "tests/ctest/core"
         ]
       },
       {
@@ -132690,7 +133766,7 @@
         ]
       },
       {
-        "name": "jpolo1224/pcsx2@gs_wrchacking — submodule: 3rdparty/fmt/fmt",
+        "name": "MetalGooseSolid/pcsx2@gs_wrchacking — submodule: 3rdparty/fmt/fmt",
         "url": "https://github.com/fmtlib/fmt",
         "keywords": [
           "PS2",
@@ -132804,7 +133880,8 @@
           "byteshiftlabs/pcsx2",
           "dyzt/pcsx2",
           "E75/pcsx2",
-          "jpolo1224/pcsx2"
+          "jpolo1224/pcsx2",
+          "MetalGooseSolid/pcsx2"
         ]
       },
       {
