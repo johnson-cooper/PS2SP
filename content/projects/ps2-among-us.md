@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-05T20:16:40Z'
   url: 'https://github.com/mrgamer456-ciber/Ps2-among-us/releases/tag/Amongusps2'
 activity:
-  lastSynchronized: '2026-12-18T22:50:41.587Z'
+  lastSynchronized: '2026-12-19T22:11:29.771Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"693f1f3af92cc4b8987073df214fc323b6c74d6994144b28723533331a1c2cae"
-    releasesEtag: W/"5537067f70adb5f4cefb1de46fd3f2c2ee370e1e91f441215021dca2f0b32d6b"
+    repoEtag: W/"4d7a940ddf9825506ee3786b6c58127569bf526862ec17826449ec8b9362944a"
+    releasesEtag: W/"87535a0255389d53a9da4a1c839af2a9d2f06a52b406d3206c17d0c2acc7d884"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

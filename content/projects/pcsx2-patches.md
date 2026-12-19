@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-18T04:44:47Z'
   url: 'https://github.com/PCSX2/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T22:50:21.632Z'
+  lastSynchronized: '2026-12-19T22:11:10.627Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a919466e6cc64164e48185c7b3798bb1f7eaa990aab2c4909335fda6876169e9"
-    releasesEtag: W/"77ba1ac401128127c5b7db86f6969b81e91d35c9cbd4aa79e8b929b807fdccd0"
+    repoEtag: W/"95abd86cd78ccf529155de0f19f541ed827e1b98138dbcf2958d7c6411c5d9d4"
+    releasesEtag: W/"dba00efad34ae2eab9ab48aac8c098a7fd91e4efe197b49731e513522943a8ea"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -36,12 +36,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T22:48:36.421Z'
+  lastSynchronized: '2026-12-19T22:09:27.725Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"db1f148ad8cefd99e8067843f191b9edcfda387aaf45a160b3c83716a0d1af61"
-    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
+    repoEtag: W/"e38852d61b6ebd05ce2e471e7b5abb0a9c14dc653ad12fa2ac58f0dd00f25c8e"
+    releasesEtag: '"caf87fb31229cb4298723ff9df0c32f6550ce64f667f86baa176658957deb673"'
 discovery:
   method: 'fork-network:johnson-cooper/2004sp-ps2port'
   confidence: 95

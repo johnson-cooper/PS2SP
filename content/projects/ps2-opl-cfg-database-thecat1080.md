@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T22:50:53.364Z'
+  lastSynchronized: '2026-12-19T22:11:41.917Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ac23915e9018ebaa8e4e540cf98a38ae8fee5d25630359aaf0a7cc0fd9c6fb79"
-    releasesEtag: '"6fc97fdd7f92b205c077d55dafa64cec99cd84d430a73d2e5d830ba519230c87"'
+    repoEtag: W/"2288b080a94f89084eb4d36a23e7df56d49b009171442850e57c8b0942ef3990"
+    releasesEtag: '"caf87fb31229cb4298723ff9df0c32f6550ce64f667f86baa176658957deb673"'
 discovery:
   method: 'fork-network:Tom-Bruise/PS2-OPL-CFG-Database'
   confidence: 100

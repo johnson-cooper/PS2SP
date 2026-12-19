@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2026-11-20T01:47:34Z'
   url: 'https://github.com/RDU800/Ani-driver/releases/tag/ani-driver-build-8-run66'
 activity:
-  lastSynchronized: '2026-12-18T22:49:42.079Z'
+  lastSynchronized: '2026-12-19T22:10:33.114Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7dd54c3bdb85753506f7e628177ce167649e2fb03f0ad81394f67de7553bcb8d"
-    releasesEtag: W/"e4dbf541ee5192a47918d76afd8472a57c4202fa5ae95c5dee3efc4773a4c1c1"
+    repoEtag: W/"51ba1c0b872ce241c7823527d1d362d2b50e00c07cd981aef5a1d24964ebcfe5"
+    releasesEtag: W/"62cd777d7b6221c1c977a792d2faabc4d5a2627de03da35a6a5a2772c7d5e353"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

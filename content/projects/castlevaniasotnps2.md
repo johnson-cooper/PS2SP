@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-04T23:18:09Z'
   url: 'https://github.com/portretrogames/castlevaniasotnps2/releases/tag/V145'
 activity:
-  lastSynchronized: '2026-12-18T22:48:56.248Z'
+  lastSynchronized: '2026-12-19T22:09:47.492Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6ce79cb1b22a545f054ada227dd357eab7f47b5e235886a7cc3a09b86891ef8"
-    releasesEtag: W/"9c44772d7598994e8d34b51ddd82640e4408476dc5bf5791028914db14b288d0"
+    repoEtag: W/"81e794446904cca6adf8f58ac7d8d9e51e0b86594f8f62fbc1782d75a738bb70"
+    releasesEtag: W/"8a527a649f7a67d21837ca4e096c6c37ab85f0e3818e194b946d5881e52dab10"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

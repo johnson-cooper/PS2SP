@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/R3BU1LD/PS2-HDD-CREATOR-2TB-Support/releases/tag/Version_1.0_x64
 activity:
-  lastSynchronized: '2026-12-18T22:50:50.780Z'
+  lastSynchronized: '2026-12-19T22:11:39.111Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"adc3aef20d14aca819429f46045701311f41d8993618d782c05b7dfda0539981"
-    releasesEtag: W/"354c0ac04c4a76d8dac94019dcc69ee836f9d09d3f5fc4cb527aad89ab4eae94"
+    repoEtag: W/"27391f6466e6030f6653c5427f6468c85391616912ecdaa05a389c5ddd119873"
+    releasesEtag: W/"57fce0bef6461c884d4b1137b825ae7930a187332e6964e629a704af7901e7ca"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

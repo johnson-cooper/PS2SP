@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2024-05-16T14:12:38Z'
   url: 'https://github.com/SvenGDK/Open-PS2-Loader/releases/tag/v1-MOD-2024-05-16'
 activity:
-  lastSynchronized: '2026-12-18T22:49:58.912Z'
+  lastSynchronized: '2026-12-19T22:10:48.723Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cec19c83755aabb2f25e48eec2e9b13df218baa052a68dc6a97054f807add461"
-    releasesEtag: W/"61ac05a7750ee495bc341942fc6ed3c287d61c938033c5362be19bd9885db9f1"
+    repoEtag: W/"4ff2e0abf72d450a760bb719992084a3c320a1668f296575d90e633b64e34d5b"
+    releasesEtag: W/"40877df599a2840da6f29fa65ef51daeca5671883aeaac2dccbece85d253bcea"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

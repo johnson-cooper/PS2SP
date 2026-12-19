@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.97'
 activity:
   lastChecked: '2026-10-28T13:32:49.340Z'
-  lastSynchronized: '2026-12-18T22:49:11.695Z'
+  lastSynchronized: '2026-12-19T22:10:02.531Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a08f0493d09b9b007afeb17f743e65a0af9a3b278a54cc83db3a916b95101c4"
-    releasesEtag: W/"15dac814a642bc3c880f6ebab04e4fbf86dbd1c04b88ebc6c115b6a75b113888"
+    repoEtag: W/"dd922bce27f36a306c9f7e2fd4b2db41c99701477a826352276c754dcb21d9de"
+    releasesEtag: W/"3b22004a3a6b3bcd50b6236d3d9918d532dee3a736bcd2251c5571beb59f41c1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

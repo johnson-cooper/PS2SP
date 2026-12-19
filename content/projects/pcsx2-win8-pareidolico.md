@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-08T10:12:25Z'
   url: 'https://github.com/pareidolico/pcsx2-win8/releases/tag/win81-2026.10.08'
 activity:
-  lastSynchronized: '2026-12-18T22:50:24.342Z'
+  lastSynchronized: '2026-12-19T22:11:13.298Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"126147c3c154db32688ea1fadc4aa9cfa5c38dba990f8c8abeffffa2b3186108"
-    releasesEtag: W/"1883e194070716847cbcc918e0987b16e8e2547aa564b9fac3cf0e039efc0290"
+    repoEtag: W/"8530efbfa42d4ddf6488227d1ba9101d59c1fd8b290ab1db9f42d11ea805992a"
+    releasesEtag: W/"c1310ef4dc08e00b0e6abfffa5f79b9d672e8bb6eafdbca7f66b1a3506794686"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

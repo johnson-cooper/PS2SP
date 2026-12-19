@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-07T15:39:58Z'
   url: 'https://github.com/enricocubas-wq/ARMSX2-NX/releases/tag/faxina-latest'
 activity:
-  lastSynchronized: '2026-12-18T22:48:45.286Z'
+  lastSynchronized: '2026-12-19T22:09:36.490Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51613cc10701960119a7436342a03ba9d25ce61cefc3c27b5ed5cc57487cb897"
-    releasesEtag: W/"97bcdcb603f5925b7a56a2d7925107967cd216e1e66d2b6b49321e31a697d816"
+    repoEtag: W/"95d8ddfadfe9d478eb4cc02a9329901939be5e51596a25d9259142f2a899c6a0"
+    releasesEtag: W/"0a4cf00b5df0214f2ebd0619a9444da622c3570e0b15af277ad0ab4830c3ece5"
 discovery:
   method: 'fork-network:PalindromicBreadLoaf/ARMSX2-NX'
   confidence: 95
