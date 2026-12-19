@@ -1018,6 +1018,19 @@
         ]
       },
       {
+        "name": "BRAGme/pcsx2-rtx-remix — branch: chd-cue",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/chd-cue",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BRAGme/pcsx2-rtx-remix",
+          "chd-cue"
+        ]
+      },
+      {
         "name": "braito4/ico-pc — branch: codex/fix-cinematic-audio",
         "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio",
         "keywords": [
@@ -1067,6 +1080,19 @@
           "repository",
           "ButterscotchRunner/Butterscotch",
           "butterscotch-lib"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2 — branch: gs_writeback_downscale",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_writeback_downscale",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "byteshiftlabs/pcsx2",
+          "gs_writeback_downscale"
         ]
       },
       {
@@ -23077,6 +23103,36 @@
         ]
       },
       {
+        "name": "bilginGamer/pcsx2@master — 3rdparty/rapidjson",
+        "url": "https://github.com/bilginGamer/pcsx2/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bilginGamer/pcsx2",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "bilginGamer/pcsx2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/bilginGamer/pcsx2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bilginGamer/pcsx2",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
         "name": "BillionClaw/Open-PS2-Loader@clawoss/fix/1686 — modules/iopcore/patches/apemodpatch",
         "url": "https://github.com/BillionClaw/Open-PS2-Loader/tree/clawoss/fix/1686/modules/iopcore/patches/apemodpatch",
         "keywords": [
@@ -24232,6 +24288,36 @@
         ]
       },
       {
+        "name": "BlackOspreyDigital/pcsx2@master — 3rdparty/lzma",
+        "url": "https://github.com/BlackOspreyDigital/pcsx2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BlackOspreyDigital/pcsx2",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "BlackOspreyDigital/pcsx2@master — 3rdparty/rainterface",
+        "url": "https://github.com/BlackOspreyDigital/pcsx2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BlackOspreyDigital/pcsx2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
         "name": "Blaze1burn2/Stationplay2EMU@master — 3rdparty/freesurround",
         "url": "https://github.com/Blaze1burn2/Stationplay2EMU/tree/master/3rdparty/freesurround",
         "keywords": [
@@ -24442,6 +24528,66 @@
         ]
       },
       {
+        "name": "bmdhacks/pcsx2@ee-interp-fpu-divzero-max-value — 3rdparty/lzma",
+        "url": "https://github.com/bmdhacks/pcsx2/tree/ee-interp-fpu-divzero-max-value/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bmdhacks/pcsx2",
+          "ee-interp-fpu-divzero-max-value",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "bmdhacks/pcsx2@ee-interp-fpu-divzero-max-value — 3rdparty/rainterface",
+        "url": "https://github.com/bmdhacks/pcsx2/tree/ee-interp-fpu-divzero-max-value/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bmdhacks/pcsx2",
+          "ee-interp-fpu-divzero-max-value",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "bmdhacks/pcsx2@readme — 3rdparty/lzma",
+        "url": "https://github.com/bmdhacks/pcsx2/tree/readme/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bmdhacks/pcsx2",
+          "readme",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "bmdhacks/pcsx2@readme — 3rdparty/rainterface",
+        "url": "https://github.com/bmdhacks/pcsx2/tree/readme/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bmdhacks/pcsx2",
+          "readme",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
         "name": "BoBoBaSs84/pcsx2@master — 3rdparty/freesurround",
         "url": "https://github.com/BoBoBaSs84/pcsx2/tree/master/3rdparty/freesurround",
         "keywords": [
@@ -24487,6 +24633,36 @@
         ]
       },
       {
+        "name": "boborrob/pcsx2@unlimited_state_save_slots — tests/ctest/common",
+        "url": "https://github.com/boborrob/pcsx2/tree/unlimited_state_save_slots/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "boborrob/pcsx2",
+          "unlimited_state_save_slots",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "boborrob/pcsx2@unlimited_state_save_slots — tools",
+        "url": "https://github.com/boborrob/pcsx2/tree/unlimited_state_save_slots/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "boborrob/pcsx2",
+          "unlimited_state_save_slots",
+          "tools"
+        ]
+      },
+      {
         "name": "BoGanon/gsKit@master — examples/texstream",
         "url": "https://github.com/BoGanon/gsKit/tree/master/examples/texstream",
         "keywords": [
@@ -24499,6 +24675,81 @@
           "BoGanon/gsKit",
           "master",
           "examples/texstream"
+        ]
+      },
+      {
+        "name": "Bonfims/pcsx2@feature/multi-pointer-lightgun — 3rdparty/lzma",
+        "url": "https://github.com/Bonfims/pcsx2/tree/feature/multi-pointer-lightgun/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bonfims/pcsx2",
+          "feature/multi-pointer-lightgun",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "Bonfims/pcsx2@feature/multi-pointer-lightgun — 3rdparty/rainterface",
+        "url": "https://github.com/Bonfims/pcsx2/tree/feature/multi-pointer-lightgun/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bonfims/pcsx2",
+          "feature/multi-pointer-lightgun",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "Bonfims/pcsx2@master — 3rdparty/fast_float",
+        "url": "https://github.com/Bonfims/pcsx2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bonfims/pcsx2",
+          "master",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "Bonfims/pcsx2@master — 3rdparty/vulkan",
+        "url": "https://github.com/Bonfims/pcsx2/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bonfims/pcsx2",
+          "master",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "Bonfims/pcsx2@master — updater",
+        "url": "https://github.com/Bonfims/pcsx2/tree/master/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bonfims/pcsx2",
+          "master",
+          "updater"
         ]
       },
       {
@@ -24559,6 +24810,636 @@
           "brad-richardson/parallel-gs",
           "iir",
           "dump"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@0.9.8 — plugins/CDVDnull",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/0.9.8/plugins/CDVDnull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "0.9.8",
+          "plugins/CDVDnull"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@0.9.8 — plugins/FWnull/Windows",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/0.9.8/plugins/FWnull/Windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "0.9.8",
+          "plugins/FWnull/Windows"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.0 — pcsx2/ps2/Iop",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.0/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.0",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.0 — plugins/CDVDisoEFP/src/zlib",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.0/plugins/CDVDisoEFP/src/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.0",
+          "plugins/CDVDisoEFP/src/zlib"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.0 — plugins/zerospu2",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.0/plugins/zerospu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.0",
+          "plugins/zerospu2"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.0 — plugins/zzogl-pg/opengl",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.0/plugins/zzogl-pg/opengl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.0",
+          "plugins/zzogl-pg/opengl"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.2.x — pcsx2/ps2/Iop",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.2.x/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.2.x",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.2.x — plugins/CDVDisoEFP/src/zlib",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.2.x/plugins/CDVDisoEFP/src/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.2.x",
+          "plugins/CDVDisoEFP/src/zlib"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.2.x — plugins/zerospu2",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.2.x/plugins/zerospu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.2.x",
+          "plugins/zerospu2"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.2.x — plugins/zzogl-pg/opengl",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.2.x/plugins/zzogl-pg/opengl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.2.x",
+          "plugins/zzogl-pg/opengl"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.4.x — tools",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.4.x/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.4.x",
+          "tools"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.6.x — 3rdparty/zlib/examples",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.6.x/3rdparty/zlib/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.6.x",
+          "3rdparty/zlib/examples"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.6.x — common/src/Utilities",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.6.x/common/src/Utilities",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.6.x",
+          "common/src/Utilities"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@1.6.x — plugins/GSdx",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/1.6.x/plugins/GSdx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "1.6.x",
+          "plugins/GSdx"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.0.x — 3rdparty/lzma",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.0.x/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.0.x",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.0.x — 3rdparty/rainterface",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.0.x/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.0.x",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.2.x — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.2.x/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.2.x",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.2.x — 3rdparty/libzip",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.2.x/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.2.x",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.2.x — 3rdparty/soundtouch",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.2.x/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.2.x",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@2.4.x — tests/ctest/core/GS",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.4.x/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "2.4.x",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@claude/amazing-knuth-y56jrl — 3rdparty/rapidjson",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/claude/amazing-knuth-y56jrl/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "claude/amazing-knuth-y56jrl",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@claude/amazing-knuth-y56jrl — pcsx2-qt/Tools",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/claude/amazing-knuth-y56jrl/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "claude/amazing-knuth-y56jrl",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@claude/ecstatic-pasteur-fu8y26 — 3rdparty/ccc",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/claude/ecstatic-pasteur-fu8y26/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "claude/ecstatic-pasteur-fu8y26",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_align2 — 3rdparty/rapidjson",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_align2/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_align2",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_align2 — pcsx2-qt/Tools",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_align2/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_align2",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_auto_render_rework — 3rdparty/rapidjson",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_auto_render_rework/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_auto_render_rework",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_auto_render_rework — pcsx2-qt/Tools",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_auto_render_rework/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_auto_render_rework",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_mipmapnonsense — 3rdparty/cpuinfo",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_mipmapnonsense/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_mipmapnonsense",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_mipmapnonsense — 3rdparty/libzip/lib",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_mipmapnonsense/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_mipmapnonsense",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_rt_ds_combined_blit — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_rt_ds_combined_blit/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_rt_ds_combined_blit",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_shader_copy_rect — 3rdparty/fast_float",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_shader_copy_rect/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_shader_copy_rect",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_shader_copy_rect — 3rdparty/vulkan",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_shader_copy_rect/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_shader_copy_rect",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_shader_copy_rect — updater",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_shader_copy_rect/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_shader_copy_rect",
+          "updater"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@gs_wrchacking — tests/ctest/core/GS",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_wrchacking/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "gs_wrchacking",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@master — 3rdparty/libchdr",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "master",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@memory-card-destroyer-9000 — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/memory-card-destroyer-9000/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "memory-card-destroyer-9000",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@memory-card-destroyer-9000 — 3rdparty/libzip",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/memory-card-destroyer-9000/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "memory-card-destroyer-9000",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@memory-card-destroyer-9000 — 3rdparty/soundtouch",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/memory-card-destroyer-9000/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "memory-card-destroyer-9000",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@rc_0.9.6 — fps2bios/intro",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/rc_0.9.6/fps2bios/intro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "rc_0.9.6",
+          "fps2bios/intro"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@rc_0.9.6 — fps2bios/kernel/iopload/intrman",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/rc_0.9.6/fps2bios/kernel/iopload/intrman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "rc_0.9.6",
+          "fps2bios/kernel/iopload/intrman"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@remix-backend — 3rdparty/libchdr",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/remix-backend/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "remix-backend",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "BRAGme/pcsx2-rtx-remix@remix-backend — remix-homebrew/vu1",
+        "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/remix-backend/remix-homebrew/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BRAGme/pcsx2-rtx-remix",
+          "remix-backend",
+          "remix-homebrew/vu1"
         ]
       },
       {
@@ -24634,6 +25515,51 @@
           "braito4/ico-pc",
           "main",
           "port/shaders"
+        ]
+      },
+      {
+        "name": "bralynnb/pcsx2@master — 3rdparty/fmt",
+        "url": "https://github.com/bralynnb/pcsx2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bralynnb/pcsx2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "bralynnb/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/bralynnb/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bralynnb/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "bralynnb/pcsx2@master — common",
+        "url": "https://github.com/bralynnb/pcsx2/tree/master/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bralynnb/pcsx2",
+          "master",
+          "common"
         ]
       },
       {
@@ -25104,6 +26030,471 @@
         ]
       },
       {
+        "name": "byteshiftlabs/pcsx2@0.9.8 — plugins/CDVDlinuz/Src/Linux",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/0.9.8/plugins/CDVDlinuz/Src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "0.9.8",
+          "plugins/CDVDlinuz/Src/Linux"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@1.0 — plugins/USBnull/Windows",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/1.0/plugins/USBnull/Windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "1.0",
+          "plugins/USBnull/Windows"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@1.2.x — plugins/CDVDisoEFP/src/Linux",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/1.2.x/plugins/CDVDisoEFP/src/Linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "1.2.x",
+          "plugins/CDVDisoEFP/src/Linux"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@1.2.x — plugins/PeopsSPU2",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/1.2.x/plugins/PeopsSPU2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "1.2.x",
+          "plugins/PeopsSPU2"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@1.6.x — 3rdparty/freetype/src/tools/ftfuzzer",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/1.6.x/3rdparty/freetype/src/tools/ftfuzzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "1.6.x",
+          "3rdparty/freetype/src/tools/ftfuzzer"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@1.6.x — tools/bin2cpp",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/1.6.x/tools/bin2cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "1.6.x",
+          "tools/bin2cpp"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.0.x — 3rdparty/rapidyaml",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.0.x/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.0.x",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.0.x — pcsx2-gsrunner",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.0.x/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.0.x",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.2.x — 3rdparty/fmt",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.2.x/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.2.x",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.2.x — 3rdparty/vixl",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.2.x/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.2.x",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.2.x — common",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.2.x/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.2.x",
+          "common"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.4.x — 3rdparty/cubeb",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.4.x/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.4.x",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.4.x — 3rdparty/demangler",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.4.x/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.4.x",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.4.x — tests/ctest/core",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.4.x/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.4.x",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.6.x — 3rdparty/rcheevos",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.6.x/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.6.x",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@2.6.x — 3rdparty/zydis",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/2.6.x/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "2.6.x",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@dma_gifbackpressure — 3rdparty/glad",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/dma_gifbackpressure/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@dma_gifbackpressure — 3rdparty/winwil",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/dma_gifbackpressure/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "dma_gifbackpressure",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@flatpak-ci-fix-yay — 3rdparty/cubeb",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@flatpak-ci-fix-yay — 3rdparty/demangler",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/flatpak-ci-fix-yay/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "flatpak-ci-fix-yay",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@flatpak-ci-fix-yay — tests/ctest/core",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/flatpak-ci-fix-yay/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "flatpak-ci-fix-yay",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_dx11_ds_as_rt_less_copies — 3rdparty/libchdr",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_dx11_ds_as_rt_less_copies/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_dx11_ds_as_rt_less_copies",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_randomfixes — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_randomfixes/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_randomfixes",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_randomfixes — 3rdparty/libzip",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_randomfixes/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_randomfixes",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_randomfixes — 3rdparty/soundtouch",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_randomfixes/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_randomfixes",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_rt_ds_combined_blit — 3rdparty/libchdr",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_rt_ds_combined_blit/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_shader_copy_rect — 3rdparty/lzma",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_shader_copy_rect/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_shader_copy_rect",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@gs_shader_copy_rect — 3rdparty/rainterface",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/gs_shader_copy_rect/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "gs_shader_copy_rect",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@memory-card-destroyer-9000 — 3rdparty/googletest",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/memory-card-destroyer-9000/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "memory-card-destroyer-9000",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "byteshiftlabs/pcsx2@memory-card-destroyer-9000 — pcsx2/ps2/Iop",
+        "url": "https://github.com/byteshiftlabs/pcsx2/tree/memory-card-destroyer-9000/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "byteshiftlabs/pcsx2",
+          "memory-card-destroyer-9000",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
         "name": "calclark/pcsx2@calclark/ignore-mailbox — 3rdparty/fast_float",
         "url": "https://github.com/calclark/pcsx2/tree/calclark/ignore-mailbox/3rdparty/fast_float",
         "keywords": [
@@ -25236,6 +26627,36 @@
           "calos9999/Open-PS2-Loader",
           "master",
           "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "CamHudson808/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/CamHudson808/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CamHudson808/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "CamHudson808/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/CamHudson808/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CamHudson808/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
         ]
       },
       {
@@ -25416,6 +26837,51 @@
           "carlosgonzales34731428-stack/Open-PS2-Loader",
           "v1.1.z",
           "modules/mcemu"
+        ]
+      },
+      {
+        "name": "carlosrebfau-afk/pcsx2@master — 3rdparty/fmt",
+        "url": "https://github.com/carlosrebfau-afk/pcsx2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "carlosrebfau-afk/pcsx2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "carlosrebfau-afk/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/carlosrebfau-afk/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "carlosrebfau-afk/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "carlosrebfau-afk/pcsx2@master — common",
+        "url": "https://github.com/carlosrebfau-afk/pcsx2/tree/master/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "carlosrebfau-afk/pcsx2",
+          "master",
+          "common"
         ]
       },
       {
@@ -28263,6 +29729,51 @@
           "cnobis/rac1-decomp-fork",
           "qwen-fixes-and-matches",
           "tools/extract"
+        ]
+      },
+      {
+        "name": "codesenyou/pcsx2@netplay — 3rdparty/freesurround",
+        "url": "https://github.com/codesenyou/pcsx2/tree/netplay/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "codesenyou/pcsx2",
+          "netplay",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "codesenyou/pcsx2@netplay — 3rdparty/simpleini",
+        "url": "https://github.com/codesenyou/pcsx2/tree/netplay/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "codesenyou/pcsx2",
+          "netplay",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "codesenyou/pcsx2@netplay — pcsx2-qt",
+        "url": "https://github.com/codesenyou/pcsx2/tree/netplay/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "codesenyou/pcsx2",
+          "netplay",
+          "pcsx2-qt"
         ]
       },
       {
@@ -36352,6 +37863,66 @@
         ]
       },
       {
+        "name": "Derekko-web/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/Derekko-web/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Derekko-web/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "Derekko-web/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/Derekko-web/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Derekko-web/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "Derekko-web/pcsx2@qt-main-window-fullscreen-action — 3rdparty/discord-rpc",
+        "url": "https://github.com/Derekko-web/pcsx2/tree/qt-main-window-fullscreen-action/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Derekko-web/pcsx2",
+          "qt-main-window-fullscreen-action",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "Derekko-web/pcsx2@qt-main-window-fullscreen-action — pcsx2",
+        "url": "https://github.com/Derekko-web/pcsx2/tree/qt-main-window-fullscreen-action/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Derekko-web/pcsx2",
+          "qt-main-window-fullscreen-action",
+          "pcsx2"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/eight-overlay-matches — src/libgcc",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/eight-overlay-matches/src/libgcc",
         "keywords": [
@@ -36589,6 +38160,141 @@
           "Dev-Leandr0/Open-PS2-Loader",
           "master",
           "modules/mcemu"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@0.9.8 — 3rdparty/SDL-1.3.0-5387/test",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/0.9.8/3rdparty/SDL-1.3.0-5387/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "0.9.8",
+          "3rdparty/SDL-1.3.0-5387/test"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.0 — plugins/zerogs",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.0/plugins/zerogs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.0",
+          "plugins/zerogs"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.2.x — 3rdparty",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.2.x/3rdparty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.2.x",
+          "3rdparty"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.2.x — tools",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.2.x/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.2.x",
+          "tools"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.4.x — pcsx2/ps2/Iop",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.4.x/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.4.x",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.4.x — plugins/CDVDisoEFP/src/zlib",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.4.x/plugins/CDVDisoEFP/src/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.4.x",
+          "plugins/CDVDisoEFP/src/zlib"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.4.x — plugins/zerospu2",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.4.x/plugins/zerospu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.4.x",
+          "plugins/zerospu2"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.4.x — plugins/zzogl-pg/opengl",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.4.x/plugins/zzogl-pg/opengl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.4.x",
+          "plugins/zzogl-pg/opengl"
+        ]
+      },
+      {
+        "name": "devin-thomas/pcsx2@1.6.x — plugins/GSdx_legacy",
+        "url": "https://github.com/devin-thomas/pcsx2/tree/1.6.x/plugins/GSdx_legacy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/pcsx2",
+          "1.6.x",
+          "plugins/GSdx_legacy"
         ]
       },
       {
