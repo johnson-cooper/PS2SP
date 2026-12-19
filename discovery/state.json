@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-18T23:05:48.862Z"
+        "lastScannedAt": "2026-12-19T02:41:09.559Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-18T23:05:48.862Z",
-    "finishedAt": "2026-12-18T23:07:55.450Z",
+    "startedAt": "2026-12-19T02:41:09.559Z",
+    "finishedAt": "2026-12-19T02:43:15.313Z",
     "requests": 350,
     "searchRequests": 15,
     "published": 4,
     "queued": 0,
-    "ignored": 139,
+    "ignored": 149,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9057,7 +9057,8 @@
       "mathisto/xenosaga-hd",
       "pilzprinz/drakan2pc",
       "wesker89/drakan2pc",
-      "pkrakmo/drakan2pc"
+      "pkrakmo/drakan2pc",
+      "aquasock/gta-sa-ps2-recompiled"
     ]
   }
 }
