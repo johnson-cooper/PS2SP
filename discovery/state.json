@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-19T08:36:54.264Z"
+        "lastScannedAt": "2026-12-19T14:40:51.278Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-19T08:36:54.264Z",
-    "finishedAt": "2026-12-19T08:38:57.434Z",
+    "startedAt": "2026-12-19T14:40:51.278Z",
+    "finishedAt": "2026-12-19T14:42:56.357Z",
     "requests": 350,
     "searchRequests": 15,
     "published": 7,
-    "queued": 0,
-    "ignored": 142,
+    "queued": 3,
+    "ignored": 136,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9063,7 +9063,19 @@
       "jwilcoxson/openemu-arm",
       "grassman1235236/play-",
       "imphostil/ps2-sa2500-hnk-english",
-      "hdglifezach/rac4-decomp"
+      "hdglifezach/rac4-decomp",
+      "inikanrian/armsx2",
+      "419fff/decompdecomp-419fff",
+      "ecas95/djmax-recomp",
+      "joaodvalexandre/wushi-recomp",
+      "dknnway/opengate-installer",
+      "immaculatevibes2025/pcsx2-tss",
+      "arcosianizehakai/ps2-native-recomp",
+      "ps2oldgamer/ps2-vmc-viewer",
+      "anonymodgh/stim-link",
+      "jessigodsibb/xenosaga3pythonextractor",
+      "theandromedacat/xerabora",
+      "kovrolin/yakuza-ps2-localization-toolkit"
     ]
   }
 }
