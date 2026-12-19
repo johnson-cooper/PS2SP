@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-08T15:33:37Z'
   url: 'https://github.com/rmikorow/mawarunco/releases/tag/v0.6.1'
 activity:
-  lastSynchronized: '2026-12-14T07:55:01.029Z'
+  lastSynchronized: '2026-12-19T07:56:18.645Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1b797ace1d6a1f921aa626f475695e70219467ae13753b27224c1b383a85c33a"
-    releasesEtag: W/"5b188fa98035ceaf36f9bc7dc70ceece633e09cfac3a8d2bdda8009da0e554ad"
+    repoEtag: W/"b2460eca9d0785aa9359449cdeef2f7221307956c35f497f8257073d82a2a529"
+    releasesEtag: W/"321084f1fb8991a5ef4e106d1ea30b6b2984b341e3e79b752f59ca3aa7d55005"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

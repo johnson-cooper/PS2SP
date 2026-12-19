@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 10
+  stars: 12
   forks: 0
   lastCommit: '2026-12-14T02:11:24Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-12-14T02:11:27Z'
   url: 'https://github.com/datibrr/ae3-pc/releases/tag/v0.2.3'
 activity:
-  lastSynchronized: '2026-12-14T07:54:03.819Z'
+  lastSynchronized: '2026-12-19T07:55:21.957Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"13b67456f713c963fb8877dc14a27a526cfed7928a5d6bc8f083cf6b5005a39e"
-    releasesEtag: W/"9cedbb80f25a59f4aff0a374d1fa1324589e62946b378a854464f6592b4118b9"
+    repoEtag: W/"fc553840fa224d981b0f141e1570cebe07c597fee32ec2740a89f850ea6c4f70"
+    releasesEtag: W/"e91fb54f47497cfae4d6546f1845b917cf7779abae6fb0e896709b02dd6b3a1b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

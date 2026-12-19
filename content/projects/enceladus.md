@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-11-01T15:32:03Z'
   url: 'https://github.com/DanielSant0s/Enceladus/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-14T07:54:25.863Z'
+  lastSynchronized: '2026-12-19T07:55:45.761Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"547478552e8a5d2d63247fd856fb2f4def7dbd4e176d6cb25744b69c2106c10f"
-    releasesEtag: W/"b4a9a8364a33d7a2c5faaf5872a33ee439040ebf82fffaa232c4208ecdb14e46"
+    repoEtag: W/"dc49bc2a9cbb2fe58144f3401b914a21d45f031e6b9941fdd942bcdf030cbf7c"
+    releasesEtag: W/"eca55fce32600ffed48e9ce3bd19338fd381ef96ea980fe87b47b09ae3dc1a02"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

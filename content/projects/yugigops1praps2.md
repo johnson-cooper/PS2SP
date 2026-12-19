@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-06T21:45:14Z'
   url: 'https://github.com/portretrogames/yugiohps1praps2/releases/tag/v0.3.3-beta'
 activity:
-  lastSynchronized: '2026-12-14T07:57:01.303Z'
+  lastSynchronized: '2026-12-19T07:58:18.047Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c6f8ac860d08a939047a570ca78ce6b44c67795734107721940f39910463d7c"
-    releasesEtag: W/"11f2dc8dae4c8573d5a07fd2a0f16c6fda24268bf13aef2dab70b5e2bb6e5119"
+    repoEtag: W/"d12a4fb79e9b022064ba54f4ea19590e13550df5a07d6e2b81da1fe7affb8d02"
+    releasesEtag: W/"bbb73d1816b2e0fb95cf20074a41865539ce887c2763acd388c916825d616e1a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

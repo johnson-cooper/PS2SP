@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-04-28T15:39:14Z'
   url: 'https://github.com/ps2dbg/romflash/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-14T07:56:48.355Z'
+  lastSynchronized: '2026-12-19T07:58:04.373Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b6b9d44eae81bf48b7eb31b674917d33cdb76098e3e9e562e4a75a39f7d686c7"
-    releasesEtag: W/"7c93e244a59c0cbeca63db4259c5ebadf482f0ed7f1d97d2e718dd15f9a28c71"
+    repoEtag: W/"6a9b3ecc14bbd6248e2fc36c2851ce3d01caebad6eb6d25455f19a0f6a717713"
+    releasesEtag: W/"bc6daf5ef2e311d421691541533cb0da08e22986c1247bf5ff3bf36d8325f92f"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

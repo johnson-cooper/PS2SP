@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-24T21:00:34Z'
   url: 'https://github.com/MaSieS4Fun/ARMSX2/releases/tag/Linux-arm'
 activity:
-  lastSynchronized: '2026-12-14T07:54:07.702Z'
+  lastSynchronized: '2026-12-19T07:55:26.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9cd3bc85b9d47c2f695e2ad86b0b6fcf5dce0188514e1589da939bd87e53da55"
-    releasesEtag: W/"80496eeb4421e3ee5aa82f87c2de18d4bd958988fcab754d1ac0ab05f165377b"
+    repoEtag: W/"374697ff929ac746355790bdcd4090916be9df416152b633d49e778b21e3de1e"
+    releasesEtag: W/"bafc214cf5d9b43b59f08b69aab20abf6f7f940977a04c445111d75ed89008d8"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

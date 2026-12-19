@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2019-05-07T17:03:56Z'
   url: 'https://github.com/NewsInside/OPL-Theme-Editor/releases/tag/v1.0.0.0'
 activity:
-  lastSynchronized: '2026-12-14T07:55:25.121Z'
+  lastSynchronized: '2026-12-19T07:56:42.436Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"71f1882b31fc6f572365c4827bf64a39a458602738011668a6eb0e45fe0c7ae7"
-    releasesEtag: W/"52485e993c8d2f2e680881bed2c0f54d7496c2e99c8b08ae4ebd75d3313eb6d6"
+    repoEtag: W/"3197862d6b09b59f1429ccc812d0b8d65d7bb18827cb5c1ae084fb4e0a0185e7"
+    releasesEtag: W/"3e64b73ee1bface7fc6b51b8b132fb1b895f868a87a8d8194634be405b0c825f"
 discovery:
   method: 'fork-network:IcySon55/OPL-Theme-Editor'
   confidence: 95

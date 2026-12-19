@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-16T02:47:22Z'
+  lastCommit: '2026-12-19T01:28:23Z'
 latestRelease:
   tag: v1.2.0
   name: Burnout 3 Crash Editor v1.2.0
   publishedAt: '2026-12-15T02:36:39Z'
   url: 'https://github.com/pwdro2brb/burnout3-crash-editor/releases/tag/v1.2.0'
 activity:
-  lastSynchronized: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-19T07:55:30.348Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5a764e67bf0feeb5c6980b6dbbaa06007f08673b7fd4e2f8bc1caf37f3177144"
+    releasesEtag: W/"881014c183dfeda038c2802e260730a4004e52546f8f2f38a1cc7cac4fdc4bbf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

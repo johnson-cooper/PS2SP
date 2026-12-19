@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 291
-  forks: 56
-  lastCommit: '2026-12-10T22:32:00Z'
+  stars: 295
+  forks: 58
+  lastCommit: '2026-12-18T12:13:10Z'
 latestRelease:
   tag: v1.0.11-alpha.3
   name: v1.0.11-alpha.3
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/n-delic/decompdecomp/releases/tag/v1.0.11-alpha.3'
 activity:
   lastChecked: '2026-10-15T23:18:28.396Z'
-  lastSynchronized: '2026-12-14T07:54:19.459Z'
+  lastSynchronized: '2026-12-19T07:55:38.511Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8848042cb7819e5d085b8ba16f504d8bd2b0392e754720ed55d757a61ba5ad58"
-    releasesEtag: W/"df2311339a0002595187d3985e5b79d0173745399071723a7540395024370b58"
+    repoEtag: W/"307425b76af8733cb503ba8e0c1c9a04438062aa72fd43d66aa40d9809e37884"
+    releasesEtag: W/"86dcfe7412397893db00e669927fb0d8264dace10c409c745d2ae77643ed2b4c"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

@@ -35,12 +35,12 @@ latestRelease:
   url: >-
     https://github.com/ColtonSilvaonKnoxKontor/Open-PS2-Loader/releases/tag/latest
 activity:
-  lastSynchronized: '2026-12-14T07:55:12.674Z'
+  lastSynchronized: '2026-12-19T07:56:31.044Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19647171de23a7bddd46bac473089d7bbd20da81deb240a04619e1cb0a1b4d3e"
-    releasesEtag: W/"19d10eecbff97bdd7edf1eaf60849e1f375e22913ac233635bf8955594b9f07d"
+    repoEtag: W/"90c7d9b62ae61a1c77bdd8c0b2379d9b3cee54b6fb151fba3a70bee7cfa7744f"
+    releasesEtag: W/"4f91dd72479fc893700ddf8235736e3131ca7fe0fc3e9e928b47133b0f2758e2"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

@@ -25,22 +25,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 39
+  stars: 44
   forks: 5
-  lastCommit: '2026-11-27T22:44:01Z'
+  lastCommit: '2026-12-18T18:33:36Z'
 latestRelease:
-  tag: v2.3
-  name: GodHandAndroid - v2.3
-  publishedAt: '2026-11-27T22:14:41Z'
-  url: 'https://github.com/owaissseeee/godhand-android-port/releases/tag/v2.3'
+  tag: v2.3.1
+  name: GodHandAndroid - v2.3.1
+  publishedAt: '2026-12-18T18:33:36Z'
+  url: 'https://github.com/owaissseeee/godhand-android-port/releases/tag/v2.3.1'
 activity:
   lastChecked: '2026-10-25T21:14:42.242Z'
-  lastSynchronized: '2026-12-14T07:54:38.424Z'
+  lastSynchronized: '2026-12-19T07:55:57.038Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d3d5d9380678fc4ad72355e4a6e0539df0a02e884eb0b645ea7e562d1415a04"
-    releasesEtag: W/"0efc44cdacda4d4efc01709ce5fe074ddf6944023738b4093c0c4d694eca6ea8"
+    repoEtag: W/"697f0032d6989b7918d749ad404fa1899eb377bba77621cec14547801afa1465"
+    releasesEtag: W/"9294b7e6fb7a6f88bc3d133a41b1032968e7d1a501169d9589107ef34fa2bedd"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -26,21 +26,21 @@ source:
 repository:
   archived: false
   defaultBranch: android-sdl
-  stars: 1
+  stars: 2
   forks: 1
-  lastCommit: '2026-12-14T03:34:30Z'
+  lastCommit: '2026-12-17T11:26:28Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-14T07:54:37.860Z'
+  lastSynchronized: '2026-12-19T07:55:56.444Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14d19949cbcb7aa984b903d47ea3ba272d2c8e34bd6f363f42b3ea1cffbb635a"
-    releasesEtag: '"41bf87cc99485743df2d945fea2e6ac8d188f7b8cf9111c59dc304f14e31f53e"'
+    repoEtag: W/"02aba9091695b651369b85d8f4898823063dd96fdc9150e371c0a2705cfc2b31"
+    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

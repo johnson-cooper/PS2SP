@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T19:16:29.471Z'
+  lastSynchronized: '2026-12-19T07:56:59.778Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ca3c5de11be490c72be1e16eb4a50d8374d9fae61848779058fc246e3b2a79b0"
+    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
@@ -45,5 +48,4 @@ relationships:
   forkOf: AndrewGDX/pcsx2-stereoscopic
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

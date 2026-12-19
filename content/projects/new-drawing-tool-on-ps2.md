@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-17T21:51:33Z'
   url: 'https://github.com/medoisnotcool/Ps2_Paint/releases/tag/Ps2'
 activity:
-  lastSynchronized: '2026-12-14T07:55:07.705Z'
+  lastSynchronized: '2026-12-19T07:56:26.242Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"067de1d08a821419e083ed2eeaf3f87a43fcf719fe3f409f6db4ce8af7f7e309"
-    releasesEtag: W/"935e6d07b70c15a02237407538d94bfb59372e1d5b51ceb7a878868f5612340c"
+    repoEtag: W/"dfe33576f4dc880740f23748e69785adde43b6d3b74a6b2cfbccd2b146027851"
+    releasesEtag: W/"516c748b40e1a55a3b17ed8772a062b28333f5384832fde3a0b479c212233215"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
