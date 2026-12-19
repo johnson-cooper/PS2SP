@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-31T14:49:24Z'
   url: 'https://github.com/pablonolascoo/nfs-mw-2005-ps2-port/releases/tag/v0.7.2'
 activity:
-  lastSynchronized: '2026-12-18T18:55:54.559Z'
+  lastSynchronized: '2026-12-19T18:27:13.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5edd5735abf6ab6aaaf1964cb383675c1deea4ee1be8df54f6e32aaf45447561"
-    releasesEtag: W/"ee413d59e174a34b86593767137ef191212f1f409b40d31786ecf71406e99e15"
+    repoEtag: W/"acb378a591e148ffd0c33741f236d5f9f4616341ea08805e014a5d9c2afd118e"
+    releasesEtag: W/"b99a69a617e7b759137ddd9ff24aaf1c7a804d1fee7c467f551c42aa2fe9e1b9"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T18:56:08.930Z'
+  lastSynchronized: '2026-12-19T18:27:25.938Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e94936a36ec1176471ba3961890c20f7406e897f55642931c4049c93b49fbeb5"
-    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
+    repoEtag: W/"78ed995fe5c96356319c634eb1ec930257eb6e1de37ef61edbf981d1471c4cea"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'fork-network:RoloDeOvo/Open-PS2-Loader'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-03-24T18:42:15Z'
   url: 'https://github.com/rodrigo1593-dev/Fceumm-PS2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T18:55:21.370Z'
+  lastSynchronized: '2026-12-19T18:26:44.470Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9f5e9a7db5354edde0d7e049be959db06261112eedca01a576e8aed43ac86d5a"
-    releasesEtag: W/"c15d44c5f87bacf08ff44c7d141bf2a000ad9f08f861e0909b9d66faf780342d"
+    repoEtag: W/"00f03b710cc4803a0a2e04a8b5b7a3c5a11f246507be971be483a4eee233d6e5"
+    releasesEtag: W/"abb633a7761cb6bfab05ffb7b83cba26cbe8ba8fc8529df39a90754be9ca7b52"
 discovery:
   method: 'fork-network:ps2homebrew/Fceumm-PS2'
   confidence: 100

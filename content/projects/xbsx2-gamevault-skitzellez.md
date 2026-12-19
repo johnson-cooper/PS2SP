@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-10T03:00:37Z'
   url: 'https://github.com/skitzellez/XBSX2-GameVault/releases/tag/gv-top-2.0.9.41'
 activity:
-  lastSynchronized: '2026-12-18T18:57:59.406Z'
+  lastSynchronized: '2026-12-19T18:29:08.856Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"47505d93115756900c7d611e58ec799deef935b8fae98078d4f41f15c2064a82"
-    releasesEtag: W/"9239aaac98a880aa0aad1a5af4d5f3543968b95ef38916526bce524da3c16c87"
+    repoEtag: W/"9916b4ab110ebb10f8017577385f33d5b7f01e4c8738e9d31e00ae6d1089cccd"
+    releasesEtag: W/"fa46d478009e52bab419c2dcf6633c6dbb301471659bfd742a0d0cb7d4d4c25d"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T18:57:57.438Z'
+  lastSynchronized: '2026-12-19T18:29:07.092Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5fec5debb2ee5126104c2eee69b60201b8ec0081a6f3269ade0097fdc58859bd"
-    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
+    repoEtag: W/"6c86f29e10e0fb49f4693d61f872b8230b6468f25cdd312f7a221ae9b696f12d"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'fork-network:NathanNeurotic/wLaunchELF_kHn'
   confidence: 100

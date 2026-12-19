@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T18:55:07.627Z'
+  lastSynchronized: '2026-12-19T18:26:31.263Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9690a13c4dbd37035ecdb5cad80d030280ffcc87f41b764b2eebfcc9942b0d52"
-    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
+    repoEtag: W/"56c82e2b181d506f813e2d5292032b7fde2974b0d1ad1ca25dea901d492096bc"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'fork-network:literalynn/BurnoutDominatorReversed'
   confidence: 95

@@ -22,19 +22,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-18T04:58:43Z'
+  lastCommit: '2026-12-19T06:28:47Z'
 latestRelease:
   tag: latest
   name: Launchstation Rolling - 2026-12-14 (a1df366)
   publishedAt: '2026-10-24T06:45:39Z'
   url: 'https://github.com/saildot4k/Launchstation/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T18:55:43.313Z'
+  lastSynchronized: '2026-12-19T18:27:04.430Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2f394cd69f3605b51371077cb7496ef4579a0a9e646da1ef56fdaf4172b374ea"
-    releasesEtag: W/"2ae9cc5569ffc6affc2d92eb2457f8b77b3131d5466695bfb9d79a88231988df"
+    repoEtag: W/"3d6ae31144e55aca36b216098f0150e086ba3bef66bcd9e575cc887a95c59562"
+    releasesEtag: W/"ad49bb2362006015c7a5efa10625baddd7547751d6d09ea3d3c1da39cfa0f09b"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

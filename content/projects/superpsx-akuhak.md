@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T18:57:52.023Z'
+  lastSynchronized: '2026-12-19T18:29:01.833Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9cf405d07590da783dd4ccfb198e49e9415035b860f1ff20061d5a60b3a9bc94"
-    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
+    repoEtag: W/"e598d669a66ebe288ff012af719e50636529c1469e5c2a973f90864b68f48357"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'fork-network:frangarcj/superpsx'
   confidence: 100

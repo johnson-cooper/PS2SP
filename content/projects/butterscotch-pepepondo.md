@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-11T02:46:07Z'
   url: 'https://github.com/PepePondo/Butterscotch/releases/tag/porthub-3'
 activity:
-  lastSynchronized: '2026-12-18T18:55:09.600Z'
+  lastSynchronized: '2026-12-19T18:26:33.023Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3e8f5507e83ade0c3a744ad0fa3f1a52443549ede00949217cd10fc285a4dd6e"
-    releasesEtag: W/"f9154bf4dd7e1e8b03452591c3eea92742d3c17bd076127d3929f404ea5341ce"
+    repoEtag: W/"1dc96b2e1ef3cb98acf4fcc35edfd2ff4dd9c7ce85c9f2b765fa86c04fc3f45e"
+    releasesEtag: W/"7fa426fefb288c27cbcb9f5056d58779ea1db7d58b14ecd04ac4c9e87f8d580c"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

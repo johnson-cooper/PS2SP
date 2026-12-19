@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/maizon/MaizoOPL/releases/tag/v0.1.0-unstable.1'
 activity:
   lastChecked: '2026-12-13T18:28:47.019Z'
-  lastSynchronized: '2026-12-18T18:55:48.702Z'
+  lastSynchronized: '2026-12-19T18:27:07.735Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c9c7bb00c96ad83000f7e52e0936285bc6e19d6b1c4f07990079352ac9c9fa7b"
-    releasesEtag: W/"0316fefd5ad7f7aa497cedbe35037ebb09b2dea42712b6e3e21008a6f1d3af3e"
+    repoEtag: W/"84e55cbedf9ea74401177f4a0da3cfb7e566f2c2eee11d60a736320ac946ba49"
+    releasesEtag: W/"3a64a0baa5a3d23a30f7bbc603691ca5f635d52b18a35f0e7ad6bb58ba4b0ffc"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

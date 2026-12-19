@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T18:55:40.700Z'
+  lastSynchronized: '2026-12-19T18:27:01.645Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3f033078d37308241b4ef2224e78af7b77f60eca955803997495cabc6e71b9a9"
-    releasesEtag: '"0ebed219390c46c676d35b3f4f7223a5f16dc09e1711b83922839780f82a8f59"'
+    repoEtag: W/"8054dc658ed32b5df839d2d7bb9545d41d46923c694641ffb0f31d5bd4918733"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'fork-network:ps2homebrew/kelftool'
   confidence: 95

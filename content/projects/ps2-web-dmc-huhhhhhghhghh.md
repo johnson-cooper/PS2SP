@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T19:16:29.471Z'
+  lastSynchronized: '2026-12-19T18:28:21.202Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"84dad2c06965b12b6da7ea31665224a297b0f2f4b2a1fbf9ff57abf6185f7202"
+    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: Brando-karim/ps2-web-dmc
   source: snuri00/ps2-web-recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
