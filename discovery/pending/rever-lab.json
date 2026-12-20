@@ -1,0 +1,16 @@
+{
+  "repository": "Rafael9877/Rever-Lab",
+  "repositoryId": "1504804204",
+  "url": "https://github.com/Rafael9877/Rever-Lab",
+  "description": "Android reverse engineering laboratory for PlayStation 2 games, featuring ISO analysis, hex editing, patch creation, file exploration, and AI-powered modding assistance.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-20T22:51:14.420Z",
+  "checkedAt": "2026-12-20T22:51:14.420Z"
+}

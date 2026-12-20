@@ -1,0 +1,17 @@
+{
+  "repository": "zanettevini/ProtectorOfEarth-Recomp",
+  "repositoryId": "1465002951",
+  "url": "https://github.com/zanettevini/ProtectorOfEarth-Recomp",
+  "description": "Ben 10 Protector of Earth Static Recompilation (UNNOFFICIAL port. All credits to D3 Publisher, High Voltage Software and 1st Playable Productions).",
+  "score": 75,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "prerelease-only",
+  "fork": null,
+  "discoveredAt": "2026-12-20T22:51:14.420Z",
+  "checkedAt": "2026-12-20T22:51:14.420Z"
+}

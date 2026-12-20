@@ -557,20 +557,21 @@
           "1436465923",
           "1496693499",
           "1495664159",
-          "1504086809"
+          "1504086809",
+          "1504703727"
         ],
-        "lastScannedAt": "2026-12-20T18:50:41.669Z"
+        "lastScannedAt": "2026-12-20T22:51:14.420Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-20T18:50:41.669Z",
-    "finishedAt": "2026-12-20T18:52:44.020Z",
+    "startedAt": "2026-12-20T22:51:14.420Z",
+    "finishedAt": "2026-12-20T22:53:29.698Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 9,
-    "queued": 1,
-    "ignored": 136,
+    "published": 5,
+    "queued": 5,
+    "ignored": 138,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9117,7 +9118,16 @@
       "work5lov/n2khl",
       "sirrp/ps2recomp",
       "slackjaw1431/tales-of-the-abyss-rebirth-pc",
-      "second-save/zwei-ps2-en"
+      "second-save/zwei-ps2-en",
+      "jmaio/armsx2",
+      "jigargajjar1812-code/fceumm-ps2",
+      "inzane84/pcsx2",
+      "to-recomp/ps2recomp",
+      "havaianasdestruido/ps2test",
+      "samurochaj-hash/rodaaroda_ps2_celular",
+      "migcar69/segarally96ps2",
+      "fett-ohart/tyrax",
+      "rabiehw1/wyvern"
     ]
   }
 }
