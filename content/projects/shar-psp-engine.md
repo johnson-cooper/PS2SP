@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/robvagin/shar-psp-engine/releases/tag/build-108'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-19T18:28:56.867Z'
+  lastSynchronized: '2026-12-20T18:25:32.876Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"95c63d63947f21b27d743206fd0d0f6ef6d3b0cecb88b9c7e69afa764ddd654d"
-    releasesEtag: W/"0c36501c007563218d9e9cfb0b94c80ea4b346a0570a32b63c8a17734639abf4"
+    repoEtag: W/"bd11eb76255b2efc1bd572575dbbbf9378bb016d5676d084083195c9fa4df90e"
+    releasesEtag: W/"dc15ecde317bb178866b0601efdcf745c5f64358898dafd66374033ddb025a9d"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

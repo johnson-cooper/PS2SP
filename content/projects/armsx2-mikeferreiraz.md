@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-01T13:52:12Z'
   url: 'https://github.com/mikeferreiraz/ARMSX2/releases/tag/fliperama'
 activity:
-  lastSynchronized: '2026-12-19T18:26:23.887Z'
+  lastSynchronized: '2026-12-20T18:23:11.852Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"290c87efd3090fb27f83c05132879c18b748d6713450fda8324ae4c2ca84f8a4"
-    releasesEtag: W/"ac868876296540c4a0100c5196f7f42ac92666c7fa681744656e46f33cb7ea40"
+    repoEtag: W/"287b0dd2e2fa2cf15fc6ab552006af9667a30fd679964e1424c922c6ae1ba0eb"
+    releasesEtag: W/"7733ca9945d2f60259c8d99bee1b4d11d73df401428ce0a5f796087e23676244"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

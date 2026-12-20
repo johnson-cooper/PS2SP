@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T18:28:29.761Z'
+  lastSynchronized: '2026-12-20T18:25:07.806Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"683ca3247b9e477339dff7adec8abae29ea2725416f7e7f89c573cdfdee81797"
-    releasesEtag: '"df7b7fb33c78f9764b8b8ce64faf8809be6bd04a667e053f05a5b454413757d4"'
+    repoEtag: W/"9b93363ac2675b2bbae1abdfb6db853d776169c25e52e3220c42f7eb894379b6"
+    releasesEtag: '"81bc552d35e8f865ab03d0057e7c3ae59b0ea0fd23faa14d021fb7af6e12b42b"'
 discovery:
   method: 'fork-network:Issung/PS2IODB'
   confidence: 100

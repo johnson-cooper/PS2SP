@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-29T01:25:05Z'
   url: 'https://github.com/MrWrightyLC/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T18:27:42.961Z'
+  lastSynchronized: '2026-12-20T18:24:24.999Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ccd9373054d758eea57066bf91bf9a7bfa1b192c6102297e966a5ca3019e98be"
-    releasesEtag: W/"dbb598133683ab2e0d6b74e7938483fb6cfb3b018eaed8ecea61635a830224a8"
+    repoEtag: W/"bcd0dce6b2fbdf1dae0a8744961be0eec8333c9ca2c0f2f35f02903620bd77af"
+    releasesEtag: W/"f5d70a00bd1e9a6997341d6b978fa05148f2381cce2a8c63c7bf20f562eadeb7"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

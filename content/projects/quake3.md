@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2max32/quake3/releases/tag/v1.1.7'
 activity:
   lastChecked: '2026-11-27T14:21:44.584Z'
-  lastSynchronized: '2026-12-19T18:28:51.692Z'
+  lastSynchronized: '2026-12-20T18:25:28.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c72d2ed2e16dc6bd6a5119c6bc1f814bbdb2322670857a8559ebe15993f6084d"
-    releasesEtag: W/"62e9cb63bb04afd76042da7357f3a811a232647ca40389103906d147080777e7"
+    repoEtag: W/"7ddf4bb38c75f304a5c890d3c06d7063556ecc7937d22ab25de56bcd2ac19c22"
+    releasesEtag: W/"cdb47934b708d5c63c2c3f09ce55c61bfce0e380e701d3d298a3318139e563e1"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

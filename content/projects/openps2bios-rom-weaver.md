@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/rom-weaver/OpenPS2BIOS/releases/tag/rom-weaver-memory-cards-b20bb7a
 activity:
-  lastSynchronized: '2026-12-19T18:27:28.134Z'
+  lastSynchronized: '2026-12-20T18:24:10.768Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3e7881dce5e8c6d87ca258826159a5a2cd39403e533e07d00d949900e44d8dae"
-    releasesEtag: W/"8f53be39f9a14607f882291748445a4418799c944bb53eb3fa6e37ea9822a042"
+    repoEtag: W/"43e88f786f517b85fcfd3aad12af6f97a89c09c5d589606d9d94494b1f6f1132"
+    releasesEtag: W/"4c163de99fc010a88907235b04ee58ffd85b36449a9605c5eaba156588032968"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

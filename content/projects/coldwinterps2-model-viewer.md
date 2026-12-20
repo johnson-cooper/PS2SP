@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/FrankoU28/ColdWinterPS2_Model_Viewer/releases/tag/v0.1'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-12-19T18:26:37.161Z'
+  lastSynchronized: '2026-12-20T18:23:23.917Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0ce37809b33843ab5529effefc61843578fbf0fdf13469db8ce1fcef90b201e3"
-    releasesEtag: W/"519438823c507b0338c69bda2deafadfdf325a6f3966614d830bce275a878614"
+    repoEtag: W/"09b862e7612f74be99576498fd18bc56dca713f57abdf549fe6ce3f4f7b43da4"
+    releasesEtag: W/"223b26649d1ae18377ddf11c807e2d1714020ce6fbf9bc790b4ccc5a1c4914f0"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 85
