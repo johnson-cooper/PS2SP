@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-20T01:27:27.316Z"
+        "lastScannedAt": "2026-12-20T07:06:41.347Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-20T01:27:27.316Z",
-    "finishedAt": "2026-12-20T01:29:17.583Z",
+    "startedAt": "2026-12-20T07:06:41.347Z",
+    "finishedAt": "2026-12-20T07:08:40.858Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 7,
+    "published": 4,
     "queued": 2,
-    "ignored": 140,
+    "ignored": 147,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9096,7 +9096,15 @@
       "michel-djreke/god-hand-pc-kit",
       "beckyispresent/pal-ps2-library",
       "aguilasa/pcsx2",
-      "darel13712/pcsx2"
+      "darel13712/pcsx2",
+      "suddenlythis/endonesia-ps2-english",
+      "potatorecomp/godhand-ps2recomp",
+      "fenomp12/jumanji-ps2-recomp",
+      "rogerbytes/pcsx2",
+      "joseph-digiovanni/ps2eeas",
+      "bruder-grimm/re4_psp",
+      "matcxz/riptopl",
+      "xtigxigxidtxgx-tech/tyra"
     ]
   }
 }

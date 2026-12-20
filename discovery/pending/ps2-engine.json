@@ -1,0 +1,16 @@
+{
+  "repository": "liladhiee-web/PS2-Engine",
+  "repositoryId": "1477449205",
+  "url": "https://github.com/liladhiee-web/PS2-Engine",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "repository name explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-20T07:06:41.347Z",
+  "checkedAt": "2026-12-20T07:06:41.347Z"
+}
