@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2021-08-15T08:16:56Z'
   url: 'https://github.com/AKuHAK/Fceumm-PS2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T13:53:31.297Z'
+  lastSynchronized: '2026-12-20T13:20:38.984Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b204a37e47c98738055ada9870ca7f03c4de5be1efde3ebdb5a8c7ddcdc6e409"
-    releasesEtag: W/"db68e1879ca6946be1a730cfdc931dea2e071b333c8a49252299458699b50673"
+    repoEtag: W/"d0c71d607d77012e4b4629ade7177e6f1bc8837ac84fd756387b34809006facc"
+    releasesEtag: W/"dd98c2fd72eb74affd15693d888e29d28c1e653e94fcbabdfb959a26ac557c03"
 discovery:
   method: 'fork-network:ps2homebrew/Fceumm-PS2'
   confidence: 100

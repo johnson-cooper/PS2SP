@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-20T18:50:41Z'
   url: 'https://github.com/Stoppedwumm/pcsx2/releases/tag/v2.7.528'
 activity:
-  lastSynchronized: '2026-12-18T13:54:46.575Z'
+  lastSynchronized: '2026-12-20T13:21:55.493Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63e3ed9243a16025a25cecf110dd81b9da465094c91d1e4cde9d297c95a38e03"
-    releasesEtag: W/"ea7d4393ca5f6458187d66aee05d6df54398500b81d1fc91731f68d3b65a0882"
+    repoEtag: W/"d1821a841a3781883fa952932932dc640cd303e0128988d1cd7d72a7cc81a06b"
+    releasesEtag: W/"52a2c5b29397ef0962acdac3a3aab7e3d31ba119836040099b6f670df0f86401"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

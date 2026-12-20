@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/almost-drowned-rat/ZOE-Recompiled-Android/releases/tag/v0.7.0
 activity:
-  lastSynchronized: '2026-12-18T13:56:03.992Z'
+  lastSynchronized: '2026-12-20T13:23:16.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78e1e59b3571efee44fab234dd04ad035df894f5b4b2bac8dcab5c8e86ad10c1"
-    releasesEtag: W/"842443cefd7543583053838bafd51e7c744e644fc704cb5f82296089f45ff3bf"
+    repoEtag: W/"6f7a07fb51e30657765579021bcd7b48633b563c0a2c06a063bce50d242cbc45"
+    releasesEtag: W/"7558f1c25c036eba0e91b48da5b793d0b1fd24a07aac9c150b4fa3d9d41901d9"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

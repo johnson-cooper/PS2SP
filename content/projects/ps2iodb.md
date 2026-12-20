@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Issung/PS2IODB/releases/tag/mymc%2B%2Bv0.1'
 activity:
   lastChecked: '2026-09-29T00:28:45.199Z'
-  lastSynchronized: '2026-12-18T13:55:18.992Z'
+  lastSynchronized: '2026-12-20T13:22:29.405Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5edf892f4f3f6af93f22f2f9e452333a0c426972c2b0ebd43eee8d18c4841763"
-    releasesEtag: W/"2ac942b7250c4a658678f8137e36a6f4ed16b2afa6d892b41fdf3e0682e69bd8"
+    repoEtag: W/"e079ef3a6285797a146992f8a26f812064347863ca927bd7500b049aa608f495"
+    releasesEtag: W/"3f418b95b856a8b836f5442758d5c4d6c7a6bd60194b4406db1dbb9a4d9e05a4"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

@@ -26,9 +26,9 @@ source:
 repository:
   archived: false
   defaultBranch: EMBER
-  stars: 10
+  stars: 11
   forks: 1
-  lastCommit: '2026-12-01T20:39:53Z'
+  lastCommit: '2026-12-20T10:50:18Z'
 latestRelease:
   tag: v1.0
   name: launcHER Stable 1.0
@@ -36,12 +36,12 @@ latestRelease:
   url: 'https://github.com/NathanNeurotic/launcHER/releases/tag/v1.0'
 activity:
   lastChecked: '2026-09-29T00:27:04.651Z'
-  lastSynchronized: '2026-12-18T13:53:53.182Z'
+  lastSynchronized: '2026-12-20T13:21:01.460Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6391a537c0345f34ba5f70b6ba70686bb58850e20ac170b85cb5ed36ce88f55"
-    releasesEtag: W/"f61676a8152a477767998204cf835fe5d6715f455a3365299afaab17bca54759"
+    repoEtag: W/"0be64a5416f3f3794cfae39ad97f67a0a7664bb1fdaa68f93f99392cce8ebdbb"
+    releasesEtag: W/"567313c5f86dc207c6f6b28a824c9dc7274161055a8e8506284fe896bd223156"
 discovery:
   method: curated
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/hdl-dump/releases/tag/v47'
 activity:
   lastChecked: '2026-09-29T00:27:03.794Z'
-  lastSynchronized: '2026-12-18T13:53:43.453Z'
+  lastSynchronized: '2026-12-20T13:20:52.027Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"85587665a9f5df9ea4ac57f20b46f2cae72fd4d0d245964356fc9634c6929498"
-    releasesEtag: W/"e5a6b5910daaf6a10fcc550cf845afff6b2f94b922058562a454014951835559"
+    repoEtag: W/"af8704b26f05fd83402f22a7cb0d9bd70a644ddef2a23ceb57c529d6f95d471c"
+    releasesEtag: W/"9465c5b5973309a9061a2bc4934a7b5c40a69d05abc5ab361a96c32e387207cc"
 discovery:
   method: curated
   confidence: 100

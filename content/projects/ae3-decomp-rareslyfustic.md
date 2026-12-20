@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T13:53:02.720Z'
+  lastSynchronized: '2026-12-20T13:20:08.220Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"642d5e12f9dc1478d8d83b96fe5a009a797cddc9e1dac2d3dc731cbe017f6f1c"
-    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
+    repoEtag: W/"5c959da4270a64e195b6a88ef9e477f6ea8187fbbc971fed5a94e876f6368153"
+    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
 discovery:
   method: 'fork-network:Open-Ape/ae3-decomp'
   confidence: 100

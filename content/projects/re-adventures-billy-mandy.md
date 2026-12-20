@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-10-29T20:51:17Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-10-29T20:49:17Z'
   url: 'https://github.com/lcsmcm/re-adventures-billy-mandy/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-18T13:55:42.838Z'
+  lastSynchronized: '2026-12-20T13:22:54.225Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"875ae4ecbd2b92f787091ac9eb463ed28e00ac9a1ed78a6453cedc82aed8fc54"
-    releasesEtag: W/"4746fe15c42f911bc4a9783431e5e59e7e0a6b47adedd513edc5f0cd016e9447"
+    repoEtag: W/"eb309f12f9d167f6c299a6a5495ce4db43b11c27e78a668006ace422389556b7"
+    releasesEtag: W/"0a81c6a5c3721d91eff1e3291ab356e99dbed2c6983939624d7606072b7e513d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

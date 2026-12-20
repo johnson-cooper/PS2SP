@@ -22,8 +22,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
-  forks: 0
+  stars: 5
+  forks: 1
   lastCommit: '2026-11-24T01:35:19Z'
 latestRelease:
   tag: v0.8.10-switch.2
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-24T01:35:20Z'
   url: 'https://github.com/marmota94/downhill-revived/releases/tag/v0.8.10-switch.2'
 activity:
-  lastSynchronized: '2026-12-18T13:53:29.746Z'
+  lastSynchronized: '2026-12-20T13:20:37.149Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"33fc6177bf25de526345019eee42c812379df314682f3731d49acc557d674709"
-    releasesEtag: W/"79bdb6f3365e20b8a3d13be42bc98af07e6f7d6090204f6e68505fb4bb5e5ce1"
+    repoEtag: W/"0f8d5f9b7752e81034a7c476ac7bc7e05bcf56ed61ae853f836f8a9d8a3c59d1"
+    releasesEtag: W/"f539155a5309c09127d4bafadf7779defa5d3ac8ef9688007a3471dd9798f2c5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

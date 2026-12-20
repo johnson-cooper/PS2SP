@@ -11,7 +11,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://secondcoat.dev/second-coat-london/'
 source:
   provider: github
   repository: SecondCoat/second-coat-london
@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 47
+  stars: 52
   forks: 0
   lastCommit: '2026-12-13T16:27:13Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/SecondCoat/second-coat-london/releases/tag/v0.6.3'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-12-18T13:55:45.805Z'
+  lastSynchronized: '2026-12-20T13:22:57.313Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d3bc259057b06ddcb565f61fc4f83445533e3ab8975e53298ac5c5b9c5b6a9f"
-    releasesEtag: W/"80d9de93850cba532d7a6253fac24055d1851c300eb71eb5422ae2bbf95bd6b7"
+    repoEtag: W/"96cfc9db1384d27df7f96b2a48a521e857c21f4bb20f19527f8488d4a75b5375"
+    releasesEtag: W/"d43c319289e7abf095d0a3f0d88c1116398ace582f8a20ec827eeb57643a5bb0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

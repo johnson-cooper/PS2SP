@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-09T21:14:58Z'
   url: 'https://github.com/0x000NULL/pomegranate/releases/tag/v0.6.1'
 activity:
-  lastSynchronized: '2026-12-18T13:55:01.735Z'
+  lastSynchronized: '2026-12-20T13:22:11.378Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1a44e100a55cec39d92a9ede5a8161ac850c84323fe509a596d9c400639578b"
-    releasesEtag: W/"670c6c361278a4cbc8b833e58e9c6a19a9fba8eb3d6e04f2f1377597e90550ac"
+    repoEtag: W/"20115606bf75545e9e6d8be1655fb2e3b16aaf9ad51f27a935626192533b97a3"
+    releasesEtag: W/"33972fbbfe82458f830f3be0c6163ac5b2293f2e07210a52adb9ec6ebe1136e9"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

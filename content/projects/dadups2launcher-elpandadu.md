@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-08T06:42:03Z'
   url: 'https://github.com/ElPanDadu/DaduPs2Launcher/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-18T13:53:25.001Z'
+  lastSynchronized: '2026-12-20T13:20:32.023Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2e6ad6d213d33cb77961a3a15403e571fe9a675a04802b761d970c86b14655c3"
-    releasesEtag: W/"329570c311d4522e7ccd9ac71d0b88dc178f4aeef46af73da14298bedb770779"
+    repoEtag: W/"ec4c887b92d4a0285628336217185bbead3c232f7827081c64fce316854f6c4b"
+    releasesEtag: W/"54f81397a5009f0b98fb27ea80dde40bc9fe14f78157f84209a986770ddf6529"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

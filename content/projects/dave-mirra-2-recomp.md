@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
-  lastCommit: '2026-12-18T04:32:10Z'
+  lastCommit: '2026-12-18T17:17:57Z'
 latestRelease:
   tag: v1.0.6
   name: v1.0.6
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp/releases/tag/v1.0.6'
 activity:
   lastChecked: '2026-11-21T08:46:04.198Z'
-  lastSynchronized: '2026-12-18T13:53:25.539Z'
+  lastSynchronized: '2026-12-20T13:20:32.629Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"036efb6932a71d2d90fd9e02d70632152aa3e9914dda0100838d160348b46b02"
-    releasesEtag: W/"cf54c232686b0f5fdc9ab8c38d967bad9a8ec28a75701e4b25fcad45d72abd76"
+    repoEtag: W/"575ad72698de20bf1f8c4683db758d6af26bfe144a4a5c506989d5309198e5ce"
+    releasesEtag: W/"5dab5cbbcf0432216e12c982b0c1cd7f5cdc658054c0cb078aa3a695b54d8c85"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -25,7 +25,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 15
+  stars: 14
   forks: 0
   lastCommit: '2026-12-10T02:10:26Z'
 latestRelease:
@@ -36,12 +36,12 @@ latestRelease:
     https://github.com/Betax24/Persona-3-FES-Native-Android-Port/releases/tag/v0.1.1
 activity:
   lastChecked: '2026-12-08T08:36:21.177Z'
-  lastSynchronized: '2026-12-18T13:54:50.718Z'
+  lastSynchronized: '2026-12-20T13:21:59.610Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"964e1311d8e69b9575a0a73cbbb7b24a796bb09a0bee82c09c5fd3680cc9337c"
-    releasesEtag: W/"62be4fcd068ba78c16f088b29b5b7ac865f48e070acda00fff23cd9ee9ef495c"
+    repoEtag: W/"0c7d8c33fd7627a01934e58b70dbe1ed9f9fceaed96cef82db97c772dde6e0d7"
+    releasesEtag: W/"8beaa8fef1421e4a43ff242ea73f50cad0a25a5fc4a7fbcb288f08d797950252"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

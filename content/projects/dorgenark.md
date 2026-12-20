@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 43
+  stars: 46
   forks: 1
-  lastCommit: '2026-12-18T12:52:55Z'
+  lastCommit: '2026-12-20T06:20:58Z'
 latestRelease:
-  tag: v0.6.0
-  name: Dorgenark 0.6.0 Beta
-  publishedAt: '2026-12-18T03:47:17Z'
-  url: 'https://github.com/DahSidiAbdallah/dorgenark/releases/tag/v0.6.0'
+  tag: v0.7.0
+  name: Dorgenark 0.7.0 Beta
+  publishedAt: '2026-12-18T22:20:34Z'
+  url: 'https://github.com/DahSidiAbdallah/dorgenark/releases/tag/v0.7.0'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
-  lastSynchronized: '2026-12-18T13:53:29.133Z'
+  lastSynchronized: '2026-12-20T13:20:36.587Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63dee73ef23ca2c5619dafee4364fc219494d72132983bf7a777846c21b5eb2c"
-    releasesEtag: W/"fb0652ecf7bac9f13d21079fa854bdce93ee19df026d75a3029efb495ce5e601"
+    repoEtag: W/"256ef142eca73a33e0974e4c49f9543c6936ebe9c14f8b42620d713b25d8e9b1"
+    releasesEtag: W/"fca8211353e6e2936fc6fc2a3305ff314dbc134d6a23a0360a35417d4777c2c9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

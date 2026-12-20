@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T13:54:27.755Z'
+  lastSynchronized: '2026-12-20T13:21:36.068Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"af57859e340647617a46d6be6d7146d2db14473147ac79ceb6afa049d194e1fe"
-    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
+    repoEtag: W/"42c274d98b10f89a4a8f79201a3371982a653aa17b3eb103bff922d5b8301bb8"
+    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
 discovery:
   method: 'fork-network:elmariolo/OPL-Server'
   confidence: 95

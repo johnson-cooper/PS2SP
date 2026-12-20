@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/pkiesshauer/warriors-orochi-recomp-cook/releases/tag/v1.5.1
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
-  lastSynchronized: '2026-12-18T13:55:56.452Z'
+  lastSynchronized: '2026-12-20T13:23:08.608Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2a3cb4af18c491e159a506f6b21c6ef82b23dd99bd624bdc3fc6d2066f2b07dc"
-    releasesEtag: W/"8e0adf345b3fb94705432880ff93a9bb4121d6282c0eb601c5b6ebc80e64556f"
+    repoEtag: W/"21da705604c7adee082ce3c2b55b805e3446429e95b29219988f77e79cda4744"
+    releasesEtag: W/"4fde5c9341b9c0a6e90e0e25fa4c57137636334828134c6a603e4f57afe57a0a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

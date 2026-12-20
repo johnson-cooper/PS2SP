@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T13:53:08.101Z'
+  lastSynchronized: '2026-12-20T13:20:14.286Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b48df67ce5388cb5d3e20f295726948125e1c4d0984d9f8828cc2868486ae627"
-    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
+    repoEtag: W/"a63b1434523a14a44b679fb29cc899e6aa5881ec90a534b00b31924d1b20b65d"
+    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

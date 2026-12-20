@@ -32,12 +32,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-10-22T00:14:45.066Z'
-  lastSynchronized: '2026-12-18T13:55:40.595Z'
+  lastSynchronized: '2026-12-20T13:22:51.917Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"427f3026de25263e869528c178793a77985d5c196be9c396389c30362a6a0c0c"
-    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
+    repoEtag: W/"f4f8ac368344b6efeac4af98bce625f1857c48080e430ec1d2f5aeaa4195b648"
+    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
 discovery:
   method: 'pending-promotion:fork-network:Lynder063/rac-deadlocked-decomp'
   confidence: 85

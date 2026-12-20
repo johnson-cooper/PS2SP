@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T13:56:02.794Z'
+  lastSynchronized: '2026-12-20T13:23:14.835Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"25d0a1ac01cccc5faf4c3334cbb8ac9c49ab2175ddf2df33710ea839934a37f0"
-    releasesEtag: '"e96bf58404fed16633a478b0f7a11f64fee3aeaa96ababd054c13d07739b8986"'
+    repoEtag: W/"9948f4aad821c00f2618b354836d7335dbe98b0a802d8f489ef93cf83ef008be"
+    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
 discovery:
   method: 'fork-network:XboxEmulationHub/XBSX2'
   confidence: 100

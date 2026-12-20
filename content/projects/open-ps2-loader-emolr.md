@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2023-03-16T11:12:14Z'
   url: 'https://github.com/emolr/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T13:54:15.870Z'
+  lastSynchronized: '2026-12-20T13:21:23.994Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98dca4975d976422ba7862d3b1cec77231c14d5711f5fa0485389b41a3ff797d"
-    releasesEtag: W/"a9cc4d87cf2e8d663301bba529af02485555bfccb25f35058495b375cbf4b10e"
+    repoEtag: W/"9413bb81f1491c48ecd89e9bb7f36ceb146f10c3499f9f70e9ba4e1422d0f8e3"
+    releasesEtag: W/"2fd24b96ed4a8aa3dc914d7aeeb1202cb2695fd44dc871d773d19ffa143b2be0"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

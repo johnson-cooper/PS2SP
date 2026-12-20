@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/dorya-studio/ttt-native/releases/tag/v0.3.0'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-18T13:55:53.771Z'
+  lastSynchronized: '2026-12-20T13:23:05.786Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6bc7a3d37875e07d98f84d427eb31d0c231a227833ed5edb84d77c9a6292c54b"
-    releasesEtag: W/"2344d4fd2b11e2047f55f86d1a2e2c01edb34c19b478ebd3c292d5df57144786"
+    repoEtag: W/"f53f1be1ffa01db068748326685e6a65bf56738e1e92e7a0bc0c228ea3d18b57"
+    releasesEtag: W/"5fc913038f0df843db4a272effa904ac18df3da6de2d05bcc258c96f384207ba"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

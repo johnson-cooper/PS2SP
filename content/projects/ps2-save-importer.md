@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-20T03:05:39Z'
   url: 'https://github.com/ivocesar321/ps2-save-importer/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-18T13:55:09.731Z'
+  lastSynchronized: '2026-12-20T13:22:19.743Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"115adcb70912a6b97cec8f0cf11145b6372b9d80421cabe3f146dd390f0e3d89"
-    releasesEtag: W/"a9db209dd61603174c09d737b00549eb0be428f96c1c716462e2632ebed0345c"
+    repoEtag: W/"f399454238aada87c7581ee8c25d89234367e8742655512016fc2c8100a41691"
+    releasesEtag: W/"503677e22a557c5122d97b07600c9bc695e905d946f6d2f388bc1db64718aaf0"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
