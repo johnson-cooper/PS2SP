@@ -60525,6 +60525,96 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-pmulth-animation — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-pmulth-animation/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-pmulth-animation",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-model-sampling — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-model-sampling/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-model-sampling",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@gs-finish-asincrono — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/gs-finish-asincrono/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "gs-finish-asincrono",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-escalar-frio — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-escalar-frio/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-escalar-frio",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-mas-rapida — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-rapida/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-rapida",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-rapido — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-rapido/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-rapido",
+          "tools/gs"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@79-moving-assets-with-gizmo — IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/79-moving-assets-with-gizmo/IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "keywords": [
@@ -97733,6 +97823,85 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@codex/enhanced-lighting-wip — port/src/tests",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/codex/enhanced-lighting-wip/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@codex/enhanced-lighting-wip — tools/kazarov",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/codex/enhanced-lighting-wip/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@master — port/src/tests",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/master/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "master",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@master — tools/kazarov",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/master/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "master",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — ps4",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "ps4"
+        ]
+      },
+      {
         "name": "officialjuicedesigns/OPL-Evolution@evo-development — labs/opltestiso/ee",
         "url": "https://github.com/officialjuicedesigns/OPL-Evolution/tree/evo-development/labs/opltestiso/ee",
         "keywords": [
@@ -118676,6 +118845,51 @@
           "spicybung/pcsx2",
           "master",
           "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — config/overlays",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/config/overlays",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "config/overlays"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/rendering/vu1",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/rendering/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/rendering/vu1"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — config",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "config"
         ]
       },
       {

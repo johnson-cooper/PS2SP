@@ -3579,6 +3579,58 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/transition-camera-evidence",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/transition-camera-evidence",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/transition-camera-evidence"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-flags-perezosos",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-flags-perezosos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-flags-perezosos"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-flags-rapidos",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-flags-rapidos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-flags-rapidos"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-ronda2",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ronda2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ronda2"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: 73-vertex-colors",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/73-vertex-colors",
         "keywords": [
@@ -5399,6 +5451,19 @@
         ]
       },
       {
+        "name": "marcosfrazaoo-creator/ps2-web-recomp — branch: main",
+        "url": "https://github.com/marcosfrazaoo-creator/ps2-web-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "marcosfrazaoo-creator/ps2-web-recomp",
+          "main"
+        ]
+      },
+      {
         "name": "mariobob/pcsx2 — branch: gs_rt_ds_combined_blit",
         "url": "https://github.com/mariobob/pcsx2/tree/gs_rt_ds_combined_blit",
         "keywords": [
@@ -6709,6 +6774,19 @@
           "repository",
           "odenyakko/libsmb2",
           "test"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4 — branch: ps4",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "odiecay/chronicle-ps4",
+          "ps4"
         ]
       },
       {
@@ -60323,6 +60401,66 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/acquired-texture-capture — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/acquired-texture-capture/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/acquired-texture-capture",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-gpu-profile-async — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-gpu-profile-async/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-gpu-profile-async",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-camera-observer — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-camera-observer/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-camera-observer",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vif1-rapido — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vif1-rapido/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vif1-rapido",
+          "tools/vu1"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@archive-refactor — HipHopTool",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/archive-refactor/HipHopTool",
         "keywords": [
@@ -96213,6 +96351,51 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — tools/kazarov/port/gfx",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/tools/kazarov/port/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "tools/kazarov/port/gfx"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — tools/textpack",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/tools/textpack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "tools/textpack"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/font",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/font"
+        ]
+      },
+      {
         "name": "Okeanos86/BDMAssault@bdm_udpfs_test — libbdm",
         "url": "https://github.com/Okeanos86/BDMAssault/tree/bdm_udpfs_test/libbdm",
         "keywords": [
@@ -99424,6 +99607,21 @@
           "iop/mmceman",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — iop/net/smap",
+        "url": "https://github.com/pcm720/nhddl/tree/rewrite/iop/net/smap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pcm720/nhddl",
+          "rewrite",
+          "iop/net/smap"
         ]
       },
       {
@@ -117586,6 +117784,66 @@
           "spicybung/pcsx2",
           "master",
           "tools"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — patches",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "patches"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — patches/ee-gcc-2.9-991111-01",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/patches/ee-gcc-2.9-991111-01",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "patches/ee-gcc-2.9-991111-01"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/overlays/shared/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/overlays/shared/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/overlays/shared/world/loaders"
         ]
       },
       {

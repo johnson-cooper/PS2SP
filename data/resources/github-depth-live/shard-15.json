@@ -3371,6 +3371,32 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-feedback-cache-investigation",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-feedback-cache-investigation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-feedback-cache-investigation"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/shared-frame-diagnostics",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/shared-frame-diagnostics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/shared-frame-diagnostics"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: shell-extensions",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/shell-extensions",
         "keywords": [
@@ -8529,6 +8555,32 @@
           "repository",
           "Un1q32/Butterscotch",
           "pageless-textures-human"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: fancy-main",
+        "url": "https://github.com/unifirer/Butterscotch/tree/fancy-main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "fancy-main"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: main",
+        "url": "https://github.com/unifirer/Butterscotch/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "main"
         ]
       },
       {
@@ -58461,6 +58513,111 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@capturas — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/capturas/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "capturas",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-depth-enable — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-depth-enable/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-depth-enable",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-discard-uncovered — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-discard-uncovered/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-discard-uncovered",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-fog-latch — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-fog-latch/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-fog-latch",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-replay-shared-capability — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-replay-shared-capability/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-replay-shared-capability",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-texa-depth — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-texa-depth/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-texa-depth",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@velocidad-juego — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/velocidad-juego/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "velocidad-juego",
+          "tools"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@archive-refactor — RenderWareFile",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/archive-refactor/RenderWareFile",
         "keywords": [
@@ -94438,6 +94595,21 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — ps4/tools",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/ps4/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "ps4/tools"
+        ]
+      },
+      {
         "name": "ogg1e/sd2psXtd-firmware@main — src/ps2/history_tracker",
         "url": "https://github.com/ogg1e/sd2psXtd-firmware/tree/main/src/ps2/history_tracker",
         "keywords": [
@@ -97210,6 +97382,23 @@
           "pcm720/neutrino",
           "udpfs-fixes",
           "iop/patch_freemem"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — iop/net/smb/usmb2",
+        "url": "https://github.com/pcm720/nhddl/tree/rewrite/iop/net/smb/usmb2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pcm720/nhddl",
+          "rewrite",
+          "iop/net/smb/usmb2",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -115458,6 +115647,66 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — patches/sce-991111b",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/patches/sce-991111b",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "patches/sce-991111b"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/overlays/l06/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/overlays/l06/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/overlays/l06/world/loaders"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — dumps",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/dumps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "dumps"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — tools",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "Squiggy0007/jak-project@master — test",
         "url": "https://github.com/Squiggy0007/jak-project/tree/master/test",
         "keywords": [
@@ -126125,6 +126374,21 @@
           "repository internals",
           "Un1q32/Butterscotch",
           "pageless-textures-human",
+          "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch@main — src/android/frontend/app",
+        "url": "https://github.com/unifirer/Butterscotch/tree/main/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "unifirer/Butterscotch",
+          "main",
           "src/android/frontend/app"
         ]
       },

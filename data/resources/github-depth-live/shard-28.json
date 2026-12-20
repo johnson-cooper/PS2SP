@@ -3410,6 +3410,19 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-replay-shared-capability",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-replay-shared-capability",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-replay-shared-capability"
+        ]
+      },
+      {
         "name": "iHR4K/jak-project — branch: v/customize-saves-and-settings-loc",
         "url": "https://github.com/iHR4K/jak-project/tree/v/customize-saves-and-settings-loc",
         "keywords": [
@@ -9049,6 +9062,19 @@
           "repository",
           "TROYNELSON12/jak-project",
           "w/splitscreen-hack"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: bytecode-experiments",
+        "url": "https://github.com/unifirer/Butterscotch/tree/bytecode-experiments",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "bytecode-experiments"
         ]
       },
       {
@@ -58266,6 +58292,171 @@
           "iflow-mcp/pcsx2-mymcpp",
           "l10n_master",
           "3rdparty/spdlog/example"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-fog-precision — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-fog-precision/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-fog-precision",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-intro-capture-state — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-intro-capture-state/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-intro-capture-state",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-prefix-diagnostics — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-prefix-diagnostics/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-prefix-diagnostics",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-software-scene-reference — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-software-scene-reference/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-software-scene-reference",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-joint-comparison — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-joint-comparison/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-joint-comparison",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/pcsx2-blend-reference — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/pcsx2-blend-reference/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/pcsx2-blend-reference",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/skin-hierarchy-conditions — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/skin-hierarchy-conditions/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/skin-hierarchy-conditions",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@debug-cheat-mod — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/debug-cheat-mod/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "debug-cheat-mod",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@dma-iop-cache — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/dma-iop-cache/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "dma-iop-cache",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@muestreo-cpu — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/muestreo-cpu/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "muestreo-cpu",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-simd — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-simd/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-simd",
+          "tools/gs"
         ]
       },
       {
@@ -115729,6 +115920,51 @@
           "spicybung/pcsx2",
           "master",
           "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — config",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "config"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — patches",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "patches"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/world/loaders"
         ]
       },
       {

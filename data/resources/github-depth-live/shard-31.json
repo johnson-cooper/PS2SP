@@ -3631,6 +3631,19 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-upload-ring-safety",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-upload-ring-safety",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-upload-ring-safety"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: 53-texture-export",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/53-texture-export",
         "keywords": [
@@ -8597,6 +8610,19 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte — branch: decomp/three-exact-functions",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions"
+        ]
+      },
+      {
         "name": "stanlapru/HDL-Batch-installer — branch: bump-pfsfuse",
         "url": "https://github.com/stanlapru/HDL-Batch-installer/tree/bump-pfsfuse",
         "keywords": [
@@ -9036,6 +9062,19 @@
           "repository",
           "Ultranova7658/Personal-pcsx2-patch-repository",
           "patch-5"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: native-scripts-test",
+        "url": "https://github.com/unifirer/Butterscotch/tree/native-scripts-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "native-scripts-test"
         ]
       },
       {
@@ -60134,6 +60173,96 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-cop0-count — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-cop0-count/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-cop0-count",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-discard-uncovered — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-discard-uncovered/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-discard-uncovered",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-replay-shared-capability — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-replay-shared-capability/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-replay-shared-capability",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-texa-depth — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-texa-depth/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-texa-depth",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/pcsx2-blend-reference — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/pcsx2-blend-reference/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/pcsx2-blend-reference",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ceros — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ceros/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ceros",
+          "game"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@randomizer-update — RenderWareFile",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/randomizer-update/RenderWareFile",
         "keywords": [
@@ -81373,6 +81502,21 @@
         ]
       },
       {
+        "name": "marcosfrazaoo-creator/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/marcosfrazaoo-creator/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcosfrazaoo-creator/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — 3rdparty/libzip",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/3rdparty/libzip",
         "keywords": [
@@ -96267,6 +96411,21 @@
           "odevpedro/pcsx2",
           "master",
           "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — port",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "port"
         ]
       },
       {

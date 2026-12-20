@@ -3384,6 +3384,19 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: capturas",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/capturas",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "capturas"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: merge",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/merge",
         "keywords": [
@@ -60043,6 +60056,126 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/analog-pose-controls — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/analog-pose-controls/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/analog-pose-controls",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-pmulth-animation — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-pmulth-animation/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-pmulth-animation",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-fog-precision — tools/render/pcsx2_probe",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-fog-precision/tools/render/pcsx2_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-fog-precision",
+          "tools/render/pcsx2_probe"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-prefix-diagnostics — tools/render/pcsx2_probe",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-prefix-diagnostics/tools/render/pcsx2_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-prefix-diagnostics",
+          "tools/render/pcsx2_probe"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-source-address — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-source-address/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-source-address",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-upload-ring-safety — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-upload-ring-safety/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-upload-ring-safety",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/model-palette-comparison — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/model-palette-comparison/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/model-palette-comparison",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vif1-rapido — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vif1-rapido/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vif1-rapido",
+          "game"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@utility-toolbar — RenderWareFile",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/utility-toolbar/RenderWareFile",
         "keywords": [
@@ -98744,6 +98877,21 @@
         ]
       },
       {
+        "name": "pcm720/nhddl@rewrite — res/font",
+        "url": "https://github.com/pcm720/nhddl/tree/rewrite/res/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pcm720/nhddl",
+          "rewrite",
+          "res/font"
+        ]
+      },
+      {
         "name": "pcm720/Open-PS2-Loader@master — labs/opltestiso/iop",
         "url": "https://github.com/pcm720/Open-PS2-Loader/tree/master/labs/opltestiso/iop",
         "keywords": [
@@ -117227,6 +117375,96 @@
           "spicybung/pcsx2",
           "master",
           "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — game",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "game"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/overlays/shared/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/overlays/shared/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/overlays/shared/world/loaders"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/rendering/vu1",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/rendering/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/rendering/vu1"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/assembly/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/assembly/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/assembly/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/overlays/l07/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/overlays/l07/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/overlays/l07/world/loaders"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — src/overlays/l18/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/src/overlays/l18/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "src/overlays/l18/world/loaders"
         ]
       },
       {

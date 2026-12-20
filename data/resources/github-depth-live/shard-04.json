@@ -3384,6 +3384,45 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/analog-pose-controls",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/analog-pose-controls",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/analog-pose-controls"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-source-address",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-source-address",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-source-address"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/model-palette-comparison",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/model-palette-comparison",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/model-palette-comparison"
+        ]
+      },
+      {
         "name": "iHR4K/jak-project — branch: v/crowdin-fix-config",
         "url": "https://github.com/iHR4K/jak-project/tree/v/crowdin-fix-config",
         "keywords": [
@@ -8893,6 +8932,19 @@
           "repository",
           "UltimateBatDave/pcsx2",
           "gs_roundspritetest"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: copilot/research-gml-reals-implementation",
+        "url": "https://github.com/unifirer/Butterscotch/tree/copilot/research-gml-reals-implementation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "copilot/research-gml-reals-implementation"
         ]
       },
       {
@@ -59884,6 +59936,96 @@
           "iflow-mcp/pcsx2-mymcpp",
           "master",
           "3rdparty/SPIRV-Tools/tools/emacs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-cop0-count — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-cop0-count/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-cop0-count",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/shared-presentation-profile — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/shared-presentation-profile/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/shared-presentation-profile",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ceros — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ceros/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ceros",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-encadenar — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-encadenar/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-encadenar",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-mas-rapida — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-rapida/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-rapida",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ronda3 — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ronda3/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ronda3",
+          "tools/gs"
         ]
       },
       {
@@ -117387,6 +117529,21 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — config/overlays",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/config/overlays",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "config/overlays"
+        ]
+      },
+      {
         "name": "spluto-dot/LRPS2@libretroization — 3rdparty/glslang",
         "url": "https://github.com/spluto-dot/LRPS2/tree/libretroization/3rdparty/glslang",
         "keywords": [
@@ -136981,6 +137138,21 @@
           "vu0_callms_improvs",
           "wildarms4_redux",
           "wildarms4"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — submodule: third_party/freetype/freetype",
+        "url": "https://github.com/freetype/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "pcm720/nhddl",
+          "rewrite",
+          "third_party/freetype/freetype",
+          "https://github.com/freetype/freetype.git"
         ]
       },
       {

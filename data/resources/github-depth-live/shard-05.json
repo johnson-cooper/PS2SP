@@ -3787,6 +3787,58 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-intro-capture-state",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-intro-capture-state",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-intro-capture-state"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: debug-cheat-mod",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/debug-cheat-mod",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "debug-cheat-mod"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: dma-iop-cache",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/dma-iop-cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "dma-iop-cache"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-simd",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-simd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-simd"
+        ]
+      },
+      {
         "name": "iHR4K/jak-project — branch: ci/flag-asm-diff",
         "url": "https://github.com/iHR4K/jak-project/tree/ci/flag-asm-diff",
         "keywords": [
@@ -6553,6 +6605,32 @@
           "repository",
           "nxtLVLarcade/retronas",
           "main"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4 — branch: codex/enhanced-lighting-wip",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/codex/enhanced-lighting-wip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4 — branch: master",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "odiecay/chronicle-ps4",
+          "master"
         ]
       },
       {
@@ -9400,6 +9478,19 @@
           "repository",
           "umairbari/retronas",
           "main"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: dup-fix",
+        "url": "https://github.com/unifirer/Butterscotch/tree/dup-fix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "dup-fix"
         ]
       },
       {
@@ -59517,6 +59608,126 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@claude/gracious-cannon-ly0zxv — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/claude/gracious-cannon-ly0zxv/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "claude/gracious-cannon-ly0zxv",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-feedback-procedural-boundaries — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-feedback-procedural-boundaries/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-feedback-procedural-boundaries",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/transition-camera-evidence — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/transition-camera-evidence/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/transition-camera-evidence",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@estado-vu1-8oct — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/estado-vu1-8oct/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "estado-vu1-8oct",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-flags-perezosos — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-flags-perezosos/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-flags-perezosos",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-flags-rapidos — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-flags-rapidos/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-flags-rapidos",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-hilo — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-hilo/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-hilo",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ronda2 — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ronda2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ronda2",
+          "game"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@59-enemy-simp-plat-flags — RenderWareFile",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/59-enemy-simp-plat-flags/RenderWareFile",
         "keywords": [
@@ -95407,6 +95618,21 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — tools/font",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/tools/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "tools/font"
+        ]
+      },
+      {
         "name": "Okeanos86/BDMAssault@main — usbmass_bd",
         "url": "https://github.com/Okeanos86/BDMAssault/tree/main/usbmass_bd",
         "keywords": [
@@ -115618,6 +115844,51 @@
           "spicybung/pcsx2",
           "master",
           "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — patches/sce-991111b",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/patches/sce-991111b",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "patches/sce-991111b"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — include/rnc/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/include/rnc/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "include/rnc/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/overlays/shared/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/overlays/shared/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/overlays/shared/sdk"
         ]
       },
       {

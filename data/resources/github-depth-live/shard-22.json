@@ -3072,6 +3072,45 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-pcrtc-blend",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-pcrtc-blend",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-pcrtc-blend"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-shared-host",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-shared-host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-shared-host"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: main",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "main"
+        ]
+      },
+      {
         "name": "iHR4K/jak-project — branch: v/macos-version-number-check",
         "url": "https://github.com/iHR4K/jak-project/tree/v/macos-version-number-check",
         "keywords": [
@@ -59673,6 +59712,141 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-depth-enable — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-depth-enable/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-depth-enable",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-fog-latch — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-fog-latch/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-fog-latch",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-intro-capture-state — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-intro-capture-state/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-intro-capture-state",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-upload-ring-safety — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-upload-ring-safety/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-upload-ring-safety",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@debug-cheat-mod — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/debug-cheat-mod/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "debug-cheat-mod",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@dma-iop-cache — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/dma-iop-cache/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "dma-iop-cache",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@velocidad-juego — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/velocidad-juego/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "velocidad-juego",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-hilo — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-hilo/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-hilo",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-simd — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-simd/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-simd",
+          "tools/vu1"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@archive-refactor — IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/archive-refactor/IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "keywords": [
@@ -96538,6 +96712,21 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@ps4 — docs/port",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "docs/port"
+        ]
+      },
+      {
         "name": "officialjuicedesigns/OPL-Evolution@evo-development — modules/ds34bt",
         "url": "https://github.com/officialjuicedesigns/OPL-Evolution/tree/evo-development/modules/ds34bt",
         "keywords": [
@@ -112098,6 +112287,36 @@
         ]
       },
       {
+        "name": "sayoridev/PS2-NANA-decomp@main — src/game",
+        "url": "https://github.com/sayoridev/PS2-NANA-decomp/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sayoridev/PS2-NANA-decomp",
+          "main",
+          "src/game"
+        ]
+      },
+      {
+        "name": "sayoridev/PS2-NANA-decomp@main — tools",
+        "url": "https://github.com/sayoridev/PS2-NANA-decomp/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sayoridev/PS2-NANA-decomp",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "scheeloong/pcsx2@master — 3rdparty/glad",
         "url": "https://github.com/scheeloong/pcsx2/tree/master/3rdparty/glad",
         "keywords": [
@@ -117755,6 +117974,81 @@
           "spicybung/pcsx2",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — config/overlays",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/config/overlays",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "config/overlays"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — patches/ee-gcc-2.9-991111-01",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/patches/ee-gcc-2.9-991111-01",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "patches/ee-gcc-2.9-991111-01"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — src",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "src"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — game",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "game"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/runtime/iop",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/runtime/iop"
         ]
       },
       {

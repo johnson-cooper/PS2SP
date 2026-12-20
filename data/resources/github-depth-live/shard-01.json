@@ -3163,6 +3163,19 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-mas-microcodigo",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-microcodigo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-microcodigo"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: progress-bar-fix",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/progress-bar-fix",
         "keywords": [
@@ -59726,6 +59739,126 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/acquired-texture-capture — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/acquired-texture-capture/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/acquired-texture-capture",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-camera-observer — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-camera-observer/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-camera-observer",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/shared-presentation-profile — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/shared-presentation-profile/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/shared-presentation-profile",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@gs-finish-asincrono — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/gs-finish-asincrono/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "gs-finish-asincrono",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@gs-finish-asincrono — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/gs-finish-asincrono/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "gs-finish-asincrono",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-encadenar — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-encadenar/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-encadenar",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-escalar-frio — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-escalar-frio/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-escalar-frio",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-escalar-frio — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-escalar-frio/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-escalar-frio",
+          "tools/gs"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@60-backface-culling — HipHopTool",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/60-backface-culling/HipHopTool",
         "keywords": [
@@ -116246,6 +116379,51 @@
           "spicybung/pcsx2",
           "master",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — dumps",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/dumps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "dumps"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — src/overlays/shared/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/src/overlays/shared/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "src/overlays/shared/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/sdk"
         ]
       },
       {

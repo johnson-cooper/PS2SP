@@ -3813,6 +3813,45 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-software-scene-reference",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-software-scene-reference",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-software-scene-reference"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/intro-joint-comparison",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-joint-comparison",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-joint-comparison"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: muestreo-cpu",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/muestreo-cpu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "muestreo-cpu"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: sndi-fix",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/sndi-fix",
         "keywords": [
@@ -60868,6 +60907,66 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-discard-uncovered — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-discard-uncovered/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-discard-uncovered",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-texa-depth — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-texa-depth/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-texa-depth",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-mas-microcodigo — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-microcodigo/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-microcodigo",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-mas-microcodigo — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-microcodigo/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-microcodigo",
+          "tools/gs"
+        ]
+      },
+      {
         "name": "igrizzz/AthenaEnv@main — examples",
         "url": "https://github.com/igrizzz/AthenaEnv/tree/main/examples",
         "keywords": [
@@ -96671,6 +96770,36 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — tools/kazarov",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "tools/kazarov"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/kazarov/image/mwcc-debug",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/kazarov/image/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/kazarov/image/mwcc-debug"
+        ]
+      },
+      {
         "name": "ogg1e/sd2psXtd-firmware@main — ext",
         "url": "https://github.com/ogg1e/sd2psXtd-firmware/tree/main/ext",
         "keywords": [
@@ -99505,6 +99634,21 @@
           "pcm720/neutrino",
           "master",
           "lab/iop/memmap"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — iop/net/dhcp",
+        "url": "https://github.com/pcm720/nhddl/tree/rewrite/iop/net/dhcp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pcm720/nhddl",
+          "rewrite",
+          "iop/net/dhcp"
         ]
       },
       {
@@ -117187,6 +117331,21 @@
           "spicybung/pcsx2",
           "master",
           "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — patches/ee-gcc-2.9-991111-01",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/patches/ee-gcc-2.9-991111-01",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "patches/ee-gcc-2.9-991111-01"
         ]
       },
       {

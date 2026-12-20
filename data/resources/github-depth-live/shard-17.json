@@ -3488,6 +3488,32 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: claude/gracious-cannon-ly0zxv",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/claude/gracious-cannon-ly0zxv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "claude/gracious-cannon-ly0zxv"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: estado-vu1-8oct",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/estado-vu1-8oct",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "estado-vu1-8oct"
+        ]
+      },
+      {
         "name": "iHR4K/jak-project — branch: bot/update-controller-db",
         "url": "https://github.com/iHR4K/jak-project/tree/bot/update-controller-db",
         "keywords": [
@@ -9244,6 +9270,19 @@
           "repository",
           "ugreg/hdl-dump",
           "0.8.x"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: undertale-lost-content-archive-edition",
+        "url": "https://github.com/unifirer/Butterscotch/tree/undertale-lost-content-archive-edition",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "undertale-lost-content-archive-edition"
         ]
       },
       {
@@ -60073,6 +60112,156 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/acquired-texture-capture — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/acquired-texture-capture/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/acquired-texture-capture",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/acquired-texture-capture — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/acquired-texture-capture/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/acquired-texture-capture",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-intro-capture-state — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-intro-capture-state/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-intro-capture-state",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-camera-observer — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-camera-observer/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-camera-observer",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-camera-observer — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-camera-observer/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-camera-observer",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@debug-cheat-mod — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/debug-cheat-mod/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "debug-cheat-mod",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@dma-iop-cache — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/dma-iop-cache/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "dma-iop-cache",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@gs-finish-asincrono — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/gs-finish-asincrono/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "gs-finish-asincrono",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-escalar-frio — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-escalar-frio/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-escalar-frio",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-simd — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-simd/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-simd",
+          "tools"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@60-backface-culling — IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/60-backface-culling/IndustrialPark/Resources/txdgen_1.0/LICENSES/rwtools",
         "keywords": [
@@ -96685,6 +96874,66 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@codex/enhanced-lighting-wip — tools",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/codex/enhanced-lighting-wip/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip",
+          "tools"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@master — tools",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "master",
+          "tools"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/kazarov/port",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/kazarov/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/kazarov/port"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/kazarov/port/gfx",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/kazarov/port/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/kazarov/port/gfx"
+        ]
+      },
+      {
         "name": "officialjuicedesigns/OPL-Evolution@evo-development — modules/ds34bt/iop",
         "url": "https://github.com/officialjuicedesigns/OPL-Evolution/tree/evo-development/modules/ds34bt/iop",
         "keywords": [
@@ -118208,6 +118457,36 @@
           "spicybung/pcsx2",
           "master",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — patches/sce-991111b",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/patches/sce-991111b",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "patches/sce-991111b"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — src/rendering/vu0",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/src/rendering/vu0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "src/rendering/vu0"
         ]
       },
       {

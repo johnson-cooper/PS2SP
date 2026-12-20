@@ -3345,6 +3345,32 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-mas-rapida",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-rapida",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-rapida"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-rapido",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-rapido",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-rapido"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: github-action-build-fix",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/github-action-build-fix",
         "keywords": [
@@ -8532,6 +8558,19 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte — branch: cleanup/one-name-per-data-label",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label"
+        ]
+      },
+      {
         "name": "stangelandcl-archive/libsmb2 — branch: dcerpc",
         "url": "https://github.com/stangelandcl-archive/libsmb2/tree/dcerpc",
         "keywords": [
@@ -9153,6 +9192,19 @@
           "repository",
           "UltimateBatDave/pcsx2",
           "0.9.8"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: survey_program",
+        "url": "https://github.com/unifirer/Butterscotch/tree/survey_program",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "survey_program"
         ]
       },
       {
@@ -60070,6 +60122,81 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@capturas — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/capturas/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "capturas",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-cop0-count — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-cop0-count/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-cop0-count",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-replay-shared-capability — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-replay-shared-capability/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-replay-shared-capability",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-model-sampling — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-model-sampling/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-model-sampling",
+          "tools"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ceros — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ceros/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ceros",
+          "tools/gs"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@select-lkit — RenderWareFile",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/select-lkit/RenderWareFile",
         "keywords": [
@@ -80532,6 +80659,21 @@
         ]
       },
       {
+        "name": "marcosfrazaoo-creator/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/marcosfrazaoo-creator/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcosfrazaoo-creator/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — 3rdparty/simpleini",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/3rdparty/simpleini",
         "keywords": [
@@ -95833,6 +95975,51 @@
           "odiaboeeu/Open-PS2-Loader",
           "master",
           "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@codex/enhanced-lighting-wip — tools/dcdata",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/codex/enhanced-lighting-wip/tools/dcdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip",
+          "tools/dcdata"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@master — tools/dcdata",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/master/tools/dcdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "master",
+          "tools/dcdata"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — port/src/tests",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "port/src/tests"
         ]
       },
       {
@@ -116876,6 +117063,66 @@
           "SpiceDev/ps2sdk-ports",
           "master",
           "libjpeg"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — include/rnc/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/include/rnc/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "include/rnc/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — dumps",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/dumps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "dumps"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/assembly",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/assembly",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/assembly"
         ]
       },
       {

@@ -3475,6 +3475,32 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/acquired-texture-capture",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/acquired-texture-capture",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/acquired-texture-capture"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/intro-camera-observer",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-camera-observer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-camera-observer"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: 60-backface-culling",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/60-backface-culling",
         "keywords": [
@@ -9231,6 +9257,19 @@
           "repository",
           "UltimateBatDave/pcsx2",
           "pcsx2-playground-legacy"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: ps3/sufaces_rebased",
+        "url": "https://github.com/unifirer/Butterscotch/tree/ps3/sufaces_rebased",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "ps3/sufaces_rebased"
         ]
       },
       {
@@ -60356,6 +60395,81 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-fog-precision — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-fog-precision/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-fog-precision",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-gpu-profile-async — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-gpu-profile-async/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-gpu-profile-async",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-prefix-diagnostics — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-prefix-diagnostics/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-prefix-diagnostics",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/intro-model-sampling — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/intro-model-sampling/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/intro-model-sampling",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/skin-hierarchy-conditions — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/skin-hierarchy-conditions/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/skin-hierarchy-conditions",
+          "tools/vu1"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@79-moving-assets-with-gizmo — HipHopTool",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/79-moving-assets-with-gizmo/HipHopTool",
         "keywords": [
@@ -95849,6 +95963,21 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@ps4 — ps4/tools",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/ps4/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "ps4/tools"
+        ]
+      },
+      {
         "name": "officialjuicedesigns/OPL-Evolution@evo-development — modules/iopcore/cdvdfsv",
         "url": "https://github.com/officialjuicedesigns/OPL-Evolution/tree/evo-development/modules/iopcore/cdvdfsv",
         "keywords": [
@@ -117447,6 +117576,81 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/assembly/sdk",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/assembly/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/assembly/sdk"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/runtime/iop",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/runtime/iop"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@cleanup/one-name-per-data-label — src/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/cleanup/one-name-per-data-label/src/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "cleanup/one-name-per-data-label",
+          "src/world/loaders"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — config",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "config"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@decomp/three-exact-functions — src/rendering/vu1",
+        "url": "https://github.com/Sploters/Lombyte/tree/decomp/three-exact-functions/src/rendering/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "decomp/three-exact-functions",
+          "src/rendering/vu1"
+        ]
+      },
+      {
         "name": "spluto-dot/LRPS2@libretroization — 3rdparty/glad",
         "url": "https://github.com/spluto-dot/LRPS2/tree/libretroization/3rdparty/glad",
         "keywords": [
@@ -136492,6 +136696,21 @@
           "master",
           "third_party/Unity",
           "https://github.com/ThrowTheSwitch/Unity.git"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — submodule: iop/net/nfs/unfs4",
+        "url": "https://github.com/sahlberg/unfs4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "pcm720/nhddl",
+          "rewrite",
+          "iop/net/nfs/unfs4",
+          "https://github.com/sahlberg/unfs4.git"
         ]
       },
       {

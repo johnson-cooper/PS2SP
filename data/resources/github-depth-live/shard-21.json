@@ -3735,6 +3735,32 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/shared-presentation-profile",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/shared-presentation-profile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/shared-presentation-profile"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp — branch: vu1-encadenar",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-encadenar",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-encadenar"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: selection-outline",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/selection-outline",
         "keywords": [
@@ -9023,6 +9049,19 @@
           "repository",
           "txntixnz/ARMSX2-for-iOS-16",
           "ios16-v260-compat-experimental"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: video",
+        "url": "https://github.com/unifirer/Butterscotch/tree/video",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "video"
         ]
       },
       {
@@ -57740,6 +57779,66 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-feedback-procedural-boundaries — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-feedback-procedural-boundaries/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-feedback-procedural-boundaries",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-pcrtc-blend — tools/render/pcsx2_probe",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-pcrtc-blend/tools/render/pcsx2_probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-pcrtc-blend",
+          "tools/render/pcsx2_probe"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-hilo — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-hilo/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-hilo",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-mas-microcodigo — tools",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-mas-microcodigo/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-mas-microcodigo",
+          "tools"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark@73-vertex-colors — HipHopTool",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/73-vertex-colors/HipHopTool",
         "keywords": [
@@ -93712,6 +93811,66 @@
         ]
       },
       {
+        "name": "odiecay/chronicle-ps4@development/mod-loader-ps4 — tools/dcdata",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4/tools/dcdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4",
+          "tools/dcdata"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — scripts/port",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/kazarov/tests/cmake/fixture",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/kazarov/tests/cmake/fixture",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/kazarov/tests/cmake/fixture"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4@ps4 — tools/textpack",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/ps4/tools/textpack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "odiecay/chronicle-ps4",
+          "ps4",
+          "tools/textpack"
+        ]
+      },
+      {
         "name": "officialjuicedesigns/OPL-Evolution@evo-development — modules/iopcore/cdvdman",
         "url": "https://github.com/officialjuicedesigns/OPL-Evolution/tree/evo-development/modules/iopcore/cdvdman",
         "keywords": [
@@ -96726,6 +96885,21 @@
           "pcm720/nhddl",
           "main",
           "iop/smap_udpbd"
+        ]
+      },
+      {
+        "name": "pcm720/nhddl@rewrite — iop/net/udpfs",
+        "url": "https://github.com/pcm720/nhddl/tree/rewrite/iop/net/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pcm720/nhddl",
+          "rewrite",
+          "iop/net/udpfs"
         ]
       },
       {
@@ -115107,6 +115281,36 @@
           "SpiceDev/ps2sdk-ports",
           "master",
           "romfs/regress"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/overlays/l06/world/loaders",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/overlays/l06/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/overlays/l06/world/loaders"
+        ]
+      },
+      {
+        "name": "Sploters/Lombyte@main — src/rendering/vu0",
+        "url": "https://github.com/Sploters/Lombyte/tree/main/src/rendering/vu0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "main",
+          "src/rendering/vu0"
         ]
       },
       {

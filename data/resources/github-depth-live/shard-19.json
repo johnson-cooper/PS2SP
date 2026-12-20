@@ -3735,6 +3735,19 @@
         ]
       },
       {
+        "name": "igormcsouza/god-of-war-recomp — branch: codex/gs-gpu-profile-async",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-gpu-profile-async",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-gpu-profile-async"
+        ]
+      },
+      {
         "name": "igorseabra4/IndustrialPark — branch: anti-aliasing",
         "url": "https://github.com/igorseabra4/IndustrialPark/tree/anti-aliasing",
         "keywords": [
@@ -6176,6 +6189,19 @@
           "repository",
           "odevpedro/pcsx2",
           "ico-logpoints"
+        ]
+      },
+      {
+        "name": "odiecay/chronicle-ps4 — branch: development/mod-loader-ps4",
+        "url": "https://github.com/odiecay/chronicle-ps4/tree/development/mod-loader-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "odiecay/chronicle-ps4",
+          "development/mod-loader-ps4"
         ]
       },
       {
@@ -8867,6 +8893,32 @@
           "repository",
           "Ultranova7658/Personal-pcsx2-patch-repository",
           "patch-1"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: ps3-surfaces",
+        "url": "https://github.com/unifirer/Butterscotch/tree/ps3-surfaces",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "ps3-surfaces"
+        ]
+      },
+      {
+        "name": "unifirer/Butterscotch — branch: revert-363-gm2024-rle-check",
+        "url": "https://github.com/unifirer/Butterscotch/tree/revert-363-gm2024-rle-check",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "unifirer/Butterscotch",
+          "revert-363-gm2024-rle-check"
         ]
       },
       {
@@ -58656,6 +58708,81 @@
           "igor-niv/libsmb2",
           "ioctl",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@capturas — tools/gs",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/capturas/tools/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "capturas",
+          "tools/gs"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/ee-cop0-count — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/ee-cop0-count/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/ee-cop0-count",
+          "tools/vu1"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-discard-uncovered — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-discard-uncovered/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-discard-uncovered",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@codex/gs-texa-depth — game",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/codex/gs-texa-depth/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "codex/gs-texa-depth",
+          "game"
+        ]
+      },
+      {
+        "name": "igormcsouza/god-of-war-recomp@vu1-ceros — tools/vu1",
+        "url": "https://github.com/igormcsouza/god-of-war-recomp/tree/vu1-ceros/tools/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "igormcsouza/god-of-war-recomp",
+          "vu1-ceros",
+          "tools/vu1"
         ]
       },
       {
@@ -116189,6 +116316,21 @@
         ]
       },
       {
+        "name": "Sploters/Lombyte@claude/quirky-maxwell-alcu28 — src/rendering/vu0",
+        "url": "https://github.com/Sploters/Lombyte/tree/claude/quirky-maxwell-alcu28/src/rendering/vu0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sploters/Lombyte",
+          "claude/quirky-maxwell-alcu28",
+          "src/rendering/vu0"
+        ]
+      },
+      {
         "name": "spluto-dot/LRPS2@libretroization — 3rdparty/vulkan-headers/tests/integration",
         "url": "https://github.com/spluto-dot/LRPS2/tree/libretroization/3rdparty/vulkan-headers/tests/integration",
         "keywords": [
@@ -136181,38 +136323,7 @@
         ]
       },
       {
-        "name": "Purplesmaug96/Butterscotch@xbox-og — submodule: vendor/nxdk",
-        "url": "https://github.com/Purplesmaug96/nxdk",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Purplesmaug96/Butterscotch",
-          "main-merge",
-          "vendor/nxdk",
-          "https://github.com/Purplesmaug96/nxdk.git",
-          "xbox-og"
-        ]
-      },
-      {
-        "name": "rickgaiser/ps2sdk-ports@for-ps2dev — submodule: libtap",
-        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/for-ps2dev/libtap",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "rickgaiser/ps2sdk-ports",
-          "for-ps2dev",
-          "libtap",
-          "git://github.com/mlafeldt/libtap.git"
-        ]
-      },
-      {
-        "name": "SirFancyBacon/Chronicle@item-framework — submodule: tools/kazarov",
+        "name": "odiecay/chronicle-ps4@master — submodule: tools/kazarov",
         "url": "https://github.com/TheMoonPeople/Kazarov",
         "keywords": [
           "PS2",
@@ -136351,7 +136462,40 @@
           "footstep-fix",
           "georama-documents",
           "item-documents",
-          "item-framework"
+          "item-framework",
+          "odiecay/chronicle-ps4",
+          "codex/enhanced-lighting-wip"
+        ]
+      },
+      {
+        "name": "Purplesmaug96/Butterscotch@xbox-og — submodule: vendor/nxdk",
+        "url": "https://github.com/Purplesmaug96/nxdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Purplesmaug96/Butterscotch",
+          "main-merge",
+          "vendor/nxdk",
+          "https://github.com/Purplesmaug96/nxdk.git",
+          "xbox-og"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2sdk-ports@for-ps2dev — submodule: libtap",
+        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/for-ps2dev/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "rickgaiser/ps2sdk-ports",
+          "for-ps2dev",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
         ]
       },
       {
