@@ -9637,6 +9637,19 @@
         ]
       },
       {
+        "name": "UltimateBatDave/pcsx2 — branch: 2.0.x",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/2.0.x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "UltimateBatDave/pcsx2",
+          "2.0.x"
+        ]
+      },
+      {
         "name": "user18081972/parallel-gs — branch: vram-copy-host-forwarding",
         "url": "https://github.com/user18081972/parallel-gs/tree/vram-copy-host-forwarding",
         "keywords": [
@@ -117421,6 +117434,21 @@
         ]
       },
       {
+        "name": "soupysoup2000/pcsx2@master — 3rdparty/glad",
+        "url": "https://github.com/soupysoup2000/pcsx2/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soupysoup2000/pcsx2",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "sout-soluciones/Open-PS2-Loader@master — modules/hdd/xhdd",
         "url": "https://github.com/sout-soluciones/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
         "keywords": [
@@ -123882,6 +123910,21 @@
         ]
       },
       {
+        "name": "thesaururon/pcsx2-os@master — 3rdparty/glad",
+        "url": "https://github.com/thesaururon/pcsx2-os/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "thesaururon/pcsx2-os",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "thieffran88/mmzero_ps2_port@main — tools",
         "url": "https://github.com/thieffran88/mmzero_ps2_port/tree/main/tools",
         "keywords": [
@@ -126254,6 +126297,21 @@
         ]
       },
       {
+        "name": "Toad301/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/Toad301/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Toad301/pcsx2",
+          "master",
+          "tests/ctest/core"
+        ]
+      },
+      {
         "name": "tonghuaroot/libsmb2@ps2 — include/picow",
         "url": "https://github.com/tonghuaroot/libsmb2/tree/ps2/include/picow",
         "keywords": [
@@ -126675,6 +126733,51 @@
           "trevislupiya-alt/FreeMcBoot-Installer",
           "unified-installer",
           "installer"
+        ]
+      },
+      {
+        "name": "TrinityBerserker/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/TrinityBerserker/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TrinityBerserker/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "TrinityBerserker/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/TrinityBerserker/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TrinityBerserker/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "TrinityBerserker/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/TrinityBerserker/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TrinityBerserker/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
         ]
       },
       {
@@ -127620,6 +127723,533 @@
           "ufodriverr/pcsx2",
           "master",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@0.9.8 — plugins/PeopsSPU2",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/0.9.8/plugins/PeopsSPU2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "0.9.8",
+          "plugins/PeopsSPU2"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.0 — plugins",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.0/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.0",
+          "plugins"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.0 — plugins/CDVDiso/src",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.0/plugins/CDVDiso/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.0",
+          "plugins/CDVDiso/src"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.2.x — plugins/zzogl-pg-cg/opengl",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.2.x/plugins/zzogl-pg-cg/opengl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.2.x",
+          "plugins/zzogl-pg-cg/opengl"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.4.x — plugins/CDVDiso/src/Windows",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.4.x/plugins/CDVDiso/src/Windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.4.x",
+          "plugins/CDVDiso/src/Windows"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.4.x — unfree/fps2bios",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.4.x/unfree/fps2bios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.4.x",
+          "unfree/fps2bios"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.6.x — pcsx2",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.6.x/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.6.x",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.6.x — plugins/onepad",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.6.x/plugins/onepad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.6.x",
+          "plugins/onepad"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@1.6.x — plugins/USBnull",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/1.6.x/plugins/USBnull",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "1.6.x",
+          "plugins/USBnull"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@2.0.x — 3rdparty/zydis",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/2.0.x/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "2.0.x",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@2.2.x — tests/ctest/core",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/2.2.x/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "2.2.x",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@2.6.x — updater",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/2.6.x/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "2.6.x",
+          "updater"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@chd-cue — 3rdparty/freesurround",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/chd-cue/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "chd-cue",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@flathub-manualdispatch — pcsx2",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/flathub-manualdispatch/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "flathub-manualdispatch",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_aggressive_fb_opt_the_sequel — updater",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_aggressive_fb_opt_the_sequel/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_aggressive_fb_opt_the_sequel",
+          "updater"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_align2 — 3rdparty/fmt",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_align2/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_align2",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_align2 — tests/ctest/common",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_align2/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_align2",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_auto_render_rework — common",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_auto_render_rework/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_auto_render_rework",
+          "common"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_date_full_complex_ate — pcsx2",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_date_full_complex_ate/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_date_full_complex_ate",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_delayclutreload — 3rdparty/cpuinfo",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_delayclutreload/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_delayclutreload",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_delayclutreload — 3rdparty/libzip/lib",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_delayclutreload/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_delayclutreload",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_dx11_ds_as_rt — pcsx2-qt",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_dx11_ds_as_rt/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_dx11_ds_as_rt",
+          "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_mipmapnonsense — 3rdparty/rapidyaml",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_mipmapnonsense/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_mipmapnonsense — 3rdparty/vulkan",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_mipmapnonsense/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_preloadtargetadjust — 3rdparty/rcheevos",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_preloadtargetadjust/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_preloadtargetadjust",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_roundspritetest — 3rdparty/demangler",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_roundspritetest/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_roundspritetest",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_roundspritetest — 3rdparty/googletest",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_roundspritetest/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_roundspritetest",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_rt_ds_combined_blit — 3rdparty/rapidjson",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_rt_ds_combined_blit/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_rt_ds_combined_blit — tests/ctest/core/GS",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_rt_ds_combined_blit/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_rt_ds_combined_blit",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_shader_copy_rect — pcsx2",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_shader_copy_rect/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_shader_copy_rect",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_wrchacking — 3rdparty/jpgd",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_wrchacking/3rdparty/jpgd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/jpgd"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_wrchacking — 3rdparty/zlib",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_wrchacking/3rdparty/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/zlib"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@gs_wrchacking — 3rdparty/zstd/zstd",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/gs_wrchacking/3rdparty/zstd/zstd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "gs_wrchacking",
+          "3rdparty/zstd/zstd",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@memory-card-destroyer-9000 — common",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/memory-card-destroyer-9000/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "memory-card-destroyer-9000",
+          "common"
+        ]
+      },
+      {
+        "name": "UltimateBatDave/pcsx2@rc_0.9.6 — fps2bios",
+        "url": "https://github.com/UltimateBatDave/pcsx2/tree/rc_0.9.6/fps2bios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UltimateBatDave/pcsx2",
+          "rc_0.9.6",
+          "fps2bios"
         ]
       },
       {
@@ -129453,6 +130083,81 @@
         ]
       },
       {
+        "name": "verbst/pcsx2@keepalive — 3rdparty/fmt",
+        "url": "https://github.com/verbst/pcsx2/tree/keepalive/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "verbst/pcsx2",
+          "keepalive",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "verbst/pcsx2@keepalive — tests/ctest/common",
+        "url": "https://github.com/verbst/pcsx2/tree/keepalive/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "verbst/pcsx2",
+          "keepalive",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "verbst/pcsx2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/verbst/pcsx2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "verbst/pcsx2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "verbst/pcsx2@nlc — pcsx2-qt",
+        "url": "https://github.com/verbst/pcsx2/tree/nlc/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "verbst/pcsx2",
+          "nlc",
+          "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "verbst/pcsx2@pr/keep-alive-update — pcsx2/ps2/Iop",
+        "url": "https://github.com/verbst/pcsx2/tree/pr/keep-alive-update/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "verbst/pcsx2",
+          "pr/keep-alive-update",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
         "name": "vertver/binutils-gdb@binutils-2_12-branch — config/mpw",
         "url": "https://github.com/vertver/binutils-gdb/tree/binutils-2_12-branch/config/mpw",
         "keywords": [
@@ -130562,6 +131267,21 @@
           "Virtua64/parallel-gs",
           "vram-copy-rewrite",
           "sandbox"
+        ]
+      },
+      {
+        "name": "vsajjadx/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/vsajjadx/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "vsajjadx/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
         ]
       },
       {
@@ -132175,6 +132895,51 @@
           "WuGambinos/sfiii-decomp",
           "knjsub",
           "src/anniversary/port"
+        ]
+      },
+      {
+        "name": "wxvu/pcsx2@gamedb — pcsx2-gsrunner",
+        "url": "https://github.com/wxvu/pcsx2/tree/gamedb/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "wxvu/pcsx2",
+          "gamedb",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "wxvu/pcsx2@master — 3rdparty/fmt",
+        "url": "https://github.com/wxvu/pcsx2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "wxvu/pcsx2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "wxvu/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/wxvu/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "wxvu/pcsx2",
+          "master",
+          "tests/ctest/common"
         ]
       },
       {
