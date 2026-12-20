@@ -797,6 +797,32 @@
         ]
       },
       {
+        "name": "anxiousintrovert/Chronicle-Android — branch: codex/android-support-pr",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/android-support-pr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/android-support-pr"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android — branch: codex/opt-in-qol",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/opt-in-qol",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/opt-in-qol"
+        ]
+      },
+      {
         "name": "AQuiroz2021/ps2-covers — branch: main",
         "url": "https://github.com/AQuiroz2021/ps2-covers/tree/main",
         "keywords": [
@@ -5438,6 +5464,19 @@
         ]
       },
       {
+        "name": "martravi/PMAP — branch: macos",
+        "url": "https://github.com/martravi/PMAP/tree/macos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "martravi/PMAP",
+          "macos"
+        ]
+      },
+      {
         "name": "maruf4767/PlayStation2-Basic-BootLoader — branch: extended",
         "url": "https://github.com/maruf4767/PlayStation2-Basic-BootLoader/tree/extended",
         "keywords": [
@@ -5513,6 +5552,19 @@
           "repository",
           "MatheusDourado/armsx2-poco-f7",
           "android-march-ndk"
+        ]
+      },
+      {
+        "name": "matpdev/SaintSeiyaRecomp — branch: master",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "matpdev/SaintSeiyaRecomp",
+          "master"
         ]
       },
       {
@@ -9478,6 +9530,19 @@
           "repository",
           "uyjulian/wLaunchELF",
           "header_fix"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp — branch: fix/gif-flg3-as-image",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-flg3-as-image",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-flg3-as-image"
         ]
       },
       {
@@ -19084,6 +19149,21 @@
         ]
       },
       {
+        "name": "anr2me/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/anr2me/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anr2me/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
         "name": "antalexandreromao-lang/Open-PS2-Loader@master — labs/smblab",
         "url": "https://github.com/antalexandreromao-lang/Open-PS2-Loader/tree/master/labs/smblab",
         "keywords": [
@@ -19096,6 +19176,21 @@
           "antalexandreromao-lang/Open-PS2-Loader",
           "master",
           "labs/smblab"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/fix-191-matataki-gate — tools",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/fix-191-matataki-gate/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/fix-191-matataki-gate",
+          "tools"
         ]
       },
       {
@@ -73947,6 +74042,21 @@
         ]
       },
       {
+        "name": "konzy/pfsshell@master — apa",
+        "url": "https://github.com/konzy/pfsshell/tree/master/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "konzy/pfsshell",
+          "master",
+          "apa"
+        ]
+      },
+      {
         "name": "kooecubetamn/adjkoedodka@master — ee_core",
         "url": "https://github.com/kooecubetamn/adjkoedodka/tree/master/ee_core",
         "keywords": [
@@ -83417,6 +83527,21 @@
           "matosdm/pcsx2",
           "master",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "matpdev/SaintSeiyaRecomp@docs/claude-md-macos — tools/setup",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/docs/claude-md-macos/tools/setup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matpdev/SaintSeiyaRecomp",
+          "docs/claude-md-macos",
+          "tools/setup"
         ]
       },
       {
@@ -130100,6 +130225,156 @@
           "VanGorkum/ps2sdk",
           "master",
           "iop/hdd/fsck"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-arbiter-submission-order — ps2xRuntime/vita/module",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-arbiter-submission-order/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-arbiter-submission-order",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/irq-respect-guest-di — ps2xIOP",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/irq-respect-guest-di/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/irq-respect-guest-di",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/irq-respect-guest-di — ps2xStudio",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/irq-respect-guest-di/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/irq-respect-guest-di",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xAnalyzer",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xRecomp/tools",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xRuntime",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/recomp-delay-slot-past-function-end — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/recomp-delay-slot-past-function-end/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/recomp-delay-slot-past-function-end",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu0-macro-mac-flags — ps2xIOP",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu0-macro-mac-flags/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu0-macro-mac-flags",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu0-macro-mac-flags — ps2xStudio",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu0-macro-mac-flags/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu0-macro-mac-flags",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu0-vclip-judgement — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu0-vclip-judgement/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu0-vclip-judgement",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {

@@ -9455,6 +9455,19 @@
         ]
       },
       {
+        "name": "VariableDeclared/PS2Recomp — branch: main",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project — branch: ci/flag-asm-diff",
         "url": "https://github.com/vbreuibvso/jak-project/tree/ci/flag-asm-diff",
         "keywords": [
@@ -19527,6 +19540,111 @@
           "freepsxboot/FreePSXBoot",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "anr2me/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/anr2me/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anr2me/decomp.wtf",
+          "main",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/android-support-pr — tools/mwcc-debug",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/android-support-pr/tools/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/android-support-pr",
+          "tools/mwcc-debug"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/opt-in-qol — tools/mwcc-debug",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/opt-in-qol/tools/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/opt-in-qol",
+          "tools/mwcc-debug"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/shadow-allocation-improvements — tools/dcdata",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/shadow-allocation-improvements/tools/dcdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/shadow-allocation-improvements",
+          "tools/dcdata"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/shadow-allocation-improvements — tools/font",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/shadow-allocation-improvements/tools/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/shadow-allocation-improvements",
+          "tools/font"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@fix/title-fog-vertical-coverage — ps2",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/fix/title-fog-vertical-coverage/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "fix/title-fog-vertical-coverage",
+          "ps2"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — examples",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "examples"
         ]
       },
       {
@@ -53747,6 +53865,21 @@
         ]
       },
       {
+        "name": "frankyfurt101/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/frankyfurt101/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "frankyfurt101/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "frbruno/AthenaEnv_PS2@main — modules/freeram",
         "url": "https://github.com/frbruno/AthenaEnv_PS2/tree/main/modules/freeram",
         "keywords": [
@@ -82562,6 +82695,21 @@
           "matosdm/pcsx2",
           "master",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "matpdev/SaintSeiyaRecomp@docs/claude-md-macos — port/gs",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/docs/claude-md-macos/port/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matpdev/SaintSeiyaRecomp",
+          "docs/claude-md-macos",
+          "port/gs"
         ]
       },
       {
@@ -129897,6 +130045,201 @@
           "vampirecat35/pcsx2",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/dma-chain-tag-limit — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/dma-chain-tag-limit/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/dma-chain-tag-limit",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-flg3-as-image — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-flg3-as-image/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-flg3-as-image",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-lwl-lwr-load-delay — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-lwl-lwr-load-delay/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-lwl-lwr-load-delay",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-lwl-lwr-load-delay — ps2xRuntime/vita/module",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-lwl-lwr-load-delay/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-lwl-lwr-load-delay",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-realtime-pacing — ps2xRuntime",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-realtime-pacing/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-realtime-pacing",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-realtime-pacing — ps2xTest",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-realtime-pacing/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-realtime-pacing",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/recomp-delay-slot-past-function-end — ps2xIOP",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/recomp-delay-slot-past-function-end/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/recomp-delay-slot-past-function-end",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu-memory-slow-path — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu-memory-slow-path/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu-memory-slow-path",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@perf/vu1-commit-early-out — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/perf/vu1-commit-early-out/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "perf/vu1-commit-early-out",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@perf/vu1-commit-early-out — ps2xRuntime/vita/module",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/perf/vu1-commit-early-out/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "perf/vu1-commit-early-out",
+          "ps2xRuntime/vita/module"
         ]
       },
       {

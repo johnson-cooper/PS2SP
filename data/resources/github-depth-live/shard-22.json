@@ -7726,6 +7726,19 @@
         ]
       },
       {
+        "name": "soldieg/ReBlack-PS2 — branch: docs/decompdev-live-sync-20261014",
+        "url": "https://github.com/soldieg/ReBlack-PS2/tree/docs/decompdev-live-sync-20261014",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "soldieg/ReBlack-PS2",
+          "docs/decompdev-live-sync-20261014"
+        ]
+      },
+      {
         "name": "Solven190/EmuCoreX — branch: main",
         "url": "https://github.com/Solven190/EmuCoreX/tree/main",
         "keywords": [
@@ -18510,6 +18523,55 @@
           "anonimoxw92spc-cpu/Open-PS2-Loader",
           "v1.1.z",
           "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/android-support-pr — tools/kazarov",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/android-support-pr/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/android-support-pr",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/opt-in-qol — tools/kazarov",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/opt-in-qol/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/opt-in-qol",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — examples/mods",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/examples/mods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "examples/mods"
         ]
       },
       {
@@ -57092,6 +57154,21 @@
         ]
       },
       {
+        "name": "GustavoCostella/ico@main — tools",
+        "url": "https://github.com/GustavoCostella/ico/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoCostella/ico",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "GustavoFurtad2/tyra@feat/angle-tests — engine/src/loaders",
         "url": "https://github.com/GustavoFurtad2/tyra/tree/feat/angle-tests/engine/src/loaders",
         "keywords": [
@@ -82825,6 +82902,21 @@
         ]
       },
       {
+        "name": "matpdev/SaintSeiyaRecomp@fast-forward — port/iop",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/fast-forward/port/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matpdev/SaintSeiyaRecomp",
+          "fast-forward",
+          "port/iop"
+        ]
+      },
+      {
         "name": "mattib1/jak-project@master — goal_src/jak2/levels/city/port",
         "url": "https://github.com/mattib1/jak-project/tree/master/goal_src/jak2/levels/city/port",
         "keywords": [
@@ -99362,6 +99454,21 @@
           "open-goal/jak-project",
           "w/tfrag-investigation",
           "game"
+        ]
+      },
+      {
+        "name": "Orign-al/PS2-Portable@main — SysCon Firmware/PS2_Gamepad_02",
+        "url": "https://github.com/Orign-al/PS2-Portable/tree/main/SysCon%20Firmware/PS2_Gamepad_02",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Orign-al/PS2-Portable",
+          "main",
+          "SysCon Firmware/PS2_Gamepad_02"
         ]
       },
       {
@@ -130220,6 +130327,126 @@
           "VanGorkum/ps2sdk",
           "master",
           "ee/network/tcpip/samples"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@feature/iop-spu2 — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/feature/iop-spu2/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "feature/iop-spu2",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-call-budget — ps2xRecomp",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-call-budget/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-call-budget",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-call-budget — ps2xTest/gs_cache",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-call-budget/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-call-budget",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/latch-masked-irq-causes — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/latch-masked-irq-causes/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/latch-masked-irq-causes",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vif1-ibit-interrupt — ps2xAnalyzer",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif1-ibit-interrupt/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif1-ibit-interrupt",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vif1-ibit-interrupt — ps2xRecomp/tools",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif1-ibit-interrupt/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif1-ibit-interrupt",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu-branch-vi-delay-slot — ps2xAnalyzer",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu-branch-vi-delay-slot/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu-branch-vi-delay-slot",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu-branch-vi-delay-slot — ps2xRecomp/tools",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu-branch-vi-delay-slot/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu-branch-vi-delay-slot",
+          "ps2xRecomp/tools"
         ]
       },
       {

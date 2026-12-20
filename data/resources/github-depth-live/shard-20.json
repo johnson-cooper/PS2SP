@@ -2981,6 +2981,19 @@
         ]
       },
       {
+        "name": "frankyfurt101/decomp.wtf — branch: main",
+        "url": "https://github.com/frankyfurt101/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "frankyfurt101/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp — branch: grok/match-0024-r2",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-0024-r2",
         "keywords": [
@@ -19011,6 +19024,111 @@
           "antalexandreromao-lang/Open-PS2-Loader",
           "master",
           "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/android-support-pr — scripts/port",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/android-support-pr/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/android-support-pr",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/menu-mouse-support — tools",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/menu-mouse-support/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/menu-mouse-support",
+          "tools"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/official-kazarov-upstream — tools/mwcc-debug",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/official-kazarov-upstream/tools/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/official-kazarov-upstream",
+          "tools/mwcc-debug"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/opt-in-qol — scripts/port",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/opt-in-qol/scripts/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/opt-in-qol",
+          "scripts/port"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/shadow-allocation-improvements — port",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/shadow-allocation-improvements/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/shadow-allocation-improvements",
+          "port"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@fix/title-fog-vertical-coverage — docs/port",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/fix/title-fog-vertical-coverage/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "fix/title-fog-vertical-coverage",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — tools",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "tools"
         ]
       },
       {
@@ -128778,6 +128896,81 @@
         ]
       },
       {
+        "name": "VariableDeclared/PS2Recomp@fix/async-stacks-below-elf — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/async-stacks-below-elf/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/async-stacks-below-elf",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-lwl-lwr-load-delay — ps2xStudio",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-lwl-lwr-load-delay/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-lwl-lwr-load-delay",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-realtime-pacing — android",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-realtime-pacing/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-realtime-pacing",
+          "android"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-realtime-pacing — ps2xTest/gs_cache",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-realtime-pacing/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-realtime-pacing",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@perf/vu1-commit-early-out — ps2xStudio",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/perf/vu1-commit-early-out/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "perf/vu1-commit-early-out",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project@ci/flag-asm-diff — goal_src/jak2/examples",
         "url": "https://github.com/vbreuibvso/jak-project/tree/ci/flag-asm-diff/goal_src/jak2/examples",
         "keywords": [
@@ -136844,6 +137037,26 @@
         ]
       },
       {
+        "name": "anxiousintrovert/Chronicle-Android@codex/opt-in-qol — submodule: tools/kazarov",
+        "url": "https://github.com/anxiousintrovert/Kazarov-Android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "SirFancyBacon/Chronicle",
+          "dialog-test-fix",
+          "tools/kazarov",
+          "https://github.com/anxiousintrovert/Kazarov-Android.git",
+          "anxiousintrovert/Chronicle-Android",
+          "android-port",
+          "codex/android-support-pr",
+          "codex/fix-191-matataki-gate",
+          "codex/opt-in-qol"
+        ]
+      },
+      {
         "name": "glampert/quake2-ps2@main — submodule: src/tools/miniz",
         "url": "https://github.com/richgel999/miniz",
         "keywords": [
@@ -137074,21 +137287,6 @@
           "vendor/pbgl",
           "https://github.com/fgsfdsfgs/pbgl.git",
           "xbox-og"
-        ]
-      },
-      {
-        "name": "SirFancyBacon/Chronicle@dialog-test-fix — submodule: tools/kazarov",
-        "url": "https://github.com/anxiousintrovert/Kazarov-Android",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "SirFancyBacon/Chronicle",
-          "dialog-test-fix",
-          "tools/kazarov",
-          "https://github.com/anxiousintrovert/Kazarov-Android.git"
         ]
       },
       {

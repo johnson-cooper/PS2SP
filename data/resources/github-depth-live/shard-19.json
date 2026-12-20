@@ -9000,6 +9000,19 @@
         ]
       },
       {
+        "name": "VariableDeclared/PS2Recomp — branch: fix/vif1-register-reads",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif1-register-reads",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif1-register-reads"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project — branch: d/lang-pt",
         "url": "https://github.com/vbreuibvso/jak-project/tree/d/lang-pt",
         "keywords": [
@@ -19064,6 +19077,66 @@
           "anthoneous/OrbitOPL-Toolbox",
           "main",
           "angular"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/enhanced-lighting-wip — ps2",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/enhanced-lighting-wip/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/enhanced-lighting-wip",
+          "ps2"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/shadow-allocation-improvements — tools/mwcc-debug",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/shadow-allocation-improvements/tools/mwcc-debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/shadow-allocation-improvements",
+          "tools/mwcc-debug"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@master — ps2",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/master/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "master",
+          "ps2"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — examples/native-probe",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/examples/native-probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "examples/native-probe"
         ]
       },
       {
@@ -37328,6 +37401,36 @@
         ]
       },
       {
+        "name": "deckarep/decomp.wtf@main — site/tools",
+        "url": "https://github.com/deckarep/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deckarep/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "deckarep/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/deckarep/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deckarep/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "denzi-gh/crashwoc-decomp-ps2@main — config/pal103/status/sdk",
         "url": "https://github.com/denzi-gh/crashwoc-decomp-ps2/tree/main/config/pal103/status/sdk",
         "keywords": [
@@ -52400,6 +52503,21 @@
           "fpsdemon/pcsx2",
           "GameDB/SCKA-20027_patch",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "frankyfurt101/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/frankyfurt101/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "frankyfurt101/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {
@@ -82141,6 +82259,21 @@
           "matosdm/pcsx2",
           "master",
           "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "matpdev/SaintSeiyaRecomp@docs/claude-md — docs",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/docs/claude-md/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matpdev/SaintSeiyaRecomp",
+          "docs/claude-md",
+          "docs"
         ]
       },
       {
@@ -128957,6 +129090,126 @@
         ]
       },
       {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-arbiter-submission-order — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-arbiter-submission-order/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-arbiter-submission-order",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-flg3-as-image — ps2xAnalyzer",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-flg3-as-image/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-flg3-as-image",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-flg3-as-image — ps2xIOP",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-flg3-as-image/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-flg3-as-image",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/irq-respect-guest-di — android/app",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/irq-respect-guest-di/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/irq-respect-guest-di",
+          "android/app"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — android",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "android"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vif1-ibit-interrupt — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif1-ibit-interrupt/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif1-ibit-interrupt",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu-branch-vi-delay-slot — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu-branch-vi-delay-slot/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu-branch-vi-delay-slot",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu0-macro-mac-flags — android/app",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu0-macro-mac-flags/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu0-macro-mac-flags",
+          "android/app"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project@d/jak2-test-extra-levels — game/tools",
         "url": "https://github.com/vbreuibvso/jak-project/tree/d/jak2-test-extra-levels/game/tools",
         "keywords": [
@@ -136687,78 +136940,7 @@
         ]
       },
       {
-        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/beetle-pce-fast",
-        "url": "https://github.com/itsveenee/beetle-pce-fast-libretro",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "1247847495/gba-anyi",
-          "dev",
-          "src/third_party/beetle-pce-fast",
-          "https://github.com/itsveenee/beetle-pce-fast-libretro.git",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
-          "Stayhye/SNESticleAurora",
-          "experiment/quicknes-vn145-219-249",
-          "experiment/quicknes-vn156-35-209",
-          "experiment/seven-mappers-vn172-ps2",
-          "experiment/seven-mappers-vn179-mmc5-exram",
-          "experiment/seven-mappers-vn199-558-video",
-          "experiment/seven-mappers-vn202-jy-chr-guard",
-          "experiment/seven-mappers-vn204-jy-chr-protect",
-          "experiment/seven-mappers-vn205-jy-chr-bank-write",
-          "experiment/seven-mappers-vn206-jyasic-chr",
-          "experiment/seven-mappers-vn207-register-accuracy",
-          "experiment/seven-mappers-vn208-558-mirrors",
-          "experiment/seven-mappers-vn209-jy-softreset",
-          "experiment/seven-mappers-vn210-jy-downclock",
-          "experiment/seven-mappers-vn214-release-candidate",
-          "experiment/seven-mappers-vn216-consolidated"
-        ]
-      },
-      {
-        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/quicknes",
-        "url": "https://github.com/itsveenee/QuickNES_Core",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "1247847495/gba-anyi",
-          "dev",
-          "src/third_party/quicknes",
-          "https://github.com/itsveenee/QuickNES_Core.git",
-          "itsveenee/SNESticleAurora",
-          "main",
-          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
-          "Stayhye/SNESticleAurora",
-          "SumavisionQ5/SNESticleRevive",
-          "with_picodrive",
-          "without_picodrive",
-          "experiment/quicknes-vn145-219-249",
-          "experiment/quicknes-vn156-35-209",
-          "experiment/seven-mappers-vn172-ps2",
-          "experiment/seven-mappers-vn179-mmc5-exram",
-          "experiment/seven-mappers-vn199-558-video",
-          "experiment/seven-mappers-vn202-jy-chr-guard",
-          "experiment/seven-mappers-vn204-jy-chr-protect",
-          "experiment/seven-mappers-vn205-jy-chr-bank-write",
-          "experiment/seven-mappers-vn206-jyasic-chr",
-          "experiment/seven-mappers-vn207-register-accuracy",
-          "experiment/seven-mappers-vn208-558-mirrors",
-          "experiment/seven-mappers-vn209-jy-softreset",
-          "experiment/seven-mappers-vn210-jy-downclock",
-          "experiment/seven-mappers-vn214-release-candidate",
-          "experiment/seven-mappers-vn216-consolidated"
-        ]
-      },
-      {
-        "name": "odiecay/chronicle-ps4@master — submodule: tools/kazarov",
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — submodule: tools/kazarov",
         "url": "https://github.com/TheMoonPeople/Kazarov",
         "keywords": [
           "PS2",
@@ -136899,7 +137081,84 @@
           "item-documents",
           "item-framework",
           "odiecay/chronicle-ps4",
-          "codex/enhanced-lighting-wip"
+          "codex/enhanced-lighting-wip",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/menu-mouse-support",
+          "codex/official-kazarov-upstream",
+          "codex/shadow-allocation-improvements",
+          "fix/title-fog-vertical-coverage",
+          "mod-framework"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/beetle-pce-fast",
+        "url": "https://github.com/itsveenee/beetle-pce-fast-libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "1247847495/gba-anyi",
+          "dev",
+          "src/third_party/beetle-pce-fast",
+          "https://github.com/itsveenee/beetle-pce-fast-libretro.git",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
+          "Stayhye/SNESticleAurora",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
+        ]
+      },
+      {
+        "name": "itsveenee/SNESticleAurora@main — submodule: src/third_party/quicknes",
+        "url": "https://github.com/itsveenee/QuickNES_Core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "1247847495/gba-anyi",
+          "dev",
+          "src/third_party/quicknes",
+          "https://github.com/itsveenee/QuickNES_Core.git",
+          "itsveenee/SNESticleAurora",
+          "main",
+          "Andre-Cardozo-Web/SNESticle-Aurora-Andre-Cardozo",
+          "Stayhye/SNESticleAurora",
+          "SumavisionQ5/SNESticleRevive",
+          "with_picodrive",
+          "without_picodrive",
+          "experiment/quicknes-vn145-219-249",
+          "experiment/quicknes-vn156-35-209",
+          "experiment/seven-mappers-vn172-ps2",
+          "experiment/seven-mappers-vn179-mmc5-exram",
+          "experiment/seven-mappers-vn199-558-video",
+          "experiment/seven-mappers-vn202-jy-chr-guard",
+          "experiment/seven-mappers-vn204-jy-chr-protect",
+          "experiment/seven-mappers-vn205-jy-chr-bank-write",
+          "experiment/seven-mappers-vn206-jyasic-chr",
+          "experiment/seven-mappers-vn207-register-accuracy",
+          "experiment/seven-mappers-vn208-558-mirrors",
+          "experiment/seven-mappers-vn209-jy-softreset",
+          "experiment/seven-mappers-vn210-jy-downclock",
+          "experiment/seven-mappers-vn214-release-candidate",
+          "experiment/seven-mappers-vn216-consolidated"
         ]
       },
       {

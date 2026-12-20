@@ -2058,6 +2058,19 @@
         ]
       },
       {
+        "name": "deckarep/decomp.wtf — branch: main",
+        "url": "https://github.com/deckarep/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "deckarep/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "DeeEmm/libsmb2 — branch: smb311",
         "url": "https://github.com/DeeEmm/libsmb2/tree/smb311",
         "keywords": [
@@ -9231,6 +9244,32 @@
           "repository",
           "vagaanis3-cmd/pcsx2",
           "1.0"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp — branch: feature/iop-spu2",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/feature/iop-spu2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "feature/iop-spu2"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp — branch: fix/latch-masked-irq-causes",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/latch-masked-irq-causes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "fix/latch-masked-irq-causes"
         ]
       },
       {
@@ -19242,6 +19281,115 @@
           "Anonymous941/tonyhax",
           "master",
           "util"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@android-port — port/src/tests",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/android-port/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "android-port",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/fix-191-matataki-gate — ps2",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/fix-191-matataki-gate/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/fix-191-matataki-gate",
+          "ps2"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/fix-191-matataki-gate — tools/font",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/fix-191-matataki-gate/tools/font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/fix-191-matataki-gate",
+          "tools/font"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/menu-mouse-support — tools/kazarov",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/menu-mouse-support/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/menu-mouse-support",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@codex/official-kazarov-upstream — android",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/official-kazarov-upstream/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/official-kazarov-upstream",
+          "android"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — examples/native-services",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/examples/native-services",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "examples/native-services"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@mod-framework — tools/kazarov",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/mod-framework/tools/kazarov",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "mod-framework",
+          "tools/kazarov",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -37892,6 +38040,21 @@
         ]
       },
       {
+        "name": "deckarep/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/deckarep/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deckarep/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "DeepVault/PSBBN-Definitive-Project@main — games/APPS",
         "url": "https://github.com/DeepVault/PSBBN-Definitive-Project/tree/main/games/APPS",
         "keywords": [
@@ -53075,6 +53238,21 @@
           "fpsdemon/pcsx2",
           "master",
           "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "frankyfurt101/decomp.wtf@feat/switch-analysis — tools",
+        "url": "https://github.com/frankyfurt101/decomp.wtf/tree/feat/switch-analysis/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "frankyfurt101/decomp.wtf",
+          "feat/switch-analysis",
+          "tools"
         ]
       },
       {
@@ -83099,6 +83277,21 @@
           "matosdm/pcsx2",
           "master",
           "common"
+        ]
+      },
+      {
+        "name": "matpdev/SaintSeiyaRecomp@master — generated",
+        "url": "https://github.com/matpdev/SaintSeiyaRecomp/tree/master/generated",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "matpdev/SaintSeiyaRecomp",
+          "master",
+          "generated"
         ]
       },
       {
@@ -115927,6 +116120,21 @@
         ]
       },
       {
+        "name": "soldieg/ReBlack-PS2@fix/decompdev-report-schema — tools",
+        "url": "https://github.com/soldieg/ReBlack-PS2/tree/fix/decompdev-report-schema/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "soldieg/ReBlack-PS2",
+          "fix/decompdev-report-schema",
+          "tools"
+        ]
+      },
+      {
         "name": "SolomLorr/Fceumm-PS2@master — src/fir",
         "url": "https://github.com/SolomLorr/Fceumm-PS2/tree/master/src/fir",
         "keywords": [
@@ -129214,6 +129422,111 @@
           "VamuveTV/hdl-dump",
           "0.8.x",
           "svr"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/gif-flg3-as-image — ps2xRuntime",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/gif-flg3-as-image/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/gif-flg3-as-image",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-call-budget — ps2xIOP/src/modules",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-call-budget/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-call-budget",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/mmi-permutation-lanes — ps2xTest",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/mmi-permutation-lanes/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/mmi-permutation-lanes",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vif-unpack-lanes — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif-unpack-lanes/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif-unpack-lanes",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vif-unpack-lanes — ps2xTest/gs_cache",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif-unpack-lanes/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif-unpack-lanes",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp@fix/vu0-vclip-judgement — ps2xRecomp",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu0-vclip-judgement/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu0-vclip-judgement",
+          "ps2xRecomp"
         ]
       },
       {

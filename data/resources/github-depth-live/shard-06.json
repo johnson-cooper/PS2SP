@@ -693,6 +693,19 @@
         ]
       },
       {
+        "name": "anxiousintrovert/Chronicle-Android — branch: codex/shadow-allocation-improvements",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/codex/shadow-allocation-improvements",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "anxiousintrovert/Chronicle-Android",
+          "codex/shadow-allocation-improvements"
+        ]
+      },
+      {
         "name": "AppMana/pcsx2-web — branch: 1.4.x",
         "url": "https://github.com/AppMana/pcsx2-web/tree/1.4.x",
         "keywords": [
@@ -1236,6 +1249,19 @@
           "repository",
           "caws/PS2Recomp",
           "main"
+        ]
+      },
+      {
+        "name": "chicha1986/PMAP — branch: master",
+        "url": "https://github.com/chicha1986/PMAP/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "chicha1986/PMAP",
+          "master"
         ]
       },
       {
@@ -4681,6 +4707,19 @@
           "repository",
           "konsdor/libsmb2",
           "dcerpc"
+        ]
+      },
+      {
+        "name": "konzy/pfsshell — branch: master",
+        "url": "https://github.com/konzy/pfsshell/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "konzy/pfsshell",
+          "master"
         ]
       },
       {
@@ -9257,6 +9296,32 @@
           "repository",
           "vanilla1266/FreeDVDBoot",
           "master"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp — branch: fix/vif1-ibit-interrupt",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vif1-ibit-interrupt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "fix/vif1-ibit-interrupt"
+        ]
+      },
+      {
+        "name": "VariableDeclared/PS2Recomp — branch: fix/vu-branch-vi-delay-slot",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/vu-branch-vi-delay-slot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "VariableDeclared/PS2Recomp",
+          "fix/vu-branch-vi-delay-slot"
         ]
       },
       {
@@ -19055,6 +19120,36 @@
         ]
       },
       {
+        "name": "anxiousintrovert/Chronicle-Android@android-port — android",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/android-port/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "android-port",
+          "android"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/Chronicle-Android@android-port — tools",
+        "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/android-port/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/Chronicle-Android",
+          "android-port",
+          "tools"
+        ]
+      },
+      {
         "name": "ap-automator/Simple-Media-System@master — iop/SMSDev9",
         "url": "https://github.com/ap-automator/Simple-Media-System/tree/master/iop/SMSDev9",
         "keywords": [
@@ -28561,6 +28656,21 @@
           "chaoticgd/wrench",
           "master",
           "src/iso"
+        ]
+      },
+      {
+        "name": "chicha1986/PMAP@master — PMAP-linux",
+        "url": "https://github.com/chicha1986/PMAP/tree/master/PMAP-linux",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chicha1986/PMAP",
+          "master",
+          "PMAP-linux"
         ]
       },
       {
@@ -51996,6 +52106,21 @@
           "fpsdemon/pcsx2",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "frankyfurt101/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/frankyfurt101/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "frankyfurt101/decomp.wtf",
+          "main",
+          "projects/demo-fork"
         ]
       },
       {
@@ -80313,6 +80438,21 @@
           "MarkusVolk/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "martravi/PMAP@master — PMAP-unix",
+        "url": "https://github.com/martravi/PMAP/tree/master/PMAP-unix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "martravi/PMAP",
+          "master",
+          "PMAP-unix"
         ]
       },
       {
@@ -128644,6 +128784,21 @@
         ]
       },
       {
+        "name": "VariableDeclared/PS2Recomp@fix/iop-call-budget — android",
+        "url": "https://github.com/VariableDeclared/PS2Recomp/tree/fix/iop-call-budget/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "VariableDeclared/PS2Recomp",
+          "fix/iop-call-budget",
+          "android"
+        ]
+      },
+      {
         "name": "vbreuibvso/jak-project@bot/update-controller-db — lsp",
         "url": "https://github.com/vbreuibvso/jak-project/tree/bot/update-controller-db/lsp",
         "keywords": [
@@ -132395,6 +132550,21 @@
           "Xeoneid/AthenaEnv",
           "v4-shadows",
           "native_module_template"
+        ]
+      },
+      {
+        "name": "XFreedy23/PMAP@master — PMAP-unix",
+        "url": "https://github.com/XFreedy23/PMAP/tree/master/PMAP-unix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "XFreedy23/PMAP",
+          "master",
+          "PMAP-unix"
         ]
       },
       {
