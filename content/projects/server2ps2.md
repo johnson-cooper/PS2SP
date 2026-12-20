@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-27T13:39:48Z'
   url: 'https://github.com/GorGylka/Server2PS2/releases/tag/3'
 activity:
-  lastSynchronized: '2026-12-19T22:12:28.407Z'
+  lastSynchronized: '2026-12-20T22:27:59.288Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7efc6625dc841f69b76a0fec765a3f14a46dd30747e210547cc6c85940239a72"
-    releasesEtag: W/"3932232395b36012bfe3d7aa99fe676d69792ae398f40f6a64462279e1024ee4"
+    repoEtag: W/"144a5374868aeadd06e79cbb0a39fafc457939870d9478376f37b7e1b93e7433"
+    releasesEtag: W/"24923219d5a617b300bb3bd7efeea1071c04163d433a4f6abdcffb764bf9a4d7"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/tag/v0.4
 activity:
-  lastSynchronized: '2026-12-19T22:12:26.632Z'
+  lastSynchronized: '2026-12-20T22:27:56.724Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d30d7470655ed94dc5c75b4a35852e1fcf4c83d47af593d05237c350927fccaf"
-    releasesEtag: W/"01795da473b84bcf82a79e0a8de12dda2f3ee0757aeb9cfd6f8942b9cee467be"
+    repoEtag: W/"d0b7ef4bc7bc9d78b2876d664c2602e3a0207aa62de991a0085a7dcecfeaef8a"
+    releasesEtag: W/"ec1aeaba2d022dbf33faf560bc8fe819d1bdaef8e98408dca80f436a397bac64"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

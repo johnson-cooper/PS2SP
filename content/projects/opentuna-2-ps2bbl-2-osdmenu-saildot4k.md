@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-06-11T20:11:26Z'
   url: 'https://github.com/saildot4k/OpenTuna_2_PS2BBL_2_OSDMenu/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T22:10:49.559Z'
+  lastSynchronized: '2026-12-20T22:26:09.591Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f1ea2fa6667edb8dd4da5f61119a70fb2c310b7a1344f916316465a9e1a01bda"
-    releasesEtag: W/"616bb15a1723baf0468b3d51c0f257beef44eec8b2a4e037508e315ae6db40e2"
+    repoEtag: W/"18eb2367ec4929b1c2476c2c82576d9715597f45541282e5ee4f7ab9d59c3edc"
+    releasesEtag: W/"17f6d8c23386711b5f99581be1361684939a8d455bfdf7546dd86bd651a43c90"
 discovery:
   method: 'fork-network:NathanNeurotic/FreeMcTuna'
   confidence: 95

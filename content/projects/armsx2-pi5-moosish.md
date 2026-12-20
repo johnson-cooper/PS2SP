@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-28T17:50:05Z'
   url: 'https://github.com/Moosish/ARMSX2-PI5/releases/tag/pi5-builds'
 activity:
-  lastSynchronized: '2026-12-19T22:09:37.158Z'
+  lastSynchronized: '2026-12-20T22:24:47.535Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6fc5dcab5da6c334b1f34d559bbe0fc5e17da7fc4f049243344c5d10cdd5ad8e"
-    releasesEtag: W/"eed42244f1ada0dbeb40cdef43501ac502aef1880f26adeba12306322f0b59c5"
+    repoEtag: W/"f2b6c7e60e0b653f703779fc585f0583f3b9ce447cdb2107555e8524475f3b92"
+    releasesEtag: W/"25f234801e3e0fef5126b6a3998a28fd15b7424f11f864fc4635cf96b3ca3a39"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 95

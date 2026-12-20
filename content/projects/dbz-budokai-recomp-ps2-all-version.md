@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Thomasdevweb/DBZ-budokai-recomp-ps2-all-version/releases/tag/v0.0.98
 activity:
-  lastSynchronized: '2026-12-19T22:09:55.166Z'
+  lastSynchronized: '2026-12-20T22:25:08.834Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"399361ee17f611f0e8c7e81de33f0dee45e0160508da15d31fc44a1f04656484"
-    releasesEtag: W/"0ca4e676ae6264f082ed5bd293b830f80d05b8fbf3d3c6f144ac25b32191a56e"
+    repoEtag: W/"0d805ebbd46e0e608a690e16e409e06546a3bbfe45653215b03b2347b2ac3290"
+    releasesEtag: W/"38576874a619a1c244e9eb2d5bc6ae8436227e22d3bb1072fdf62c9c639910a4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

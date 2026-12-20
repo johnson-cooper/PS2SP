@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-26T05:03:09Z'
   url: 'https://github.com/afeimod/ARMSX2-CN/releases/tag/Refresh-UI-CN-MOD1'
 activity:
-  lastSynchronized: '2026-12-19T22:09:31.364Z'
+  lastSynchronized: '2026-12-20T22:24:40.279Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6f8856a296a614a2c847bda42feb17aa139be93c8c7ab3d129a23e7214db3766"
-    releasesEtag: W/"4d0ed26bc646ad96b5162ca398cac4acbc577d3f9fffbd38e5ca8ea42f17a47e"
+    repoEtag: W/"d4f7ba76b1413cf2d4b3054f19cfc9d935912833fc1d754fee356251f1e28f6d"
+    releasesEtag: W/"eac25d25b6b9d19babde21d2eac268e42f4a0a8559eeb444fbe4d72540eb652b"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

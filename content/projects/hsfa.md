@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/Rickow/HSFA/releases/tag/v0.1.13'
 activity:
   lastChecked: '2026-11-01T23:54:36.997Z'
-  lastSynchronized: '2026-12-19T22:10:20.848Z'
+  lastSynchronized: '2026-12-20T22:25:37.322Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f674af0c3934f9f914642e74640fefeeaed889b00b45320a2678731bef7e31f7"
-    releasesEtag: W/"e734f92e3fb4f177bf4dbe937a8818eb5a1a1328b55fe76699e2ec103752cc21"
+    repoEtag: W/"ae5cb6eef8293944690bb867cc4192672cdb7f7d169394b6464c2ac2bb49ee0b"
+    releasesEtag: W/"9a61087497e0d58215449c8dfb62161872920b5de8b013794dd36f3c4050e221"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

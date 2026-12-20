@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-11-24T19:34:28Z'
   url: 'https://github.com/sly547/Open-PS2-Loader/releases/tag/2218_nbd_fix'
 activity:
-  lastSynchronized: '2026-12-19T22:10:47.705Z'
+  lastSynchronized: '2026-12-20T22:26:07.367Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"69700b007a2cba587f000ed769a3d471d6348e75e37bc76d448cd835284ed923"
-    releasesEtag: W/"68b06346bf25a718f1eac52dfd9af5d121d5de4d0672b036ae9d0ccf37752023"
+    repoEtag: W/"41465bd031e00425cd52294098cabab250ab9e0df049e651a9d5c89cc6066486"
+    releasesEtag: W/"ec1f8441bc8dd16588db1407f0e67bddc52746f080c95e617e729200aa6ffad7"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-15T00:42:18Z'
   url: 'https://github.com/shadwolf-labs/roadwarrior2050-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-19T22:12:25.134Z'
+  lastSynchronized: '2026-12-20T22:27:55.081Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7dfca82c28050714e33c2245b5cbf11066e52d5c779268f108c2b38d6fd392a"
-    releasesEtag: W/"8960d08079219c9b02d982b7a35c0b298469c6977e8e05b4f5e130ef93607c80"
+    repoEtag: W/"fa11a44c43399abb882ef310ca93f80ce10d774233daf470ce969ded021a9c6d"
+    releasesEtag: W/"12251263d740c407d00cc5be228eaefadcb44b050e491008f0e1303e68cb544c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

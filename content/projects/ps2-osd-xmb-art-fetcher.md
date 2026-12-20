@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-18T16:36:54Z'
   url: 'https://github.com/laurorual/PS2-OSD-XMB-Art-Fetcher/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-19T22:11:42.460Z'
+  lastSynchronized: '2026-12-20T22:27:08.130Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be3c3808c727599984f539a813f560f4439e0952d0dd6ca692a31ce0c7a7132f"
-    releasesEtag: W/"34634fa8a4612a348281e8b9dca01b11aca6117e1411a0dc59dcf577676bac6b"
+    repoEtag: W/"1be8ca550d4344b5d10187905876fc198b8c87800f81d3f4edd77a880ffd51d5"
+    releasesEtag: W/"a328c2107b0f957c1fb35df657a63f06c563d20639e00ebb63180a04a76c0e5e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

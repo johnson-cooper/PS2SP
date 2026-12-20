@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T22:10:51.221Z'
+  lastSynchronized: '2026-12-20T22:26:11.381Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1629127bebb04ebc24e5b51b96a1ea2c83930940eb590566eaeacb4c67996a94"
-    releasesEtag: '"caf87fb31229cb4298723ff9df0c32f6550ce64f667f86baa176658957deb673"'
+    repoEtag: W/"be89ab2ec606e78b3eb49c2a88988ad5ea9e95b9ee2ce5ab3185c2afddabc64c"
+    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
 discovery:
   method: 'fork-network:PS2-Widescreen/OPL-Widescreen-Cheats'
   confidence: 95

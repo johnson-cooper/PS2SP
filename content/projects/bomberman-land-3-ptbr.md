@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/gdavidss/bomberman-land-3-ptbr/releases/tag/v1.0'
 activity:
   lastChecked: '2026-11-16T22:31:39.705Z'
-  lastSynchronized: '2026-12-19T22:09:42.862Z'
+  lastSynchronized: '2026-12-20T22:24:54.031Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5b8042d81def4dd82c627d77f44861a414e1ad398408af88fe92eecf35919ed2"
-    releasesEtag: W/"324607011ad22b3a3d7be8817ff1f50c023689b4e2f272ecde97dd6fdb842af2"
+    repoEtag: W/"2711a6d99d4e5ea8e35d7bbc4efb7f6f2d19876440000e373b5f3de905ec2b95"
+    releasesEtag: W/"59528a3cb1bb260553fe51bacef1da0b1ce64ea5459e45ee1ea587a2d236ffb9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

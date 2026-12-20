@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/wakhidnh/PS2LLM/releases/tag/FirstRelease_1B_Model-Q8-22Layers-FullDim
 activity:
-  lastSynchronized: '2026-12-19T22:11:56.037Z'
+  lastSynchronized: '2026-12-20T22:27:23.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"abf03814ff51339571fb73e312571bf1578954149f0a2244e50716c37774abb1"
-    releasesEtag: W/"36f8b5c3589855c15b10d617624d1fcc8a5a14f9cdafe460b24ade799adc5d15"
+    repoEtag: W/"24727a9a00ac3174e189f958472eb4cca01a4831e490bfee27d83fdb108c3089"
+    releasesEtag: W/"c4aae8e88427e9e030c219ca1f69abdfe4ac93a2cf39d74c3f6d835c70a68deb"
 discovery:
   method: pending-recheck
   confidence: 100

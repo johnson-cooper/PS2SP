@@ -17,8 +17,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 397
-  forks: 170
+  stars: 398
+  forks: 171
   lastCommit: '2026-12-18T04:44:47Z'
 latestRelease:
   tag: latest
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-18T04:44:47Z'
   url: 'https://github.com/PCSX2/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T22:11:10.627Z'
+  lastSynchronized: '2026-12-20T22:26:32.452Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"95abd86cd78ccf529155de0f19f541ed827e1b98138dbcf2958d7c6411c5d9d4"
-    releasesEtag: W/"dba00efad34ae2eab9ab48aac8c098a7fd91e4efe197b49731e513522943a8ea"
+    repoEtag: W/"e1857e3fdf9e521ecbac8ba368fb1289b15c832b953fdfaca1a459b884b02b38"
+    releasesEtag: W/"f194f25f7d4fed40cd72fa50e41b7f62c166f3fadf517ffc46df2e455c0de61d"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

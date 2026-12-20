@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-11-23T02:34:55Z'
   url: 'https://github.com/MFDGaming/pcsx2-magicgate/releases/tag/v2.5.317'
 activity:
-  lastSynchronized: '2026-12-19T22:11:03.846Z'
+  lastSynchronized: '2026-12-20T22:26:24.910Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"028200e024306ad11c93e4c4a6d42b0dabc8882c25cebfb1da656cf3b1fb0f00"
-    releasesEtag: W/"8c93246602751757d50bac627407ffd032ebe3d22fcd6bfa36d922f690317ece"
+    repoEtag: W/"9b138ee6e5286cf87238a71398e9aa2072b5b487f8dc3af74f93bebb22886724"
+    releasesEtag: W/"1406d948b396e5b2246f13c10ea0a1bce3dea4557a012423ba7a001f4e25d3c2"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

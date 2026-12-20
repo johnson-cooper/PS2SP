@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T22:10:12.971Z'
+  lastSynchronized: '2026-12-20T22:25:28.740Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6ca39aaed16f0a2ed5b54e69a9ffe45b5ae6b6590269f33fe7ef8e5a75ab0cf"
-    releasesEtag: '"caf87fb31229cb4298723ff9df0c32f6550ce64f667f86baa176658957deb673"'
+    repoEtag: W/"05f04cedf38b59e2841769ceeae0ee6259ebfbc5e24fe04fb62c541fe418fe9d"
+    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

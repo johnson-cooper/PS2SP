@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-18T22:17:04Z'
   url: 'https://github.com/XMTLXY/PCSX2-for-Windows-7/releases/tag/v2.9.241-win7'
 activity:
-  lastSynchronized: '2026-12-19T22:10:59.029Z'
+  lastSynchronized: '2026-12-20T22:26:19.866Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4bd505a40d9f3389b9c8b2fced9b517c43b190bb56a042e0833f36534d48a8e6"
-    releasesEtag: W/"6d7e7e248eaf53651a7da2029c9b217bf778bde2dbd439562e5c367a3838b940"
+    repoEtag: W/"081b9c7589bfbd0d90f3908418bbd7ccb1363b1ea694b1b9cf6b13533ed73222"
+    releasesEtag: W/"f8c86bcf8dbf3cf7cc1ed874dcf2196a66125343d3d63489f04a3bad90e3deea"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

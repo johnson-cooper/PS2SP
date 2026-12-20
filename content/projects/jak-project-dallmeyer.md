@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-08-19T05:40:36Z'
   url: 'https://github.com/dallmeyer/jak-project/releases/tag/pay2play'
 activity:
-  lastSynchronized: '2026-12-19T22:10:24.483Z'
+  lastSynchronized: '2026-12-20T22:25:41.397Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba202885cd192eb8894ca976727a097512285e7ee8c1ddb4657312e7aee152f5"
-    releasesEtag: W/"16f5448ffee70d90eb67e79202ca1c4101dc58fa6525bf24506d7f4ef68d9493"
+    repoEtag: W/"4ab89adb52ab7e24dab19e2334137b31600ca754786299576352141b0f5a7859"
+    releasesEtag: W/"d12c91de716ef49e504747864da46c3ae237ff1041f4e6e098c9c5b609aef0e0"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

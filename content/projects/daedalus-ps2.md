@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-21T01:30:35Z'
   url: 'https://github.com/eclipsebladestudioficial/NaedalusX64/releases/tag/v1.6'
 activity:
-  lastSynchronized: '2026-12-19T22:09:54.672Z'
+  lastSynchronized: '2026-12-20T22:25:08.211Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78681988401fa5a7882e1c30702a77b6176d035f031432d37a5264bc168578e2"
-    releasesEtag: W/"0f2dbf5ff4652eec0e39a6dd3590e8dc1694c44f4060a7cf44bea4d0160b6c66"
+    repoEtag: W/"a2659f1766a3727ae51cae11bfee1f990c43d81c14f13901d52334c1b9f9e8e5"
+    releasesEtag: W/"0697a747cac766341da7c862256457a49014e20cb2eb7dd89ac66ecf9b11beb2"
 discovery:
   method: pending-recheck
   confidence: 95

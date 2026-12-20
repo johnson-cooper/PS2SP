@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-09T14:41:56Z'
   url: 'https://github.com/ANNIX-AMMU/ANNUMSX2/releases/tag/v0.1.2beta6'
 activity:
-  lastSynchronized: '2026-12-19T22:09:30.577Z'
+  lastSynchronized: '2026-12-20T22:24:39.284Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fd4e0cdbdc75d14d92dfc8eaef282b6156371ff2d9f0a9af8fc414b48dad17c"
-    releasesEtag: W/"d33d305d23344f0b68b6715464dc4ae1817ccc425f8ceaaa5383dd7714752139"
+    repoEtag: W/"b2b63a34144196cc002e02e1adf47f4a2e01b6819d08745a0211ce551eb28c2e"
+    releasesEtag: W/"8d7b5d9222dd5ec4a6f5b31e64f8fe5f51e514cb76c1e56661896a6246f3badd"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

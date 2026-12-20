@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T22:12:39.475Z'
+  lastSynchronized: '2026-12-20T22:28:11.076Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7fe5ae7c2e8ed5f1c12743c9a1fe941d71904b0a753122f96a50e427d2501f97"
-    releasesEtag: '"caf87fb31229cb4298723ff9df0c32f6550ce64f667f86baa176658957deb673"'
+    repoEtag: W/"2d119f6347d24c7f264561fce04b9bf79a822d53d439cc115d3527d33845409e"
+    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

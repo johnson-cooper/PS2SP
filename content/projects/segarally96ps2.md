@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-20T15:41:02Z'
   url: 'https://github.com/Migcar69/segarally96ps2/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-20T18:50:41.669Z'
+  lastSynchronized: '2026-12-20T22:27:58.787Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"dcf5e1de41a45ae0f194faa3be8f0f66487092cb5d6b3c2ef18a3616b9abf1da"
+    releasesEtag: W/"8ebd6886d2788fb4c0aeddc40cdd022d205d5fecaad942fc583b0e1c2e6e7ca5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
