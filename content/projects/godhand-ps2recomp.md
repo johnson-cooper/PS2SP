@@ -1,0 +1,49 @@
+---
+name: GodHand-PS2Recomp
+slug: godhand-ps2recomp
+summary: >-
+  Experimental Windows x64 recompilation of God Hand (SLUS_215.03) using
+  PS2-ELFRecomp.
+categories:
+  - preservation
+  - development
+tags:
+  - auto-discovered
+features: []
+authors: []
+license: GPL-3.0
+homepage: null
+source:
+  provider: github
+  repository: PotatoRecomp/GodHand-PS2Recomp
+  repositoryId: '1497490969'
+repository:
+  archived: false
+  defaultBranch: main
+  stars: 0
+  forks: 0
+  lastCommit: '2026-12-20T00:30:20Z'
+latestRelease:
+  tag: v1.0.0
+  name: God Hand PS2 Recomp v1.0.0 (Android & PC)
+  publishedAt: '2026-12-19T23:38:00Z'
+  url: 'https://github.com/PotatoRecomp/GodHand-PS2Recomp/releases/tag/v1.0.0'
+activity:
+  lastSynchronized: '2026-12-20T01:27:27.316Z'
+automation:
+  sync: true
+discovery:
+  method: 'incremental:ps2 in:name,description'
+  confidence: 100
+  evidence:
+    - repository description explicitly identifies PS2
+    - README explicitly mentions PlayStation 2
+    - published GitHub release present
+    - release metadata identifies PS2
+  maturity: released-active
+verified: false
+featured: false
+hidden: false
+---
+
+Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
