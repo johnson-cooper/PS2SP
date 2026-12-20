@@ -556,20 +556,21 @@
           "1495718847",
           "1436465923",
           "1496693499",
-          "1495664159"
+          "1495664159",
+          "1504086809"
         ],
-        "lastScannedAt": "2026-12-20T07:06:41.347Z"
+        "lastScannedAt": "2026-12-20T13:48:04.106Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-20T07:06:41.347Z",
-    "finishedAt": "2026-12-20T07:08:40.858Z",
+    "startedAt": "2026-12-20T13:48:04.106Z",
+    "finishedAt": "2026-12-20T13:50:01.686Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 4,
-    "queued": 2,
-    "ignored": 147,
+    "published": 8,
+    "queued": 0,
+    "ignored": 141,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9104,7 +9105,12 @@
       "joseph-digiovanni/ps2eeas",
       "bruder-grimm/re4_psp",
       "matcxz/riptopl",
-      "xtigxigxidtxgx-tech/tyra"
+      "xtigxigxidtxgx-tech/tyra",
+      "shipulink/malisx2",
+      "akiraxleb/opc2-api",
+      "projectopso/ps2-servers-f",
+      "minez400/rustedps2",
+      "nathanneurotic/caintroller"
     ]
   }
 }
