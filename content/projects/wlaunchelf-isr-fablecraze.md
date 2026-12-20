@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-12-12T23:30:13Z'
   url: 'https://github.com/FableCraze/wLaunchELF_ISR/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-18T06:40:01.132Z'
+  lastSynchronized: '2026-12-20T06:23:15.034Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be0ad181747f173e86ea58950b8da3a4096df4c8e99d4770ccde6cbe636df9c1"
-    releasesEtag: W/"298f877d55aa031a93aaff5def4d30bff18ec121d54ba5dfa12a472b258b98a0"
+    repoEtag: W/"354c4dde57a01f06f354c986e54f00fb9aa170be9724cfc06c03e5a5545f53b6"
+    releasesEtag: W/"0dddcaee1f54ae871a386ef1e1bc4279f83094501fc390c2f21fa4d6f59e3cfd"
 discovery:
   method: 'fork-network:israpps/wLaunchELF_ISR'
   confidence: 100

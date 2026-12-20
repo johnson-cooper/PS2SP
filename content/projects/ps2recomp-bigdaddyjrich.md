@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 3
   forks: 0
   lastCommit: '2026-11-21T03:28:05Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:39:02.426Z'
+  lastSynchronized: '2026-12-20T06:22:25.747Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"052f5a62e93cb04a71e79cada9afd7937c18e51e10aade52fd00b71b71a707c2"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"494820e93643c9de7fdb60df13f3a413338668faeacf0849506ea5c8b17fc142"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

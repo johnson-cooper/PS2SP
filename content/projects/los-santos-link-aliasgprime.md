@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-09T22:24:39Z'
   url: 'https://github.com/AliasGprime/GTA-PS-2-DualScreen/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-18T06:37:26.517Z'
+  lastSynchronized: '2026-12-20T06:20:59.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f0cc8bbe48faff7ae44c8e005a05a023acdc0a1219e69e7b8bcef041fafb73d4"
-    releasesEtag: W/"4e2b9028d0863b055381ca28a022b3c5cbec46bb1d02ea14c418faa6a05ed992"
+    repoEtag: W/"1403eff0f137d9e4790f648c572a7e4a1ec332d179ef3ab77afa927df8fce8d7"
+    releasesEtag: W/"0e07b44d35dd51ecfd4c2cd6be3378eb8d023a6d77f6983c3f15cd69d4d0b046"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

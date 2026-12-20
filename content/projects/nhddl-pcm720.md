@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-04-05T15:50:56Z'
   url: 'https://github.com/pcm720/nhddl/releases/tag/v1.2.2'
 activity:
-  lastSynchronized: '2026-12-18T06:37:38.318Z'
+  lastSynchronized: '2026-12-20T06:21:10.359Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0dfb8b5c788613ad3b2a0f7bca208e035456e65abb46bdbc0bae8933bf7da3ec"
-    releasesEtag: W/"852e5970acfa047d344affcb6559e2e4c553e08743e9e8dd5b5661eb90d88279"
+    repoEtag: W/"206120376383d4d618a148ba85fa0c0267f2d4defd4c2b55b316310f772a994a"
+    releasesEtag: W/"d94edccb647a70b8303b8b377c116c83fd11b04bed44ec5587983a112ed9ab2e"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

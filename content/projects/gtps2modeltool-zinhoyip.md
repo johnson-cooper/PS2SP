@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:36:58.666Z'
+  lastSynchronized: '2026-12-20T06:20:35.718Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b44a94301281328957204931a60f7550c598f9748103aba6e36a0ad1c4f1d831"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"983aa2bfe8df96ff845f58e87580cb4d22610cebaa84a069fb57106063d8a012"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:Nenkai/GTPS2ModelTool'
   confidence: 95

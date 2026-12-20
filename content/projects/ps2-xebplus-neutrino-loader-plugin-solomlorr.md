@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:38:51.716Z'
+  lastSynchronized: '2026-12-20T06:22:15.746Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f4fe3169f130b978d3c499395eaa3fc17ac5a0a52012d2177b00ff2c85eecf58"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"2e5bc02879c10447362269d5ed97d15ca33ae531480f183b95c4dff02ab99a50"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:sync-on-luma/xebplus-neutrino-loader-plugin'
   confidence: 100

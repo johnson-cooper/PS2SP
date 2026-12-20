@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-18T02:06:49Z'
+  lastCommit: '2026-12-20T04:26:00Z'
 latestRelease:
   tag: v0.1.0-unstable.1
   name: DutyFree2000 0.1.0-unstable.1
-  publishedAt: '2026-12-18T02:06:50Z'
+  publishedAt: '2026-12-20T04:26:01Z'
   url: 'https://github.com/MoAttic/DutyFree2000/releases/tag/v0.1.0-unstable.1'
 activity:
-  lastSynchronized: '2026-12-18T06:36:44.318Z'
+  lastSynchronized: '2026-12-20T06:20:21.626Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"10a623760741b4a1911548ffc2412e47667f9b85420f1747ceb61ea3429ffed3"
-    releasesEtag: W/"ac297f6c7bae776ddf237d422464ec48d0d26147a3c1db232b6277a21b19fc29"
+    repoEtag: W/"42f6c0a0c7b2693d1fe8ded356e04e0e208f425e26c9056f5eee57b3f440d434"
+    releasesEtag: W/"0ddb3354cece3bcebb64e4072cb062cfc3ead109e7d0fbd237309d9f3616e52e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-28T00:01:04Z'
   url: 'https://github.com/amxcs/OpenGate/releases/tag/v2.0'
 activity:
-  lastSynchronized: '2026-12-18T06:37:50.704Z'
+  lastSynchronized: '2026-12-20T06:21:22.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"33b5235c1e9a84923d22ed7946e191fa2701fa21b765f68809794100109878ae"
-    releasesEtag: W/"5dcacf2977f41cc4fdf393b58b34a55ce9d5631b25bd078aa98da46824978147"
+    repoEtag: W/"1ea13a03572ee1e01b9f3fae0dbd4c8a72b822ea81c0b5a43216d4f39477cbe6"
+    releasesEtag: W/"36b6ffcae2ab7b52e9d82f05b805babbb30d7aa913dad08dfd0a9a2486360ee4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

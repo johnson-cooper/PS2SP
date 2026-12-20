@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-12T22:41:40Z'
   url: 'https://github.com/Daniel-Leite-hub/ArTonelico_PTBR/releases/tag/v0.9.1-beta'
 activity:
-  lastSynchronized: '2026-12-18T06:36:22.762Z'
+  lastSynchronized: '2026-12-20T06:20:00.978Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b64e4d4c7c414cef386a83d0c8eb267266ef6a4fba69a380f38ad6ede04fb1c7"
-    releasesEtag: W/"043c68bc6d5302f97cb83d5532ba8652948b2044b413765bfb404ae564be1850"
+    repoEtag: W/"d7aee73d7a06054ef8d8b954e0e414c38cf71b0f00a4084067bb64004cc0fc7f"
+    releasesEtag: W/"8f669fd86bb4e651ebf3560b59a9bf63f36e898c65d61b3e49262945b09272e1"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

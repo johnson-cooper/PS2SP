@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-23T18:53:56Z'
   url: 'https://github.com/portretrogames/tekker3portps2/releases/tag/V60'
 activity:
-  lastSynchronized: '2026-12-18T06:39:52.705Z'
+  lastSynchronized: '2026-12-20T06:23:07.398Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"415d5ef76bcdee986c9020d0719c02aef306a8c200a20b8efe1fa79aec5d2d05"
-    releasesEtag: W/"f554e7ef2750a3c389803639d92d94d8d3cf4f18d1ad3532d6679d22b2ed8a46"
+    repoEtag: W/"c0158d9ab6fff265583a4023a60231cf76dc48ddf86ac42d13d6a3362cf1d1c3"
+    releasesEtag: W/"d48f6e06c77f3119a4277d68837f889a2d0c2d80d468bfbd4713b29be5f649bf"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

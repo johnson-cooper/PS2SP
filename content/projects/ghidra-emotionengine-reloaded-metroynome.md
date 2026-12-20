@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/Metroynome/ghidra-emotionengine-reloaded/releases/tag/v2.1.39-vu.1
 activity:
-  lastSynchronized: '2026-12-18T06:36:54.319Z'
+  lastSynchronized: '2026-12-20T06:20:31.256Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28f5f6e763e9eae6a320e508aefa393944e64096b1bc195179a0ad7b0a10f11d"
-    releasesEtag: W/"35a90719e8c5bb299614fd9758405bcfb4d5b632bf4b0307902b60d13d432a1b"
+    repoEtag: W/"40552497e08e5f925296601d04e2b2d6f2f6a57782ba3d0faa47ceb0ca9bcf82"
+    releasesEtag: W/"38ea7316bc1ecbe953f3748a4fc0aeaaac52cb1eb95e4959762010eba30abadf"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

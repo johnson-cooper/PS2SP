@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2018-05-29T06:28:03Z'
   url: 'https://github.com/afedchin/libsmb2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-18T06:37:15.362Z'
+  lastSynchronized: '2026-12-20T06:20:50.619Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"797da44a9a57ef1fe9009f78a9b89bd11040f1df80152d9500170fa50f4ecc5a"
-    releasesEtag: W/"b2e093d9d7b23ded00c1d4421deef38acb6519040143997720dcb34696a58818"
+    repoEtag: W/"a57a1d4b2877146f5c46939f239db3f1529abb163e0a96cdb0242313b44399ca"
+    releasesEtag: W/"c5c5d11acd3f16f7ea99a9c5ac230d510fe8bb9a4234ef0459804385eeedf256"
 discovery:
   method: 'fork-network:sahlberg/libsmb2'
   confidence: 95

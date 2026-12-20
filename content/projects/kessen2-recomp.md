@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 9
+  stars: 10
   forks: 0
   lastCommit: '2026-12-13T22:01:27Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-13T22:05:06Z'
   url: 'https://github.com/nacholuver1/Kessen2-Recomp/releases/tag/v1.0.3'
 activity:
-  lastSynchronized: '2026-12-18T06:37:13.121Z'
+  lastSynchronized: '2026-12-20T06:20:48.535Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ecc7c54dd3fd8a7302b6540e5e6c82d73c5e19276377b742e18d78a6079308e4"
-    releasesEtag: W/"9b6b0125328a29d486f786b743b5511b70fd641624336d1d8da390ad07208b4e"
+    repoEtag: W/"f51e56ed14655ee8e9679fca64966956870ff889eb2046f5330b9a2607a05bbc"
+    releasesEtag: W/"d358de84690812cf874ef7d7309abdca8dbfea64e814a0b51865c2f73541e970"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

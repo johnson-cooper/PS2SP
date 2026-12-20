@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-13T01:04:44Z'
   url: 'https://github.com/awtomi/HotPursuit2PC/releases/tag/v0.5.10'
 activity:
-  lastSynchronized: '2026-12-18T06:37:02.247Z'
+  lastSynchronized: '2026-12-20T06:20:38.718Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"325453b42ac13e4a0b4a915ba778258c67a62481bd73e22f1f49bc479c3063d9"
-    releasesEtag: W/"51f9622f1bb8771b3692d567a3c3f6f8960c44e94498735abf82b0086e11425c"
+    repoEtag: W/"f236575e341544e0a0459dfa0b280b50b5228f52a58ec28c1a2cb1f9321a5448"
+    releasesEtag: W/"81e74d251827b6a7a74c18b3d96de9846e874836eb07eb151130d9c289fb9c51"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

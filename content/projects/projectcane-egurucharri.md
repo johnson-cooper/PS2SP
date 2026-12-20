@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:38:30.409Z'
+  lastSynchronized: '2026-12-20T06:21:56.855Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6affa6cbfdc64bf2d2e8161801275d8bae9b10b01af9763fe69e5f25968ecc3"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"15b86a3e4012ee972453e59557b5195e68acb1f6fb10f9dcc7130fade31fc713"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:theclub654/ProjectCane'
   confidence: 95

@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-17T20:19:51Z'
+  lastCommit: '2026-12-19T14:57:35Z'
 latestRelease:
-  tag: v0.1.9
-  name: Tokyo Xtreme Racer Drift Recomp v0.1.9
-  publishedAt: '2026-12-17T20:19:52Z'
-  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-drift/releases/tag/v0.1.9'
+  tag: v0.1.13
+  name: Tokyo Xtreme Racer Drift Recomp v0.1.13
+  publishedAt: '2026-12-19T14:57:35Z'
+  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-drift/releases/tag/v0.1.13'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
-  lastSynchronized: '2026-12-18T06:39:53.810Z'
+  lastSynchronized: '2026-12-20T06:23:08.418Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b98db21a80765e5d72bde1965aad2a3bcdaf49badbf19a1453b81ac14832adc"
-    releasesEtag: W/"94e9cc2134dbf902b0d85a7fea9e7fd15caa75b320aa107bb0ab063910961713"
+    repoEtag: W/"e0c4482f99a636b4942b9c47b1bab9adb1a8f62d0cb1310461659021b91864b6"
+    releasesEtag: W/"eb678df066a96f9dfd43a7b926c45b5491fc68d650477b67a5f96b0ca582d0d6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

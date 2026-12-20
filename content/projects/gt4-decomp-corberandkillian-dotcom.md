@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:36:57.082Z'
+  lastSynchronized: '2026-12-20T06:20:33.935Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c10093f16c011cb58cea1a45d8c9994f1a3667b30962c36243e5b79336df3548"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"ccdf2166a9a3e96fbceec7e2aae3832398ec0c52b7d9c67be8ff422ebc2e548d"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:gustavocanepa/gt4-decomp'
   confidence: 100

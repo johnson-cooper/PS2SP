@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 38
+  stars: 39
   forks: 3
   lastCommit: '2026-12-16T00:51:12Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp/releases/tag/v0.9.6
 activity:
-  lastSynchronized: '2026-12-18T06:39:50.330Z'
+  lastSynchronized: '2026-12-20T06:23:05.195Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6e06740c5b23e90e8265711ce4e0709ecf688c930a119aadde3315c66c183bc"
-    releasesEtag: W/"ca790ad79cfa37cfe19668cb9c60287c42c7b3b275814908f433657a360637d0"
+    repoEtag: W/"97cedd02115d9d6af72524867df4d14b5a60f2c8d1f3d1697db2ab73a2209dc1"
+    releasesEtag: W/"429511bed51ff0d9596f701847777415a97657c3a9510c65be6776bac6c4fd33"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 84
+  stars: 87
   forks: 2
   lastCommit: '2026-12-10T00:44:37Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-10T00:44:58Z'
   url: 'https://github.com/TheRealAfsan/Shinobi-PS2-Recomp/releases/tag/v0.8.1'
 activity:
-  lastSynchronized: '2026-12-18T06:39:43.886Z'
+  lastSynchronized: '2026-12-20T06:22:59.438Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e1e5f71c803e82fb3baa2db7bcb5a44ff0bec307ba7faf55a518d04388be9794"
-    releasesEtag: W/"3e3d682c8e9000e84f01485d2f56991923af55a7cffecf6a4bff788c47a15757"
+    repoEtag: W/"f77c2339a64c78678a39668dfb3be9e27503548de8524ebd96a44d937f1ec7ac"
+    releasesEtag: W/"ab1a091306ee5c5c851f1efe3b40dfc71215ddfc3b59c9edbfe6517e27627663"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

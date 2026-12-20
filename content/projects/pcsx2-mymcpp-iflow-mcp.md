@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T06:38:05.762Z'
+  lastSynchronized: '2026-12-20T06:21:35.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1153918100d3800e957da079e5625451429d334cb37e181419f2c4ad517d13bb"
-    releasesEtag: '"2aa3ec0829a76e4e99cd470e72ef0fa4902b0d432d112fff9c857316639ed6e7"'
+    repoEtag: W/"6fc9bc8ff0a25084920b91b971cd975c58fffcb35ad17fed4b1951ffa6d1ccb0"
+    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
 discovery:
   method: 'fork-network:PCSX2/myMCpp'
   confidence: 100

@@ -19,18 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-26T17:39:28Z'
+  lastCommit: '2026-12-16T02:52:27Z'
 latestRelease:
-  tag: v1.0
-  name: v1.0 — Tradução completa
-  publishedAt: '2026-11-26T15:33:27Z'
-  url: 'https://github.com/dhverso/xenosaga-3-ps2-ptbr/releases/tag/v1.0'
+  tag: v1.4.4
+  name: Xenosaga Episode III — Tradução PT-BR v1.4.4
+  publishedAt: '2026-12-16T02:52:28Z'
+  url: 'https://github.com/dhverso/xenosaga-3-ps2-ptbr/releases/tag/v1.4.4'
 activity:
-  lastSynchronized: '2026-11-26T22:35:59.439Z'
+  lastSynchronized: '2026-12-20T06:23:16.674Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"c431114d85a6130417d4cb51b3b190397da3921fe2ac70e5ceb683ecf1947709"
+    releasesEtag: W/"338052abb775554bbbca7bcd052e7b0b02e6830e18191c501f7d036b9188ffeb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

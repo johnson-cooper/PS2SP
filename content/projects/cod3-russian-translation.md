@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/alekszverr-jpg/cod3-russian-translation/releases/tag/v1.0'
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-12-18T06:36:33.007Z'
+  lastSynchronized: '2026-12-20T06:20:10.705Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"59005f9a04fbba373664759406289bbc34011de0554c7c84926c9dc8fc3c206e"
-    releasesEtag: W/"4507537d25bfd0fc8bcce3b677fa05b21a7e918a14b4dce5a072e6b221ea5380"
+    repoEtag: W/"89843f79196b785ef3c6df1b27cb7e11c31c32f0a179b93dcc3be21a8ec0cfe0"
+    releasesEtag: W/"6a753765e2680aca717f51613cc603048b181ca968ef55ea9f34393f520c0898"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
