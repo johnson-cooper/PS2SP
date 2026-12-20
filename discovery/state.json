@@ -559,18 +559,18 @@
           "1495664159",
           "1504086809"
         ],
-        "lastScannedAt": "2026-12-20T13:48:04.106Z"
+        "lastScannedAt": "2026-12-20T18:50:41.669Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-20T13:48:04.106Z",
-    "finishedAt": "2026-12-20T13:50:01.686Z",
+    "startedAt": "2026-12-20T18:50:41.669Z",
+    "finishedAt": "2026-12-20T18:52:44.020Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 8,
-    "queued": 0,
-    "ignored": 141,
+    "published": 9,
+    "queued": 1,
+    "ignored": 136,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9110,7 +9110,14 @@
       "akiraxleb/opc2-api",
       "projectopso/ps2-servers-f",
       "minez400/rustedps2",
-      "nathanneurotic/caintroller"
+      "nathanneurotic/caintroller",
+      "quietlyhazy/god-hand-rearmed",
+      "quietlyhazy/ico-pc",
+      "adsprojetos/mkds-ps2",
+      "work5lov/n2khl",
+      "sirrp/ps2recomp",
+      "slackjaw1431/tales-of-the-abyss-rebirth-pc",
+      "second-save/zwei-ps2-en"
     ]
   }
 }

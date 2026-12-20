@@ -1,0 +1,16 @@
+{
+  "repository": "MarkusMcNugen/PS2Web",
+  "repositoryId": "1495601970",
+  "url": "https://github.com/MarkusMcNugen/PS2Web",
+  "description": "PlayStation 2 games in a browser tab: an EmulatorJS core built from PCSX2 v2.8.2 for WebAssembly.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-20T18:50:41.669Z",
+  "checkedAt": "2026-12-20T18:50:41.669Z"
+}
