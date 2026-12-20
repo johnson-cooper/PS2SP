@@ -13,7 +13,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/thebabyhippo303/eye-of-providence'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-19T19:08:59Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.8
+  name: Eye of Providence v0.1.8
+  publishedAt: '2026-12-19T19:13:57Z'
+  url: 'https://github.com/thebabyhippo303/eye-of-providence/releases/tag/v0.1.8'
 activity:
   lastChecked: '2026-12-18T14:25:32.810Z'
+  lastSynchronized: '2026-12-20T00:58:53.006Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"434c4512c67a37095ff0b6279ed38383a0743c52cb2a4d366eb8d6ed25575b36"
+    releasesEtag: W/"614be6f8d6e2f7b2b0e6db34baadec2cfdbd3995861c9e06ab273ac0d3480e91"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

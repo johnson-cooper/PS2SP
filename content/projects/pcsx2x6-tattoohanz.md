@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:38:54.210Z'
+  lastSynchronized: '2026-12-20T01:00:15.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"34f3f7eafa1712add8c15cc418986e988e0545cddc608cc44e97e14cf3eaa85a"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"8d3601067940600ef212fe1bce8d289464f7eb77b3cbdacf40341e577e2c20db"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

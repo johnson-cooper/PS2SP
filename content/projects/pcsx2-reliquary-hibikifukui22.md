@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:38:48.750Z'
+  lastSynchronized: '2026-12-20T01:00:09.942Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"177ffd1d9b0a48552e79b42f3697d007fa6d760fe817d4a99cf9c9705e6f6931"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"807af2e10bbbbfd10a2ed86e1f7160654624bb328ec726bdf6df5f53a5ca056d"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:SlimDread/pcsx2-reliquary'
   confidence: 100

@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-17T18:08:42Z'
+  lastCommit: '2026-12-19T18:07:44Z'
 latestRelease:
   tag: v0.1.0
   name: 'Ben 10: Protetor da Terra para PC 0.1.0'
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/tioitachinho/ben10-protetor-da-terra/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-12-17T16:57:04.248Z'
-  lastSynchronized: '2026-12-18T00:37:24.434Z'
+  lastSynchronized: '2026-12-20T00:58:35.419Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"35591d1f8769cf673b6be5619b8fbaeb0a1b6facff26d6ce0b7d8fda03f00b7c"
-    releasesEtag: W/"3b3280ddf4d666bdcbf56eb8655fc74f745f6ae968ab470eb1b7f481c526902b"
+    repoEtag: W/"bb7e1125d4d772c3ba957dcfa4b2fb6907780c46338445d5bf5c01d62870c5c2"
+    releasesEtag: W/"85477eac1f1664ef7f11158dbb11f19b8ccb1315af417a7954b54245ede7d589"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

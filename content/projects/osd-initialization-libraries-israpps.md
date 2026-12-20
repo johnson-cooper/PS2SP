@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:38:35.878Z'
+  lastSynchronized: '2026-12-20T00:59:56.499Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cbb49ee14e17ac04143af775f46d309b3c4b6aec301b644613e8c3207b314bb4"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"2167679aeffb5d5d7280ad6d06bce7dc2b76d6628982595395976083019b0db5"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:ps2homebrew/OSD-Initialization-Libraries'
   confidence: 95

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-08-09T23:24:01Z'
   url: 'https://github.com/gomgo-github/OPL-lang-gal/releases/tag/Releases'
 activity:
-  lastSynchronized: '2026-12-18T00:38:32.709Z'
+  lastSynchronized: '2026-12-20T00:59:51.648Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"86f2e5da8fe9e26f5d879b338c41f96d7eae6b5f682229b83a97e40505bb3d9d"
-    releasesEtag: W/"2edf165c17f0685fb4868726161e20bed49140a00a7343ff3ca6dcd3f59e2d70"
+    repoEtag: W/"1089af8cdde9878ffa1d1ec59b0628cdb15f9623b1436cba1cf0db08ed38f605"
+    releasesEtag: W/"a0ae5b16d7c894a9d42a88574b1cd1929bdc24a3f58e104cdd70ed88be06239e"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader-lang'
   confidence: 95

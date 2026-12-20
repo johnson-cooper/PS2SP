@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:37:48.592Z'
+  lastSynchronized: '2026-12-20T00:59:04.461Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d7639cf487a938fc97df68d42f28abc893a3d839e9ab8a38167dd24a9137082"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"583012b34b9ad9de37e4b64b11a25ae92e1706d62ecbf1baa1dc516540611bc1"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:batinium/gta-sa-ps2-recompiled'
   confidence: 100

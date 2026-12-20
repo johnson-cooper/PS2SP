@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-13T21:26:10Z'
   url: 'https://github.com/Slopinator99/NX-Mali/releases/tag/beta-1'
 activity:
-  lastSynchronized: '2026-12-18T00:38:19.451Z'
+  lastSynchronized: '2026-12-20T00:59:37.448Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2bec8f25c0a875fc19875ff191f0b2081b9a25592970003024050a57e86ba483"
-    releasesEtag: W/"b91d41c40b1a98631275d9923bde55c16240b4dfa0c8b924b3f382540132fdad"
+    repoEtag: W/"1543a3caa756906334b70998be49f8461e88fbf23fcd168caff932c4b0d6e154"
+    releasesEtag: W/"e440101c60862d9f2af9fc678565033a98dea2bbada036f5184c27b9fba93390"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

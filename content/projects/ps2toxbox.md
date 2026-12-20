@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-24T05:14:16Z'
   url: 'https://github.com/riantosee/ps2toxbox/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-18T00:39:53.040Z'
+  lastSynchronized: '2026-12-20T01:01:19.390Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"957b19d88e8385b6a7e86cfaa6a2ac363b1a7fbd82a2fe453aca2a22ae9c2a88"
-    releasesEtag: W/"ebf6c6beb11e5a3a5a1b1b10bba5171f311b27db7fe272523505409b835edc29"
+    repoEtag: W/"107acf2e5435250291c0480bdcccef137c4a45146ac913b242188ce1ff3846cb"
+    releasesEtag: W/"9c2c032ffa272b4ce501cbcbfdb6967c3692232608fd4b96ed564ea73d8c4e50"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

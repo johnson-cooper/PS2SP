@@ -25,22 +25,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 649
-  forks: 28
-  lastCommit: '2026-12-17T16:00:39Z'
+  stars: 652
+  forks: 29
+  lastCommit: '2026-12-19T07:50:38Z'
 latestRelease:
-  tag: v0.12.5
-  name: v0.12.5
-  publishedAt: '2026-12-15T12:28:59Z'
-  url: 'https://github.com/nathanialf/ico-pc/releases/tag/v0.12.5'
+  tag: v0.12.6
+  name: v0.12.6
+  publishedAt: '2026-12-19T07:49:18Z'
+  url: 'https://github.com/nathanialf/ico-pc/releases/tag/v0.12.6'
 activity:
   lastChecked: '2026-10-06T21:53:56.790Z'
-  lastSynchronized: '2026-12-18T00:37:50.413Z'
+  lastSynchronized: '2026-12-20T00:59:06.353Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"49a40e210ade2825e9409e1f94a8a969471a449887822229913a60db63287837"
-    releasesEtag: W/"4c168dc3f3105a9508445aa2efc4b3735b3246ba2c16d22722e565b95bab7777"
+    repoEtag: W/"595267614a73a0786b070763f18c91e5d0bebe6254ab2bca5c837dff46977c6d"
+    releasesEtag: W/"e60ec04eea7cc19210ef9fe8a4d61d03aeb09ff2b1cc4f6c94cc8e85872de394"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

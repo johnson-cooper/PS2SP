@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:38:29.693Z'
+  lastSynchronized: '2026-12-20T00:59:48.662Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"628fa89da13db6da3f119b57ed5cbb52d6c258677afb7d8769a291caffa2d0cc"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"7f5cde825b9078e47023dff2b36a7a28c1243d4b67c36b42ce74bda74e914436"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:grimdoomer/Open-PS2-Loader'
   confidence: 100

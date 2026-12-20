@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T00:39:07.697Z'
+  lastSynchronized: '2026-12-20T01:00:32.255Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9f516b7a203879a7670ec0a12e8172369eb1f10726798b83f140c61aeb28b3ca"
-    releasesEtag: '"67da3445d066b2544757f2b57ef770acb091c2d78cbbe511ccaf3174e8f59393"'
+    repoEtag: W/"4fae138e481c59aa11eddcf81b7113b1181e05466c0193822742cab30e7cfa44"
+    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
 discovery:
   method: 'fork-network:8bitDream/Play-'
   confidence: 100

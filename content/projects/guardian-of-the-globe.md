@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/EliasM108/guardian-of-the-globe/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-11-24T01:20:59.707Z'
-  lastSynchronized: '2026-12-18T00:37:49.149Z'
+  lastSynchronized: '2026-12-20T00:59:04.977Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"60d9c933caf28350d9039777c8210667b7c64d58471678de89ced7eaa1dce6d6"
-    releasesEtag: W/"8fdabe526f7894acbd715bea16ff9f438bccb5dff34f75bd349f0b5136ff7b41"
+    repoEtag: W/"3f8dddef60a1f32678049af415a3f1204ddeec926536fcf3990b36c5b9b9d6d1"
+    releasesEtag: W/"388bac6270a6a1276bf4127211e2a525f4a13a64bdacd81f2d5188f77be02365"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
