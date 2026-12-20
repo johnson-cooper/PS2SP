@@ -6959,6 +6959,19 @@
         ]
       },
       {
+        "name": "PCSX2/pcsx2 — branch: ipu_bugfixtiming",
+        "url": "https://github.com/PCSX2/pcsx2/tree/ipu_bugfixtiming",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PCSX2/pcsx2",
+          "ipu_bugfixtiming"
+        ]
+      },
+      {
         "name": "pdj9na/libsmb2 — branch: dcerpc",
         "url": "https://github.com/pdj9na/libsmb2/tree/dcerpc",
         "keywords": [
@@ -7011,6 +7024,19 @@
         ]
       },
       {
+        "name": "pepasjc/GameSync — branch: v056",
+        "url": "https://github.com/pepasjc/GameSync/tree/v056",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "pepasjc/GameSync",
+          "v056"
+        ]
+      },
+      {
         "name": "PeterDelta/pcsx2_patches — branch: main",
         "url": "https://github.com/PeterDelta/pcsx2_patches/tree/main",
         "keywords": [
@@ -7021,6 +7047,19 @@
           "repository",
           "PeterDelta/pcsx2_patches",
           "main"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte — branch: decompilerizer-batch-34",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-34",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-34"
         ]
       },
       {
@@ -15110,6 +15149,21 @@
           "achristensen6/wLaunchELF",
           "master",
           "ps2host"
+        ]
+      },
+      {
+        "name": "acklavidian/decomp_wots2@master — lib/sol/tools",
+        "url": "https://github.com/acklavidian/decomp_wots2/tree/master/lib/sol/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "acklavidian/decomp_wots2",
+          "master",
+          "lib/sol/tools"
         ]
       },
       {
@@ -101399,6 +101453,51 @@
         ]
       },
       {
+        "name": "PCSX2/pcsx2@cdvd_irqdelay — 3rdparty/lzma",
+        "url": "https://github.com/PCSX2/pcsx2/tree/cdvd_irqdelay/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "cdvd_irqdelay",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@cdvd_irqdelay — 3rdparty/rainterface",
+        "url": "https://github.com/PCSX2/pcsx2/tree/cdvd_irqdelay/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "cdvd_irqdelay",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@cdvd_irqdelay — 3rdparty/simpleini",
+        "url": "https://github.com/PCSX2/pcsx2/tree/cdvd_irqdelay/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "cdvd_irqdelay",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
         "name": "PCSX2/pcsx2@chd-cue — 3rdparty/freesurround",
         "url": "https://github.com/PCSX2/pcsx2/tree/chd-cue/3rdparty/freesurround",
         "keywords": [
@@ -101429,6 +101528,36 @@
         ]
       },
       {
+        "name": "PCSX2/pcsx2@dx12fixes — 3rdparty/fmt",
+        "url": "https://github.com/PCSX2/pcsx2/tree/dx12fixes/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "dx12fixes",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@dx12fixes — tests/ctest/common",
+        "url": "https://github.com/PCSX2/pcsx2/tree/dx12fixes/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "dx12fixes",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "PCSX2/pcsx2@flathub-manualdispatch — pcsx2",
         "url": "https://github.com/PCSX2/pcsx2/tree/flathub-manualdispatch/pcsx2",
         "keywords": [
@@ -101441,6 +101570,96 @@
           "PCSX2/pcsx2",
           "flathub-manualdispatch",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_blendmultipass_alpha_twopass — 3rdparty/soundtouch",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_blendmultipass_alpha_twopass/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_blendmultipass_alpha_twopass",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_blendmultipass_alpha_twopass — 3rdparty/winwil",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_blendmultipass_alpha_twopass/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_blendmultipass_alpha_twopass",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_gl_ds_tex — 3rdparty/fmt",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_gl_ds_tex/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_gl_ds_tex",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_gl_ds_tex — tests/ctest/common",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_gl_ds_tex/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_gl_ds_tex",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_hazardchecks — 3rdparty/rcheevos",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_hazardchecks/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_hazardchecks",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_mipmapnonsense — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_mipmapnonsense/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_mipmapnonsense",
+          "3rdparty/googletest/googlemock"
         ]
       },
       {
@@ -101474,6 +101693,21 @@
         ]
       },
       {
+        "name": "PCSX2/pcsx2@gs_pagearrangeoff — 3rdparty/glad",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_pagearrangeoff/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_pagearrangeoff",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "PCSX2/pcsx2@gs_rt_ds_combined_blit — 3rdparty/rapidjson",
         "url": "https://github.com/PCSX2/pcsx2/tree/gs_rt_ds_combined_blit/3rdparty/rapidjson",
         "keywords": [
@@ -101501,6 +101735,36 @@
           "PCSX2/pcsx2",
           "gs_rt_ds_combined_blit",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_scanmskinterlace — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_scanmskinterlace/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_scanmskinterlace",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@gs_scanmskinterlace — 3rdparty/vulkan",
+        "url": "https://github.com/PCSX2/pcsx2/tree/gs_scanmskinterlace/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "gs_scanmskinterlace",
+          "3rdparty/vulkan"
         ]
       },
       {
@@ -101548,6 +101812,21 @@
           "3rdparty/zstd/zstd",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "PCSX2/pcsx2@ipu_bugfixtiming — 3rdparty/zydis",
+        "url": "https://github.com/PCSX2/pcsx2/tree/ipu_bugfixtiming/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PCSX2/pcsx2",
+          "ipu_bugfixtiming",
+          "3rdparty/zydis"
         ]
       },
       {
@@ -102241,6 +102520,21 @@
         ]
       },
       {
+        "name": "pepasjc/GameSync@v056 — psp/tools",
+        "url": "https://github.com/pepasjc/GameSync/tree/v056/psp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pepasjc/GameSync",
+          "v056",
+          "psp/tools"
+        ]
+      },
+      {
         "name": "PeterFarber/OpenRAC@master — port/assets/disc",
         "url": "https://github.com/PeterFarber/OpenRAC/tree/master/port/assets/disc",
         "keywords": [
@@ -102511,6 +102805,171 @@
         ]
       },
       {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-19 — src/world/loaders",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-19/src/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-19",
+          "src/world/loaders"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-20 — src/runtime/iop",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-20/src/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-20",
+          "src/runtime/iop"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-22 — src/overlays/l18/world/loaders",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-22/src/overlays/l18/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-22",
+          "src/overlays/l18/world/loaders"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-24 — config",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-24/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-24",
+          "config"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-27 — tools",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-27/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-27",
+          "tools"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-32 — include/rnc/sdk",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-32/include/rnc/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-32",
+          "include/rnc/sdk"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-32 — src/sdk",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-32/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-32",
+          "src/sdk"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-33 — patches",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-33/patches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-33",
+          "patches"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-33 — src",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-33/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-33",
+          "src"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-33 — src/overlays/shared/world/loaders",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-33/src/overlays/shared/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-33",
+          "src/overlays/shared/world/loaders"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@decompilerizer-batch-37 — src/world/loaders",
+        "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-37/src/world/loaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "decompilerizer-batch-37",
+          "src/world/loaders"
+        ]
+      },
+      {
         "name": "pezzadev/Lombyte@decompilerizer-batch-7 — tools",
         "url": "https://github.com/pezzadev/Lombyte/tree/decompilerizer-batch-7/tools",
         "keywords": [
@@ -102523,6 +102982,21 @@
           "pezzadev/Lombyte",
           "decompilerizer-batch-7",
           "tools"
+        ]
+      },
+      {
+        "name": "pezzadev/Lombyte@main — config/us/levels",
+        "url": "https://github.com/pezzadev/Lombyte/tree/main/config/us/levels",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pezzadev/Lombyte",
+          "main",
+          "config/us/levels"
         ]
       },
       {
