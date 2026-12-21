@@ -1,0 +1,16 @@
+{
+  "repository": "benedettilucas/PS2NeXt",
+  "repositoryId": "1505841075",
+  "url": "https://github.com/benedettilucas/PS2NeXt",
+  "description": "A PS2 for the 2020s",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-21T19:28:28.042Z",
+  "checkedAt": "2026-12-21T19:28:28.042Z"
+}

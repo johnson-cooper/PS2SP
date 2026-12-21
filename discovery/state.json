@@ -560,18 +560,18 @@
           "1504086809",
           "1504703727"
         ],
-        "lastScannedAt": "2026-12-21T09:41:52.218Z"
+        "lastScannedAt": "2026-12-21T19:28:28.042Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-21T09:41:52.218Z",
-    "finishedAt": "2026-12-21T09:44:00.349Z",
+    "startedAt": "2026-12-21T19:28:28.042Z",
+    "finishedAt": "2026-12-21T19:30:33.830Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 8,
-    "queued": 0,
-    "ignored": 145,
+    "published": 6,
+    "queued": 3,
+    "ignored": 142,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9139,7 +9139,15 @@
       "itzbigmega/ps2-disc-cache",
       "almost-drowned-rat/god-of-war-recompiled",
       "joivsami/riptopl-fakeds4",
-      "trejomonster/shsmre"
+      "trejomonster/shsmre",
+      "kvfxkaido/armsx2",
+      "djkawada/ddr-extreme-omnimix-ps2",
+      "alberttrujishoo/ddr-extreme-omnimix-ps2",
+      "almost-drowned-rat/god-of-war-recompiled-android",
+      "shadwolf-labs/ohmygoddess-ps2-en",
+      "alekszverr-jpg/ps2-crt-test-suite",
+      "lcipria/psbbn-definitive-project",
+      "alekszverr-jpg/quake1-ps2"
     ]
   }
 }

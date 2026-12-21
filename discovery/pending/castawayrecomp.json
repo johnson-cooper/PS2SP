@@ -1,0 +1,16 @@
+{
+  "repository": "oocellott/CastawayRecomp",
+  "repositoryId": "1505990464",
+  "url": "https://github.com/oocellott/CastawayRecomp",
+  "description": "Launcher experimental para The Sims 2 Castaway de PS2 no Windows x64, com suporte a PT-BR. Requer a ISO original USA/Canada do usuário.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-21T19:28:28.042Z",
+  "checkedAt": "2026-12-21T19:28:28.042Z"
+}
