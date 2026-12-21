@@ -7232,6 +7232,45 @@
         ]
       },
       {
+        "name": "projectcrayon/binutils-gdb — branch: users/linaro/gdb-aarch64-ilp32",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/linaro/gdb-aarch64-ilp32",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "projectcrayon/binutils-gdb",
+          "users/linaro/gdb-aarch64-ilp32"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb — branch: users/palves/config.h",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/palves/config.h",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "projectcrayon/binutils-gdb",
+          "users/palves/config.h"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb — branch: users/simark/template-suffix",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/simark/template-suffix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "projectcrayon/binutils-gdb",
+          "users/simark/template-suffix"
+        ]
+      },
+      {
         "name": "projectcrayon/newlib — branch: ee-v4.3.0",
         "url": "https://github.com/projectcrayon/newlib/tree/ee-v4.3.0",
         "keywords": [
@@ -7333,6 +7372,19 @@
           "repository",
           "projectcrayon/newlib",
           "unlabeled-1.8.2"
+        ]
+      },
+      {
+        "name": "projectcrayon/newlib — branch: unlabeled-1.93.2",
+        "url": "https://github.com/projectcrayon/newlib/tree/unlabeled-1.93.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "projectcrayon/newlib",
+          "unlabeled-1.93.2"
         ]
       },
       {
@@ -104292,6 +104344,36 @@
         ]
       },
       {
+        "name": "PowerBeef/discpress@claude/engine-window — engine",
+        "url": "https://github.com/PowerBeef/discpress/tree/claude/engine-window/engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PowerBeef/discpress",
+          "claude/engine-window",
+          "engine"
+        ]
+      },
+      {
+        "name": "PowerBeef/discpress@codex/discpress-audit-remediation — db/facts",
+        "url": "https://github.com/PowerBeef/discpress/tree/codex/discpress-audit-remediation/db/facts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PowerBeef/discpress",
+          "codex/discpress-audit-remediation",
+          "db/facts"
+        ]
+      },
+      {
         "name": "PowerBeef/discpress@main — docs/chd/lab",
         "url": "https://github.com/PowerBeef/discpress/tree/main/docs/chd/lab",
         "keywords": [
@@ -105026,6 +105108,1011 @@
           "projectcrayon/binutils-gdb",
           "drow_intercu-20040221-branch",
           "sim/i960"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.35.1 — gdb/testsuite",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.35.1/gdb/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.35.1",
+          "gdb/testsuite"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.35.1 — gdbserver",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.35.1/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.35.1",
+          "gdbserver"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.35.1 — ld/emultempl",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.35.1/ld/emultempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.35.1",
+          "ld/emultempl"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.36.0 — gold",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.36.0/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.36.0",
+          "gold"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.36.0 — zlib/contrib/blast",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.36.0/zlib/contrib/blast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.36.0",
+          "zlib/contrib/blast"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.38.0 — ld/emulparams",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.38.0/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.38.0",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.38.0 — sim/m32r",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.38.0/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.38.0",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ee-v2.41.0 — gdb/guile",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ee-v2.41.0/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ee-v2.41.0",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ezannoni_pie-20030916-branch — gdb/gdbserver",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ezannoni_pie-20030916-branch/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ezannoni_pie-20030916-branch",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@ezannoni_pie-20030916-branch — sim/i960",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/ezannoni_pie-20030916-branch/sim/i960",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "ezannoni_pie-20030916-branch",
+          "sim/i960"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_5_1-2001-07-29-branch — gdb/gdbserver",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_5_1-2001-07-29-branch/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_5_1-2001-07-29-branch",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_5_1-2001-07-29-branch — sim/i960",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_5_1-2001-07-29-branch/sim/i960",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_5_1-2001-07-29-branch",
+          "sim/i960"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_5_2-branch — sim/fr30",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_5_2-branch/sim/fr30",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_5_2-branch",
+          "sim/fr30"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_5_3-branch — gdb/vx-share",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_5_3-branch/gdb/vx-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_5_3-branch",
+          "gdb/vx-share"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_5_3-branch — libiberty",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_5_3-branch/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_5_3-branch",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_0-branch — sim/m32r",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_0-branch/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_0-branch",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_2-branch — gdb/osf-share",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_2-branch/gdb/osf-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_2-branch",
+          "gdb/osf-share"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_4-branch — gdb/vx-share",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_4-branch/gdb/vx-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_4-branch",
+          "gdb/vx-share"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_4-branch — libiberty",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_4-branch/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_4-branch",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_6-branch — sim/arm",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_6-branch/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_6-branch",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_6_8-branch — readline/examples",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_6_8-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_6_8-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_7_1-branch — readline/examples",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_7_1-branch/readline/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_7_1-branch",
+          "readline/examples"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_7_3-branch — gdb/testsuite/gdb.hp/tools",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_7_3-branch/gdb/testsuite/gdb.hp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_7_3-branch",
+          "gdb/testsuite/gdb.hp/tools"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_7_3-branch — readline/examples/rlfe",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_7_3-branch/readline/examples/rlfe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_7_3-branch",
+          "readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_7_5-branch — bfd",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_7_5-branch/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_7_5-branch",
+          "bfd"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb_7_5-branch — gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb_7_5-branch/gdb/testsuite/gdb.hp/gdb.objdbg/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb_7_5-branch",
+          "gdb/testsuite/gdb.hp/gdb.objdbg/tools"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb-7.10-branch — zlib/contrib/iostream3",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb-7.10-branch/zlib/contrib/iostream3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb-7.10-branch",
+          "zlib/contrib/iostream3"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb-7.7-branch — gdb",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb-7.7-branch/gdb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb-7.7-branch",
+          "gdb"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@gdb-7.9-branch — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/gdb-7.9-branch/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "gdb-7.9-branch",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/linux/applied — ld/emulparams",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/linux/applied/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/linux/applied",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/linux/applied — sim/m32r",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/linux/applied/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/linux/applied",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/linux/track — elfcpp",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/linux/track/elfcpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/linux/track",
+          "elfcpp"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/linux/track — gdb/config/djgpp",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/linux/track/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/linux/track",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/mpx/master — ld",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/mpx/master/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/mpx/master",
+          "ld"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/mpx/master — libiberty",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/mpx/master/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/mpx/master",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr17878 — intl",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr17878/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr17878",
+          "intl"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr18599 — gdb/gdbserver",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr18599/gdb/gdbserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr18599",
+          "gdb/gdbserver"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr18599 — ld/scripttempl",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr18599/ld/scripttempl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr18599",
+          "ld/scripttempl"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr19553/binutils-2_26-branch — zlib",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr19553/binutils-2_26-branch/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr19553/binutils-2_26-branch",
+          "zlib"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr19827/binutils-2_26-branch — zlib",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr19827/binutils-2_26-branch/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr19827/binutils-2_26-branch",
+          "zlib"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22101 — gas/testsuite/gas/hppa",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22101/gas/testsuite/gas/hppa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22101",
+          "gas/testsuite/gas/hppa"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22101 — gprof",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22101/gprof",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22101",
+          "gprof"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22101 — sim/frv",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22101/sim/frv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22101",
+          "sim/frv"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22393/master — ld",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22393/master/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22393/master",
+          "ld"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22393/master — libiberty",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22393/master/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22393/master",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22393/master — zlib/contrib/untgz",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22393/master/zlib/contrib/untgz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22393/master",
+          "zlib/contrib/untgz"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22393/relro — ld/emulparams",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22393/relro/ld/emulparams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22393/relro",
+          "ld/emulparams"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/pr22393/relro — sim/m32r",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/pr22393/relro/sim/m32r",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/pr22393/relro",
+          "sim/m32r"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/relocs — bfd",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/relocs/bfd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/relocs",
+          "bfd"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/sizeof — elfcpp",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/sizeof/elfcpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/sizeof",
+          "elfcpp"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/sizeof — gdb/config/djgpp",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/sizeof/gdb/config/djgpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/sizeof",
+          "gdb/config/djgpp"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/tls — intl",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/tls/intl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/tls",
+          "intl"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/version — ld",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/version/ld",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/version",
+          "ld"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/hjl/version — libiberty",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/hjl/version/libiberty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/hjl/version",
+          "libiberty"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/keiths/inline-func-bp-for-pedro — sim/arm",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/keiths/inline-func-bp-for-pedro/sim/arm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/keiths/inline-func-bp-for-pedro",
+          "sim/arm"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/keiths/inline-func-bp-for-pedro — zlib/contrib/minizip",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/keiths/inline-func-bp-for-pedro/zlib/contrib/minizip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/keiths/inline-func-bp-for-pedro",
+          "zlib/contrib/minizip"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/keiths/intelligent-breakpoint_re_set — gdb/guile",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/keiths/intelligent-breakpoint_re_set/gdb/guile",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/keiths/intelligent-breakpoint_re_set",
+          "gdb/guile"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/linaro/binutils-2_27-branch — zlib",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/linaro/binutils-2_27-branch/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/linaro/binutils-2_27-branch",
+          "zlib"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/linaro/gdb-aarch64-ilp32 — gdb/testsuite/gdb.perf",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/linaro/gdb-aarch64-ilp32/gdb/testsuite/gdb.perf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/linaro/gdb-aarch64-ilp32",
+          "gdb/testsuite/gdb.perf"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/linaro/gdb-aarch64-ilp32 — zlib/contrib/puff",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/linaro/gdb-aarch64-ilp32/zlib/contrib/puff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/linaro/gdb-aarch64-ilp32",
+          "zlib/contrib/puff"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/aarch64-mte-v1 — zlib",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/aarch64-mte-v1/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v1",
+          "zlib"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/aarch64-mte-v2 — gold",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/gold",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "gold"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/aarch64-mte-v2 — zlib/contrib/blast",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/aarch64-mte-v2/zlib/contrib/blast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v2",
+          "zlib/contrib/blast"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/aarch64-mte-v3 — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/aarch64-mte-v3/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v3",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/aarch64-mte-v3 — zlib/examples",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/aarch64-mte-v3/zlib/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/aarch64-mte-v3",
+          "zlib/examples"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/test — binutils/testsuite/binutils-all/windres",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/test/binutils/testsuite/binutils-all/windres",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/test",
+          "binutils/testsuite/binutils-all/windres"
+        ]
+      },
+      {
+        "name": "projectcrayon/binutils-gdb@users/luisgpm/test — zlib/examples",
+        "url": "https://github.com/projectcrayon/binutils-gdb/tree/users/luisgpm/test/zlib/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "projectcrayon/binutils-gdb",
+          "users/luisgpm/test",
+          "zlib/examples"
         ]
       },
       {
