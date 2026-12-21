@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 2
   forks: 0
   lastCommit: '2026-12-19T02:35:14Z'
 latestRelease:
@@ -31,9 +31,12 @@ latestRelease:
   url: >-
     https://github.com/villain2991/50-Cent-Bulletproof-PC-PS2-Recomp/releases/tag/Recomp
 activity:
-  lastSynchronized: '2026-12-19T02:41:09.559Z'
+  lastSynchronized: '2026-12-21T08:54:56.421Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8ad498eed45e8fc2b2f18a5432a865cf5d21a3673d1f175a2dad4fd057451a5d"
+    releasesEtag: W/"aee8a0eb53919eaed4ccb48ee05423ca2c29e4c45bc3d7ed0c9be14997822d37"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

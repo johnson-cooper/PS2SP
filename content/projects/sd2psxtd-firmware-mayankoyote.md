@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-07-16T16:59:56Z'
   url: 'https://github.com/MayanKoyote/sd2psXtd-firmware/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-07T08:15:19.673Z'
+  lastSynchronized: '2026-12-21T08:57:43.705Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6743d9ca235e56af612828817356e831d830a524b940c00d4288b36ae41dfce9"
-    releasesEtag: W/"f29475dfe6a6e7216cbccc9c5fe1ac3bccacedc6cb941a74519130f481a47bfa"
+    repoEtag: W/"d18def4e2ac10a030fb72c6c34a787ab33ebd3befba282190ef2cd3b5cab69d5"
+    releasesEtag: W/"be1bc3295089701e78f938eb6dc411b17100ad00a1d406698d56acb5443dd981"
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

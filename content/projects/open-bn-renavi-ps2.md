@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T21:28:41Z'
+  lastCommit: '2026-12-19T09:53:13Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T23:18:12.764Z'
+  lastSynchronized: '2026-12-21T08:56:00.590Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2981af010a515110d81314cf654d0200521ad16b8a8c53f6bd660239942873e1"
+    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: MatteoTurri/open-bn
   source: MatteoTurri/open-bn
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

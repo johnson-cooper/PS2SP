@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-16T21:27:25Z'
+  lastCommit: '2026-12-21T00:31:49Z'
 latestRelease:
-  tag: build-5
-  name: Ayham PS2 build 5
-  publishedAt: '2026-12-16T21:27:23Z'
-  url: 'https://github.com/AyhamAmerAlj/Ps2-Ayham-Emulator-/releases/tag/build-5'
+  tag: build-7
+  name: Ayham PS2 build 7
+  publishedAt: '2026-12-21T00:31:47Z'
+  url: 'https://github.com/AyhamAmerAlj/Ps2-Ayham-Emulator-/releases/tag/build-7'
 activity:
-  lastSynchronized: '2026-12-16T21:56:32.501Z'
+  lastSynchronized: '2026-12-21T08:56:58.683Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"fda8fd1ecdcd1c4b41a86100153bf7939650d8ed15dd5c6f9bde4d70c8afde5e"
+    releasesEtag: W/"cdc06216cafea0642082e0398eae48e95b0ac0c2257d9238c8f58e75cc644f28"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T08:15:18.772Z'
+  lastSynchronized: '2026-12-21T08:57:43.027Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e0d98db749250635b7380d41309acc22a7a93ff94ab120430c1bbbfce58e3f31"
-    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
+    repoEtag: W/"d575c2d23ee009a63d74d98cea1ac3e747911f5abada3e49ec303fbd96818716"
+    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 20
+  stars: 24
   forks: 2
   lastCommit: '2026-12-04T16:39:28Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/YodaMMM/NightfirePort/releases/tag/v0.1.50'
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-12-07T08:12:50.526Z'
+  lastSynchronized: '2026-12-21T08:55:56.688Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6bbd2e7b1f5378e165b89c808a91e64f28c55fb44523716c0173ecff715f3fed"
-    releasesEtag: W/"257d36e9f157c82f91a2cb1dbf757fccd2b4604ac6838564389a4cd06146d601"
+    repoEtag: W/"8db874a6955298d744075781bf92b2efe889c35852ab6384803dc75de502853a"
+    releasesEtag: W/"3030b80b0dd5a3f7b0a49dde08c060115065bef7d53576c867b5df1967688ad2"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

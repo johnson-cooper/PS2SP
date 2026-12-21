@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/Aleffelisberto/arkan'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-21T00:04:08Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.1
+  name: Arkan v0.1.1 (beta)
+  publishedAt: '2026-12-20T20:54:22Z'
+  url: 'https://github.com/Aleffelisberto/arkan/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-20T22:51:14.420Z'
+  lastSynchronized: '2026-12-21T08:54:57.043Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"acda83e0d35904d1e405a6867d1cca62ec8aba572ad10550fb59c04744052cd0"
+    releasesEtag: W/"d8ef387a20c9672f238227b3d91e2b253037aa73daf6c2118b71ad2a581f6c5b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

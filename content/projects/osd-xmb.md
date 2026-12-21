@@ -17,8 +17,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 217
-  forks: 31
+  stars: 218
+  forks: 32
   lastCommit: '2025-12-25T16:34:27Z'
 latestRelease:
   tag: v2.2.0
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2025-09-21T02:42:10Z'
   url: 'https://github.com/HiroTex/OSD-XMB/releases/tag/v2.2.0'
 activity:
-  lastSynchronized: '2026-12-07T08:13:20.348Z'
+  lastSynchronized: '2026-12-21T08:56:20.479Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e0bb2ad09343ed968193a9beb9ec6c46e2fb461f022e0f8169e46ec076146d1"
-    releasesEtag: W/"c70d2b355ee326a9f3d126f87290a53f195d5bd5f63805a2687c796d4b7a8163"
+    repoEtag: W/"4eb6fcb2ea555844920ea4595f66974229141adcd9786d469c080d295f44bd95"
+    releasesEtag: W/"5f23b3e7ecc22a16768472a5a5288a8bdeb3365487eb39e1ba2c890df94b7345"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

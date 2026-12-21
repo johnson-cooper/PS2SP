@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-22T15:48:24Z'
   url: 'https://github.com/Nicolasalucin/fallout1-ce-ps2/releases/tag/v1.0.2-ps2'
 activity:
-  lastSynchronized: '2026-12-07T08:12:05.671Z'
+  lastSynchronized: '2026-12-21T08:55:20.405Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3b7d1b07d4113b3798c9725e020300b8b07908747f1ef67e564f443a8169bf34"
-    releasesEtag: W/"f388c651b5d11de703872966fe7e2796238d35605c2aa0cb9b85392bfe9b01c1"
+    repoEtag: W/"e3613b110b84f7be99975d012627e73f6b1f7c0a08d878d689fdc11e412dadfe"
+    releasesEtag: W/"3ee9092c53a7ce7eab51cc0e5fbfe6d0ffe4942b6d27c56f1b988b6edad53032"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-16T17:24:25Z'
   url: 'https://github.com/danielnuld/nuld-link/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-07T08:12:51.872Z'
+  lastSynchronized: '2026-12-21T08:55:57.563Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"83e44cab076bc40bb2db13b24be6c703647a72563f4dacb4a415d3a68b98cbb2"
-    releasesEtag: W/"00de61babdc3dc6be5bb854310bd9b3b2d6a9a08367b6c717515705898d932d4"
+    repoEtag: W/"424a0ac292f8a6baefc6c3a7275396434c2ddc3a3f4fedde21a047edb287c808"
+    releasesEtag: W/"b0e9b82c001aab7654d9e4c2c2007050e86c21adc3d4613604640538eb0195ca"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

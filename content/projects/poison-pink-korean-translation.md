@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/Jungsik-won/Poison-Pink-Korean-Translation/releases/tag/v0.4.0-dev
 activity:
   lastChecked: '2026-10-01T14:52:44.353Z'
-  lastSynchronized: '2026-12-07T08:14:09.798Z'
+  lastSynchronized: '2026-12-21T08:56:56.518Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"96f5abf0c18164228c5cbae740af0a2f0ee1eb2c02ae8e6d32038822c36fd745"
-    releasesEtag: W/"34fe627f84eec11b2c6891be4036f221b2f6d38d10bc1afcb5f372def062c8e6"
+    repoEtag: W/"5c72b93a74a87cdd8fd7e3b65d0e7ba10c034d8d66ff43eec7db3158749cec6e"
+    releasesEtag: W/"0de41b26ac59b232c2fa51570d88779fc1e9af49895b49749266514d5b40c7d5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

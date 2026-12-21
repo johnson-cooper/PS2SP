@@ -24,19 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-01T16:08:23Z'
+  lastCommit: '2026-12-13T18:29:31Z'
 latestRelease:
   tag: v1.1.0
   name: 'v1.1.0 — translation editor, undub, large alphabets'
   publishedAt: '2026-12-01T16:19:51Z'
   url: 'https://github.com/JessiGodsibb/Xenosaga2PythonExtractor/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-07T08:15:41.037Z'
+  lastSynchronized: '2026-12-21T08:57:59.219Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"71509188263f426b5965108ff52c48fb8fba82f79e6c2a1aded8f24717a2c2d5"
-    releasesEtag: W/"f4278e51d59c3cdfe6276f7663ddafd28f147af5227797190975fe09e5be718b"
+    repoEtag: W/"62780a573fdbdf3f96f088342e69cfe914983dc982f8fa78104a1c9194fed220"
+    releasesEtag: W/"7c019eb69bf1789dee372b99a126a96f01e97029419d0aa8dfba37a2994eb8fa"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-10-22T15:14:17Z'
   url: 'https://github.com/takidz507/ps2-static-lifter/releases/tag/v1.0-ladder'
 activity:
-  lastSynchronized: '2026-12-07T08:14:28.957Z'
+  lastSynchronized: '2026-12-21T08:57:10.026Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"22ef6d0d5db35220448889f2485a9931f1204df682690523987de1c3b749f668"
-    releasesEtag: W/"c61ebd3cf5a4e3f23bcb2271538d8742600be8085d4acfc1da49608e48ad26d4"
+    repoEtag: W/"624e26507c119a471d405e523ee2f6d69d3f5e71c4c27d15f99cdb227c4c49c9"
+    releasesEtag: W/"cd5d5514b99cde40a03c4c8122cf00eaf294bfe6c26bea1f3d935a1f83bacf02"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

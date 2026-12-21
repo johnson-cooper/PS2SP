@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T08:12:38.473Z'
+  lastSynchronized: '2026-12-21T08:55:46.393Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2bff1ef32dd8bc39d3e6e0283581191a7c98cda1aa594ce55acaa2834edf1a78"
-    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
+    repoEtag: W/"a1a54bc3868ee0f3bce226c101104ad3b9ff17eee8979e6c6d983c53d4a8d54d"
+    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
 discovery:
   method: 'fork-network:Zed-Mod-School/mod-base-test-1'
   confidence: 95

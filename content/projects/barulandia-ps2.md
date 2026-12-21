@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2020-12-08T21:52:49Z'
   url: 'https://github.com/jmgk77/BARULANDIA.PS2/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-07T08:11:48.099Z'
+  lastSynchronized: '2026-12-21T08:55:06.258Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fb00898b5ee60836777cefa2a01b5eedfb3a2719c1c4f12948883d9fd9aaffac"
-    releasesEtag: W/"c0a68618b0eafd161601c3eb7ba7a4a9206dbb3de590ae22c4770f674ded5b34"
+    repoEtag: W/"226a99b45a215a314195472c27961b9325ef8c9b018c7da6203b4912b1ed9d73"
+    releasesEtag: W/"6f84da28fd3ee3539e5b2f2e10acb9138f1326b912cf6216b0fdd56d308f651c"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

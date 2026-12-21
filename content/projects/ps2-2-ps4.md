@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2026-12-01T14:13:40Z'
   url: 'https://github.com/NichlasEk/PS2_2_PS4/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-12T11:30:39.274Z'
+  lastSynchronized: '2026-12-21T08:56:58.164Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ba821b93d768f9015e9ede74d07fb64981b7ffb43fda82e662aaceb15f9cc939"
+    releasesEtag: W/"df31f6260d0fa862e3dd05e162b4efab91e828f4fcbe2d4cbc07ea2fb3cb086c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

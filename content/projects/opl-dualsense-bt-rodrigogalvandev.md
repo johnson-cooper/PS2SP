@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2026-10-31T20:40:03Z'
   url: 'https://github.com/rodrigoGalvanDev/OPL-DualSense-BT/releases/tag/1.2'
 activity:
-  lastSynchronized: '2026-12-07T08:13:16.821Z'
+  lastSynchronized: '2026-12-21T08:56:17.509Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41d49102274c62462352e85271f87daaee3a777eccafb12c53c539a4b8caede8"
-    releasesEtag: W/"66cfaf65bfcd518423cd4f695658a4ab2ad87e1a0fc9cc06198f7713d31cfb72"
+    repoEtag: W/"19959534f9cc9a42289121b6b68ff99bf2a1cfaf911f6bee0029f6b192a408e3"
+    releasesEtag: W/"3128d00fc33c496de8f4f995af93ed55ddab9e8fcd43e8ac2c79d7362bb697c2"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

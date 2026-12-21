@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 7
+  stars: 8
   forks: 0
-  lastCommit: '2026-10-07T13:27:58Z'
+  lastCommit: '2026-12-20T16:53:53Z'
 latestRelease:
   tag: 0.0.1
   name: Preview release
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/BrownNPC/MagicBetaClient/releases/tag/0.0.1'
 activity:
   lastChecked: '2026-10-07T16:24:32.585Z'
-  lastSynchronized: '2026-12-07T08:12:40.445Z'
+  lastSynchronized: '2026-12-21T08:55:48.127Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f90efd99a78fda657af3df28b13fa7fecb1e0b1a2b2e2a291cd0f25f109cf5c"
-    releasesEtag: W/"c5a361f055e039286784170ab327e7df605d3bec6145be22046befb8b8c5794d"
+    repoEtag: W/"cfdeb3fabe55d60d24b95286fc549e03a82578097b6b2456239c1f7a81c8065e"
+    releasesEtag: W/"062ea7473f8edc6a49c1bfc9cfc7acfb3f5cbd8a82e61662c4aaea92322bcf8b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

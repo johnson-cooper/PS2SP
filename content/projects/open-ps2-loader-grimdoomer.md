@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/grimdoomer/Open-PS2-Loader/releases/tag/v1.2.0.6-1996-Beta
 activity:
-  lastSynchronized: '2026-12-07T08:13:01.364Z'
+  lastSynchronized: '2026-12-21T08:56:06.280Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"db53e59160302e9cf8805f83c9c1dc4953dcbdbef2aed976aedd8c2de614be5f"
-    releasesEtag: W/"a2038dc6fb3f4ee7f453cbe6a3fe575a81a9442a96fe3483247f927e476518df"
+    repoEtag: W/"e2a94dccaadfd5f98241b0cb2548eac23db9b18de232be859d9ca07a4b3a54bd"
+    releasesEtag: W/"eaf76652b30365c8a7b979df2fe54f184cba2e41dce849851f1a5858efa85e74"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

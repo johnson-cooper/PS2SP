@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:34:40.756Z'
+  lastSynchronized: '2026-12-21T08:56:21.040Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4bf1647e42597f8fd5b9a01af7810e2a87e3d8e5b6cd249a2fa620cc890212af"
+    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
 discovery:
   method: 'fork-network:nyathea/OunceSX2'
   confidence: 95
@@ -45,5 +48,4 @@ relationships:
   forkOf: nyathea/OunceSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

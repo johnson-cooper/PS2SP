@@ -36,12 +36,12 @@ latestRelease:
   url: 'https://github.com/angguss/wLaunchELF_R3Z/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:33:10.663Z'
-  lastSynchronized: '2026-12-07T08:15:37.712Z'
+  lastSynchronized: '2026-12-21T08:57:56.173Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8e1820bdf10edadada671aa722c68ca2642e36b715f2441154269262d3bb70ac"
-    releasesEtag: W/"a14ae7b6bd9076e7524fd58074e0d593fe791d11ef9125a993c779b1c707ce8d"
+    repoEtag: W/"2645cc7c26d09845d325e7fd6fb600144e27238effdb728e3e0ac487bfdb55df"
+    releasesEtag: W/"7c5e382f641ec0b70f0171a3e794add87fa8246d4c414061b7639915987023fe"
 discovery:
   method: github-maintained-fork
   confidence: 100

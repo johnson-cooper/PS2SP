@@ -20,11 +20,11 @@ source:
   repository: ps2homebrew/wOPL
   repositoryId: '930383966'
 repository:
-  archived: false
+  archived: true
   defaultBranch: wOPL-base
-  stars: 67
+  stars: 66
   forks: 7
-  lastCommit: '2026-09-24T17:12:09Z'
+  lastCommit: '2026-12-16T02:55:37Z'
 latestRelease:
   tag: v1.1-351-20260514-082037-786-8742426
   name: Double Unofficial OPL v1.1 (20260514-082037 8742426)
@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/ps2homebrew/wOPL/releases/tag/v1.1-351-20260514-082037-786-8742426
 activity:
   lastChecked: '2026-09-29T00:27:16.252Z'
-  lastSynchronized: '2026-12-07T08:15:39.379Z'
+  lastSynchronized: '2026-12-21T08:57:57.298Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"130d12387d96f37324224b131d506cae62cbaf954a4d9c8aca58b80ddb936dd3"
-    releasesEtag: W/"bd1f2ba953b4c6ce5a90f14c7a495d2c6c8ff0e4794ffdfa034adf2fa2ac26f2"
+    repoEtag: W/"6e75d5a6ac92bc21feaa817ae903c5c43d34177fd4b094d3c298648fc4370415"
+    releasesEtag: W/"3d9db5ba6e4df2acd9028b070c57b4a35798961ab3752fef081d4fd59ed732e8"
 discovery:
   method: curated
   confidence: 100

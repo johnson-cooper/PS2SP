@@ -18,18 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: ios16-trollstore
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-13T02:59:27Z'
+  lastCommit: '2026-12-21T02:09:07Z'
 latestRelease:
-  tag: v2.6.1-ios16
-  name: ARMSX2 for iOS 16 (v2.6.1-ios16)
-  publishedAt: '2026-12-13T01:46:25Z'
-  url: 'https://github.com/kryswade/ARMSX2/releases/tag/v2.6.1-ios16'
+  tag: v2.6.1-ios16-fix
+  name: ARMSX2 for iOS 16 (v2.6.1-ios16-fix)
+  publishedAt: '2026-12-13T21:32:19Z'
+  url: 'https://github.com/kryswade/ARMSX2/releases/tag/v2.6.1-ios16-fix'
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-21T08:55:01.051Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"25d37723e72c536255cdf3144d8396d93b479d99e54b55623bb4529c01ead8bc"
+    releasesEtag: W/"440cf3ffdd91e903239227f81860802860ca34d0eefacf1dc459796d2f303b10"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

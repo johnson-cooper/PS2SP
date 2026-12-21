@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-11-29T02:44:53Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-24T20:00:40Z'
   url: 'https://github.com/OpenSCCT/OpenSCCT/releases/tag/v0.8.168'
 activity:
-  lastSynchronized: '2026-12-07T08:13:14.992Z'
+  lastSynchronized: '2026-12-21T08:56:16.286Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a428fff36f562eb9ba09258c7d4ba6bfac8ee51ffdc8ec402c27dcfc25afa07e"
-    releasesEtag: W/"e739ec980462bd06c6715d8f66486ce3e8a3d5055546d3469c928e77623a986b"
+    repoEtag: W/"510bf9f2fc133a86ad20168ac46b6dfe11a4fec48bc0c30d71fa4343e54edbdb"
+    releasesEtag: W/"52609e1495f771a7f96e748711465a508a06a25ac9db5511e858d6ff2ba7b447"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

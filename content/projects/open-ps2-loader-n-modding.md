@@ -27,19 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-05T23:21:43Z'
+  lastCommit: '2026-12-10T00:01:51Z'
 latestRelease:
   tag: latest
   name: latest
-  publishedAt: '2026-12-05T23:21:45Z'
+  publishedAt: '2026-12-10T00:01:53Z'
   url: 'https://github.com/N-Modding/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-07T08:13:04.283Z'
+  lastSynchronized: '2026-12-21T08:56:08.932Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9bc2a76fa0959452b59004c4e2da48a5435f9248bae52b929fa10f10374a0554"
-    releasesEtag: W/"8e9acf2013d8f2067ed1474b809e3db1a2a543038306a9e0d05c8523a95ba359"
+    repoEtag: W/"6cdaf8ffbe78828bbd7880cc037894f971262e275e9d9ec2282b8cc26029ac8a"
+    releasesEtag: W/"a657f32ef4468b69237292a9bb8864891a6d672187865cec6fad31bae78471e6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

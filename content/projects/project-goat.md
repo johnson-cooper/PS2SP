@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/johnson-cooper/project-goat/releases/tag/v0.1.7'
 activity:
   lastChecked: '2026-09-29T10:00:00Z'
-  lastSynchronized: '2026-12-07T08:14:10.601Z'
+  lastSynchronized: '2026-12-21T08:56:57.099Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3c7e1e293d0d53785dd1f3f01d90b54afc40fa301caaefa5771948b08833c9f7"
-    releasesEtag: W/"dbf79cf0d65d20f8aee447c17e43c7bc4565974faecccbaeb23f238d0c7eb6c0"
+    repoEtag: W/"be895237eef586edecdff9682fe246e978fb495fa56d0d49f36e2f1d597a5e23"
+    releasesEtag: W/"04674a1699d10ee8bde0eb3a35d90aaa218cb3735c954c68a9889b950feffb2c"
 discovery:
   method: curated
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-07T08:11:51.413Z'
+  lastSynchronized: '2026-12-21T08:55:08.816Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"45f54f112f6d913a497f8684a14674d35ed7a1d57c2b564f0402c6bf9fc31566"
-    releasesEtag: '"2d1c8583dbd21a1c51240bed167c3962c0f6fd1df8685e80e7fdbe52650eff9e"'
+    repoEtag: W/"7298c602f23c440d3e5fbd67a87abb45aadde2f38875ba8d8ad61cba1b93cef0"
+    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 100

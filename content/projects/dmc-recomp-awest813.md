@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-23T02:29:46Z'
+  lastCommit: '2026-12-14T20:08:20Z'
 latestRelease:
   tag: browser-runtime-e36d8ac
   name: Browser player for GitHub Pages
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/awest813/DMC-Recomp/releases/tag/browser-runtime-e36d8ac'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-12-07T08:12:02.037Z'
+  lastSynchronized: '2026-12-21T08:55:17.671Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e06d07a50f75628edc744c418ba1f1ffea1a0fef74c7fd942ef5b147cd806438"
-    releasesEtag: W/"a3c67f96019ed313fcb1ea6544333248f203b2bf71c41a5acb2a0f3cb3a7a101"
+    repoEtag: W/"9977c391694c85d62d8086bf2f35d37194865f8c1bc79e731858eef73ea05227"
+    releasesEtag: W/"d2a181855d2fba6212ecc1144527c0d16d890480598d462b7039508e2549cd07"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75
