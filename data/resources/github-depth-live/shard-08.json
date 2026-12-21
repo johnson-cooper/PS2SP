@@ -7882,6 +7882,84 @@
         ]
       },
       {
+        "name": "ps2dev/newlib — branch: unlabeled-1.188.2",
+        "url": "https://github.com/ps2dev/newlib/tree/unlabeled-1.188.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/newlib",
+          "unlabeled-1.188.2"
+        ]
+      },
+      {
+        "name": "ps2dev/newlib — branch: unlabeled-1.19.12",
+        "url": "https://github.com/ps2dev/newlib/tree/unlabeled-1.19.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/newlib",
+          "unlabeled-1.19.12"
+        ]
+      },
+      {
+        "name": "ps2dev/newlib — branch: unlabeled-1.24.16",
+        "url": "https://github.com/ps2dev/newlib/tree/unlabeled-1.24.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/newlib",
+          "unlabeled-1.24.16"
+        ]
+      },
+      {
+        "name": "ps2dev/newlib — branch: unlabeled-1.38.4",
+        "url": "https://github.com/ps2dev/newlib/tree/unlabeled-1.38.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/newlib",
+          "unlabeled-1.38.4"
+        ]
+      },
+      {
+        "name": "ps2dev/newlib — branch: unlabeled-1.45.8",
+        "url": "https://github.com/ps2dev/newlib/tree/unlabeled-1.45.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/newlib",
+          "unlabeled-1.45.8"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2client — branch: test/invalid-hostname-regression",
+        "url": "https://github.com/ps2dev/ps2client/tree/test/invalid-hostname-regression",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2client",
+          "test/invalid-hostname-regression"
+        ]
+      },
+      {
         "name": "ps2dev/ps2gl — branch: nehe_lessons",
         "url": "https://github.com/ps2dev/ps2gl/tree/nehe_lessons",
         "keywords": [
@@ -107039,6 +107117,681 @@
           "ps2dev/binutils-gdb",
           "users/hjl/tls",
           "readline/examples/rlfe"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v11.1.0 — gcc/config",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v11.1.0/gcc/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v11.1.0",
+          "gcc/config"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v11.1.0 — gcc/testsuite/gcc.dg/params",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v11.1.0/gcc/testsuite/gcc.dg/params",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v11.1.0",
+          "gcc/testsuite/gcc.dg/params"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v11.2.0 — gcc/testsuite/gcc.dg/lto",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v11.2.0/gcc/testsuite/gcc.dg/lto",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v11.2.0",
+          "gcc/testsuite/gcc.dg/lto"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v11.2.0 — gcc/testsuite/gcc.dg/simulate-thread",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v11.2.0/gcc/testsuite/gcc.dg/simulate-thread",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v11.2.0",
+          "gcc/testsuite/gcc.dg/simulate-thread"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v14.1.0 — gcc/jit/docs/_build/texinfo",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v14.1.0/gcc/jit/docs/_build/texinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v14.1.0",
+          "gcc/jit/docs/_build/texinfo"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v14.1.0 — gcc/m2",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v14.1.0/gcc/m2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v14.1.0",
+          "gcc/m2"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v14.3.0 — gcc/m2/plugin",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v14.3.0/gcc/m2/plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v14.3.0",
+          "gcc/m2/plugin"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v14.3.0 — gcc/testsuite/g++.dg/contracts/noexcept_preload_handler",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v14.3.0/gcc/testsuite/g%2B%2B.dg/contracts/noexcept_preload_handler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v14.3.0",
+          "gcc/testsuite/g++.dg/contracts/noexcept_preload_handler"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v14.3.0 — gcc/testsuite/g++.dg/contracts/preload_nocontinue_handler",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v14.3.0/gcc/testsuite/g%2B%2B.dg/contracts/preload_nocontinue_handler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v14.3.0",
+          "gcc/testsuite/g++.dg/contracts/preload_nocontinue_handler"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v15.1.0 — fixincludes",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v15.1.0/fixincludes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v15.1.0",
+          "fixincludes"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v15.1.0 — gcc/d/dmd",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v15.1.0/gcc/d/dmd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v15.1.0",
+          "gcc/d/dmd"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v15.1.0 — gcc/testsuite/g++.dg/contracts/preload_handler",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v15.1.0/gcc/testsuite/g%2B%2B.dg/contracts/preload_handler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v15.1.0",
+          "gcc/testsuite/g++.dg/contracts/preload_handler"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@ee-v15.2.0 — gcc/testsuite/g++.dg/plugin",
+        "url": "https://github.com/ps2dev/gcc/tree/ee-v15.2.0/gcc/testsuite/g%2B%2B.dg/plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "ee-v15.2.0",
+          "gcc/testsuite/g++.dg/plugin"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v11.1.0 — fixincludes",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v11.1.0/fixincludes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v11.1.0",
+          "fixincludes"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v11.1.0 — gcc/testsuite/g++.old-deja/g++.robertl",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v11.1.0/gcc/testsuite/g%2B%2B.old-deja/g%2B%2B.robertl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v11.1.0",
+          "gcc/testsuite/g++.old-deja/g++.robertl"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v11.2.0 — gcc/testsuite/g++.dg/plugin",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v11.2.0/gcc/testsuite/g%2B%2B.dg/plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v11.2.0",
+          "gcc/testsuite/g++.dg/plugin"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v11.2.0 — INSTALL",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v11.2.0/INSTALL",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v11.2.0",
+          "INSTALL"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v12.1.0 — gcc/testsuite/g++.old-deja/g++.gb",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v12.1.0/gcc/testsuite/g%2B%2B.old-deja/g%2B%2B.gb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v12.1.0",
+          "gcc/testsuite/g++.old-deja/g++.gb"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v13.2.0 — gcc/jit/docs",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v13.2.0/gcc/jit/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v13.2.0",
+          "gcc/jit/docs"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v13.2.0 — gcc/testsuite/g++.dg/contracts/backtrace_handler",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v13.2.0/gcc/testsuite/g%2B%2B.dg/contracts/backtrace_handler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v13.2.0",
+          "gcc/testsuite/g++.dg/contracts/backtrace_handler"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v14.1.0 — gcc/m2/gm2-libs-ch",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v14.1.0/gcc/m2/gm2-libs-ch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v14.1.0",
+          "gcc/m2/gm2-libs-ch"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v14.1.0 — gcc/m2/mc-boot",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v14.1.0/gcc/m2/mc-boot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v14.1.0",
+          "gcc/m2/mc-boot"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@iop-v14.2.0 — gcc/testsuite/g++.dg/contracts/except_preload_handler",
+        "url": "https://github.com/ps2dev/gcc/tree/iop-v14.2.0/gcc/testsuite/g%2B%2B.dg/contracts/except_preload_handler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "iop-v14.2.0",
+          "gcc/testsuite/g++.dg/contracts/except_preload_handler"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@master — gcc/testsuite/brig.dg",
+        "url": "https://github.com/ps2dev/gcc/tree/master/gcc/testsuite/brig.dg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "master",
+          "gcc/testsuite/brig.dg"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-10 — gcc/testsuite/brig.dg",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-10/gcc/testsuite/brig.dg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-10",
+          "gcc/testsuite/brig.dg"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-2.95 — libio",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-2.95/libio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-2.95",
+          "libio"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.1 — config/mpw",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.1/config/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.1",
+          "config/mpw"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.1 — contrib/regression",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.1/contrib/regression",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.1",
+          "contrib/regression"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.2 — gcc/testsuite/consistency.vlad/layout/i960-97r2-results",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.2/gcc/testsuite/consistency.vlad/layout/i960-97r2-results",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.2",
+          "gcc/testsuite/consistency.vlad/layout/i960-97r2-results"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.3 — fastjar",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.3/fastjar",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.3",
+          "fastjar"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.3 — gcc/fixinc",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.3/gcc/fixinc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.3",
+          "gcc/fixinc"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-3.4 — gcc/testsuite/g++.old-deja/g++.robertl",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-3.4/gcc/testsuite/g%2B%2B.old-deja/g%2B%2B.robertl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-3.4",
+          "gcc/testsuite/g++.old-deja/g++.robertl"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.0 — INSTALL",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.0/INSTALL",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.0",
+          "INSTALL"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.1 — libjava/classpath/doc/www.gnu.org/events",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.1/libjava/classpath/doc/www.gnu.org/events",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.1",
+          "libjava/classpath/doc/www.gnu.org/events"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.2 — boehm-gc/doc",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.2/boehm-gc/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.2",
+          "boehm-gc/doc"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.3 — libstdc++-v3/testsuite/ext/pb_ds/example",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.3/libstdc%2B%2B-v3/testsuite/ext/pb_ds/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.3",
+          "libstdc++-v3/testsuite/ext/pb_ds/example"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.4 — libjava/classpath/org/omg/IOP",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.4/libjava/classpath/org/omg/IOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.4",
+          "libjava/classpath/org/omg/IOP"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.4 — libjava/org/omg/IOP",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.4/libjava/org/omg/IOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.4",
+          "libjava/org/omg/IOP"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.8 — contrib/reghunt/examples",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.8/contrib/reghunt/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.8",
+          "contrib/reghunt/examples"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-4.8 — gcc/testsuite/go.test/test/bench/garbage",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-4.8/gcc/testsuite/go.test/test/bench/garbage",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-4.8",
+          "gcc/testsuite/go.test/test/bench/garbage"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-6 — contrib/reghunt/examples",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-6/contrib/reghunt/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-6",
+          "contrib/reghunt/examples"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-6 — gcc/testsuite/go.test/test/bench/garbage",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-6/gcc/testsuite/go.test/test/bench/garbage",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-6",
+          "gcc/testsuite/go.test/test/bench/garbage"
+        ]
+      },
+      {
+        "name": "ps2dev/gcc@releases/gcc-9 — contrib/vim-gcc-dev",
+        "url": "https://github.com/ps2dev/gcc/tree/releases/gcc-9/contrib/vim-gcc-dev",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/gcc",
+          "releases/gcc-9",
+          "contrib/vim-gcc-dev"
+        ]
+      },
+      {
+        "name": "ps2dev/lwip@master — contrib/apps/LwipMibCompiler/example",
+        "url": "https://github.com/ps2dev/lwip/tree/master/contrib/apps/LwipMibCompiler/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/lwip",
+          "master",
+          "contrib/apps/LwipMibCompiler/example"
+        ]
+      },
+      {
+        "name": "ps2dev/lwip@master — contrib/ports/unix/lib",
+        "url": "https://github.com/ps2dev/lwip/tree/master/contrib/ports/unix/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/lwip",
+          "master",
+          "contrib/ports/unix/lib"
         ]
       },
       {
