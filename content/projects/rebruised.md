@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Hotwire114/ReBruised/releases/tag/v0.5.0'
 activity:
   lastChecked: '2026-11-21T21:54:17.097Z'
-  lastSynchronized: '2026-12-20T18:25:29.086Z'
+  lastSynchronized: '2026-12-21T19:00:49.464Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"39c57d409bf4e44f607cad7229923c5140438e0ed2c3923eea25064c1c419bfa"
-    releasesEtag: W/"9b1889904aa9d2c893af94ea360b4d3345e195a88b7d1f40f3b0d360dce18a63"
+    repoEtag: W/"74776ed88a8f2aea247039a63be8ed4fd7ba4b95e079c98decbb30ac06fddf42"
+    releasesEtag: W/"6b27fb1cf92a50bf8059279247a0d91d7edfcabd611fc808745af0777e50e282"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

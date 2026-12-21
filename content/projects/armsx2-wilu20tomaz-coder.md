@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-19T23:32:55Z'
   url: 'https://github.com/wilu20tomaz-coder/ARMSX2/releases/tag/zodiaco-1'
 activity:
-  lastSynchronized: '2026-12-20T18:23:14.810Z'
+  lastSynchronized: '2026-12-21T18:58:24.492Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5080de81067dcbb52fd8873fb0903cf25326adf10041cafae16e1d242b44419d"
-    releasesEtag: W/"6d3a2139e9a126e7602ea196f2728cee7406b54999d143a48748bc077e72b78e"
+    repoEtag: W/"f1eab74f6dd140d50b3f7719925884bc044950436e8bc34d55e99625d701c7c8"
+    releasesEtag: W/"e5a93e8e566120f9fe5003c6931f2aba7708431a854ec50aa700f3d9b10cde72"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

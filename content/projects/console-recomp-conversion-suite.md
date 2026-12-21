@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/Vorlain/Console-Recomp-Conversion-Suite/releases/tag/v0.1.0
 activity:
   lastChecked: '2026-12-10T09:58:41.107Z'
-  lastSynchronized: '2026-12-20T18:23:24.480Z'
+  lastSynchronized: '2026-12-21T18:58:34.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6aa4a21239d81cb49d8f17010f972693ba03028d71e7031a58859350f57dc850"
-    releasesEtag: W/"5cb0d5b9ce31a3e064a7f9996feeffa9b0fd602731fe4f526afde3b4c74bb506"
+    repoEtag: W/"b5826afd77dd81cf77ac41d30e1d5fe2ee8324f5b87d80732905e93675641de7"
+    releasesEtag: W/"032ddeb54baf3b4fc6593fa22db7faac7cd9aaf8838fe1f394d17d3626391978"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

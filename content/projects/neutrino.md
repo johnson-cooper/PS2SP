@@ -25,7 +25,7 @@ repository:
   defaultBranch: master
   stars: 298
   forks: 33
-  lastCommit: '2026-12-20T10:25:57Z'
+  lastCommit: '2026-12-20T21:45:09Z'
 latestRelease:
   tag: v1.9.0-beta5
   name: v1.9.0-beta5
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/ps2max32/neutrino/releases/tag/v1.9.0-beta5'
 activity:
   lastChecked: '2026-09-29T00:27:06.249Z'
-  lastSynchronized: '2026-12-20T18:23:56.384Z'
+  lastSynchronized: '2026-12-21T18:59:08.282Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1382766038005ab569deb2b8534efc8139d175faed0ea031f1196124f4d6838"
-    releasesEtag: W/"725bf5cdc645aa6d6f092b1bd302e22bcfd059a7c5061755f49aceda9f4684ec"
+    repoEtag: W/"63563413116c11ff5fd3342c70aeed5e62a60274ac6c23e2d0fdbf40eec1f589"
+    releasesEtag: W/"4c8cf342d5fcd734a19af440420b9d06f581cdf20dea99e2485c127b3909202d"
 discovery:
   method: curated
   confidence: 100

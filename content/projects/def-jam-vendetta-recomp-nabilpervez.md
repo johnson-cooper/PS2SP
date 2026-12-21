@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T18:23:27.238Z'
+  lastSynchronized: '2026-12-21T18:58:37.336Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e64c292f31315a7540e33eafc419d5c4bd062e42b52ecca34466b0d1f0755d5d"
-    releasesEtag: '"81bc552d35e8f865ab03d0057e7c3ae59b0ea0fd23faa14d021fb7af6e12b42b"'
+    repoEtag: W/"b63fab4580de786776e8fcf4063a0238c92ac929e7f058d82bc7093835e61866"
+    releasesEtag: '"f39a369b3b6108244acc3973d0d811eb8ca516dcc91545faf6480fb369eeb0c9"'
 discovery:
   method: 'fork-network:jcsix694/def-jam-vendetta-recomp'
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-06T17:08:27Z'
   url: 'https://github.com/2gifts/george-decomp/releases/tag/gcc29-windows-v1'
 activity:
-  lastSynchronized: '2026-12-20T18:23:36.864Z'
+  lastSynchronized: '2026-12-21T18:58:47.952Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c042240aaca794b2988e290c730a9dad698b0c618542d0a37fa7648838e8efa"
-    releasesEtag: W/"e6567263f6f05779fdbffd3a7e863b90196c65c7869ca1c6dfcb146e7052013f"
+    repoEtag: W/"ee343f8c612a74a51838dc3bbd5aabd331d62b5850604275178b6a49c258ae31"
+    releasesEtag: W/"427d7b4e5c15bf941ba6edf0efd57b7db66160b08eceaa24800d2e4b037d8139"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

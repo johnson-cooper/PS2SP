@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/w1284603830/ShinOnimushaDoD-PC/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-12-03T21:50:01.848Z'
-  lastSynchronized: '2026-12-20T18:25:33.474Z'
+  lastSynchronized: '2026-12-21T19:00:53.967Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f2c3ba20d8296b2a8fd6919558ead75f4a08514589f8ed2711599e5446c914eb"
-    releasesEtag: W/"39aa6692c60ed5bc649f9b8fdbe85fdd6e6d5f91fd7d6403d59935ddd73bcfa0"
+    repoEtag: W/"f0866f0724da807d1890553f52a1dae9535edb89c43ef3250ba86f7601417faf"
+    releasesEtag: W/"65cdfc2bb92d88bf6de07156ef60dd49bdef6bbfa099a3b0eb4cf8fe989819d7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

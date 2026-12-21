@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/mszula/wacki/releases/tag/v1.2.4'
 activity:
   lastChecked: '2026-09-29T00:28:55.301Z'
-  lastSynchronized: '2026-12-20T18:25:40.736Z'
+  lastSynchronized: '2026-12-21T19:01:02.006Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14ca5ac3fcacbdb93acf06eb3e0312f78e7574f1f431cb28dc0ab574e6d3e968"
-    releasesEtag: W/"c5684b2884d65ef43a18730118abb5038b43e910a7d0d6101b991a8b2fe37222"
+    repoEtag: W/"aa85e5b57aa4e41259c9ef0231a8bd3c53d9f9c5c1c05e26c24c6b1898c1afe6"
+    releasesEtag: W/"a118656da35e928a86fa96bfad584aca267919667bc037918a765a4a086becdc"
 discovery:
   method: github-search
   confidence: 100

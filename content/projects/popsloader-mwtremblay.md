@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T18:24:45.998Z'
+  lastSynchronized: '2026-12-21T19:00:00.964Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"05b2ffdcdadd5a3f49f3ed47ff5c1ddb2b0b3c6ab09bff3f37e1c4001553e625"
-    releasesEtag: '"81bc552d35e8f865ab03d0057e7c3ae59b0ea0fd23faa14d021fb7af6e12b42b"'
+    repoEtag: W/"722d43f703c4fbeccabd3dd3f45bb2ee2bebc9b000c3bd19a184d6807cc10201"
+    releasesEtag: '"f39a369b3b6108244acc3973d0d811eb8ca516dcc91545faf6480fb369eeb0c9"'
 discovery:
   method: 'fork-network:NathanNeurotic/POPSLoader'
   confidence: 95

@@ -31,9 +31,12 @@ latestRelease:
   url: >-
     https://github.com/jigargajjar1812-code/Fceumm-PS2/releases/tag/v0.3.3-rumble
 activity:
-  lastSynchronized: '2026-12-20T18:50:41.669Z'
+  lastSynchronized: '2026-12-21T18:58:41.757Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"70ad0cbc4078bd137690a7d8cb6dd0f6783b99335827a7c629c6900dcc7c39ec"
+    releasesEtag: W/"17aad38e7ffa5a18151f7fc286921ec7a8803325489733700564e54bb56d21e4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: ps2homebrew/Fceumm-PS2
   source: ps2homebrew/Fceumm-PS2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

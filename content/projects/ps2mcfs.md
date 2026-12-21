@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2023-05-02T19:38:07Z'
   url: 'https://github.com/FranciscoDA/ps2mcfs/releases/tag/0.0.1'
 activity:
-  lastSynchronized: '2026-12-20T18:25:08.310Z'
+  lastSynchronized: '2026-12-21T19:00:27.285Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80f1b6328c184e044f0192a8d700e9e22251e653adad8b9bf028ac35b1d91322"
-    releasesEtag: W/"7805121ba7532f142dc2a2d432a27fe642dec6800434151c0c2b33c6e17e36a6"
+    repoEtag: W/"44ff5e7c16868018f8d67140831b5498f53d18f4b7d22c6a5d54338cbabeb977"
+    releasesEtag: W/"3467330ee99672a500d22bf759b7db58c108d5bb19c4c1bc7ef31843564ef604"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

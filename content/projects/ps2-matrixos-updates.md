@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.28
 activity:
-  lastSynchronized: '2026-12-20T18:24:55.252Z'
+  lastSynchronized: '2026-12-21T19:00:12.620Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6bf60d1520d969ae2622ba4351c91acf06938c3f550faaec4c98dd0912d33cb5"
-    releasesEtag: W/"0fe0519e3cb8b632b8267014801378f7a7d4577058e809867560b2b1576dbd33"
+    repoEtag: W/"4bbeb4bedcbc76197963e8969cf738d8917e626ec11b569b1210f97ed3f384c5"
+    releasesEtag: W/"c6676da1077d6e0dd031e8da96dc018259543c89dd16ced42eb54eda5e0b6afe"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2023-08-12T17:29:43Z'
   url: 'https://github.com/rano9999/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T18:24:07.707Z'
+  lastSynchronized: '2026-12-21T18:59:20.358Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0e210f65e11c47b7acbabec7815d049561b390292598d99b864f34cc62a4a02a"
-    releasesEtag: W/"662c767b2caf7f440be1edd8c5966e8e1b5ab13a69ff97ce8623e4f741f5a75b"
+    repoEtag: W/"1f82c086b3dc70b2ce32865e1aab485307c369c04becaac9efc908da458fd8a8"
+    releasesEtag: W/"46d1231918d2538d0427a12aa9dcb190e54aa42dd3b70771dacb404e8fb7d351"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

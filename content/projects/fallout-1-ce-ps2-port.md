@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-22T02:09:44Z'
   url: 'https://github.com/Naru97-Hue/Fallout-1-CE-PS2-Port/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-20T18:23:30.762Z'
+  lastSynchronized: '2026-12-21T18:58:41.168Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"65609c7cc04afcccaf7bbaa4357bed9372fd834fb4b966785e75470c5263942b"
-    releasesEtag: W/"22932015bf4814245b6b059d3b9942fb87c0189f9605a29ce0e12f7314595cb8"
+    repoEtag: W/"e38f53218720c880fdb627399fd6a64bc84d7dccd93121e79ef640543a3e31e0"
+    releasesEtag: W/"5e262a0c0725392db5802e35bb2cc5f0f24236692c53c5befd59e4b947f33d35"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

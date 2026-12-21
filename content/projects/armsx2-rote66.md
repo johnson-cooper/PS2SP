@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-16T09:38:36Z'
   url: 'https://github.com/rote66/ARMSX2_IOS14/releases/tag/2.6.0'
 activity:
-  lastSynchronized: '2026-12-20T18:23:13.081Z'
+  lastSynchronized: '2026-12-21T18:58:22.468Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2956d52d4c0ed73c7fc7795e5962d75e33bb257720de4e2c4a772665a4123195"
-    releasesEtag: W/"bc52dc9ba7a816dbb7c3c0239677953cd6460e8c24c1f73d86e9cf82c9aff5ba"
+    repoEtag: W/"7fdbff872aa7481de9577450f27edeed9f68b42f84b6ce54df3901b152e6c8aa"
+    releasesEtag: W/"44cb566f6be498b939d2745993e34fadcc992b019e3dd8d3dfeb45cd833a9ef2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
