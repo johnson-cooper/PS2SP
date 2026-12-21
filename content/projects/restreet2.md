@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 1
-  lastCommit: '2026-12-19T01:54:25Z'
+  lastCommit: '2026-12-20T00:30:18Z'
 latestRelease:
-  tag: v0.1.0
-  name: ReStreet 2 Beta 1 — Runtime 0.1.0
-  publishedAt: '2026-12-17T14:26:03Z'
-  url: 'https://github.com/antpln/ReStreet2/releases/tag/v0.1.0'
+  tag: v0.1.1
+  name: ReStreet 2 Beta 1 — Runtime 0.1.1
+  publishedAt: '2026-12-19T19:58:42Z'
+  url: 'https://github.com/antpln/ReStreet2/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-12-19T02:13:42.440Z'
+  lastSynchronized: '2026-12-21T02:07:29.431Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe57155a81a548cb71562101257ad1499fe546b74f13801d117679b1464d7694"
-    releasesEtag: W/"6147f6a0f107823f6a78a2112ada645ca84f901600508e045f240c128dcfe281"
+    repoEtag: W/"ade6ac8a696ee9238a3b9c0d1441c775130f6112eb58f5e7d49fa2604fa350e9"
+    releasesEtag: W/"757184dbe56313a84bb43ef66b5dcb47ab0eedeaea1384b5b0a203476a204364"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

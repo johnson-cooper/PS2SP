@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/gnaomo/neutrino/releases/tag/uya-slowdown-fix'
 activity:
   lastChecked: '2026-09-29T00:31:02.473Z'
-  lastSynchronized: '2026-12-19T02:11:58.211Z'
+  lastSynchronized: '2026-12-21T02:05:54.525Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc9368653d88b2fce206403c55427e0f57b3c10569416e453d913b4fa0fa87f8"
-    releasesEtag: W/"68af555187c9511a96a7a66d9c933516f8c9fc7a79a4f609291ebc683e04bad3"
+    repoEtag: W/"8fb59e7f89f545cb1041c8464bd56bf23a8c3a865869632aae665d978545704e"
+    releasesEtag: W/"500d3a59217f338dc12228024c105c4d05d21e3688c302ff69ec0f5157ab6bbf"
 discovery:
   method: github-maintained-fork
   confidence: 100

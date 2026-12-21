@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-10-23T02:43:22Z'
   url: 'https://github.com/Phoenixx1202/wLaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T02:14:09.545Z'
+  lastSynchronized: '2026-12-21T02:07:53.990Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d44e2512752b8b0e7d3a9d5fabb7a102aaf2f3c7f48d851bed27c1c7bd54755b"
-    releasesEtag: W/"59c297abb00ad84dfe63f04713df0b305f98c90785ebb088f5e7d8223d017570"
+    repoEtag: W/"bc1f90c113f6915207a2a17b0794406f3ab640107168fd28f0442052aa9ceea3"
+    releasesEtag: W/"085d990ee3125582a0e75b7e5ec2fd5f9a5309da73e1e85977de5a9d0acf097c"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

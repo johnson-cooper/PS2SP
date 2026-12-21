@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-02T12:57:23Z'
   url: 'https://github.com/Chrispsz/OPL-Mod-PTBR/releases/tag/v1.2.0-Beta-ptbr.8'
 activity:
-  lastSynchronized: '2026-12-19T02:12:24.595Z'
+  lastSynchronized: '2026-12-21T02:06:18.327Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"65e3e951b51ec5f4016e95ed9378d2101749d5042454d6a00bd30ebb2dc1f75c"
-    releasesEtag: W/"85a2f8957154162233baf7f91049c42f78440c2a66fa0a094fe174fd9fe20dc7"
+    repoEtag: W/"ee4725e53deb93d81b730bf8c2f03985f70306e7cba0491774e6e5ed715b46d7"
+    releasesEtag: W/"5eb294d92e9d680b9b42689b9aa5fed2a120974bf740c3063583bfa4cccfc979"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

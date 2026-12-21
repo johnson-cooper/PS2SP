@@ -17,7 +17,7 @@ license: GPL-3.0
 homepage: 'https://www.paypal.me/moistman69'
 source:
   provider: github
-  repository: moistman42069/JakAndDaxter-Quest-VR
+  repository: MeWhenINameMyself/JakAndDaxter-Quest-VR
   repositoryId: '1457978103'
   url: 'https://github.com/moistman42069/JakAndDaxter-Quest-VR'
 repository:
@@ -30,15 +30,16 @@ latestRelease:
   tag: v0.1.9
   name: Jak and Daxter VR 0.1.9
   publishedAt: '2026-11-23T16:24:45Z'
-  url: 'https://github.com/moistman42069/JakAndDaxter-Quest-VR/releases/tag/v0.1.9'
+  url: >-
+    https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR/releases/tag/v0.1.9
 activity:
   lastChecked: '2026-11-14T19:29:01.311Z'
-  lastSynchronized: '2026-12-19T02:11:46.502Z'
+  lastSynchronized: '2026-12-21T02:05:43.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0ce7f09a5cbcc6d0bb0e7511fbb65d28e78e4f22694c110ab371707633353c1"
-    releasesEtag: W/"f78d2207105cfcbdc0ad3ebe2e95842d7183d5d13ff01b9f74affac26bcf18c7"
+    repoEtag: W/"bc32ae18274f79888c4e90fdda400aad0fb690baf397226412e62374d8ec86e2"
+    releasesEtag: W/"897a002ee728eea61056b04255b590c0f5bc37aab02aaeb659f6cd8496b290f9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

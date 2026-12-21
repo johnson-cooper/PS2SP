@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-07-11T05:59:04Z'
   url: 'https://github.com/crashGG/PeterDelta_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T02:12:49.436Z'
+  lastSynchronized: '2026-12-21T02:06:40.613Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4af0b9dbe1a040bb8bf96d5fd166d157cc59b6ed70464c95298ffdc8c57cec14"
-    releasesEtag: W/"0ff67be96c918c060a117e47783d63e9e5c92dfb6445dd39ed9744973e5998bf"
+    repoEtag: W/"f74c958b9c059173280783da88a9aa60f0053833a5f82983b1a461964f2614cc"
+    releasesEtag: W/"f5a586b9bf94a58d98babddf443bcaf6b45d481e9f3252a7963e3b0f44c24cf5"
 discovery:
   method: 'fork-network:PeterDelta/PCSX2'
   confidence: 95

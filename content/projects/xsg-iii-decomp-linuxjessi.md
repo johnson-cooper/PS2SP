@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T02:14:11.700Z'
+  lastSynchronized: '2026-12-21T02:07:55.781Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4212aac3e3d1e092617c66d47ee39fd596a8dbf525d3a22a5e1a63f2cf38eb39"
-    releasesEtag: '"e7179c1103ba3f83b721cfe502943116b2f5ef4f2b6d2d94f1571bc9c1f44d37"'
+    repoEtag: W/"25224de33f9fb82b8d6e630418ed82e18a1b3d3bdc2ed727fb5b7088214cb615"
+    releasesEtag: '"610d18d16b9721dad775f1f227ed9173b79140a5fe0dc778751f4a93d048aaed"'
 discovery:
   method: 'fork-network:OpokXeno/xsg-iii-decomp'
   confidence: 100

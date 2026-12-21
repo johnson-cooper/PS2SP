@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/joyrider3774/blips_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
-  lastSynchronized: '2026-12-19T02:11:13.357Z'
+  lastSynchronized: '2026-12-21T02:05:13.356Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fa45539f0ec24a274c188ce931d86a9f372a87b8de4f6fcd75bb0f767ffdaf2c"
-    releasesEtag: W/"6115effe6cd51f4f2667964ecfd2b8c8bc01c937bd6c757f57e7083fb2f50866"
+    repoEtag: W/"0c9c651de8092a47eb92bad72eb1d73abae322ca86a90107bec73544cdcdc41d"
+    releasesEtag: W/"c51305a6a872b75545e8980e13a35d9376671aa48e5910795bd8f59842be8a73"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

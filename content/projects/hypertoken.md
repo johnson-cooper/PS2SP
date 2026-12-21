@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-29T20:12:32Z'
   url: 'https://github.com/HammMannCH/HyperToken/releases/tag/SaveFix'
 activity:
-  lastSynchronized: '2026-12-19T02:11:39.163Z'
+  lastSynchronized: '2026-12-21T02:05:36.715Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"49bc221bb7b49a55e4e8eaf0460d6ad608330226f7f274ed6a7df276f0bb7e3d"
-    releasesEtag: W/"1b8b86192505249a74dd2b789a84cb3350acae48a5186154cbe94ca4a92821a7"
+    repoEtag: W/"6c91f642e56a8ce069ca6d018f3126008f594859853c9fe296aa35c062b610ef"
+    releasesEtag: W/"e56e283fbf2108f6191deca42484a4c8a56c25daab2e1d1d6f229317dc37bd24"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

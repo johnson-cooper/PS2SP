@@ -25,21 +25,21 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 0
-  lastCommit: '2026-12-18T19:04:56Z'
+  lastCommit: '2026-12-21T00:39:58Z'
 latestRelease:
-  tag: v0.8.9
-  name: v0.8.9
-  publishedAt: '2026-12-13T19:31:46Z'
+  tag: v0.9.0
+  name: v0.9.0
+  publishedAt: '2026-12-21T00:40:31Z'
   url: >-
-    https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled/releases/tag/v0.8.9
+    https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled/releases/tag/v0.9.0
 activity:
   lastChecked: '2026-11-22T02:39:39.199Z'
-  lastSynchronized: '2026-12-19T02:14:13.033Z'
+  lastSynchronized: '2026-12-21T02:07:56.979Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cda1cdcf7e43a8c8fe27c6dcef4d14bd86040f5a5856fa4d110c3e6549bd4212"
-    releasesEtag: W/"ce688f4bacae8725aa746dd2360aa00f0b001c4faa22c065fea2173d2c0bdc27"
+    repoEtag: W/"d19f980a53c403d493628380996feed6c9380d16b3580283d9a50ccb7f1ec470"
+    releasesEtag: W/"3d81aa05c9120be50b3ef8e03c24e84f32e07d4d48090e72e2886dd64bd10bd2"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

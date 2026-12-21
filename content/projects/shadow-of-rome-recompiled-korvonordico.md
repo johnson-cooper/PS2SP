@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 66
+  stars: 67
   forks: 2
   lastCommit: '2026-11-24T17:35:42Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: >-
     https://github.com/Korvonordico/shadow-of-rome-recompiled/releases/tag/v2.9.5
 activity:
-  lastSynchronized: '2026-12-19T02:13:51.361Z'
+  lastSynchronized: '2026-12-21T02:07:37.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"390cc00f78a2dd8a481f07db2e608d5b75d6bad5958c27991ee567d731813171"
-    releasesEtag: W/"60c8b942ff840dcae75755cac2172b45c0a7eb67294c2a712f19f24da5985a87"
+    repoEtag: W/"e9c3a2c8c1d7ffa5fd4c1754f2d1108a2b7223d4528f9127a42a9552f7845757"
+    releasesEtag: W/"cce112a3487f5024a96037b55ff9669a009c5f86f863e843ebdeb7f7c635d07d"
 discovery:
   method: pending-recheck
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-02-09T19:59:21Z'
   url: 'https://github.com/israpps/wLaunchELF_ISR_HDD/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T02:14:08.930Z'
+  lastSynchronized: '2026-12-21T02:07:53.392Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"90079b189317d562a7eb134172c0c5d95e593702ed427c0deea550d84a309c74"
-    releasesEtag: W/"d25a38b8695565d25713ab83fbe758dff51d84962b94b8f67c0e0b4c0678abb6"
+    repoEtag: W/"dc6569339ca706f28e46299d068a163099438c769d59dca298bfde46f38b824f"
+    releasesEtag: W/"bb29a09ddd395592a7103d6f6640d58db262a967411dc9c196a258119296b927"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/releases/tag/v1.00
 activity:
-  lastSynchronized: '2026-12-19T02:13:56.329Z'
+  lastSynchronized: '2026-12-21T02:07:42.520Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"780eeeef76bae1aba855be4a57ae9cc4f6a7f1a68d6c9b1713ca08b25a51e787"
-    releasesEtag: W/"b87b1cfb58bd64cd9f53d1069fce43877a06ed1c77ba8133af984a6089776def"
+    repoEtag: W/"234c488ff68b32668d332c933b677c43228d0602b1db7b68f6159eac29530890"
+    releasesEtag: W/"2d69463fcd2b69b8f6a6736123008cfaa7eff4f04f80963f0cca6ddd54c2a066"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

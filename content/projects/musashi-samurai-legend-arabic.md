@@ -38,12 +38,12 @@ latestRelease:
     https://github.com/gn754061-design/musashi-samurai-legend-arabic/releases/tag/v3.1-ps3-compat
 activity:
   lastChecked: '2026-12-07T08:57:59.144Z'
-  lastSynchronized: '2026-12-19T02:11:54.915Z'
+  lastSynchronized: '2026-12-21T02:05:51.391Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ba19af73adab3110690151692d58b9da78d1ba9f0be0efa298107515ae7cbe3"
-    releasesEtag: W/"49943bcdc3c129124906ddfb7e466a9124715fb61edd8c8f29901d04af3b26be"
+    repoEtag: W/"c7eb60957e84221b4559d08219d999f7ce33e5754a6e3bab9cba2d834508fd1f"
+    releasesEtag: W/"236572a62bf2a263f30fa59b54347c26f61d8f9cead07210d8540d2082476f31"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

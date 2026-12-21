@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-17T04:57:19Z'
   url: 'https://github.com/NathanMaia/DQ8-Recompiled/releases/tag/aa84ff2'
 activity:
-  lastSynchronized: '2026-12-19T02:11:28.368Z'
+  lastSynchronized: '2026-12-21T02:05:26.546Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dd94bc66bd13a2baee1d5e461227d6954b284e8bdb835d307aff9c955c50d479"
-    releasesEtag: W/"c05ec20e81ab1e13fef3644643343bbcd48b471125c01c4b2021ffe2a8231daf"
+    repoEtag: W/"af7e8c3cba1676e13af663e13dc813442d127135527882ce14bed139fab97cd8"
+    releasesEtag: W/"9f5ea6561412d5fc31c95f5dbe39a024944f6393ad77b0626b8be1ebfa9a8649"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
