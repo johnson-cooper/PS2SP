@@ -560,18 +560,18 @@
           "1504086809",
           "1504703727"
         ],
-        "lastScannedAt": "2026-12-21T02:41:33.582Z"
+        "lastScannedAt": "2026-12-21T09:41:52.218Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-21T02:41:33.582Z",
-    "finishedAt": "2026-12-21T02:43:29.670Z",
+    "startedAt": "2026-12-21T09:41:52.218Z",
+    "finishedAt": "2026-12-21T09:44:00.349Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 2,
-    "queued": 1,
-    "ignored": 148,
+    "published": 8,
+    "queued": 0,
+    "ignored": 145,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9136,7 +9136,10 @@
       "cardamas99/paistation",
       "kazwtto/pcsx2",
       "teque315/pcsx2",
-      "itzbigmega/ps2-disc-cache"
+      "itzbigmega/ps2-disc-cache",
+      "almost-drowned-rat/god-of-war-recompiled",
+      "joivsami/riptopl-fakeds4",
+      "trejomonster/shsmre"
     ]
   }
 }
