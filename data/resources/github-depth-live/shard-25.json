@@ -108026,6 +108026,36 @@
         ]
       },
       {
+        "name": "ps2dev/ps2gdb@fix/ee-fcsr-preservation — tests/hardware",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/ee-fcsr-preservation/tests/hardware",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/ee-fcsr-preservation",
+          "tests/hardware"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@research/ee-preemptive-stop-safety — tests/hardware",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/research/ee-preemptive-stop-safety/tests/hardware",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "research/ee-preemptive-stop-safety",
+          "tests/hardware"
+        ]
+      },
+      {
         "name": "ps2dev/ps2gl@master — examples/performance",
         "url": "https://github.com/ps2dev/ps2gl/tree/master/examples/performance",
         "keywords": [
@@ -108083,6 +108113,21 @@
           "ps2dev/ps2gl",
           "openvcl",
           "examples/shared_code"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/iop-exception-packet-bounds — iop",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/iop-exception-packet-bounds/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/iop-exception-packet-bounds",
+          "iop"
         ]
       },
       {

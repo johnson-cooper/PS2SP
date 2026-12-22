@@ -7856,6 +7856,19 @@
         ]
       },
       {
+        "name": "ps2dev/ps2gdb — branch: feat/ee-preemptive-interrupt-research",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-preemptive-interrupt-research",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2gdb",
+          "feat/ee-preemptive-interrupt-research"
+        ]
+      },
+      {
         "name": "ps2dev/ps2toolchain-iop — branch: upgrade-official-mainstream-repos",
         "url": "https://github.com/ps2dev/ps2toolchain-iop/tree/upgrade-official-mainstream-repos",
         "keywords": [
@@ -52071,6 +52084,21 @@
           "feiyunwill/Open-PS2-Loader",
           "master",
           "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "feiyunwill/ps2-web-recomp@main — runtime/src/gs",
+        "url": "https://github.com/feiyunwill/ps2-web-recomp/tree/main/runtime/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "feiyunwill/ps2-web-recomp",
+          "main",
+          "runtime/src/gs"
         ]
       },
       {
@@ -107978,6 +108006,51 @@
           "ps2dev/ps2-packer",
           "master",
           "stub/zlib"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@fix/ee-fcsr-preservation — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/ee-fcsr-preservation/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/ee-fcsr-preservation",
+          "ee"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@fix/modern-r5900-gdb-rsp — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/modern-r5900-gdb-rsp/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/modern-r5900-gdb-rsp",
+          "sample"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@research/ee-preemptive-stop-safety — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/research/ee-preemptive-stop-safety/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "research/ee-preemptive-stop-safety",
+          "ee"
         ]
       },
       {

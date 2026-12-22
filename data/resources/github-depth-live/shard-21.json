@@ -49836,6 +49836,21 @@
         ]
       },
       {
+        "name": "feiyunwill/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/feiyunwill/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "feiyunwill/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
+        ]
+      },
+      {
         "name": "feiyunwill/tyra@master — tutorials/01-hello",
         "url": "https://github.com/feiyunwill/tyra/tree/master/tutorials/01-hello",
         "keywords": [
@@ -105549,6 +105564,21 @@
           "ps2dev/ps2gl",
           "openvcl",
           "examples/nehe/lesson04"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/exception-report-safety — iop",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/exception-report-safety/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/exception-report-safety",
+          "iop"
         ]
       },
       {

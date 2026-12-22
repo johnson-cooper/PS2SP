@@ -27688,6 +27688,21 @@
         ]
       },
       {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — tools",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "tools"
+        ]
+      },
+      {
         "name": "celiocasttro/OSDMenu@main — launcher/iop",
         "url": "https://github.com/celiocasttro/OSDMenu/tree/main/launcher/iop",
         "keywords": [
@@ -106933,6 +106948,36 @@
           "ps2dev/newlib",
           "Z-emcb-cygwin_daemon",
           "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-cooperative-receiver — tests/hardware",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-cooperative-receiver/tests/hardware",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-cooperative-receiver",
+          "tests/hardware"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@test/ci-rsp-protocol-coverage — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/test/ci-rsp-protocol-coverage/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "test/ci-rsp-protocol-coverage",
+          "ee"
         ]
       },
       {

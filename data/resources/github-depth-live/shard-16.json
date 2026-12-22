@@ -7726,6 +7726,19 @@
         ]
       },
       {
+        "name": "ps2dev/ps2link — branch: fix/iop-fileio-connection-replies",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/iop-fileio-connection-replies",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2link",
+          "fix/iop-fileio-connection-replies"
+        ]
+      },
+      {
         "name": "ps2homebrew/dreamgl — branch: master",
         "url": "https://github.com/ps2homebrew/dreamgl/tree/master",
         "keywords": [
@@ -27125,6 +27138,21 @@
           "cblackler19/rac1-decomp",
           "main",
           "src/libgcc"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — runtime/gs",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "runtime/gs"
         ]
       },
       {
@@ -106773,6 +106801,21 @@
           "ps2dev/lwip",
           "master",
           "src/netif/ppp/polarssl"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-preemptive-interrupt-research — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-preemptive-interrupt-research/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-preemptive-interrupt-research",
+          "sample"
         ]
       },
       {

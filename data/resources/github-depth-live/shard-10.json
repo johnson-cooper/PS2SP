@@ -7674,6 +7674,32 @@
         ]
       },
       {
+        "name": "ps2dev/ps2gdb — branch: fix/ee-fcsr-preservation",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/ee-fcsr-preservation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2gdb",
+          "fix/ee-fcsr-preservation"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb — branch: research/ee-preemptive-stop-safety",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/research/ee-preemptive-stop-safety",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2gdb",
+          "research/ee-preemptive-stop-safety"
+        ]
+      },
+      {
         "name": "ps2devnoob/AthenaEnv — branch: v4-float32-mode",
         "url": "https://github.com/ps2devnoob/AthenaEnv/tree/v4-float32-mode",
         "keywords": [
@@ -27534,6 +27560,21 @@
           "caunas/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — src/game",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "src/game"
         ]
       },
       {
@@ -109090,6 +109131,36 @@
           "ps2dev/masp",
           "master",
           "test"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-cooperative-receiver — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-cooperative-receiver/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-cooperative-receiver",
+          "sample"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/public-header-gdb-command-file — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/public-header-gdb-command-file/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/public-header-gdb-command-file",
+          "ee"
         ]
       },
       {

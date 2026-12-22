@@ -2799,6 +2799,19 @@
         ]
       },
       {
+        "name": "feiyunwill/ps2-web-recomp — branch: main",
+        "url": "https://github.com/feiyunwill/ps2-web-recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "feiyunwill/ps2-web-recomp",
+          "main"
+        ]
+      },
+      {
         "name": "fireapache/tyraX — branch: feat/skin-ee-gs",
         "url": "https://github.com/fireapache/tyraX/tree/feat/skin-ee-gs",
         "keywords": [
@@ -108604,6 +108617,21 @@
           "ps2dev/ps2eth",
           "master",
           "smap"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-preemptive-interrupt-research — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-preemptive-interrupt-research/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-preemptive-interrupt-research",
+          "ee"
         ]
       },
       {

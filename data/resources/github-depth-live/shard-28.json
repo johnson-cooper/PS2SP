@@ -26957,6 +26957,21 @@
         ]
       },
       {
+        "name": "CDCast/rac1-native-game@main — docs/formats",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/main/docs/formats",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "main",
+          "docs/formats"
+        ]
+      },
+      {
         "name": "celiocasttro/OSDMenu@main — utils/loader",
         "url": "https://github.com/celiocasttro/OSDMenu/tree/main/utils/loader",
         "keywords": [
@@ -106535,6 +106550,21 @@
           "ps2dev/newlib",
           "binutils-arc-20080908-branch",
           "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-preemptive-interrupt-research — tests/hardware",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-preemptive-interrupt-research/tests/hardware",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-preemptive-interrupt-research",
+          "tests/hardware"
         ]
       },
       {

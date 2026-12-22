@@ -107127,6 +107127,21 @@
         ]
       },
       {
+        "name": "ps2dev/ps2gdb@feat/ee-cooperative-receiver — tests/preemptive",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-cooperative-receiver/tests/preemptive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-cooperative-receiver",
+          "tests/preemptive"
+        ]
+      },
+      {
         "name": "ps2dev/ps2gl@stdint — examples/nehe/lesson03",
         "url": "https://github.com/ps2dev/ps2gl/tree/stdint/examples/nehe/lesson03",
         "keywords": [
@@ -107154,6 +107169,36 @@
           "ps2dev/ps2gl",
           "stdint",
           "glut"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/exception-report-safety — ee",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/exception-report-safety/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/exception-report-safety",
+          "ee"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/tcp-fileio-transfers — iop",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/tcp-fileio-transfers/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/tcp-fileio-transfers",
+          "iop"
         ]
       },
       {

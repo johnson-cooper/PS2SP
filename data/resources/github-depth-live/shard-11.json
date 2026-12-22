@@ -7531,6 +7531,19 @@
         ]
       },
       {
+        "name": "ps2dev/ps2gdb — branch: feat/public-header-gdb-command-file",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/public-header-gdb-command-file",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2gdb",
+          "feat/public-header-gdb-command-file"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: binutils-2_10-branch",
         "url": "https://github.com/psxdev/newlib/tree/binutils-2_10-branch",
         "keywords": [
@@ -28207,6 +28220,21 @@
           "cblackler19/rac1-decomp",
           "func_L02_002D5250",
           "nonmatching/game"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@main — runtime/iop",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/main/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "main",
+          "runtime/iop"
         ]
       },
       {
@@ -107850,6 +107878,21 @@
           "ps2dev/ps2gl",
           "openvcl",
           "examples/tricked_out"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/iop-fileio-connection-replies — iop",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/iop-fileio-connection-replies/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/iop-fileio-connection-replies",
+          "iop"
         ]
       },
       {

@@ -25161,6 +25161,21 @@
         ]
       },
       {
+        "name": "Bkrap/ps1-ps2-multiplayer@main — lobby",
+        "url": "https://github.com/Bkrap/ps1-ps2-multiplayer/tree/main/lobby",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bkrap/ps1-ps2-multiplayer",
+          "main",
+          "lobby"
+        ]
+      },
+      {
         "name": "BlackGhostmw/FreeMcBoot-Installer@EE_SIO — MASS/APPS",
         "url": "https://github.com/BlackGhostmw/FreeMcBoot-Installer/tree/EE_SIO/MASS/APPS",
         "keywords": [
@@ -106990,6 +107005,51 @@
           "ps2dev/ps2eth",
           "master",
           "common/lwip"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@fix/ee-fcsr-preservation — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/ee-fcsr-preservation/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/ee-fcsr-preservation",
+          "sample"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@fix/modern-r5900-gdb-rsp — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/modern-r5900-gdb-rsp/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/modern-r5900-gdb-rsp",
+          "ee"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@research/ee-preemptive-stop-safety — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/research/ee-preemptive-stop-safety/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "research/ee-preemptive-stop-safety",
+          "sample"
         ]
       },
       {

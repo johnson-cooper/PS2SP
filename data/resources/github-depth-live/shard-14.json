@@ -7479,6 +7479,19 @@
         ]
       },
       {
+        "name": "ps2dev/ps2link — branch: fix/iop-exception-packet-bounds",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/iop-exception-packet-bounds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2link",
+          "fix/iop-exception-packet-bounds"
+        ]
+      },
+      {
         "name": "ps2dev/ps2sdk-ports — branch: upgrage_network",
         "url": "https://github.com/ps2dev/ps2sdk-ports/tree/upgrage_network",
         "keywords": [

@@ -24563,6 +24563,21 @@
         ]
       },
       {
+        "name": "Bkrap/ps1-ps2-multiplayer@main — games",
+        "url": "https://github.com/Bkrap/ps1-ps2-multiplayer/tree/main/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bkrap/ps1-ps2-multiplayer",
+          "main",
+          "games"
+        ]
+      },
+      {
         "name": "BlackGhostmw/FreeMcBoot-Installer@FIX-CI — 1953/irx/source/mctools",
         "url": "https://github.com/BlackGhostmw/FreeMcBoot-Installer/tree/FIX-CI/1953/irx/source/mctools",
         "keywords": [
@@ -27675,6 +27690,21 @@
           "cblackler19/rac1-decomp",
           "main",
           "tools/extract"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — runtime/iop",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/runtime/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "runtime/iop"
         ]
       },
       {

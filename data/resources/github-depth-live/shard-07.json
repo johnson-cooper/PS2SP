@@ -27530,6 +27530,36 @@
         ]
       },
       {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — docs/formats",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/docs/formats",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "docs/formats"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@main — runtime/ee",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/main/runtime/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "main",
+          "runtime/ee"
+        ]
+      },
+      {
         "name": "chaoticgd/myMCpp@master — 3rdparty/discord-rpc",
         "url": "https://github.com/chaoticgd/myMCpp/tree/master/3rdparty/discord-rpc",
         "keywords": [
@@ -106913,6 +106943,21 @@
           "ps2dev/ps2gl",
           "stdint",
           "examples/nehe/lesson05"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link@fix/iop-fileio-connection-replies — ee",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/iop-fileio-connection-replies/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2link",
+          "fix/iop-fileio-connection-replies",
+          "ee"
         ]
       },
       {

@@ -17862,6 +17862,21 @@
         ]
       },
       {
+        "name": "alekseichmsk/ps2-web@cursor/ps2-browser-player-079a — scripts",
+        "url": "https://github.com/alekseichmsk/ps2-web/tree/cursor/ps2-browser-player-079a/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alekseichmsk/ps2-web",
+          "cursor/ps2-browser-player-079a",
+          "scripts"
+        ]
+      },
+      {
         "name": "alessandroberna/PSBBN-Definitive-English-Patch@release-v3.00 — scripts/assets/neutrino/modules",
         "url": "https://github.com/alessandroberna/PSBBN-Definitive-English-Patch/tree/release-v3.00/scripts/assets/neutrino/modules",
         "keywords": [
@@ -27222,6 +27237,21 @@
           "cblackler19/rac1-decomp",
           "main",
           "src/game"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — tools/codegen/gen/skel/game",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/tools/codegen/gen/skel/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "tools/codegen/gen/skel/game"
         ]
       },
       {

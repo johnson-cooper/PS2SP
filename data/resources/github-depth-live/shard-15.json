@@ -27463,6 +27463,36 @@
         ]
       },
       {
+        "name": "CDCast/rac1-native-game@feature/monitor-selection — src/_devtools",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection/src/_devtools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection",
+          "src/_devtools"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@main — tools",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "Cereal-Killa/Open-PS2-Loader@master — modules/pademu",
         "url": "https://github.com/Cereal-Killa/Open-PS2-Loader/tree/master/modules/pademu",
         "keywords": [

@@ -992,6 +992,19 @@
         ]
       },
       {
+        "name": "CDCast/rac1-native-game — branch: feature/monitor-selection",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/feature/monitor-selection",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CDCast/rac1-native-game",
+          "feature/monitor-selection"
+        ]
+      },
+      {
         "name": "chaoticgd/pcsx2 — branch: avoid_resetting_symbol_trees",
         "url": "https://github.com/chaoticgd/pcsx2/tree/avoid_resetting_symbol_trees",
         "keywords": [
@@ -6969,6 +6982,19 @@
           "repository",
           "ps2dev/newlib",
           "Z-emcb-cygwin_daemon"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb — branch: fix/modern-r5900-gdb-rsp",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/modern-r5900-gdb-rsp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2gdb",
+          "fix/modern-r5900-gdb-rsp"
         ]
       },
       {
@@ -26898,6 +26924,21 @@
           "cblackler19/rac1-decomp",
           "main",
           "nonmatching/game"
+        ]
+      },
+      {
+        "name": "CDCast/rac1-native-game@main — src/_devtools",
+        "url": "https://github.com/CDCast/rac1-native-game/tree/main/src/_devtools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CDCast/rac1-native-game",
+          "main",
+          "src/_devtools"
         ]
       },
       {
@@ -108580,6 +108621,66 @@
           "ps2dev/lwip",
           "ps2-v2.2.1",
           "contrib/ports"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/ee-cooperative-receiver — ee",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/ee-cooperative-receiver/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/ee-cooperative-receiver",
+          "ee"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@feat/public-header-gdb-command-file — sample",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/feat/public-header-gdb-command-file/sample",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "feat/public-header-gdb-command-file",
+          "sample"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@fix/ee-fcsr-preservation — tests/preemptive",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/fix/ee-fcsr-preservation/tests/preemptive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "fix/ee-fcsr-preservation",
+          "tests/preemptive"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2gdb@research/ee-preemptive-stop-safety — tests/preemptive",
+        "url": "https://github.com/ps2dev/ps2gdb/tree/research/ee-preemptive-stop-safety/tests/preemptive",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2dev/ps2gdb",
+          "research/ee-preemptive-stop-safety",
+          "tests/preemptive"
         ]
       },
       {

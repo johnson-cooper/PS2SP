@@ -1018,6 +1018,19 @@
         ]
       },
       {
+        "name": "Bkrap/ps1-ps2-multiplayer — branch: main",
+        "url": "https://github.com/Bkrap/ps1-ps2-multiplayer/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Bkrap/ps1-ps2-multiplayer",
+          "main"
+        ]
+      },
+      {
         "name": "blackletum/ClassiCube — branch: dcsound",
         "url": "https://github.com/blackletum/ClassiCube/tree/dcsound",
         "keywords": [
@@ -7723,6 +7736,19 @@
           "repository",
           "ps2dev/newlib",
           "unlabeled-1.65.4"
+        ]
+      },
+      {
+        "name": "ps2dev/ps2link — branch: fix/exception-report-safety",
+        "url": "https://github.com/ps2dev/ps2link/tree/fix/exception-report-safety",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2dev/ps2link",
+          "fix/exception-report-safety"
         ]
       },
       {
@@ -18566,6 +18592,21 @@
           "aleelyoshi/OSDMenu",
           "main",
           "patcher/iop"
+        ]
+      },
+      {
+        "name": "alekseichmsk/ps2-web@main — scripts",
+        "url": "https://github.com/alekseichmsk/ps2-web/tree/main/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "alekseichmsk/ps2-web",
+          "main",
+          "scripts"
         ]
       },
       {
