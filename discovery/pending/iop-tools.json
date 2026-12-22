@@ -1,0 +1,16 @@
+{
+  "repository": "Joseph-DiGiovanni/iop-tools",
+  "repositoryId": "1506631067",
+  "url": "https://github.com/Joseph-DiGiovanni/iop-tools",
+  "description": "PlayStation 2 IOP module tools: iopfixup, ioplibgen, ioplibld and ioplibdump",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-22T09:34:40.422Z",
+  "checkedAt": "2026-12-22T09:34:40.422Z"
+}

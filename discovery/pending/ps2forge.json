@@ -1,0 +1,16 @@
+{
+  "repository": "alfaizusman/PS2Forge",
+  "repositoryId": "1506750897",
+  "url": "https://github.com/alfaizusman/PS2Forge",
+  "description": "PS2Forge — Build native, JIT-free PS2 game IPAs for iPhone and iPad using GitHub Actions. Powered by PS2Apple and ahead-of-time recompilation. No Mac required.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-22T09:34:40.422Z",
+  "checkedAt": "2026-12-22T09:34:40.422Z"
+}
