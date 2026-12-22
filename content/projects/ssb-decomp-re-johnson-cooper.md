@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-09-30T08:09:50Z'
   url: 'https://github.com/johnson-cooper/ssb-decomp-re/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-17T21:17:08.624Z'
+  lastSynchronized: '2026-12-22T22:01:19.318Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"697310da2b2c20828d958aa2d14faaed4a1325eb9ec65dab946efa4187e96bc0"
-    releasesEtag: W/"5b6ee992381ce85b770fe6efc40d63bf4896875a25d95542438ae0d93ee365c1"
+    repoEtag: W/"3f103ceb9afef514362f2504a7214cc68f5c41f3059cde277899b833e4b41c63"
+    releasesEtag: W/"63183a667c1b0300c264ac93e4de9048aff911392314857ae799f73fd836c1d6"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

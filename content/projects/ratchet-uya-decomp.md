@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 37
+  stars: 36
   forks: 3
   lastCommit: '2026-10-22T18:14:22Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T21:16:55.371Z'
+  lastSynchronized: '2026-12-22T22:01:07.613Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"288c3368947191400010f6ea37e25d28ca487cfe6d1a723035697929321b53f9"
-    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
+    repoEtag: W/"6a06f98a1eeb15ec280d3076123daf13ef466189b5ef675d2ffbd29aede9c704"
+    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

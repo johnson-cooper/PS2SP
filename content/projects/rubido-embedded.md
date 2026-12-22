@@ -24,7 +24,7 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-12T10:58:26Z'
+  lastCommit: '2026-12-22T10:39:26Z'
 latestRelease:
   tag: v1.1
   name: Rubido Embedded v1.1
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
-  lastSynchronized: '2026-12-17T21:17:02.335Z'
+  lastSynchronized: '2026-12-22T22:01:13.383Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5288028002daf40d3fb7085e96996fb4cd8e4669c7a61faf516f314eba39271a"
-    releasesEtag: W/"bbf98c0d55271cb4498b8b35a9e6b8423aa4dd7d4b4c400aec0b6cd1f9bb34ee"
+    repoEtag: W/"82caa9b882445225629f79b9a03005eaed437cb1c48df59d979c6c0dcfec8428"
+    releasesEtag: W/"449216fd20d52098e3d2790a12116796bec11c50d517f0bdca19c0bda24a2b83"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

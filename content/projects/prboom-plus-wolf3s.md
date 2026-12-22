@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: ps2
-  stars: 7
+  stars: 8
   forks: 1
   lastCommit: '2026-11-11T14:26:54Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-12-21T00:12:54Z'
   url: 'https://github.com/Wolf3s/prboom-plus/releases/tag/1.0.0.1'
 activity:
-  lastSynchronized: '2026-12-17T21:15:54.324Z'
+  lastSynchronized: '2026-12-22T22:00:17.672Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f4c30c5b10bf882bf2d5959da7db1a2532c145bb8cadfb50d7a0c85ab9616476"
-    releasesEtag: W/"7b976a158a421ac35dee28057cb6a047e569f62a0fbc6ba813365f986939c323"
+    repoEtag: W/"b650f2eb21b0e2766a47b73b320b8492599a1dd08621b0ef3c6b2c4ab3ddddc1"
+    releasesEtag: W/"e1dce2d0dc5ed9e164390f92314a0d4485df6613a31a8ab030de20993d2cf15a"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

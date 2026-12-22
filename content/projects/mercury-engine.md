@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-14T23:28:12Z'
+  lastCommit: '2026-12-21T08:12:47Z'
 latestRelease:
-  tag: v0.1.0
-  name: Mercury Engine 0.1.0
-  publishedAt: '2026-12-14T23:27:56Z'
-  url: 'https://github.com/johnson-cooper/mercury-engine/releases/tag/v0.1.0'
+  tag: v0.6.6
+  name: Mercury Engine 0.6.6
+  publishedAt: '2026-12-21T08:27:17Z'
+  url: 'https://github.com/johnson-cooper/mercury-engine/releases/tag/v0.6.6'
 activity:
-  lastSynchronized: '2026-12-17T21:14:53.567Z'
+  lastSynchronized: '2026-12-22T21:59:27.233Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18684251cfd690fbde11b6f87720fb00c47763654b45a3f61823d46a34bac07d"
-    releasesEtag: W/"20272b52e6c0403f04e7754b45fc5c86a6bbc0bff563286db5efd5e8c6f1846d"
+    repoEtag: W/"7aba835fe937955a946128de0dc5d2ae6623d36b3ec339f82b75daa783e4af29"
+    releasesEtag: W/"1e976eef9013b652516037b24ea3678b2ecb1540f400756e2e5a5e3b47b30b20"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-08T10:28:25Z'
   url: 'https://github.com/BizKwikTwist/PS2-SA-Draw-Distance/releases/tag/ps2'
 activity:
-  lastSynchronized: '2026-12-17T21:16:12.134Z'
+  lastSynchronized: '2026-12-22T22:00:32.477Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bf1184a443a09d6f6f69161de4674753703b2a2a41dd1fddb5454e0bc2f6fa04"
-    releasesEtag: W/"c143aeebe4c76bec885a5f624d3c3aea79986be3b27271c52ff191c4d8c7c147"
+    repoEtag: W/"196d3f482624c2d2bba8594cc1fad1964e7d7884799ac59b16695ea6c2319d9f"
+    releasesEtag: W/"2d536eb32097b3355d53a27032a36485cd1a29ea44f89c285445cf7f56b0a8b4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

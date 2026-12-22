@@ -16,25 +16,25 @@ homepage: 'https://rompemu.github.io'
 source:
   provider: github
   repository: gantoine/RomP
-  repositoryId: '1408076312'
+  repositoryId: '1507777460'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-07T02:05:25Z'
+  lastCommit: '2026-12-22T21:57:47Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-19T21:37:05.397Z'
+  lastSynchronized: '2026-12-22T22:01:12.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e070ebca4fe6f88bb9640ba2ac87eacb993073b644703576fe80f62e38e5cbb5"
-    releasesEtag: '"caa7d183434892016d9ea4cc625ad2bd81f29e8e398336b6be37a46180bc2fc5"'
+    repoEtag: W/"c17fa7cbe661913aad8582842994d8332633a205397068ec4c2171fe4c20564f"
+    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

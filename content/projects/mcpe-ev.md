@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-16T21:45:17Z'
+  lastCommit: '2026-12-18T22:46:44Z'
 latestRelease:
   tag: latest
   name: Latest build
   publishedAt: '2026-12-16T21:45:18Z'
   url: 'https://github.com/erluza/MCPE-EV/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-17T21:14:52.318Z'
+  lastSynchronized: '2026-12-22T21:59:26.129Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d619a463392a62bd36d996a214a387c72f762450ebc449dd38459ba22c32d07b"
-    releasesEtag: W/"44ebe5e4b7ef792431ba3a013dae98a919eabba3e4c455c2e87d9dd61817dd2b"
+    repoEtag: W/"b0dec68ef7da6fb494c4c812f3e5147b13ab4241e9a64c6aba47d8a875544c11"
+    releasesEtag: W/"64ec6c01d4182a143bfea8b80990a59fdbf31cafea34676929822f12d2a0d214"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

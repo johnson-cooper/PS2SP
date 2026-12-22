@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T21:14:10.384Z'
+  lastSynchronized: '2026-12-22T21:58:49.033Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ee03ae43158c557b8b5ccf2d63855881a9b890c984e1d43a18c07884877e053c"
-    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
+    repoEtag: W/"3d9867b32b7047246e56254d01e509e04471146d77d4ff8b26916aa9148e457a"
+    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
 discovery:
   method: 'fork-network:HAB3X/ffxi-2016-ps2'
   confidence: 100

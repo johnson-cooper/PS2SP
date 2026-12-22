@@ -16,26 +16,26 @@ license: GPL-2.0
 homepage: null
 source:
   provider: github
-  repository: Joseph-DiGiovanni/ee-binutils
+  repository: Joseph-DiGiovanni/ps2-binutils
   repositoryId: '1498430308'
 repository:
   archived: false
   defaultBranch: readme
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T01:25:59Z'
+  lastCommit: '2026-12-22T16:09:01Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T21:14:07.342Z'
+  lastSynchronized: '2026-12-22T21:58:46.741Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"01f8bc1ea6f7e550d52cf18e17037a08e40d335ee530100fbeb1240aa18d21d7"
-    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
+    repoEtag: W/"a386af916a11894b117ae47b52329a7e680b3f88a767381f7af7fc6afc202bc4"
+    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

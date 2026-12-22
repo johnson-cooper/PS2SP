@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-12-16T18:46:53Z'
   url: 'https://github.com/touyoo0/deck-galaxy/releases/tag/v0.15.5'
 activity:
-  lastSynchronized: '2026-12-17T21:14:02.313Z'
+  lastSynchronized: '2026-12-22T21:58:42.488Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d7cae5069b29210b7b54e123a3fa6f756acce226781c21c63ac11f72bfffef16"
-    releasesEtag: W/"442c968cee7f79ab24e4c6c8e86a9e9334690f29bdf111ce8ce7114f91d88f6c"
+    repoEtag: W/"3feb91aedf56754e22c5d1cb335e384a229757c1bd7b8f34c1dc0b8f728086fc"
+    releasesEtag: W/"979d2b6e36aa56ec972305161bba3de463bb56de25a052e25c9733253c648be7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/israpps/Funtuna-Fork/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:27:02.458Z'
-  lastSynchronized: '2026-12-17T21:14:17.557Z'
+  lastSynchronized: '2026-12-22T21:58:55.733Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1769ac18e8ec8ddd9223d69519dca622e9a5b3bc84dfae98a0f415e425715811"
-    releasesEtag: W/"28b6b1a6ef831296ab29704cebac7a8230bb3f957d2783ecc27ac1dd0790c7b4"
+    repoEtag: W/"7d36abdb2c5550a07b134632f0d75bbbc72026296557aab6af05b1db9eaa793f"
+    releasesEtag: W/"f33691889264f51f309cccc31ad43a5c40490b05e3bfe85c85ae9e80cbda390c"
 discovery:
   method: github-search
   confidence: 95

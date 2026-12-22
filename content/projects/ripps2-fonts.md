@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-06T06:53:47Z'
   url: 'https://github.com/akilluminati47/RIPPS2-fonts/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-17T21:17:00.149Z'
+  lastSynchronized: '2026-12-22T22:01:11.377Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"064a1c0e1e4884ff3da54b887a2e9fe454a021f6a7d47c49c5869beb314d3e4c"
-    releasesEtag: W/"c3e8856aac7463508fe8e5864483296e6bd4aa78659f713807b8dbe623cbf504"
+    repoEtag: W/"87955d4bc2bba7e37ef21f47f774fd1abb0c6ed02d42e137e38eb8d9343a2a69"
+    releasesEtag: W/"2a19860ce5dfbc481495648d341a4a3d42adaa76724084c58ab46b5dd1f19e28"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

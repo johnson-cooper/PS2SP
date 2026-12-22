@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T21:17:22.021Z'
+  lastSynchronized: '2026-12-22T22:01:31.408Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cae98bbafe8a43fdab6e02115d404d45308dd343168fee546f008ac99d46d728"
-    releasesEtag: '"51d7ac6c2f3bb8667f2384660fc0fc9d74538847fa266aa94eff2fb3fba5474d"'
+    repoEtag: W/"1c31ed3fd2eead553e89f32c256410e32a0cd6d9ba4d3e7a1b5f116b87109762"
+    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
 discovery:
   method: 'fork-network:chaoticgd/wrench'
   confidence: 95
