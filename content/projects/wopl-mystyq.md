@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2026-07-24T01:25:43Z'
   url: 'https://github.com/mystyq/wOPL/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T08:57:56.784Z'
+  lastSynchronized: '2026-12-22T08:57:44.468Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b343678be8c3390567fd3b779ac1cb5d4f513daf17756d12b38655491cf5eca"
-    releasesEtag: W/"d2f0d70f05139cb3ef6181c65067316803b62959163b10fa2dede74163fc2a6f"
+    repoEtag: W/"daf035a977def8055f8794e5a63377f3ddf877d3c1c5e4c2f965971a2e97f49d"
+    releasesEtag: W/"299ea5ff0bdb8b7eee43496440bc0a08932a8523960719aff8c0d6df3e09fa83"
 discovery:
   method: 'fork-network:ps2homebrew/wOPL'
   confidence: 100

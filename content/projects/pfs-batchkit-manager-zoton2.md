@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T08:56:45.525Z'
+  lastSynchronized: '2026-12-22T08:56:23.918Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"676408aff4d1bcbe52e05bb610883862537943c11ac90ce61a53289358acf129"
-    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
+    repoEtag: W/"070065190653bd5d2d376b4998db38d3c636f7c6078f6559ac92685ad2a66a3f"
+    releasesEtag: '"826494ab4ce7809da7e361b99728a9f74ce2d259c1045d811a2ce72fe92b0795"'
 discovery:
   method: 'fork-network:GDX-X/PFS-BatchKit-Manager'
   confidence: 95

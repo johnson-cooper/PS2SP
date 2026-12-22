@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-08-21T23:44:37Z'
   url: 'https://github.com/alex-free/psx80mp/releases/tag/v2.0.1'
 activity:
-  lastSynchronized: '2026-12-21T08:57:36.761Z'
+  lastSynchronized: '2026-12-22T08:57:21.248Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd42d91963c0061010dfe2c015af64a6fe469ae510c45f1cd9ace4546fc0de34"
-    releasesEtag: W/"6177c45408049e81b6fe2510d79eebfee8bde25ba4c584e21eb352c6fb766a49"
+    repoEtag: W/"6b637b1a9108f8e4e86bd885a174f44042b0b6ae6bbfed65cc83c9c9f02d4fd9"
+    releasesEtag: W/"450833dd253652f32ca42fe9c07116890024ec1f93bb10d4ab8625612acbe81b"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

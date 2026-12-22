@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-12-29T19:09:45Z'
   url: 'https://github.com/israpps/Enceladus/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T08:55:19.865Z'
+  lastSynchronized: '2026-12-22T08:54:48.615Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74c90bdfd352bff1cd562bc4795d5451943ee106d3bb4df751c1a49af48bdd94"
-    releasesEtag: W/"8279d6f906f8aa85c32ad2cca5b78df14b738edc13bdd881b6e69b3d7a505111"
+    repoEtag: W/"4ce05991439b3eafddc317705b3a05010559eb35f07c624a8b19eca5d0a5a52c"
+    releasesEtag: W/"2c4299c02ad0925d3fbef3b4e572500e578ef95c5dacb2fa151dd2b7b159a9d1"
 discovery:
   method: 'fork-network:DanielSant0s/Enceladus'
   confidence: 100

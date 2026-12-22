@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/kactusken/Fire-Pro-Wrestling-Z-English/releases/tag/v0.1'
 activity:
   lastChecked: '2026-11-19T02:49:39.009Z'
-  lastSynchronized: '2026-12-21T08:55:20.973Z'
+  lastSynchronized: '2026-12-22T08:54:49.870Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0c68bafaf7c7347128344d57e4b14dd0d42ba556c676bba8c9720e43e3a68b14"
-    releasesEtag: W/"16fa6ab692f3278fcec29c74c52e5fd700bd829318b8bd62ab732f96dcee7f5e"
+    repoEtag: W/"0e3037770a15b576850f688f49e1d53ae55f4716b130a9395467c4ff41c922d6"
+    releasesEtag: W/"e8378a9baa018e802a7a3c00f2221ca621ff8ff10b1c9491ea2b90728e258348"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

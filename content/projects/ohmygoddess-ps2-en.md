@@ -26,9 +26,12 @@ latestRelease:
   publishedAt: '2026-12-21T05:30:16Z'
   url: 'https://github.com/shadwolf-labs/ohmygoddess-ps2-en/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-21T09:41:52.218Z'
+  lastSynchronized: '2026-12-22T08:55:31.076Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"466a13f6e96b39bb33fd874eeca4b91aac64fc7623e87e976057bd7f9c0fb135"
+    releasesEtag: W/"87928d8fb14c4dfdd56baf068accb2af895aafbe4749ad377c672eaef90aceae"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

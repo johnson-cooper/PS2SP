@@ -20,19 +20,19 @@ repository:
   defaultBranch: ios16-trollstore
   stars: 1
   forks: 0
-  lastCommit: '2026-12-21T02:09:07Z'
+  lastCommit: '2026-12-21T23:15:12Z'
 latestRelease:
   tag: v2.6.1-ios16-fix
   name: ARMSX2 for iOS 16 (v2.6.1-ios16-fix)
   publishedAt: '2026-12-13T21:32:19Z'
   url: 'https://github.com/kryswade/ARMSX2/releases/tag/v2.6.1-ios16-fix'
 activity:
-  lastSynchronized: '2026-12-21T08:55:01.051Z'
+  lastSynchronized: '2026-12-22T08:54:27.950Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"25d37723e72c536255cdf3144d8396d93b479d99e54b55623bb4529c01ead8bc"
-    releasesEtag: W/"440cf3ffdd91e903239227f81860802860ca34d0eefacf1dc459796d2f303b10"
+    repoEtag: W/"756d221563e076c9d8d4ecbf7abc03944a7755c9739f8f4d00a4e02cc66a45f1"
+    releasesEtag: W/"cd9a976014cc56f7ef6f46619529413684be84ee31d1a1406e7ac9c381b79ce6"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

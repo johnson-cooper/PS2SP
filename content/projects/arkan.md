@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Aleffelisberto/arkan/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-20T22:51:14.420Z'
-  lastSynchronized: '2026-12-21T08:54:57.043Z'
+  lastSynchronized: '2026-12-22T08:54:23.644Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"acda83e0d35904d1e405a6867d1cca62ec8aba572ad10550fb59c04744052cd0"
-    releasesEtag: W/"d8ef387a20c9672f238227b3d91e2b253037aa73daf6c2118b71ad2a581f6c5b"
+    repoEtag: W/"a0ee0bcb8346767cff769d9baa6026eeb8f1ed0059ce6598abd12a88e451cfcb"
+    releasesEtag: W/"a726918f4ad04f691845625448d30e6f4ed7243b0edd5cb6f3522f628d539137"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

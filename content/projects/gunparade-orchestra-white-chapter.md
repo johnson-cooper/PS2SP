@@ -25,21 +25,21 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-19T04:14:50Z'
+  lastCommit: '2026-12-21T16:21:15Z'
 latestRelease:
-  tag: v0.8.5
-  name: Gunparade Orchestra White Chapter English — v0.8.5
-  publishedAt: '2026-12-19T04:14:51Z'
+  tag: v0.8.6
+  name: Gunparade Orchestra White Chapter English — v0.8.6
+  publishedAt: '2026-12-21T16:21:15Z'
   url: >-
-    https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.5
+    https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.6
 activity:
   lastChecked: '2026-12-17T10:34:34.474Z'
-  lastSynchronized: '2026-12-21T08:55:31.340Z'
+  lastSynchronized: '2026-12-22T08:55:01.307Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9381eacb1f81c97d0ea71f91696afc719d121b733c5f4c1af2842d98824e08c8"
-    releasesEtag: W/"086f730d1b306df3a477d6558528d81f4c435fa7993210881cee9a51b8a15622"
+    repoEtag: W/"c2fd842f5d729a77ed06cc51abc8553fa8ccd5073400c35f08879a8d71fc0fe7"
+    releasesEtag: W/"b7a86dbb0aae1f2dca55f76a39d9bf4e19b3eb1cdfa05369db3be0ce102ee6e8"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

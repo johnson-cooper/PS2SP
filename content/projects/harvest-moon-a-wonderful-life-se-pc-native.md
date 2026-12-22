@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/kingzmanh/harvest-moon-a-wonderful-life-se-pc-native/releases/tag/v1.0
 activity:
   lastChecked: '2026-12-10T09:58:41.107Z'
-  lastSynchronized: '2026-12-21T08:55:31.918Z'
+  lastSynchronized: '2026-12-22T08:55:01.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be394a0c7f9b90c9364ca56a8835c50f38104850dbff83e0630a02ab2977f316"
-    releasesEtag: W/"d1602fb23774e720ea99cfd004c9a91454a1a1167a90c511bcaf7cacce4fd583"
+    repoEtag: W/"f328dd4332598716ef0072fdfb5b39597e5df5a58c103113200d29f0f3462b04"
+    releasesEtag: W/"1374742c6a0576f02906e42bc2d8e7db6703aec78c9670af90261b59e91acc42"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

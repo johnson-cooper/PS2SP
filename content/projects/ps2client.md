@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2client/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-09-29T00:27:10.402Z'
-  lastSynchronized: '2026-12-21T08:57:12.300Z'
+  lastSynchronized: '2026-12-22T08:56:54.155Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc2f1665c2e40f94916aec2067b9cb3c6ba3666446630af83a9dc8c753484c6e"
-    releasesEtag: W/"1705e4e1d2a7d2b3f003eb929cb2c26293dcc2f29000ae41f3c7fb6632025f70"
+    repoEtag: W/"c2e68677bcdf7eac434eb6a0bf05a55014723b418082ecc3036d695f5c9811de"
+    releasesEtag: W/"9e817f997e35966378be8318af93199c2a337b4268d128b25c76969428cb0f97"
 discovery:
   method: curated
   confidence: 100

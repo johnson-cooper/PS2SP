@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T08:56:21.040Z'
+  lastSynchronized: '2026-12-22T08:55:56.051Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4bf1647e42597f8fd5b9a01af7810e2a87e3d8e5b6cd249a2fa620cc890212af"
-    releasesEtag: '"7772798e72a415f0e68e2e79bcad9f345b8707e2fe126978474ccdfa60d7a84e"'
+    repoEtag: W/"d03aa1f604b0fea892a6c66d615c5bc61293e5e7b745876ab761e60ca13e0669"
+    releasesEtag: '"826494ab4ce7809da7e361b99728a9f74ce2d259c1045d811a2ce72fe92b0795"'
 discovery:
   method: 'fork-network:nyathea/OunceSX2'
   confidence: 95

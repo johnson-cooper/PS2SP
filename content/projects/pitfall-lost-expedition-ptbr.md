@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/Oblytoid/Pitfall-Lost-Expedition-PTBR/releases/tag/v0.9.1-beta
 activity:
   lastChecked: '2026-10-10T07:44:46.917Z'
-  lastSynchronized: '2026-12-21T08:56:46.068Z'
+  lastSynchronized: '2026-12-22T08:56:24.475Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"455c1544d18bacc5ab104c39fd7afb73170a2d1fe4e8c5b1095dcfcbfab15c00"
-    releasesEtag: W/"a1f48ddcfc29de54b4505276792831ad0ae22e55c76e4d292860683c09290b27"
+    repoEtag: W/"53e369c2896f98163c3b1bdb6a1fa8db4223709a30da84de93a7f6d8c021d6ee"
+    releasesEtag: W/"728e829462e4b87e701805810a19afae48c7d9139e086c154b12e7fd6b29f03b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
