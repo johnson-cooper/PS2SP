@@ -558,20 +558,21 @@
           "1496693499",
           "1495664159",
           "1504086809",
-          "1504703727"
+          "1504703727",
+          "1408504999"
         ],
-        "lastScannedAt": "2026-12-22T17:15:33.305Z"
+        "lastScannedAt": "2026-12-22T22:28:05.463Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-22T17:15:33.305Z",
-    "finishedAt": "2026-12-22T17:17:47.469Z",
+    "startedAt": "2026-12-22T22:28:05.463Z",
+    "finishedAt": "2026-12-22T22:30:17.462Z",
     "requests": 350,
-    "searchRequests": 14,
-    "published": 4,
+    "searchRequests": 15,
+    "published": 12,
     "queued": 5,
-    "ignored": 137,
+    "ignored": 133,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9172,7 +9173,15 @@
       "dragonscales123/ps2rc-vita-custom",
       "iversonater/ps2recomp",
       "argsliver/romp",
-      "ferrobenji576-prog/tyra"
+      "ferrobenji576-prog/tyra",
+      "dvai/armsx2",
+      "keduzbyte/downhill-ptbr-android",
+      "joseph-digiovanni/ps2-binutils",
+      "vizorretrogames/fbaps2",
+      "joseph-digiovanni/ps2ld",
+      "tecnobit-videojuegos/relivebt-controller",
+      "ariszou/vcs-decomp",
+      "hoju/relivebt-controller-ps3-beeps"
     ]
   }
 }
