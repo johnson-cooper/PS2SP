@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-06T18:15:18Z'
   url: 'https://github.com/dhverso/star-ocean-3-ps2-ptbr/releases/tag/v1.8'
 activity:
-  lastSynchronized: '2026-12-16T01:14:30.430Z'
+  lastSynchronized: '2026-12-22T01:28:32.972Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"16a6b120359f67a61e504f85fccdcececb4fca7ef9c08e8f0013bf7d5e81b145"
-    releasesEtag: W/"a8f6716b970eaf44cff9d337a7ade91e2719359355212ec2fa51fecf8412df77"
+    repoEtag: W/"2d2b4baa1527e29639ea0321c4df4695406083bf33bbc388387ca4e702172bf6"
+    releasesEtag: W/"508bdb1b515d43116f21de5db9105fefb2e4aa16f67d91f65749f25f80cf957e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-09-13T09:52:13Z'
   url: 'https://github.com/m5dev-tests/OpenROM-test/releases/tag/v2.2.0'
 activity:
-  lastSynchronized: '2026-12-16T01:12:57.642Z'
+  lastSynchronized: '2026-12-22T01:27:06.543Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e3a646ab5db3e2fb73394d7b51178cb6d37ce6dc6532b057bccfc0488e5d468d"
-    releasesEtag: W/"0d5f7c775e1a5bf33b2b665339733360170aa94b307b1afa60f43626160c7d25"
+    repoEtag: W/"a682a5bb72ca0370da2fba8849bfb73ff00184779fab57234d1080ebfbcb274d"
+    releasesEtag: W/"9056f51a32f4b3fc9a5a59cb430ae7e53d2807b0aac28d0ae889ad7160722578"
 discovery:
   method: 'fork-network:M5Devs/OpenROM'
   confidence: 95

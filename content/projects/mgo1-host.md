@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/snakeswiss/mgo1-host/releases/tag/build-1.00'
 activity:
   lastChecked: '2026-11-18T21:36:13.229Z'
-  lastSynchronized: '2026-12-16T01:12:32.509Z'
+  lastSynchronized: '2026-12-22T01:26:43.464Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18b8c4e93e09d578954ebe10b23f77897f903e876bda80a755ad7cd165010412"
-    releasesEtag: W/"e4d5cd9938370156fdf1c193323328e0e52198fec67da130983dd1005d819326"
+    repoEtag: W/"43616621db04aa2ffb35922703dd7367c9ac2007de4e1a7a90127385582c0b9e"
+    releasesEtag: W/"7dd432b2ec1fde0708489abfbc4eff59ca40c2dc0d0394339528593136b8eb77"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

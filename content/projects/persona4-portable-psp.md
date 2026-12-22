@@ -22,23 +22,23 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 0
-  lastCommit: '2026-12-14T16:18:35Z'
+  lastCommit: '2026-12-17T00:59:08Z'
 latestRelease:
-  tag: v0.1.0-alpha.2
-  name: Persona4 PORTABLE — Alpha 2
-  publishedAt: '2026-12-14T16:14:09Z'
+  tag: v0.1.0-alpha.3
+  name: Persona4 PORTABLE — Alpha 3
+  publishedAt: '2026-12-17T00:56:44Z'
   url: >-
-    https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2
+    https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.3
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
-  lastSynchronized: '2026-12-16T01:13:21.444Z'
+  lastSynchronized: '2026-12-22T01:27:28.058Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c07a337b73a750b8cae516e6fdb9f76485efb52400be2450702e6502842b0ac7"
-    releasesEtag: W/"4bc4a2e88b4d4df57b29243de6d6a75001297042f22bd4c1a5033fb261722050"
+    repoEtag: W/"250f220b8ac7b9c276290a9db454aee34ea4e2ee40913ca6accfed03ef9cd858"
+    releasesEtag: W/"d8226c13cdee417d4e8733e4ed92f56fb537d9162b7b0a6858e0480b8d6fa3cd"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

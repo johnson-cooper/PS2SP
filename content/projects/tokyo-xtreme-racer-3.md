@@ -14,7 +14,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -23,19 +23,23 @@ source:
   url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-3'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 3
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-21T00:03:21Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.17
+  name: Tokyo Xtreme Racer 3 Recomp v0.1.17
+  publishedAt: '2026-12-21T00:03:21Z'
+  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/tag/v0.1.17'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-22T01:28:35.172Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"545745e91504ccc404c53825ef5ecf7699e8dd893ec6e3cda6a31a8e53d7858c"
+    releasesEtag: W/"6c109b5d5de48dca551290d7ef65df7a4c7e511ceda7eac05206e474467d96d2"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -48,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

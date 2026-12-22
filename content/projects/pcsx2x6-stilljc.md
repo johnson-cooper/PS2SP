@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-09-19T12:52:47Z'
+  lastCommit: '2026-12-18T13:49:03Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:13:19.123Z'
+  lastSynchronized: '2026-12-22T01:27:25.845Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6fa0086b44da9d82a538561c81c737c0cdb9e64c944f41e62cea862fb84f53ff"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"b11f712816e752fc5fa99e2068aa0e7c5896609f32d0beb9173cb513d8cf7ae5"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

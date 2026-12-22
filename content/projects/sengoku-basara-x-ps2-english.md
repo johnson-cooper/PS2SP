@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0
 activity:
-  lastSynchronized: '2026-12-16T01:14:27.015Z'
+  lastSynchronized: '2026-12-22T01:28:29.906Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ac733324a80791bcbb06aa96877d1420520d7692ab1ca4a6252bf57e975c3a4b"
-    releasesEtag: W/"d265077d89b6f466d3e52d55fd9a82b1af395b77d70b6f81e4b7cd77ef44ff76"
+    repoEtag: W/"af5e8ce9082a4a2b194eed79a938d7b408107cac942967aad16ccb93662fa443"
+    releasesEtag: W/"4ef800f59aac27f8e1b168b144882bc8be8ee3192e521d69f3c11c1da8a46c4b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

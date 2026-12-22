@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:14:34.573Z'
+  lastSynchronized: '2026-12-22T01:28:37.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"32ab0285b7d3df746ae5f23874cea2bd7adcb55342df311078534938f3a6f438"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"ea754d46a642b279fa0c16002a5ab4f56b2be432e32f4d1ccbc6a4ad0421d60c"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:MegaBitmap/udpbd-server'
   confidence: 95

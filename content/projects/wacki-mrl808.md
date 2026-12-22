@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:14:36.406Z'
+  lastSynchronized: '2026-12-22T01:28:38.729Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"794e1ab5acafd2362cff6041fd5796b0f668ee9cde361433ac7719a6ffc442e4"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"a9343cc6d6c1e1ec421185389b129d295901a966a0b145d5d568728a94f49526"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:mszula/wacki'
   confidence: 100

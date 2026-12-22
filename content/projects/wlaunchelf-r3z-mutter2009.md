@@ -38,12 +38,12 @@ latestRelease:
   url: 'https://github.com/mutter2009/wLaunchELF_R3Z/releases/tag/latest'
 activity:
   lastChecked: '2026-09-29T00:33:05.122Z'
-  lastSynchronized: '2026-12-16T01:14:37.436Z'
+  lastSynchronized: '2026-12-22T01:28:39.739Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d98bb9772d82a47d692e2861b6989345836b04acc2ff9d0b679dc7d914a87b11"
-    releasesEtag: W/"fc46cff98faac43040c0090f7831742f09df8ada755a23bc95746aa4f98f4685"
+    repoEtag: W/"7b3ef0748e7e22b8b132dd4e92d712f431affa2addd44630bb7788f5205d5a71"
+    releasesEtag: W/"21c27025012302c405f119887a84b03ebb4d3948047f2a3a06085724b0df0999"
 discovery:
   method: github-maintained-fork
   confidence: 100

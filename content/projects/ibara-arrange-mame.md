@@ -24,7 +24,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-27T01:56:29Z'
+  lastCommit: '2026-12-16T09:24:16Z'
 latestRelease:
   tag: v1.0
   name: Ibara ARRANGE for MAME 1.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/PaulAtreides67/ibara-arrange-mame/releases/tag/v1.0'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-16T01:12:16.292Z'
+  lastSynchronized: '2026-12-22T01:26:28.171Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c0a389720bfa8300815744009bb9508cc6bbc5a5f0002bac581d65331bb6f47a"
-    releasesEtag: W/"0b7b5b2fdbb3afb85b7972326828a79fba4686018648e34084eea9f778bc2838"
+    repoEtag: W/"9dca91612b78dc8697eac01bb8afc0447eeb033107dcb47841ff7c5c2deff84e"
+    releasesEtag: W/"515d7b85e18b432f9875020a966039f969115bb82f6bae1557f04c45c28dba00"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

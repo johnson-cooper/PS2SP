@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2max32/quake2/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-16T01:14:12.397Z'
+  lastSynchronized: '2026-12-22T01:28:15.085Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e22d4330087f6a3d38c7aaf3299a64bd3de353c96aedc0c9528980a00554b1da"
-    releasesEtag: W/"040bd0918750fa41557a8fdcd4a523a09c845c59b4feff2c23fe76844e522c28"
+    repoEtag: W/"fc853489c9da6c2ac299d08b4fc614305265f573fda7b81a4fa772b6a63f6ca7"
+    releasesEtag: W/"79a4521a29a50ca95b4fb408f54aa1222b0066981f85900189c9f444878c06e4"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

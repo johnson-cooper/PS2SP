@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:13:20.352Z'
+  lastSynchronized: '2026-12-22T01:27:26.931Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"21793baa9ca24a9ff3959f8a30da562fef9da26826287152494f651325350fa0"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"c69c6ad94d80119727deda4cd25028158ed4d047f3d7c14b9d4c2484c44f71e6"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:Raikaru/Persona4-Decompilation'
   confidence: 100

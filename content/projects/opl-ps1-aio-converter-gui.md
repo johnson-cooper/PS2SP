@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI/releases/tag/v3.0.7
 activity:
-  lastSynchronized: '2026-12-16T01:12:58.208Z'
+  lastSynchronized: '2026-12-22T01:27:07.144Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"60735ebd6d6e36655dbeab60809c5d600c8e5e082025699b5e93e05dc5dae966"
-    releasesEtag: W/"4d11c13d48c27bab4a1f9d8bb422c301031dda34634146617fd94e3f26ae2e84"
+    repoEtag: W/"714771d0556a8360cea5e00e7213e487032fa98f573d37790455c7a3b4bc2e31"
+    releasesEtag: W/"f4c854b8d0709029dc39e4547d875399e726482bf1f78e903e038041d34bc231"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

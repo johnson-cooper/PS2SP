@@ -20,16 +20,19 @@ repository:
   defaultBranch: rebuild/main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-21T02:20:05Z'
+  lastCommit: '2026-12-21T23:39:56Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: FakeDS4
+  name: RiptOPL FakeDS4 pre-release (USB only)
+  publishedAt: '2026-12-21T19:18:53Z'
+  url: 'https://github.com/Joivsami/RiptOPL-FakeDS4/releases/tag/FakeDS4'
 activity:
-  lastSynchronized: '2026-12-21T02:41:33.582Z'
+  lastSynchronized: '2026-12-22T01:28:23.878Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"780996d988ccc48a0f1ba0ffe83ce4d0033e10618c984360fb45f1ac015a5c6b"
+    releasesEtag: W/"52b0ec20fcef01cec4f3d330c941a26a8bc690ee19945afaa8655e34410a5f86"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: NathanNeurotic/RiptOPL
   source: NathanNeurotic/RiptOPL
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

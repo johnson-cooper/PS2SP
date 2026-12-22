@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-06-26T08:38:07Z'
   url: 'https://github.com/Pelmenc/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-16T01:12:54.479Z'
+  lastSynchronized: '2026-12-22T01:27:03.617Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e41b6e27e2682062900b9277d746c539173f4a53c6e9d8bf97e99a7f93f58fe"
-    releasesEtag: W/"1808cc7cf6f594a2904b8988817d8ec59d7192801750d028881a4a5b2a8f04bf"
+    repoEtag: W/"9b83e29fa40809bdc6b783d15a50bae69b18875fe4d0134d96e995860c603433"
+    releasesEtag: W/"f1f62b7bd61156af47c9a74577ff129822a88d2a116caed6710cfcaa25a1096e"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

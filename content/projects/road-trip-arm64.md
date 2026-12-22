@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-02T16:02:33Z'
+  lastCommit: '2026-12-19T19:42:23Z'
 latestRelease:
-  tag: v0.1.0
-  name: Road Trip Adventure launcher 0.1.0 for ARM64 Linux
-  publishedAt: '2026-10-19T07:25:52Z'
-  url: 'https://github.com/Ken5998/road-trip-arm64/releases/tag/v0.1.0'
+  tag: v0.2.0
+  name: Road Trip Adventure launcher 0.2.0 for Linux (ARM64 and x86_64)
+  publishedAt: '2026-12-19T12:57:05Z'
+  url: 'https://github.com/Ken5998/road-trip-arm64/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-12-16T01:14:21.991Z'
+  lastSynchronized: '2026-12-22T01:28:25.101Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2d22d1decba958923ada04b77147f02d8d02de88c9bb2889a0cd088d6c3061a1"
-    releasesEtag: W/"7f21def3bdb8b0535c5adb5b82c44567032237198430e9e4110c4492cade92c8"
+    repoEtag: W/"0a2796f3dbdcacf3c1affcf46b83d89f8e577d2e8e61be5fd2035cb166815af6"
+    releasesEtag: W/"e6674a4f2669e9f1e096d1317d96a64ba562401dfb9cc754ea4eae0e727b26f9"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

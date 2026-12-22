@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2026-09-13T14:27:52Z'
   url: 'https://github.com/alekszverr-jpg/quake2-ps2/releases/tag/v0.1.0-alpha.72'
 activity:
-  lastSynchronized: '2026-12-16T01:14:11.807Z'
+  lastSynchronized: '2026-12-22T01:28:14.414Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1476058fb57566bd82a42bba1f700123be2daf609075dc94f2750229b4abef02"
-    releasesEtag: W/"40c8469cb515bf555870e976cecaa1ec85dbacd046723d96cd621eacd062b602"
+    repoEtag: W/"4926a91ac6e5598830c60c823bdbc48be1809b500232a560ee71a5ad0bb382f3"
+    releasesEtag: W/"8015709a81f352378b9a5b9823d12218d2cf454fd195e432e95c61221520a5f7"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

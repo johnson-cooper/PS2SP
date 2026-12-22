@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:13:00.119Z'
+  lastSynchronized: '2026-12-22T01:27:08.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fca701a1ea3d0053b56778526cd835d238e9815bd8acaa9d08ae2f7d026cf4de"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"728cd7a3a5a09eccfd4bfa0cccbcfc9c2acf083d30d5a284f72477d4e6347ab8"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:HiroTex/OSD-XMB'
   confidence: 100

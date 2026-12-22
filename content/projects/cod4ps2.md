@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/johnson-cooper/cod4ps2/releases/tag/v0.0.14'
 activity:
   lastChecked: '2026-12-08T08:36:21.177Z'
-  lastSynchronized: '2026-12-16T01:11:47.070Z'
+  lastSynchronized: '2026-12-22T01:26:01.957Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8a2b592a453f7a3687e7a826367c1c6a412d0b7e6e0a9567a3dc3df38e3229a"
-    releasesEtag: W/"96ae95acb7befc62a2a152624ab8bf54714240cd436baf3c285c8616e158fcd0"
+    repoEtag: W/"504c733bc55d6eb2694a70a6b17635f557eab9b09800c811bc3c98ce8c50e84e"
+    releasesEtag: W/"66137dae33b631d34192e551e59863b4ca2c48c542625f1eac09cc137d1a1466"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-01-02T08:20:17Z'
   url: 'https://github.com/rustybusgaming/guitarheromix/releases/tag/ew'
 activity:
-  lastSynchronized: '2026-12-16T01:12:11.639Z'
+  lastSynchronized: '2026-12-22T01:26:23.746Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b90cd1c323f1c278f7ee0cf96e5780227afde987c16c51cffb80e0e94c48336"
-    releasesEtag: W/"970702ab8e51f61d2df4eb492033f235bb94c9ea4d175b418657a575bf563deb"
+    repoEtag: W/"731eda3b9a88fdb563a373fd9ae99232bd4e4ae2daa89a35ba6edcf61f28fcc5"
+    releasesEtag: W/"35ac82fe1ba1314bca14f5e4c6a21fde7dc6d584731ce0edc7afa15c47ba2807"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

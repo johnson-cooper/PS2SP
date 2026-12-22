@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2max32/duke3d/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-16T01:11:51.065Z'
+  lastSynchronized: '2026-12-22T01:26:05.042Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4ba77b217bbb951fc01dd26da2b4ae0525bc02e8c8c5ebd024a87f597fda4b26"
-    releasesEtag: W/"e1a00c5d6c290f0e298fa5f2022bd59dbf9d2a3f4e7e70b0f772ef6ad2728359"
+    repoEtag: W/"df301489a7c76256069b2d433a7325a9dbbaea887ac610ef895d97bbd754785a"
+    releasesEtag: W/"119b1405fb0e821af0106536d2859d8b51155fa9ecf1bd53ce96a4a23611936c"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

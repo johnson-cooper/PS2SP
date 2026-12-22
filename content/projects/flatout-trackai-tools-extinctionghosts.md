@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:11:55.879Z'
+  lastSynchronized: '2026-12-22T01:26:09.026Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"12e6601c9a2db018a472862a6974cbe0cba5327db7058dcd79659366ccedd4b0"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"dab0a947038cf3c828e30109dc9391ccde3ab63aabeb98c95befe73cc6b26667"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:ravenDS/flatout-blender-tools'
   confidence: 95

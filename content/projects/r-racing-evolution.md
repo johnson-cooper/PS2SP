@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/PipeKnight/r-racing-evolution'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 5
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-21T00:03:59Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.16
+  name: 'R: Racing Evolution Recomp v0.1.16'
+  publishedAt: '2026-12-21T00:03:59Z'
+  url: 'https://github.com/PipeKnight/r-racing-evolution/releases/tag/v0.1.16'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-22T01:28:16.192Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"132040fd84ff4f39aef18355d4283a35390efd2a5a35dfad9b9cf0ee4cd17a7e"
+    releasesEtag: W/"e28fb46c8ee19f2a89565d83a97be16b480bad8d25078b06c619072351e38982"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

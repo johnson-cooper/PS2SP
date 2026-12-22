@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 505
-  forks: 77
+  forks: 78
   lastCommit: '2026-11-26T14:54:29Z'
 latestRelease:
   tag: v2.0.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2dev/releases/tag/v2.0.0'
 activity:
   lastChecked: '2026-09-29T00:27:10.684Z'
-  lastSynchronized: '2026-12-16T01:13:53.728Z'
+  lastSynchronized: '2026-12-22T01:27:57.505Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"84e01f945d270aae8f13126b509d2dcb1395ed0599e5e3c8f5cdb6634754074e"
-    releasesEtag: W/"53bd3efeccffd9a34c6d104f10b457a6824356fa4ac9529441d8716f013cff01"
+    repoEtag: W/"974d409168cac62ecb1236459c27baf086d8d5efa7d883e95723b21e5559b086"
+    releasesEtag: W/"aa351e93b15831051fbd0532870cdf00ef7c4033c9c097a65c95b969e24de9dd"
 discovery:
   method: curated
   confidence: 100

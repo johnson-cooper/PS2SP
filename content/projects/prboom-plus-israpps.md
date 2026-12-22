@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:13:34.152Z'
+  lastSynchronized: '2026-12-22T01:27:39.766Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4fe94cd1251d6db27320d885e8eba612718bc2813058631eda5786a037f3e15d"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"dbebaa974c8e37ca888ed485b54f435f9ed181731c7d9c948c262a3e973d7223"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:Wolf3s/prboom-plus'
   confidence: 95

@@ -31,9 +31,12 @@ latestRelease:
   url: >-
     https://github.com/QuacksOnWelfare/GTA56-Ingame-Console-SNES-PS1-PS2/releases/tag/v0.01
 activity:
-  lastSynchronized: '2026-12-19T14:40:51.278Z'
+  lastSynchronized: '2026-12-22T01:26:23.119Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e41a3a89ec0694627cab17479ba48e78f576f99c14d3e93e93d58e970ccdc0ac"
+    releasesEtag: W/"20089129e40842877852d377cdb3782999c2566a4264aa201cf43f8688178f3e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

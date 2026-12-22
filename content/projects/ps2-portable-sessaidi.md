@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T01:13:47.132Z'
+  lastSynchronized: '2026-12-22T01:27:51.908Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"272472446b913277c7633d042c200c8d19698ee789c3fdf804b0fc753c406312"
-    releasesEtag: '"0742c06fa70a3f264d3d3053a95f2b05cebc128d3efdb773abbffa4737753ead"'
+    repoEtag: W/"39026dd195f838d119e06ca4106830ff3aa06f74deb4b3c4323bdff104911a63"
+    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
 discovery:
   method: 'fork-network:tschicki/PS2-Portable'
   confidence: 100

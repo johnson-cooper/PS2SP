@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/adamlbunch/rac-rs-multiplayer/releases/tag/v0.5.1.2'
 activity:
   lastChecked: '2026-11-11T09:51:14.859Z'
-  lastSynchronized: '2026-12-16T01:14:13.427Z'
+  lastSynchronized: '2026-12-22T01:28:16.719Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"311259e4af9758012d83f41fb302bbcff4783b54e3e5bdf160c64a90c61efe57"
-    releasesEtag: W/"2218cc594dadc69cdc8f41b6aff9ff4e14369695712e0db0cef30b9597607e97"
+    repoEtag: W/"04c3605846233bbf6a808295e791d21a726849cc126620c1eac0f97bdf614b5a"
+    releasesEtag: W/"399e4433d0582672947f764b41338f8e457876af6ba6ebf3d23eec9be78639fe"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

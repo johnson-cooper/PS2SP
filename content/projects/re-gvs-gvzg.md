@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/sennett-lau/re-gvs-gvzg/releases/tag/v0.3.0-alpha.1'
 activity:
   lastChecked: '2026-10-27T05:36:47.166Z'
-  lastSynchronized: '2026-12-16T01:14:16.658Z'
+  lastSynchronized: '2026-12-22T01:28:19.503Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"64811f59c7a6dc79088fc5c010764457decc1675808e6ef8f93d10de99804751"
-    releasesEtag: W/"d8226d7c715332905e5c3d02af152c44ccf1ea77a9639f219d5ae20c136b3a6d"
+    repoEtag: W/"233107ed014abb1a5f8fc1a45ef581efd5bbaf9f2370c913aa8d57a519398685"
+    releasesEtag: W/"4c75d148f9dfd0435740ab8aa78d2ab6dfdad8f1d1635c4f4f7991c25de9a91f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

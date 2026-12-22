@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/HDLGameInstaller/releases/tag/v0.821'
 activity:
   lastChecked: '2026-09-29T00:27:04.129Z'
-  lastSynchronized: '2026-12-16T01:12:15.084Z'
+  lastSynchronized: '2026-12-22T01:26:27.094Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"63afe0df89219f7580c5840848766dea8bf30276ff18ba475536cf6afe2def46"
-    releasesEtag: W/"c60aa42c0a9a8108d97ed055d09dc930c9844d8781812c2a3f065f85c07c13d9"
+    repoEtag: W/"a88408a6b9ebf2e7866b3704749e72e5bb72a96a60651eedfcef89a6f0f74199"
+    releasesEtag: W/"89751277e6fcb1dc4cae9b06fc7dc51ab5242ded8b0ba29f8f8c5abf40b3c66c"
 discovery:
   method: curated
   confidence: 100

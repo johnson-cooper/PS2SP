@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ps2dev/ps2toolchain/releases/tag/2018-10-19'
 activity:
   lastChecked: '2026-09-29T00:27:13.927Z'
-  lastSynchronized: '2026-12-16T01:14:07.418Z'
+  lastSynchronized: '2026-12-22T01:28:10.464Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"045e7029824dc4694aca492136d5886c97f2e484dea1e3b3814419cc4d014748"
-    releasesEtag: W/"130d46587af63f5387ed4b834e8e3d228a086e45e3aac07a9aee526985da4911"
+    repoEtag: W/"5c5c4f0d4c6ba8b6226b4da2f56ea69e175877738255353d9836bf036240a284"
+    releasesEtag: W/"b43c60175e1f2f3f0ee5dbf3be913068c4e75027099b824c6e4b505bf6ee6ecf"
 discovery:
   method: curated
   confidence: 100
