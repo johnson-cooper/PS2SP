@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/GU12LHERME/TwinPocket/releases/tag/2.0.0'
 activity:
   lastChecked: '2026-11-24T04:59:15.384Z'
-  lastSynchronized: '2026-12-17T16:38:14.791Z'
+  lastSynchronized: '2026-12-22T16:50:01.475Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc2ffdc8aa85a1de4bf806a0031f15d295bf110ec0fa6f228324b96a38712790"
-    releasesEtag: W/"3a5f2afe5736a138213fbe664ffac80b672bf2c47fb3e9e456ae76354c24054c"
+    repoEtag: W/"237ec7a3334b813cb131319e6eb345382c615991145791d0d6881722061ba6c5"
+    releasesEtag: W/"7d52b74c008f34fd0446b54d3b6eb01ca0d37f34f29ab3e4c72aba2327615713"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 90

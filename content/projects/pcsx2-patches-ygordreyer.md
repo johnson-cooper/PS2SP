@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/ygordreyer/pcsx2_patches/releases/tag/nfsu-chevron-rp5-evidence
 activity:
-  lastSynchronized: '2026-12-17T16:36:46.415Z'
+  lastSynchronized: '2026-12-22T16:48:28.640Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d9f244be18edcba82c7cf716d354533d2e2421683fd9110cbe5711ad4d8eb2ee"
-    releasesEtag: W/"5d87b232df1043a25fb74c5fc0cb87258cb554e71dda7b04dcac25a8c32802d8"
+    repoEtag: W/"5ab5c97f4fb5fede0c6b5919f6365c48db2329e51608547f550951bc07f8a8d2"
+    releasesEtag: W/"bd86c5070f7393f012cb4c558b7ccc9fa2b6fb4f9ede74acc2f79af2d0b60d9b"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

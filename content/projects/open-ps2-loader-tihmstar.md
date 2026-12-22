@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-08-25T09:57:44Z'
   url: 'https://github.com/tihmstar/Open-PS2-Loader/releases/tag/udpbd-network-v1.1'
 activity:
-  lastSynchronized: '2026-12-17T16:36:22.803Z'
+  lastSynchronized: '2026-12-22T16:48:04.494Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"97cafb7366c372ece7e82040b8fc836bf305bb9dad06808f0b2f0c96b4100bbf"
-    releasesEtag: W/"94ccbaed434e4536f86a2c4ddf15aff94d723374ea1bc26ef8520a6a823968d3"
+    repoEtag: W/"12279c1b27ddf0847c8b3f450b78679f2941eb2bd44720d96e4c8a130897ba07"
+    releasesEtag: W/"1d70d28fbecafb6e4228f5a9530ab446307c7847399a96945feae2d50b629d53"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

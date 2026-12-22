@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-24T18:18:41Z'
   url: 'https://github.com/PalindromicBreadLoaf/Yadokari/releases/tag/v3.0.0'
 activity:
-  lastSynchronized: '2026-12-17T16:34:53.772Z'
+  lastSynchronized: '2026-12-22T16:46:34.679Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a665c31608464f7be33c79df0f7dee53fee4b81d63d4ef8642b369ca378314af"
-    releasesEtag: W/"93c48c2df0de12b07f6d9aefb54cf3239f819cc50036e510fac3356cb7942d40"
+    repoEtag: W/"18073c0c4b2a60bfbb3cde5ab574af9ad58168cfe95e03f62d88a7d2e7330fad"
+    releasesEtag: W/"6f7cc4eda9877136bd773ded9ed764133326d75ecd1a79222ebd0330e0e80391"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 95

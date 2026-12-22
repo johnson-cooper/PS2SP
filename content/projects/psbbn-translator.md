@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-12-15T10:02:22Z'
+  lastCommit: '2026-12-18T22:07:59Z'
 latestRelease:
-  tag: v1.3.0
-  name: PSBBN Multilingual Translation Suite v1.3.0
-  publishedAt: '2026-12-15T09:51:38Z'
-  url: 'https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.3.0'
+  tag: v1.4.0
+  name: PSBBN Multilingual Translation Suite v1.4.0
+  publishedAt: '2026-12-17T20:45:37Z'
+  url: 'https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.4.0'
 activity:
   lastChecked: '2026-09-29T00:28:44.145Z'
-  lastSynchronized: '2026-12-17T16:37:53.708Z'
+  lastSynchronized: '2026-12-22T16:49:40.744Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1018b619000aaeaacb7c6d1376ae06f66d0de328667c20c86d2d2ae10023a9ac"
-    releasesEtag: W/"fcb20e34444d56b08e4dae67298b8d9a1befa2164a264422c93e920b089295e1"
+    repoEtag: W/"b073c1baaf7a521323520a5ca1e2fa4f49b78439aa47ecb0f1a894dd2e677419"
+    releasesEtag: W/"2c5226bd97d915c7300db43c7716f4ddd5fffc8a631e14d3e9fb6cee9f5a1f82"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

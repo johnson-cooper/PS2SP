@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-12-08T12:25:35Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/Saupernova13/pcsx2-bt3-60fps/releases/tag/v28-meter-economy
 activity:
   lastChecked: '2026-09-29T16:39:19.086Z'
-  lastSynchronized: '2026-12-17T16:36:34.356Z'
+  lastSynchronized: '2026-12-22T16:48:15.708Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"777a9c988d40a015859a908eb93d26ec94ca6444168315b3a8911fb01e2bada2"
-    releasesEtag: W/"7583a32d5115aa06c397f5fddc70bfd38055f4d1dc9128c5e095f339bf23399c"
+    repoEtag: W/"de1b182ce257ed6bcb91d308aac7d1ad8d5abaf14d0361aeae3343fa1863029f"
+    releasesEtag: W/"60b5968424b8fd8c8518dbb6c8dc39a34627d735b5d415809b3d6dd002363dca"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

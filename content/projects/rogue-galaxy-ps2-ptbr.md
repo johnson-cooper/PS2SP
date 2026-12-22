@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-17T12:34:58Z'
   url: 'https://github.com/dhverso/rogue-galaxy-ps2-ptbr/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-12-17T16:38:01.509Z'
+  lastSynchronized: '2026-12-22T16:49:48.680Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f9db14b20f66da15b3ae75168eb0dfb4cdb4b09645fadb4d2726ceced3fdcf0"
-    releasesEtag: W/"bcb6ec95a780239b14636f915a3a1f6ec458adf948747539dd4f388e3254fa54"
+    repoEtag: W/"0cbe786471b216ff96a40240ddbb15323150cd6b86bcf2e5b5da9283d9fcce07"
+    releasesEtag: W/"7b902f0ebc5e9823710a9d5becec191812f25e3365c31d63be732dc88d8a079d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

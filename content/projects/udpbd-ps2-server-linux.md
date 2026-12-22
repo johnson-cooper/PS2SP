@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-02T11:59:09Z'
   url: 'https://github.com/N3ruk/UDPBD-PS2-Server-Linux/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-17T16:38:16.703Z'
+  lastSynchronized: '2026-12-22T16:50:03.622Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c0e1969077b4af73308cbaa63ab8e2ad41a9c53d56540a7a84767b472d832c8a"
-    releasesEtag: W/"cb3f9b54c4c8361125d876e365c289d60106cebf208ef036064a43f464a40947"
+    repoEtag: W/"08c38fe2f7079fde8a2d77731b245790f68b14f7c27b746f7f1a6668f9365455"
+    releasesEtag: W/"620d3957dbf7fd376b379d96f635e5ca0488ad2653e41dcf3cdd69fe5d5c9493"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

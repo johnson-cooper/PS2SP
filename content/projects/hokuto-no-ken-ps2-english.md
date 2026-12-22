@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-12-16T21:28:15Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1
 activity:
-  lastSynchronized: '2026-12-17T16:35:40.521Z'
+  lastSynchronized: '2026-12-22T16:47:22.527Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"09850ca806d8e6a9dc146a23fb2a0d10395d694205afea8e65290aa36727e594"
-    releasesEtag: W/"7c0f00de1e3efe90ad34d23ce28ff9c7ce2640ce42735d4a5a7511905e1589d3"
+    repoEtag: W/"2d20b4b05e6787e19e1d600bce3e72117e69340ffa5196f2849df8702b14a1b1"
+    releasesEtag: W/"5bcbd20b4e8998fac3af48a8a273f069d673fab29ca89823370bdb90e63b1a5e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

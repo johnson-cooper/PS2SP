@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-13T17:08:36Z'
+  lastCommit: '2026-12-21T10:12:52Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:35:36.105Z'
+  lastSynchronized: '2026-12-22T16:47:17.929Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80b448529ed8f9cb4c7a63b3edb7e57300b0685104c20dab6ade649fdf9c3f3f"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"e1f8c83dadb8d76a8c031604d16b4a6e695d67b2787a099213b5b0a113ebe07a"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:batinium/gta-sa-ps2-recompiled'
   confidence: 100

@@ -26,19 +26,19 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-12-15T09:01:41Z'
+  lastCommit: '2026-12-18T09:02:01Z'
 latestRelease:
-  tag: v0.1.193
-  name: v0.1.193
-  publishedAt: '2026-12-15T05:15:17Z'
-  url: 'https://github.com/907470/projectcane-iOS/releases/tag/v0.1.193'
+  tag: v0.1.194
+  name: v0.1.194
+  publishedAt: '2026-12-18T04:24:25Z'
+  url: 'https://github.com/907470/projectcane-iOS/releases/tag/v0.1.194'
 activity:
-  lastSynchronized: '2026-12-17T16:37:11.512Z'
+  lastSynchronized: '2026-12-22T16:48:53.760Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a074d3b5f82ae8112565ba2b018cfeb49276785a44f04a184eebd8e20e1f34b3"
-    releasesEtag: W/"e0668843de4967d29d594fd3bccf9700399de2bceadf13cae2853024ef4525cd"
+    repoEtag: W/"12b36c8f13d5a38edf5e2593a116bbc669c266b0972dd76ac6c932991a688452"
+    releasesEtag: W/"6f614eb377e3695eabd91bb36bcd4a42380d2c88c0f32c4a441b2cd22afe0606"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

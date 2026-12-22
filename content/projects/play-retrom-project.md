@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/retrom-project/Play-/releases/tag/retrom-core-g83700b2c31e5-r5
 activity:
-  lastSynchronized: '2026-12-17T16:37:07.217Z'
+  lastSynchronized: '2026-12-22T16:48:49.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c3581bc7d794d25a19f85f0fe9b7346ea2744f846ef740dfa3515caf0378c566"
-    releasesEtag: W/"ed96619c6aa842860f84758787538c8f341a9e4283216c165f07ace46a66f535"
+    repoEtag: W/"3181fda48cbd2dfac3d49d2def19c7a0fd5b6c3d5f2e609a11ee84883b77f350"
+    releasesEtag: W/"d539895a122c8d6f4a728f0180c3939ff03c29a4e88b032f25bf4220bf9ef44b"
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

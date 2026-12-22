@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:37:27.374Z'
+  lastSynchronized: '2026-12-22T16:49:11.357Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"06006a564be03844eb012927262dd5e8445e9e4f96ca8b0fbf120cd3f6a3e9b5"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"a222d983d0d321adcb2af769075f91b1e5a78a49db12c9eae851751e835ca77d"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:binkynz/ps2-usbhdl'
   confidence: 100

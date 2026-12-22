@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-03T10:07:21Z'
   url: 'https://github.com/Wolf3s/aOPL/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-17T16:38:20.024Z'
+  lastSynchronized: '2026-12-22T16:50:06.700Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"668438a1c3ce21d0f775b3d8496e817529c54217246f3c3e7f70faa6c57b7ebd"
-    releasesEtag: W/"ee10304e58445827a70bd39ead79ebfb86e2bf25d52c7830b4397713e245db0b"
+    repoEtag: W/"b5422e04b4fd53297600ecfd9e7bc4d7a4264d9052f58c7de5c0c2b16cb8fdf0"
+    releasesEtag: W/"8995b6e9bf9349fb2d2f1852437e885b0c5486b7457e1b09c6a4ceee2e7b40e0"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

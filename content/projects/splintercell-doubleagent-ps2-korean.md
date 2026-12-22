@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/Yonggary6425/SplinterCell-DoubleAgent-PS2-Korean/releases/tag/v1.0
 activity:
-  lastSynchronized: '2026-12-17T16:38:08.033Z'
+  lastSynchronized: '2026-12-22T16:49:54.769Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0ec28611ec2267555cd77379d4b02bf010a7db4026286e1f3d10d2b2949dc962"
-    releasesEtag: W/"8ccb2caa97edee9af96d955ca3186912eae2eb84d777601e4c0ec7aab6fe845f"
+    repoEtag: W/"d7654e0aa7419cd76a9b5e4e55c16ae28d4c47eacf89dfd14879956095e8b9a1"
+    releasesEtag: W/"699cb97500876cb037ba71f6a18c1fa14e00beb196f347a44aa3fb3aee6d6cf9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

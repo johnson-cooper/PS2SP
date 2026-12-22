@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Laudadio93/ps4-package-studio/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-19T20:58:49.736Z'
-  lastSynchronized: '2026-12-17T16:37:52.365Z'
+  lastSynchronized: '2026-12-22T16:49:39.334Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5e66256ce3abac876efd6b57f1de751b2f65b2ddc84c330bfba9e03cc78af38d"
-    releasesEtag: W/"31b1110ce0d2046134a03b8dde4b7b853a0ce94d9713596f68cb03ed5fed546d"
+    repoEtag: W/"ac7c2fdefc4d5f081bbf29b5ed9bdd57c620affd5f6a975f77c0a7b0afde6268"
+    releasesEtag: W/"1239ec43ce286e35bd6fa489ea6b4f87bf70c46d76b955ca62f6b78b6f321b7f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

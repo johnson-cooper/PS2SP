@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-02-23T05:19:15Z'
   url: 'https://github.com/israpps/udpbd-server/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-17T16:38:17.280Z'
+  lastSynchronized: '2026-12-22T16:50:04.260Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a356267caa7711cacce2a2aa6b3c5ed46878bfe5441c9e14460a655184aab72"
-    releasesEtag: W/"d04d30ecddc939f5e01062d30e981d42ee8862c9d0f7d759e200b51925382a55"
+    repoEtag: W/"1cc6d5b4effa6068b11c7f02789b1e5b93b19ebe21a0f4575c57c72604d23752"
+    releasesEtag: W/"79193acb697a4e5cbe7555d1a7a29528cc55899d7ae5d27d85958be0fb295bce"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

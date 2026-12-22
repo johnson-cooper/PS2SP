@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/billtookahit420/PS2-Native-Recomp-Tools/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-17T16:37:22.565Z'
+  lastSynchronized: '2026-12-22T16:49:04.996Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7038dfdabb7817d3c85937cfafdfaa1ef69b47f32f2f5cb1d43d858506008ff"
-    releasesEtag: W/"a7914d0908bf9b9ebaddaefb1f260feec686d0e399dcacbe5ef17a37de32c847"
+    repoEtag: W/"989aebc1a921854e6d83660a417b15f9e5f0f6b9cb00a8e87ff2a3a1acffa902"
+    releasesEtag: W/"2cd01587846c2478bdd1d519aa87611c658b73f519e7f4b79dc81f43f648bfbc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

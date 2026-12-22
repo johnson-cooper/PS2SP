@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/dragoonant/srw-impact-translation/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-10-17T19:42:53.994Z'
-  lastSynchronized: '2026-12-17T16:38:08.667Z'
+  lastSynchronized: '2026-12-22T16:49:55.403Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3ce493be4668ebbfad2773ae504678137150656a02898c99a79223545052e6c6"
-    releasesEtag: W/"c7b59719d41328b0f52399de98d18e3979480b8c4cc52fb0023a4d3efe8171b9"
+    repoEtag: W/"da526dd9a9b17c336437e740a0ccc4ffbf167d0109b7ed107e6a1d0d1ebde183"
+    releasesEtag: W/"00c2b74389838676417dcdce05c2abdf60f61ee6e22b162bbfe1ebff3cb121ae"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

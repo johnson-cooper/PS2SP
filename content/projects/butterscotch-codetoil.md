@@ -16,7 +16,7 @@ license: AGPL-3.0
 homepage: null
 source:
   provider: github
-  repository: Codetoil/Butterscotch
+  repository: Codetoil/Butterscotch-W95
   repositoryId: '1476585810'
 repository:
   archived: false
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:35:03.901Z'
+  lastSynchronized: '2026-12-22T16:46:46.233Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d241f4ddca74ccb47ec59d87225accbeeef5e89a9d964a07a2c8539d589f29e"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"6e35c466a43edf4df4ca8c37dd34b063b84278e13eb25315f4c823b4e16bb32e"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-14T17:08:02Z'
   url: 'https://github.com/Saupernova13/pcsxroo/releases/tag/pcsxroo-v1.0.0'
 activity:
-  lastSynchronized: '2026-12-17T16:36:54.898Z'
+  lastSynchronized: '2026-12-22T16:48:36.502Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"768ed1a5aa06efb404539fabae16e065033ff598cda42ea13aa09bd6840671c4"
-    releasesEtag: W/"0c08bc3a5c580025485701b5abc73e58b8b120e521e6a540e0c05e0ecb1d25cc"
+    repoEtag: W/"c98ab74ce4464565f38bbaeda0b71e67a2dc080b0e3ca6e3012d78cbede5b164"
+    releasesEtag: W/"1c1d92e76ae760012c72670622149b52063a1225a22210a03e673a8120d2d709"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:35:00.828Z'
+  lastSynchronized: '2026-12-22T16:46:42.439Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e1ae316f02efdeb8acde87895e063ff8e83dfe4a7383a2c054aad684debe0328"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"24e342ca9f70f421d2655636043a8dd5b3a274b11fca72001774d66941383348"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:dvilelaf/battlestadium-don'
   confidence: 100

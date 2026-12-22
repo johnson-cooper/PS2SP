@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-09T19:57:34Z'
   url: 'https://github.com/thieffran88/Mars_Colony_Project_Red_PS2/releases/tag/v1.5'
 activity:
-  lastSynchronized: '2026-12-17T16:36:03.152Z'
+  lastSynchronized: '2026-12-22T16:47:44.908Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bb838df96180ebeab71fc8799700830d1e786f07cd8368e047377456cc6689c6"
-    releasesEtag: W/"a9513a4401abdef14b745a5d64e7434285909878d22b5ab147f97df79165b47d"
+    repoEtag: W/"17bc8012a52b7c1613c1a2f7315ef77a544f9359f5b31d70309f47e2dacb6bd9"
+    releasesEtag: W/"214bfe1b9aadaa448e318545de02aa942d9fd31b4378a6f638510cc0ed694dcb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

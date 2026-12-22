@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-17T09:23:20Z'
   url: 'https://github.com/Noah-81/Rompagnons/releases/tag/hucflix-test-18'
 activity:
-  lastSynchronized: '2026-12-17T16:38:02.726Z'
+  lastSynchronized: '2026-12-22T16:49:49.455Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"112f26e77eeec2d511a4e54418e1a03abe7fce699d184f707043e7319dde53c4"
-    releasesEtag: W/"2d52b106520b351cd7b10e180fd31d1552350de14dc533f1f4d0571c0f4af97f"
+    repoEtag: W/"5da0873f020bbec58577378ce7916ef77fbf054c916581a5bc7ef0317c861e8e"
+    releasesEtag: W/"5c1190660a569179de25b98c9cc08676a334e199aa1e29a9ad92deec2baf1d7b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-24T22:28:53Z'
   url: 'https://github.com/AsaGeki/bakugan-battle-brawlers-ptbr/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-17T16:35:00.186Z'
+  lastSynchronized: '2026-12-22T16:46:41.809Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9d22b0c53b9ad1cb9fc011edd9cb42d4dba76618a15bf70e93a073029260621f"
-    releasesEtag: W/"af94837d87acda850b840d2002b1fcc0128aadd202e88ea4a033f3c60d027643"
+    repoEtag: W/"f8c9545d59a87086e23c1e4d5caf62443003c9bc4e3741640aab1795cc9589f9"
+    releasesEtag: W/"a090f6353405534bb947854c1e8bb1d8b537dc8a31c0e051479d6fa9f5401976"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

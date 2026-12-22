@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 109
+  stars: 110
   forks: 14
-  lastCommit: '2026-11-26T21:49:16Z'
+  lastCommit: '2026-12-22T02:11:45Z'
 latestRelease:
   tag: v1.3.0
   name: v1.3.0
   publishedAt: '2026-06-30T20:18:04Z'
   url: 'https://github.com/pcm720/OSDMenu/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-17T16:36:29.180Z'
+  lastSynchronized: '2026-12-22T16:48:10.690Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f293047d890101b9808822450fbcf7e61f065f123950a7804f309aeb5932df11"
-    releasesEtag: W/"c2b8b30b738700b1d637886039781808ea2c91b96bea24f9267f3cb7252c1437"
+    repoEtag: W/"0198e0c22c17eca11e220dfc00ee38268e173cc8aa136eab9bfae5fcd99eb80a"
+    releasesEtag: W/"d7d5c5cd4bbf93e4e60e0e904b1f75b5187aa2a2ffa1e9dced8ec3ffe3f3d47f"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

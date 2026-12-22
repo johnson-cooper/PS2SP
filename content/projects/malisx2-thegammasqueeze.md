@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:36:01.203Z'
+  lastSynchronized: '2026-12-22T16:47:43.018Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d25278bc3fec48ec59204f6007d1b9a0b794129ed9616aff418ea5ae6e5ea30"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"3c920b7b758868d2f0ea5a7bbfdac3b337eb6ebe40ca7f133dc0dd4b673aa78c"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:bmdhacks/malisx2'
   confidence: 100

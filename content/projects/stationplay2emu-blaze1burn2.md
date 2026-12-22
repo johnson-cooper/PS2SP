@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-02-03T11:35:32Z'
   url: 'https://github.com/Blaze1burn2/Stationplay2EMU/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-17T16:38:09.917Z'
+  lastSynchronized: '2026-12-22T16:49:56.845Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e6acfd8fe71e94697697eb56644905718297d47ac139b90e452f93f1a2f29bd1"
-    releasesEtag: W/"48fb1a3de5d497bc632116ab2d98ed2b75f2e786748e51fe3ce649eea741ce39"
+    repoEtag: W/"c58d1f1bc428d5997314b2f5a52b4f2bbdd2077f0305b0c08bec8fd5a932c66e"
+    releasesEtag: W/"30d1aed66d0d9964a148a99acc71acbe0e1bb7f82137625658aaaee6cf28999c"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:35:33.539Z'
+  lastSynchronized: '2026-12-22T16:47:15.288Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98a12c38fcd78a434d5576ce7d39156df99fbb79e618686898b37d37eea19926"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"236a6644bb5d5fc6d9ebbdc99605b1393b46954cbd81e639b6f8663f41978197"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:GranasSabre/Grandia3-OpenSkies'
   confidence: 100

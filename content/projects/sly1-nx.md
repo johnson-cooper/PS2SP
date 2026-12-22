@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-04T01:03:00Z'
+  lastCommit: '2026-12-19T17:55:12Z'
 latestRelease:
   tag: v1.0.0
   name: sly1-nx 1.0.0
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/SlyC00per/sly1-nx/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-17T16:38:06.807Z'
+  lastSynchronized: '2026-12-22T16:49:53.594Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3e532bd7c7581a3556c2e5c3104a7f04b9ef8ffc96713d4ca2bf1b94b06e212a"
-    releasesEtag: W/"e19c4b43ce984af8a812b2877c15b6571b6bac4c7855e8a63c6dc40b586a5b96"
+    repoEtag: W/"a05283b3799e68aab64ef35f77126d4a8dad27cabf89b220ce8440d957d74cb1"
+    releasesEtag: W/"52d1aca1877091d663a1caac82eb6222c3d534637ce1246650797f87bc47cb3a"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

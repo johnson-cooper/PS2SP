@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-17T16:35:28.963Z'
+  lastSynchronized: '2026-12-22T16:47:11.104Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a1bb907b87574a2b6f4d24672055184cc69ea6acbf89cd6b0e0120692c4dc6c5"
-    releasesEtag: W/"67cb671ddbc9caab2bf223ef3185d94b4a0fbe7c7d722a72b50468c802026c03"
+    repoEtag: W/"0a8b93a3bfac557b669686cabd90ea150c746cf041f32d9ec691d7e752124d42"
+    releasesEtag: W/"9727ce1ad95b62914705845208b9263cbb9b4406b6657b53f7482f409489ecf6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

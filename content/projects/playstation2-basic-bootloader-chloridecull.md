@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T16:37:10.755Z'
+  lastSynchronized: '2026-12-22T16:48:53.034Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7644f898e24498134fc14c16f857cecfa17452cd9775a4b2bccf3dc6a6b6c27"
-    releasesEtag: '"0c048bff96b3808dd4c188c3ffe0e19e4e167854726b720bbe9d69508624bf5d"'
+    repoEtag: W/"2e1b468e6ab89dc7f1d1852a9f415db2fb40508de50f6dbd3712db57a54c9601"
+    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
 discovery:
   method: 'fork-network:israpps/PlayStation2-Basic-BootLoader'
   confidence: 100

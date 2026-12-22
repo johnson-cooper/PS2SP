@@ -35,12 +35,12 @@ latestRelease:
   url: >-
     https://github.com/gbmtechreview-eng/Projeto-Interno-GuGu-Games/releases/tag/latest
 activity:
-  lastSynchronized: '2026-12-17T16:37:12.255Z'
+  lastSynchronized: '2026-12-22T16:48:54.599Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a82edc749a6461990278d7eb0abd59520b29d73a1d1d01023a575e198c269a36"
-    releasesEtag: W/"5274a96f02047a6d6048616a3cc56d80976aa5b782ee7f3bba1ac28670661e7e"
+    repoEtag: W/"383c61dcd6adaf37234b9dbd5ae2cf3025bffe7b99b61f2adcb5d229bb44b8b9"
+    releasesEtag: W/"f38cc8f07a93b7087357de511353dbf36d3d920eb02cb582a29910f033a1ac28"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100
