@@ -2825,6 +2825,19 @@
         ]
       },
       {
+        "name": "EclipseSSK/ps2-covers — branch: main",
+        "url": "https://github.com/EclipseSSK/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "EclipseSSK/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "effection/ps2rd — branch: development",
         "url": "https://github.com/effection/ps2rd/tree/development",
         "keywords": [
@@ -20148,6 +20161,21 @@
           "apstygo-avito/sfiii-decomp",
           "progress-update-test",
           "include/cri/ee"
+        ]
+      },
+      {
+        "name": "aqancaul/ps2-covers@main — tools",
+        "url": "https://github.com/aqancaul/ps2-covers/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aqancaul/ps2-covers",
+          "main",
+          "tools"
         ]
       },
       {
