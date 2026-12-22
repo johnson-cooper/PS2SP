@@ -1,0 +1,16 @@
+{
+  "repository": "andradepv/SonicRidersRecomp",
+  "repositoryId": "1507287005",
+  "url": "https://github.com/andradepv/SonicRidersRecomp",
+  "description": "Projeto de RECOMPILAÇÃO ESTÁTICA do jogo de PS2 - Sonic Riders- ",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-22T17:15:33.305Z",
+  "checkedAt": "2026-12-22T17:15:33.305Z"
+}

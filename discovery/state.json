@@ -560,18 +560,18 @@
           "1504086809",
           "1504703727"
         ],
-        "lastScannedAt": "2026-12-22T09:34:40.422Z"
+        "lastScannedAt": "2026-12-22T17:15:33.305Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-22T09:34:40.422Z",
-    "finishedAt": "2026-12-22T09:36:54.691Z",
+    "startedAt": "2026-12-22T17:15:33.305Z",
+    "finishedAt": "2026-12-22T17:17:47.469Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 7,
+    "published": 4,
     "queued": 5,
-    "ignored": 135,
+    "ignored": 137,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9163,7 +9163,16 @@
       "danilo-pinto/speedy-duck-ps2",
       "bigevilmods/svr-11-ps2",
       "kaito-el-dev/toa3ds",
-      "qilin1066/tokyobusguide--qilinrecomp"
+      "qilin1066/tokyobusguide--qilinrecomp",
+      "jason-y84/armsx2-s3d",
+      "codetoil/butterscotch-w95",
+      "joseph-digiovanni/ee-libs",
+      "xj888xj/pcsx2",
+      "osirisnasbre/ps2-slim-90000-case",
+      "dragonscales123/ps2rc-vita-custom",
+      "iversonater/ps2recomp",
+      "argsliver/romp",
+      "ferrobenji576-prog/tyra"
     ]
   }
 }
