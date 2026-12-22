@@ -745,6 +745,19 @@
         ]
       },
       {
+        "name": "alvinseptiano/ps2-covers — branch: patch-2",
+        "url": "https://github.com/alvinseptiano/ps2-covers/tree/patch-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "alvinseptiano/ps2-covers",
+          "patch-2"
+        ]
+      },
+      {
         "name": "amirsdream/HDL-Batch-installer — branch: main",
         "url": "https://github.com/amirsdream/HDL-Batch-installer/tree/main",
         "keywords": [
@@ -110297,6 +110310,21 @@
           "ps2homebrew/Fceumm-PS2",
           "master",
           "src/drivers"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — tools",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "tools"
         ]
       },
       {

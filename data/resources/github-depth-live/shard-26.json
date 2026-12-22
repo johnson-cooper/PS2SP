@@ -108639,6 +108639,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — samples/gif/indirectfb",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/gif/indirectfb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/gif/indirectfb"
+        ]
+      },
+      {
         "name": "ps2homebrew/libmp3@master — example",
         "url": "https://github.com/ps2homebrew/libmp3/tree/master/example",
         "keywords": [

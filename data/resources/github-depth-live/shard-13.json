@@ -693,6 +693,19 @@
         ]
       },
       {
+        "name": "AnantAgrawal29/ps2-covers — branch: main",
+        "url": "https://github.com/AnantAgrawal29/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AnantAgrawal29/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "AnimatedGTVR/Butterscotch — branch: main",
         "url": "https://github.com/AnimatedGTVR/Butterscotch/tree/main",
         "keywords": [
@@ -108113,6 +108126,36 @@
           "ps2homebrew/isjpcm",
           "master",
           "ee"
+        ]
+      },
+      {
+        "name": "ps2homebrew/LbFn@add-license — loader",
+        "url": "https://github.com/ps2homebrew/LbFn/tree/add-license/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/LbFn",
+          "add-license",
+          "loader"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/gif/alphablending",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/gif/alphablending",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/gif/alphablending"
         ]
       },
       {

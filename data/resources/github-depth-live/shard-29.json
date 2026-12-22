@@ -108943,6 +108943,36 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — samples/fpu/basic",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/fpu/basic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/fpu/basic"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/misc/pad",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/misc/pad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/misc/pad"
+        ]
+      },
+      {
         "name": "ps2homebrew/neocdps2@master — src/gs/tool",
         "url": "https://github.com/ps2homebrew/neocdps2/tree/master/src/gs/tool",
         "keywords": [

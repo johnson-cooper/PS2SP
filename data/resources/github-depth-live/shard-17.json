@@ -19139,6 +19139,21 @@
         ]
       },
       {
+        "name": "andercard0/PCSX2_Cover_Downloader@main — tools",
+        "url": "https://github.com/andercard0/PCSX2_Cover_Downloader/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andercard0/PCSX2_Cover_Downloader",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "andercard0/pcsx2@master — 3rdparty/d3d12memalloc",
         "url": "https://github.com/andercard0/pcsx2/tree/master/3rdparty/d3d12memalloc",
         "keywords": [

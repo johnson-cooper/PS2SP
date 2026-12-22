@@ -7232,6 +7232,19 @@
         ]
       },
       {
+        "name": "ps2homebrew/HDLGameInstaller — branch: add-license",
+        "url": "https://github.com/ps2homebrew/HDLGameInstaller/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/HDLGameInstaller",
+          "add-license"
+        ]
+      },
+      {
         "name": "ps2homebrew/opentuna-RLE — branch: main",
         "url": "https://github.com/ps2homebrew/opentuna-RLE/tree/main",
         "keywords": [
@@ -106683,6 +106696,36 @@
           "ps2homebrew/Fceumm-PS2",
           "master",
           "libcdvd/ee"
+        ]
+      },
+      {
+        "name": "ps2homebrew/HDLGameInstaller@add-license — hdlfs",
+        "url": "https://github.com/ps2homebrew/HDLGameInstaller/tree/add-license/hdlfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/HDLGameInstaller",
+          "add-license",
+          "hdlfs"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/gif/sprite",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/gif/sprite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/gif/sprite"
         ]
       },
       {

@@ -109032,6 +109032,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — samples/fpu",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/fpu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/fpu"
+        ]
+      },
+      {
         "name": "ps2homebrew/libito@master — samples/misc/c-wrapper",
         "url": "https://github.com/ps2homebrew/libito/tree/master/samples/misc/c-wrapper",
         "keywords": [

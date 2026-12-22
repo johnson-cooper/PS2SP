@@ -7362,6 +7362,19 @@
         ]
       },
       {
+        "name": "ps2homebrew/LbFn — branch: add-license",
+        "url": "https://github.com/ps2homebrew/LbFn/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/LbFn",
+          "add-license"
+        ]
+      },
+      {
         "name": "ps2homebrew/PS2Ident — branch: EE_dump_bootrom",
         "url": "https://github.com/ps2homebrew/PS2Ident/tree/EE_dump_bootrom",
         "keywords": [
@@ -109279,6 +109292,21 @@
           "ps2homebrew/hdl-dump",
           "0.8.x",
           "gui"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/gif/textureformats",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/gif/textureformats",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/gif/textureformats"
         ]
       },
       {

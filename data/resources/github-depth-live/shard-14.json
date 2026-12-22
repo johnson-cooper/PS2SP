@@ -238,6 +238,19 @@
         ]
       },
       {
+        "name": "acirmandello/ps2-covers — branch: main",
+        "url": "https://github.com/acirmandello/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "acirmandello/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "acts-1631/pcsx2 — branch: dma_gifbackpressure",
         "url": "https://github.com/acts-1631/pcsx2/tree/dma_gifbackpressure",
         "keywords": [
@@ -7528,6 +7541,32 @@
           "repository",
           "PS2Homebrew-arcade/Dongle-Rebinder",
           "unbind"
+        ]
+      },
+      {
+        "name": "ps2homebrew/kelftool — branch: copilot/fix-macos-compilation-job",
+        "url": "https://github.com/ps2homebrew/kelftool/tree/copilot/fix-macos-compilation-job",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/kelftool",
+          "copilot/fix-macos-compilation-job"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito — branch: add-license",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/libito",
+          "add-license"
         ]
       },
       {
@@ -107496,6 +107535,21 @@
           "ps2homebrew/Fceumm-PS2",
           "move-libc-to-newlib",
           "src/drivers"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples"
         ]
       },
       {

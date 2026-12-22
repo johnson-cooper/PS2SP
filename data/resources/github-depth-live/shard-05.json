@@ -836,6 +836,19 @@
         ]
       },
       {
+        "name": "andercard0/PCSX2_Cover_Downloader — branch: main",
+        "url": "https://github.com/andercard0/PCSX2_Cover_Downloader/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "andercard0/PCSX2_Cover_Downloader",
+          "main"
+        ]
+      },
+      {
         "name": "anthoo582/mario-kart-64-ps2 — branch: main",
         "url": "https://github.com/anthoo582/mario-kart-64-ps2/tree/main",
         "keywords": [
@@ -108211,6 +108224,21 @@
           "ps2homebrew/Fceumm-PS2",
           "test_new_gcc_errors",
           "src/fir"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/misc/linkedlist",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/misc/linkedlist",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/misc/linkedlist"
         ]
       },
       {

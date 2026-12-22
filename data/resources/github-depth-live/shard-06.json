@@ -107519,6 +107519,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — source",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/source",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "source"
+        ]
+      },
+      {
         "name": "ps2homebrew/libito@master — samples/misc/pad",
         "url": "https://github.com/ps2homebrew/libito/tree/master/samples/misc/pad",
         "keywords": [

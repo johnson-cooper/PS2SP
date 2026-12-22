@@ -109824,6 +109824,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — samples/vu0macro",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/vu0macro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/vu0macro"
+        ]
+      },
+      {
         "name": "ps2homebrew/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/W",
         "url": "https://github.com/ps2homebrew/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/W",
         "keywords": [

@@ -4,6 +4,19 @@
     "description": "Continuously refreshed branch index across every published GitHub PS2 project, including forks and forks-of-forks.",
     "links": [
       {
+        "name": "22bryan2233/ps2-covers — branch: main",
+        "url": "https://github.com/22bryan2233/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "22bryan2233/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "362053534/Fceumm-PS2 — branch: copilot/fix-failing-github-actions-job",
         "url": "https://github.com/362053534/Fceumm-PS2/tree/copilot/fix-failing-github-actions-job",
         "keywords": [
@@ -107903,6 +107916,36 @@
           "ps2homebrew/BPDemoHarness",
           "master",
           "stream_iop"
+        ]
+      },
+      {
+        "name": "ps2homebrew/HDLGameInstaller@add-license — apa-hdl",
+        "url": "https://github.com/ps2homebrew/HDLGameInstaller/tree/add-license/apa-hdl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/HDLGameInstaller",
+          "add-license",
+          "apa-hdl"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/misc/c-wrapper",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/misc/c-wrapper",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/misc/c-wrapper"
         ]
       },
       {

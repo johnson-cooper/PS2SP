@@ -316,6 +316,19 @@
         ]
       },
       {
+        "name": "AKILAND0214/ps2-covers — branch: main",
+        "url": "https://github.com/AKILAND0214/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AKILAND0214/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "akilluminati47/RIPPS2-themes — branch: github-pr-1",
         "url": "https://github.com/akilluminati47/RIPPS2-themes/tree/github-pr-1",
         "keywords": [
@@ -107257,6 +107270,21 @@
           "ps2homebrew/HDDChecker",
           "main",
           "hdst"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/gif/point",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/gif/point",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/gif/point"
         ]
       },
       {

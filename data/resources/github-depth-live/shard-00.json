@@ -108379,6 +108379,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/libito@add-license — release",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/release",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "release"
+        ]
+      },
+      {
         "name": "ps2homebrew/libito@master — samples/vu0macro/basic",
         "url": "https://github.com/ps2homebrew/libito/tree/master/samples/vu0macro/basic",
         "keywords": [

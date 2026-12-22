@@ -576,6 +576,19 @@
         ]
       },
       {
+        "name": "alvinseptiano/ps2-covers — branch: patch-1",
+        "url": "https://github.com/alvinseptiano/ps2-covers/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "alvinseptiano/ps2-covers",
+          "patch-1"
+        ]
+      },
+      {
         "name": "amandeepgautam/libsmb2 — branch: master",
         "url": "https://github.com/amandeepgautam/libsmb2/tree/master",
         "keywords": [
@@ -107895,6 +107908,36 @@
           "ps2homebrew/BPDemoHarness",
           "add-license",
           "rnc_packer"
+        ]
+      },
+      {
+        "name": "ps2homebrew/LbFn@add-license — modules",
+        "url": "https://github.com/ps2homebrew/LbFn/tree/add-license/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/LbFn",
+          "add-license",
+          "modules"
+        ]
+      },
+      {
+        "name": "ps2homebrew/libito@add-license — samples/misc",
+        "url": "https://github.com/ps2homebrew/libito/tree/add-license/samples/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/libito",
+          "add-license",
+          "samples/misc"
         ]
       },
       {
