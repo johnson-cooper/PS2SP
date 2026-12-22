@@ -3215,6 +3215,32 @@
         ]
       },
       {
+        "name": "FIZL0/opentennis — branch: leftover/B1093a",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1093a",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "FIZL0/opentennis",
+          "leftover/B1093a"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis — branch: wip/B1151-2",
+        "url": "https://github.com/FIZL0/opentennis/tree/wip/B1151-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "FIZL0/opentennis",
+          "wip/B1151-2"
+        ]
+      },
+      {
         "name": "fjtrujy/gsKit — branch: render_texture",
         "url": "https://github.com/fjtrujy/gsKit/tree/render_texture",
         "keywords": [
@@ -5555,6 +5581,19 @@
         ]
       },
       {
+        "name": "marcoscsouza/ico-pc — branch: main",
+        "url": "https://github.com/marcoscsouza/ico-pc/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "marcoscsouza/ico-pc",
+          "main"
+        ]
+      },
+      {
         "name": "mariobob/pcsx2 — branch: 1.2.x",
         "url": "https://github.com/mariobob/pcsx2/tree/1.2.x",
         "keywords": [
@@ -5591,6 +5630,19 @@
           "repository",
           "mariocjun/karaku-pcsx2",
           "gs_mipmapnonsense"
+        ]
+      },
+      {
+        "name": "mars0884-chu/romancing-saga-minstrel-song-ps2 — branch: backup/2026-10-20-pwa-v098-handoff",
+        "url": "https://github.com/mars0884-chu/romancing-saga-minstrel-song-ps2/tree/backup/2026-10-20-pwa-v098-handoff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mars0884-chu/romancing-saga-minstrel-song-ps2",
+          "backup/2026-10-20-pwa-v098-handoff"
         ]
       },
       {
@@ -53151,6 +53203,771 @@
         ]
       },
       {
+        "name": "FIZL0/opentennis@advisories — research/journal/2026-10-08-b41-eyes",
+        "url": "https://github.com/FIZL0/opentennis/tree/advisories/research/journal/2026-10-08-b41-eyes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "advisories",
+          "research/journal/2026-10-08-b41-eyes"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@advisories — research/journal/2026-10-08-m1d-mod-lighting",
+        "url": "https://github.com/FIZL0/opentennis/tree/advisories/research/journal/2026-10-08-m1d-mod-lighting",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "advisories",
+          "research/journal/2026-10-08-m1d-mod-lighting"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@advisories — research/journal/2026-10-08-m1f-gag-heads",
+        "url": "https://github.com/FIZL0/opentennis/tree/advisories/research/journal/2026-10-08-m1f-gag-heads",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "advisories",
+          "research/journal/2026-10-08-m1f-gag-heads"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/adhoc — research/journal/2026-10-08-m1g-umpires",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/adhoc/research/journal/2026-10-08-m1g-umpires",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/adhoc",
+          "research/journal/2026-10-08-m1g-umpires"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/challenge-difficulty — research/journal/2026-10-07-p18-textures",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/challenge-difficulty/research/journal/2026-10-07-p18-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/challenge-difficulty",
+          "research/journal/2026-10-07-p18-textures"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/challenge-difficulty — research/journal/2026-10-07-p25-body-hit-popups",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/challenge-difficulty/research/journal/2026-10-07-p25-body-hit-popups",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/challenge-difficulty",
+          "research/journal/2026-10-07-p25-body-hit-popups"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/challenge-difficulty — research/journal/2026-10-15-r6-ps2-libs",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/challenge-difficulty/research/journal/2026-10-15-r6-ps2-libs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/challenge-difficulty",
+          "research/journal/2026-10-15-r6-ps2-libs"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/ios-file-picker — research/journal/2026-10-07-p12a-post-point",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/ios-file-picker/research/journal/2026-10-07-p12a-post-point",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/ios-file-picker",
+          "research/journal/2026-10-07-p12a-post-point"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/menu-charm — crates/hst-play",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/menu-charm/crates/hst-play",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/menu-charm",
+          "crates/hst-play"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@concept/menu-charm — research/journal/2026-10-07-b7-camera-blocked",
+        "url": "https://github.com/FIZL0/opentennis/tree/concept/menu-charm/research/journal/2026-10-07-b7-camera-blocked",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "concept/menu-charm",
+          "research/journal/2026-10-07-b7-camera-blocked"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1017 — crates/hst-sim",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1017/crates/hst-sim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1017",
+          "crates/hst-sim"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1029 — fuzz",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1029/fuzz",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1029",
+          "fuzz"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1047 — crates/hst-data",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1047/crates/hst-data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1047",
+          "crates/hst-data"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1047 — research",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1047/research",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1047",
+          "research"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1047 — research/journal/2026-10-07-b20-court-colours",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1047/research/journal/2026-10-07-b20-court-colours",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1047",
+          "research/journal/2026-10-07-b20-court-colours"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1069 — research/journal/2026-10-07-b8-stick-deadzone",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1069/research/journal/2026-10-07-b8-stick-deadzone",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1069",
+          "research/journal/2026-10-07-b8-stick-deadzone"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1069 — research/journal/2026-10-08-b33-special-serves",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1069/research/journal/2026-10-08-b33-special-serves",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1069",
+          "research/journal/2026-10-08-b33-special-serves"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1086 — crates/hst",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1086/crates/hst",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1086",
+          "crates/hst"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1093a — research/journal/2026-10-08-b40-menus",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1093a/research/journal/2026-10-08-b40-menus",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1093a",
+          "research/journal/2026-10-08-b40-menus"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1161 — research/journal/2026-10-08-b40b-select-models",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1161/research/journal/2026-10-08-b40b-select-models",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1161",
+          "research/journal/2026-10-08-b40b-select-models"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B1161 — research/journal/2026-10-08-m1a-mod-loader",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B1161/research/journal/2026-10-08-m1a-mod-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B1161",
+          "research/journal/2026-10-08-m1a-mod-loader"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B891 — research/journal/2026-10-05-m0-bootstrap",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B891/research/journal/2026-10-05-m0-bootstrap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B891",
+          "research/journal/2026-10-05-m0-bootstrap"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B891 — research/journal/2026-10-07-p25a-body-hit-rest",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B891/research/journal/2026-10-07-p25a-body-hit-rest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B891",
+          "research/journal/2026-10-07-p25a-body-hit-rest"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B961 — crates/hst-oracle",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B961/crates/hst-oracle",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B961",
+          "crates/hst-oracle"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/B984 — crates/hst",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/B984/crates/hst",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/B984",
+          "crates/hst"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/F145 — crates/hst/linux/portmaster",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/F145/crates/hst/linux/portmaster",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/F145",
+          "crates/hst/linux/portmaster"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/F18 — crates/hst-base",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/F18/crates/hst-base",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/F18",
+          "crates/hst-base"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/F24 — research/journal/2026-10-07-p12a-post-point",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/F24/research/journal/2026-10-07-p12a-post-point",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/F24",
+          "research/journal/2026-10-07-p12a-post-point"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T123 — research/journal/2026-10-07-p18-textures",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T123/research/journal/2026-10-07-p18-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T123",
+          "research/journal/2026-10-07-p18-textures"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T123 — research/journal/2026-10-07-p25-body-hit-popups",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T123/research/journal/2026-10-07-p25-body-hit-popups",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T123",
+          "research/journal/2026-10-07-p25-body-hit-popups"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T123 — research/journal/2026-10-15-r6-ps2-libs",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T123/research/journal/2026-10-15-r6-ps2-libs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T123",
+          "research/journal/2026-10-15-r6-ps2-libs"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T164a — research/journal/2026-10-07-p18-textures",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T164a/research/journal/2026-10-07-p18-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T164a",
+          "research/journal/2026-10-07-p18-textures"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T164a — research/journal/2026-10-07-p25-body-hit-popups",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T164a/research/journal/2026-10-07-p25-body-hit-popups",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T164a",
+          "research/journal/2026-10-07-p25-body-hit-popups"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@leftover/T164a — research/journal/2026-10-15-r6-ps2-libs",
+        "url": "https://github.com/FIZL0/opentennis/tree/leftover/T164a/research/journal/2026-10-15-r6-ps2-libs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "leftover/T164a",
+          "research/journal/2026-10-15-r6-ps2-libs"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1090a-prev-16f51ef — research/journal/2026-10-07-p18-textures",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1090a-prev-16f51ef/research/journal/2026-10-07-p18-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1090a-prev-16f51ef",
+          "research/journal/2026-10-07-p18-textures"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1090a-prev-16f51ef — research/journal/2026-10-07-p25-body-hit-popups",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1090a-prev-16f51ef/research/journal/2026-10-07-p25-body-hit-popups",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1090a-prev-16f51ef",
+          "research/journal/2026-10-07-p25-body-hit-popups"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1090a-prev-16f51ef — research/journal/2026-10-15-r6-ps2-libs",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1090a-prev-16f51ef/research/journal/2026-10-15-r6-ps2-libs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1090a-prev-16f51ef",
+          "research/journal/2026-10-15-r6-ps2-libs"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1150-prev-3f356ee — research/journal/2026-10-07-p11-ai",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1150-prev-3f356ee/research/journal/2026-10-07-p11-ai",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1150-prev-3f356ee",
+          "research/journal/2026-10-07-p11-ai"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1151 — crates/hst-play",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1151/crates/hst-play",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1151",
+          "crates/hst-play"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1151 — research/journal/2026-10-07-b7-camera-blocked",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1151/research/journal/2026-10-07-b7-camera-blocked",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1151",
+          "research/journal/2026-10-07-b7-camera-blocked"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1161-prev-aee7d8c — research/journal/2026-10-07-p11-ai",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1161-prev-aee7d8c/research/journal/2026-10-07-p11-ai",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1161-prev-aee7d8c",
+          "research/journal/2026-10-07-p11-ai"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1162-prev-d90b376 — research/journal/2026-10-07-p2-aim",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1162-prev-d90b376/research/journal/2026-10-07-p2-aim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1162-prev-d90b376",
+          "research/journal/2026-10-07-p2-aim"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/B1162-prev-d90b376 — research/tools",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/B1162-prev-d90b376/research/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/B1162-prev-d90b376",
+          "research/tools"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@task/F88 — research/journal/2026-10-07-p12a-post-point",
+        "url": "https://github.com/FIZL0/opentennis/tree/task/F88/research/journal/2026-10-07-p12a-post-point",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "task/F88",
+          "research/journal/2026-10-07-p12a-post-point"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@will-curve — research/journal/2026-10-07-p2-aim",
+        "url": "https://github.com/FIZL0/opentennis/tree/will-curve/research/journal/2026-10-07-p2-aim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "will-curve",
+          "research/journal/2026-10-07-p2-aim"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@will-curve — research/tools",
+        "url": "https://github.com/FIZL0/opentennis/tree/will-curve/research/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "will-curve",
+          "research/tools"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@wip/B1151 — research/journal/2026-10-07-p11-ai",
+        "url": "https://github.com/FIZL0/opentennis/tree/wip/B1151/research/journal/2026-10-07-p11-ai",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "wip/B1151",
+          "research/journal/2026-10-07-p11-ai"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@wip/B1151-2 — research/journal/2026-10-08-b40-menus",
+        "url": "https://github.com/FIZL0/opentennis/tree/wip/B1151-2/research/journal/2026-10-08-b40-menus",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "wip/B1151-2",
+          "research/journal/2026-10-08-b40-menus"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@wip/V11a1 — research/journal/2026-10-08-b40b-select-models",
+        "url": "https://github.com/FIZL0/opentennis/tree/wip/V11a1/research/journal/2026-10-08-b40b-select-models",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "wip/V11a1",
+          "research/journal/2026-10-08-b40b-select-models"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@wip/V11a1 — research/journal/2026-10-08-m1a-mod-loader",
+        "url": "https://github.com/FIZL0/opentennis/tree/wip/V11a1/research/journal/2026-10-08-m1a-mod-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "wip/V11a1",
+          "research/journal/2026-10-08-m1a-mod-loader"
+        ]
+      },
+      {
+        "name": "FIZL0/opentennis@worktree-split-perf — research/journal/2026-10-08-m1b-texture-faces",
+        "url": "https://github.com/FIZL0/opentennis/tree/worktree-split-perf/research/journal/2026-10-08-m1b-texture-faces",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "FIZL0/opentennis",
+          "worktree-split-perf",
+          "research/journal/2026-10-08-m1b-texture-faces"
+        ]
+      },
+      {
         "name": "fjtrujy/AthenaEnv@main — modules/ds34usb",
         "url": "https://github.com/fjtrujy/AthenaEnv/tree/main/modules/ds34usb",
         "keywords": [
@@ -56659,6 +57476,51 @@
           "grimdoomer/ps2sdk",
           "revert-359-fix_libbdm_interdependency",
           "iop/dev9/atad"
+        ]
+      },
+      {
+        "name": "Guchdog/Persona4-Decompilation@main — docs/probe_archive/Order_allocator_001b11c0_20261005",
+        "url": "https://github.com/Guchdog/Persona4-Decompilation/tree/main/docs/probe_archive/Order_allocator_001b11c0_20261005",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Guchdog/Persona4-Decompilation",
+          "main",
+          "docs/probe_archive/Order_allocator_001b11c0_20261005"
+        ]
+      },
+      {
+        "name": "Guchdog/Persona4-Decompilation@main — docs/probe_archive/Smap_constructor_002ae630_20261006",
+        "url": "https://github.com/Guchdog/Persona4-Decompilation/tree/main/docs/probe_archive/Smap_constructor_002ae630_20261006",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Guchdog/Persona4-Decompilation",
+          "main",
+          "docs/probe_archive/Smap_constructor_002ae630_20261006"
+        ]
+      },
+      {
+        "name": "Guchdog/Persona4-Decompilation@main — tools/mwccgap",
+        "url": "https://github.com/Guchdog/Persona4-Decompilation/tree/main/tools/mwccgap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Guchdog/Persona4-Decompilation",
+          "main",
+          "tools/mwccgap"
         ]
       },
       {
@@ -80502,6 +81364,21 @@
           "marcoluc97/tyra",
           "unit-test-proj",
           "src/engine/include/modules"
+        ]
+      },
+      {
+        "name": "marcoscsouza/ico-pc@main — port/rhi",
+        "url": "https://github.com/marcoscsouza/ico-pc/tree/main/port/rhi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/ico-pc",
+          "main",
+          "port/rhi"
         ]
       },
       {
@@ -107188,6 +108065,51 @@
           "PS2Homebrew-arcade/pcsx2-coh",
           "master",
           "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "ps2homebrew/BPDemoHarness@add-license — adresd_part2",
+        "url": "https://github.com/ps2homebrew/BPDemoHarness/tree/add-license/adresd_part2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/BPDemoHarness",
+          "add-license",
+          "adresd_part2"
+        ]
+      },
+      {
+        "name": "ps2homebrew/BPDemoHarness@add-license — jar_part2",
+        "url": "https://github.com/ps2homebrew/BPDemoHarness/tree/add-license/jar_part2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/BPDemoHarness",
+          "add-license",
+          "jar_part2"
+        ]
+      },
+      {
+        "name": "ps2homebrew/BPDemoHarness@add-license — PbDemoLib/simple_bg",
+        "url": "https://github.com/ps2homebrew/BPDemoHarness/tree/add-license/PbDemoLib/simple_bg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/BPDemoHarness",
+          "add-license",
+          "PbDemoLib/simple_bg"
         ]
       },
       {
