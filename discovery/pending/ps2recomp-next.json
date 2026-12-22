@@ -1,0 +1,16 @@
+{
+  "repository": "maliquem/PS2Recomp-Next",
+  "repositoryId": "1506202012",
+  "url": "https://github.com/maliquem/PS2Recomp-Next",
+  "description": "Multi-core C++20/AVX2 runtime, VU1 AOT compiler & Vulkan 1.3 GS renderer for PS2 static recompilation",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-22T01:52:56.822Z",
+  "checkedAt": "2026-12-22T01:52:56.822Z"
+}

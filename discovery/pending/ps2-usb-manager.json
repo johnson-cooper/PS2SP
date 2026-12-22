@@ -1,0 +1,16 @@
+{
+  "repository": "DenovanHS09/PS2-USB-Manager",
+  "repositoryId": "1506185635",
+  "url": "https://github.com/DenovanHS09/PS2-USB-Manager",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "repository name explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-22T01:52:56.822Z",
+  "checkedAt": "2026-12-22T01:52:56.822Z"
+}

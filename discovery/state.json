@@ -560,18 +560,18 @@
           "1504086809",
           "1504703727"
         ],
-        "lastScannedAt": "2026-12-21T19:28:28.042Z"
+        "lastScannedAt": "2026-12-22T01:52:56.822Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-21T19:28:28.042Z",
-    "finishedAt": "2026-12-21T19:30:33.830Z",
+    "startedAt": "2026-12-22T01:52:56.822Z",
+    "finishedAt": "2026-12-22T01:54:58.586Z",
     "requests": 350,
     "searchRequests": 14,
-    "published": 6,
-    "queued": 3,
-    "ignored": 142,
+    "published": 7,
+    "queued": 5,
+    "ignored": 143,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9147,7 +9147,14 @@
       "shadwolf-labs/ohmygoddess-ps2-en",
       "alekszverr-jpg/ps2-crt-test-suite",
       "lcipria/psbbn-definitive-project",
-      "alekszverr-jpg/quake1-ps2"
+      "alekszverr-jpg/quake1-ps2",
+      "o9717928-oss/arena-ps2",
+      "padrosum/eternal-war",
+      "bogdanlask/kimikiss-recomp",
+      "savigonn/neostation-x",
+      "oak-cmc/pcsx2",
+      "w1284603830/ps2-auto480p",
+      "libtiff/ps2tube"
     ]
   }
 }
