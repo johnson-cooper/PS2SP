@@ -6686,6 +6686,19 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner — branch: DELTARUNE3DS",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/DELTARUNE3DS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "DELTARUNE3DS"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: add-fakeroots-dir",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/add-fakeroots-dir",
         "keywords": [
@@ -8919,6 +8932,19 @@
           "repository",
           "techlover83949/Open-PS2-Loader",
           "gh-pages"
+        ]
+      },
+      {
+        "name": "Technostrophe/ps2-covers — branch: Updated-&-Upscaled",
+        "url": "https://github.com/Technostrophe/ps2-covers/tree/Updated-%26-Upscaled",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Technostrophe/ps2-covers",
+          "Updated-&-Upscaled"
         ]
       },
       {
@@ -116339,6 +116365,21 @@
           "shewbrian2/FreeMcBoot-Installer",
           "master",
           "installer_res/1965/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shirakoisnull/ps2-covers@main — tools",
+        "url": "https://github.com/shirakoisnull/ps2-covers/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shirakoisnull/ps2-covers",
+          "main",
+          "tools"
         ]
       },
       {

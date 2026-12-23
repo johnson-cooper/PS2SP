@@ -8194,6 +8194,19 @@
         ]
       },
       {
+        "name": "shirakoisnull/ps2-covers — branch: main",
+        "url": "https://github.com/shirakoisnull/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "shirakoisnull/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "silentsudin/parallel-gs — branch: main",
         "url": "https://github.com/silentsudin/parallel-gs/tree/main",
         "keywords": [
@@ -103872,6 +103885,36 @@
           "Produkt/libsmb2",
           "xcode-fix",
           "include/picow"
+        ]
+      },
+      {
+        "name": "Project-Sunshine-Native/cinnamon-runner@DELTARUNE3DS — tools",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/DELTARUNE3DS/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "DELTARUNE3DS",
+          "tools"
+        ]
+      },
+      {
+        "name": "Project-Sunshine-Native/cinnamon-runner@deltarunechapter13ds — src/android/frontend/app",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/deltarunechapter13ds/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "deltarunechapter13ds",
+          "src/android/frontend/app"
         ]
       },
       {

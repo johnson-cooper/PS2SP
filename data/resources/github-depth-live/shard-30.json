@@ -104678,6 +104678,21 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner@main — tools",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb@arc-insight_6_8-branch — gdb/testsuite/gdb.hp/tools",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/arc-insight_6_8-branch/gdb/testsuite/gdb.hp/tools",
         "keywords": [

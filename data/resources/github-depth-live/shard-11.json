@@ -6985,6 +6985,19 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner — branch: nosurfacepaging",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/nosurfacepaging",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "nosurfacepaging"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_29-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_29-branch",
         "keywords": [
@@ -8204,6 +8217,19 @@
           "repository",
           "saildot4k/wLaunchELF_R3Z",
           "Crystal-Chip-dffs"
+        ]
+      },
+      {
+        "name": "salfedev/ps2-covers — branch: main",
+        "url": "https://github.com/salfedev/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "salfedev/ps2-covers",
+          "main"
         ]
       },
       {
@@ -104810,6 +104836,21 @@
           "PROGAMERCSSFIL/tyracraftm",
           "feature/save-game",
           "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "Project-Sunshine-Native/cinnamon-runner@old_3ds_runner_optimizations — tools",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/old_3ds_runner_optimizations/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "old_3ds_runner_optimizations",
+          "tools"
         ]
       },
       {

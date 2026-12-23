@@ -7466,6 +7466,19 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner — branch: undertale3DS",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/undertale3DS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "undertale3DS"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_12-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_12-branch",
         "keywords": [
@@ -104453,6 +104466,21 @@
           "Produkt/libsmb2",
           "ioctl",
           "lib"
+        ]
+      },
+      {
+        "name": "Project-Sunshine-Native/cinnamon-runner@undertale3DS — src/android/frontend/app",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/undertale3DS/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "undertale3DS",
+          "src/android/frontend/app"
         ]
       },
       {

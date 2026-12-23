@@ -6478,6 +6478,19 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner — branch: deltarunechaptertwo3DS",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/deltarunechaptertwo3DS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "deltarunechaptertwo3DS"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_11-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_11-branch",
         "keywords": [
@@ -128179,6 +128192,21 @@
           "tingv/libsmb2",
           "builtin-ntlmssp",
           "examples"
+        ]
+      },
+      {
+        "name": "tjmaynes/ps2-covers@main — tools",
+        "url": "https://github.com/tjmaynes/ps2-covers/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "tjmaynes/ps2-covers",
+          "main",
+          "tools"
         ]
       },
       {

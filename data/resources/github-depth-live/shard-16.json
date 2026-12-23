@@ -8688,6 +8688,19 @@
         ]
       },
       {
+        "name": "Shinigami-alt/ps2-covers — branch: main",
+        "url": "https://github.com/Shinigami-alt/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Shinigami-alt/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "siddharthakumar-98/Burnout3 — branch: burnout3-rescope",
         "url": "https://github.com/siddharthakumar-98/Burnout3/tree/burnout3-rescope",
         "keywords": [
@@ -117532,6 +117545,21 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "1966/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shirakoisnull/ps2-covers@add-sles-54746 — tools",
+        "url": "https://github.com/shirakoisnull/ps2-covers/tree/add-sles-54746/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shirakoisnull/ps2-covers",
+          "add-sles-54746",
+          "tools"
         ]
       },
       {

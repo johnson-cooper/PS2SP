@@ -6764,6 +6764,19 @@
         ]
       },
       {
+        "name": "Project-Sunshine-Native/cinnamon-runner — branch: old_3ds_runner_optimizations",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/old_3ds_runner_optimizations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "old_3ds_runner_optimizations"
+        ]
+      },
+      {
         "name": "projectcrayon/binutils-gdb — branch: binutils-2_32-branch",
         "url": "https://github.com/projectcrayon/binutils-gdb/tree/binutils-2_32-branch",
         "keywords": [
@@ -7934,6 +7947,19 @@
         ]
       },
       {
+        "name": "rockhandle1/ps2-covers — branch: main",
+        "url": "https://github.com/rockhandle1/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rockhandle1/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "ryanmilvenan/ps2 — branch: parallel-gs",
         "url": "https://github.com/ryanmilvenan/ps2/tree/parallel-gs",
         "keywords": [
@@ -8698,6 +8724,19 @@
           "repository",
           "TechCowboy/ClassiCube",
           "master"
+        ]
+      },
+      {
+        "name": "Technostrophe/ps2-covers — branch: main",
+        "url": "https://github.com/Technostrophe/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Technostrophe/ps2-covers",
+          "main"
         ]
       },
       {
@@ -102484,6 +102523,21 @@
           "Produkt/libsmb2",
           "chaining",
           "examples"
+        ]
+      },
+      {
+        "name": "Project-Sunshine-Native/cinnamon-runner@old_3ds_runner_optimizations — src/android/frontend/app",
+        "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/tree/old_3ds_runner_optimizations/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Project-Sunshine-Native/cinnamon-runner",
+          "old_3ds_runner_optimizations",
+          "src/android/frontend/app"
         ]
       },
       {
