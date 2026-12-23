@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-16T10:46:26Z'
   url: 'https://github.com/Chrisser73/ps2-save-tool/releases/tag/web-v0.2.2'
 activity:
-  lastSynchronized: '2026-12-17T09:53:23.546Z'
+  lastSynchronized: '2026-12-23T10:02:13.927Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"243e208cdfd15dc08eee9d08ade12a242d812609fb2a23fcdf85a7ccc0c080c4"
-    releasesEtag: W/"f4d07c6e16135c3aff28a9e98bb5bfe7055d6f9855c1e045f9adad45a776fc03"
+    repoEtag: W/"3e3eaa7a0a53a134e5a9b70715fd9a88f122057bdecda0def8c99a7eaa501e2d"
+    releasesEtag: W/"4405a83544cae8a81456e073069aa3809c0197d208217cc4b4d9e7ee2e0d5254"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T22:28:05.463Z'
+  lastSynchronized: '2026-12-23T10:02:08.115Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"7afe3faba98e0fbcaf2b5f2eda126188404fa2a2578ba620c0372b50d1e8d49b"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ relationships:
   forkOf: supadupaplex/ps2-hl-tools
   source: supadupaplex/ps2-hl-tools
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

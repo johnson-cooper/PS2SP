@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-14T06:44:25Z'
+  lastCommit: '2026-12-21T01:49:25Z'
 latestRelease:
-  tag: bnupdate-ukr-v1.3.0
-  name: Ukrainian bnupdate for CosmicScale review (v1.3.0)
-  publishedAt: '2026-12-14T06:42:42Z'
+  tag: bnupdate-ukr-v1.4.0
+  name: Ukrainian bnupdate for CosmicScale review (v1.4.0)
+  publishedAt: '2026-12-21T01:49:26Z'
   url: >-
-    https://github.com/Boobuh/PSBBN-Definitive-Project/releases/tag/bnupdate-ukr-v1.3.0
+    https://github.com/Boobuh/PSBBN-Definitive-Project/releases/tag/bnupdate-ukr-v1.4.0
 activity:
-  lastSynchronized: '2026-12-17T09:53:47.760Z'
+  lastSynchronized: '2026-12-23T10:02:39.091Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a61dc967b56247b90b461dd46f5428e4b45223f1929667b48f97403b88e9f974"
-    releasesEtag: W/"44c415e83f93e2cd77d59790e313b30c50b9259b403c59b05be1ae42f9bb15b4"
+    repoEtag: W/"27754e9378e864bff78650db936f973e31f72a42e7ca6eb55ac0005de7e1536c"
+    releasesEtag: W/"1c847166c4a98b44c6490ea0a496ee8d2c746584c8e0a8e7ed91a09913214300"
 discovery:
   method: 'fork-network:CosmicScale/PSBBN-Definitive-Project'
   confidence: 100

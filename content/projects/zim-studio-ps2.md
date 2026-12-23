@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-14T19:10:32Z'
+  lastCommit: '2026-12-23T06:25:42Z'
 latestRelease:
   tag: v2.3
   name: ZIM Studio PS2 v2.3 — Windows x64
   publishedAt: '2026-12-14T06:18:10Z'
   url: 'https://github.com/nekochochas-creator/ZIM-Studio-PS2/releases/tag/v2.3'
 activity:
-  lastSynchronized: '2026-12-17T09:54:16.107Z'
+  lastSynchronized: '2026-12-23T10:03:07.803Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bb174c2d54f78bb9ad104c1a718c831df70de9c86129f7051ec2e47ec7dcea37"
-    releasesEtag: W/"81c3b83b86747aec1b31f302cdeb247c535c6cc9af20f70b6cdd755a199c032e"
+    repoEtag: W/"87353e0f2b9d1842752d6a4940e7d8bbf26b4e26fd99d50107433053b0e6cab5"
+    releasesEtag: W/"ac2763c9db18ed43ae4970138f94eda045a2ed87e2707a02deb2da3b9c2a99b4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

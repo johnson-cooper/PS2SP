@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:53:56.195Z'
+  lastSynchronized: '2026-12-23T10:02:47.355Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d7129f2f656eddc29856dbcc74fe7f2b2cf0be42f3219ddbbba5a7d54b3fda8f"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"a05aae2167e7cd7daf988b6c0718f79abb974af468847c083473fc269418b1b2"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:OpenRAC/rac-deadlocked-decomp'
   confidence: 100

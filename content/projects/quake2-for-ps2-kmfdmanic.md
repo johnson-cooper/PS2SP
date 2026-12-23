@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:53:54.978Z'
+  lastSynchronized: '2026-12-23T10:02:46.087Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"76a6e2fe0355de914dc6c93b0bf925db4caa8e4f2fe521e8a0f0d369ad2a78a0"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"b4ff8b6bfd8d37817a3715ce935c530ba0d2292665e6682cd78371bdd52fca5d"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:libretro/quake2-for-ps2'
   confidence: 100

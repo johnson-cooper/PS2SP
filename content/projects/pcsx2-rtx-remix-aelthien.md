@@ -19,7 +19,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 5
-  forks: 0
+  forks: 1
   lastCommit: '2026-03-03T04:40:14Z'
 latestRelease:
   tag: 0.0.1
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-01-14T07:25:44Z'
   url: 'https://github.com/Aelthien/pcsx2-rtx-remix/releases/tag/0.0.1'
 activity:
-  lastSynchronized: '2026-12-17T09:52:52.492Z'
+  lastSynchronized: '2026-12-23T10:01:42.611Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"48607b7350edfdeaac13dd8f7ebdfb1790c8743c15873be4b95af07af848b9ff"
-    releasesEtag: W/"34cecb5d0aa34d83f39b18f17d60e336f8864c2ed30ba7097f5b61e384cc0970"
+    repoEtag: W/"1737e82d31b23bcb4a87ab809808500737e05d14b18d9966e2819a4ecf4e7ea5"
+    releasesEtag: W/"5b3a5db796e2f64ba347418759a96ee3506fc43a30d0189325dbd926c519a46b"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

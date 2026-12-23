@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:51:42.792Z'
+  lastSynchronized: '2026-12-23T10:00:31.069Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9a66d02475c65e4dcb855ac5c57c6674ba455994a32d06b92529aea634a12fd9"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"bea94b215448ee45bdee75102e790f93b57eb7ee906104b5a52ef30340793fbe"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:Zeroable/GTA-PS2-Modern-Controls'
   confidence: 100

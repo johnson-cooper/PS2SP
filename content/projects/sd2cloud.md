@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 17
   forks: 0
-  lastCommit: '2026-11-13T17:37:36Z'
+  lastCommit: '2026-12-18T17:28:43Z'
 latestRelease:
-  tag: v2.1
-  name: SD2Cloud 2.1
-  publishedAt: '2026-11-13T17:39:11Z'
-  url: 'https://github.com/oMrRexD/sd2cloud/releases/tag/v2.1'
+  tag: v2.2
+  name: SD2Cloud 2.2
+  publishedAt: '2026-12-18T17:30:26Z'
+  url: 'https://github.com/oMrRexD/sd2cloud/releases/tag/v2.2'
 activity:
-  lastSynchronized: '2026-12-17T09:54:01.614Z'
+  lastSynchronized: '2026-12-23T10:02:52.933Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3184d7172e8a91e0e01ea48ae76a17b06c8abacadcb671d35a1f9bc1c57a7c33"
-    releasesEtag: W/"6f118491f84ed103d98e6bbe22fb24ce09dd06d05921e1ce0a9ba0786b7e2c0f"
+    repoEtag: W/"90deb7c43f8bb7b425020998777ca821068208bae67af538a3157dad8811279b"
+    releasesEtag: W/"c20d48ad73989519860eecdf0c9fd0e70a343627322b2c1e8087627b61104492"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

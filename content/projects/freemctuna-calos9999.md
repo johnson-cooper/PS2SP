@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2025-03-02T12:45:13Z'
   url: 'https://github.com/calos9999/FreeMcTuna/releases/tag/FreeMcTunaAIO'
 activity:
-  lastSynchronized: '2026-12-17T09:51:35.367Z'
+  lastSynchronized: '2026-12-23T10:00:23.423Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f500f154d48e7309f3acb70fe8612d7d5536ada7a6e813aa6c0047dc700817fd"
-    releasesEtag: W/"5f5313ff1d4622fc02a84b17e550a1335b28ef2f3080ff3910614ee9cd99a789"
+    repoEtag: W/"fc36e803428a14e70c3fc519059a26223dd2b7289f4ddf9aa408da07a27f615b"
+    releasesEtag: W/"75ec397120265da96f05af38b69a35b3874f3ba01d4a848833ffb28dcde8878b"
 discovery:
   method: 'fork-network:NathanNeurotic/FreeMcTuna'
   confidence: 95

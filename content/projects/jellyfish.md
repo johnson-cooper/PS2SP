@@ -20,20 +20,20 @@ repository:
   defaultBranch: main
   stars: 13
   forks: 0
-  lastCommit: '2026-05-10T22:06:15Z'
+  lastCommit: '2026-12-22T20:06:08Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.1
+  name: v0.1.1
+  publishedAt: '2026-12-22T20:06:08Z'
+  url: 'https://github.com/sammwyy/jellyfish/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:04.358Z'
-  lastSynchronized: '2026-12-17T09:51:57.812Z'
+  lastSynchronized: '2026-12-23T10:00:46.985Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2b6a79dfa89afe67402d8d087db4cf7260f173c252ef2abd397b68cb48e43a4"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"81af37f478ee1152e41f2a69f1c57cf6a3855b088ab6942bd0da6ff6c28ac682"
+    releasesEtag: W/"091ba732f40a1f235a9e4741786466559003d1eb5cc2f4a5ee8af218fee758b3"
 discovery:
   method: github-search
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:52:31.453Z'
+  lastSynchronized: '2026-12-23T10:01:21.182Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7acfb788f675184e59a67314adfd90bd61658f7e284be54ee3e3eb00309678b0"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"0c080b53ffb8aaa04bb629f2caf28d51aa286de5bef0ad384e94df695a4edf4c"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:ps2homebrew/opentuna-installer'
   confidence: 95

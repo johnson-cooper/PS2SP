@@ -20,8 +20,8 @@ repository:
   archived: false
   defaultBranch: master
   stars: 46
-  forks: 21
-  lastCommit: '2026-07-20T08:42:52Z'
+  forks: 22
+  lastCommit: '2026-12-22T12:57:12Z'
 latestRelease:
   tag: v0.3.3
   name: 'FCEUmm-PS2 [x.3.3]'
@@ -29,12 +29,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/Fceumm-PS2/releases/tag/v0.3.3'
 activity:
   lastChecked: '2026-09-29T00:27:01.302Z'
-  lastSynchronized: '2026-12-17T09:51:28.530Z'
+  lastSynchronized: '2026-12-23T10:00:16.523Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ef31e166ba0c05581389e56f6c58dc697c9aa0139c7b30787556b70b26c5a467"
-    releasesEtag: W/"d2954a113e3eb386c97d1d5f893f80190cc6918e874ec49f0e37a7387c550325"
+    repoEtag: W/"87cd0a7985f46dbc0f290520815e6fad35d88b03ec079dba18d030fd055bdb9f"
+    releasesEtag: W/"fa318092b4650d0161522a5c400b2eb7548a8bc2bc9c6426409c3b0c2638d3e8"
 discovery:
   method: curated
   confidence: 100

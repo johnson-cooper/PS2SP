@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:51:27.829Z'
+  lastSynchronized: '2026-12-23T10:00:15.786Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7aa840b1b1c8838dafc4acb2aca4e9b53a44457474a1ec4115ab96f4e1efe7f"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"1eab183a7701122a626edfbcefebce129b08f60472f7261ca5a59f453786868e"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:Sparretro/EmuMod'
   confidence: 100

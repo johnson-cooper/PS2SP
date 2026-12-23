@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-17T09:52:36.228Z'
+  lastSynchronized: '2026-12-23T10:01:25.761Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0231d663ea50e9fe1bf45f59b5f0beeed752f24127439dbf03f09809b8e91a3a"
-    releasesEtag: '"7f872130bde1113eb325a7719dc88224dfa858a44540c96cd2600de0a313a4b3"'
+    repoEtag: W/"6619f6d8e9d32999e714c03829786df26b3f0dea123c6754b7c8145985ceaefe"
+    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
 discovery:
   method: 'fork-network:coreylad/OSDMenu'
   confidence: 95

@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/hadibader/Arcane/releases/tag/Arcane1.0.4stablenexus'
 activity:
   lastChecked: '2026-10-15T00:53:05.330Z'
-  lastSynchronized: '2026-12-17T09:50:55.628Z'
+  lastSynchronized: '2026-12-23T09:59:42.147Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4a0a3ed17a9dff847868e1e0d4b3538f7a9f201fd2892c892ee866b138f885a7"
-    releasesEtag: W/"82e0fb6dc185be618249e7974f4a4a4e79b9ac29b21b20135345ac91f647809a"
+    repoEtag: W/"75f1eea08264a2f603d20eeb1930c53c305346c393c8251a65ccab45b5cce67d"
+    releasesEtag: W/"6eee7fa7bf51e793635800c16d58128248952f34c6fbe73ca6e1b06a96fd15a1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

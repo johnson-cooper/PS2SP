@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/GuiPolezi/downhill-revived-splitscreen/releases/tag/teste-0.8.13-1
 activity:
-  lastSynchronized: '2026-12-17T09:51:25.717Z'
+  lastSynchronized: '2026-12-23T10:00:13.341Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a09b76cf12878a3889c66d431f6f3ede6a7fa80a575283b14a4d5183eebefa70"
-    releasesEtag: W/"1d419b48c88064cd839786b40ab4b34320604c8518e6879a6f2a5ec0d926a18c"
+    repoEtag: W/"1f569f19c1906408366d1e3e785df284e7f031d4ba5172b303cfbb42b1ab6543"
+    releasesEtag: W/"eed3585423a98ac8a5e14b366b22b2eb8bea4801e91457e346779cd67dca0f78"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

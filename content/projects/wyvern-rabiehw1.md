@@ -20,16 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-20T17:55:57Z'
+  lastCommit: '2026-12-22T18:52:57Z'
 latestRelease:
-  tag: v0.1.2
-  name: Wyvern v0.1.2
-  publishedAt: '2026-12-20T17:55:58Z'
-  url: 'https://github.com/Rabiehw1/Wyvern/releases/tag/v0.1.2'
+  tag: v0.1.5
+  name: Wyvern v0.1.5
+  publishedAt: '2026-12-22T18:52:58Z'
+  url: 'https://github.com/Rabiehw1/Wyvern/releases/tag/v0.1.5'
 activity:
-  lastSynchronized: '2026-12-20T18:50:41.669Z'
+  lastSynchronized: '2026-12-23T10:03:05.531Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9e964c291fdaae09e96423a85ca32b56db7a59b010f55241e980ca314fa5a3e5"
+    releasesEtag: W/"34c52cfb3233a100e60844c1d1b09bcf04072f3ab4b6be5c66028d9ba39df061"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
