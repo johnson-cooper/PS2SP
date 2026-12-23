@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-07-25T21:33:55Z'
   url: 'https://github.com/PS2Homebrew-arcade/proverb/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-12-22T22:00:19.571Z'
+  lastSynchronized: '2026-12-23T22:02:06.486Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb647a3d91dbfc8d03645038ba5371409d539e84995b788f74644655b629b7d8"
-    releasesEtag: W/"0d74664201a6cd8c6617053be9ce6d830031994101660052e5dea5efa72bb31d"
+    repoEtag: W/"d82f43ee7a628d511a39937aa7d8552c18b49a76a71e1c4d24ac8e505d5c0b00"
+    releasesEtag: W/"b844e0bcf97fb73f7b677071206186a0d530d66d7b2bcd976b8d80f90ed15b4a"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/hmofet/unodos/releases/tag/v3.35.0'
 activity:
   lastChecked: '2026-10-09T16:35:29.097Z'
-  lastSynchronized: '2026-12-22T22:01:25.911Z'
+  lastSynchronized: '2026-12-23T22:03:26.981Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5b6d8a9e7ed9dd2c8269f138c1d72b91d140163088662739931558a517725add"
-    releasesEtag: W/"22fec7c4af0541d5c28401ff5bff0cff5401af4c6e6e392d7cc3f7d820d018bf"
+    repoEtag: W/"d32f2fc9db061c16c31652f02c75cdb923e2801b8e6e37e5640893f78dde7d26"
+    releasesEtag: W/"b050b0abd660441ca61abcb6190e29b58a3e9cd0c3948ec6fca0f0360e6166f2"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80

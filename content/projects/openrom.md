@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 332
   forks: 8
-  lastCommit: '2026-12-21T23:30:55Z'
+  lastCommit: '2026-12-23T21:45:11Z'
 latestRelease:
-  tag: v4.5.1-nightly.20261221.13
-  name: OpenROM Nightly (4.5.1-nightly.20261221.13)
-  publishedAt: '2026-12-21T23:30:56Z'
-  url: 'https://github.com/M5Devs/OpenROM/releases/tag/v4.5.1-nightly.20261221.13'
+  tag: v4.5.1-nightly.20261223.16
+  name: OpenROM Nightly (4.5.1-nightly.20261223.16)
+  publishedAt: '2026-12-23T21:45:12Z'
+  url: 'https://github.com/M5Devs/OpenROM/releases/tag/v4.5.1-nightly.20261223.16'
 activity:
   lastChecked: '2026-09-29T00:28:24.384Z'
-  lastSynchronized: '2026-12-22T21:59:47.349Z'
+  lastSynchronized: '2026-12-23T22:01:25.192Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7a532e7ad89905cc77be807125f14fe8b706a5ba4b2608d15a29f37a710fd472"
-    releasesEtag: W/"10af54063f058f522d7f2072279e4b9e31b8eb8d18ab9e5572ae6cf792762294"
+    repoEtag: W/"ba8ea872275a5b3d71012c1d1bb3de47ce670686dcbdf1007bc888155fe00599"
+    releasesEtag: W/"1c7fd4fd51adf155e5f57113068a5ab628cee79f02b8a7f33279bbafd7f72a0b"
 discovery:
   method: github-search
   confidence: 100

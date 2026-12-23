@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T21:59:35.273Z'
+  lastSynchronized: '2026-12-23T22:01:10.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f1e522ccd8ebe0021d51bcb62c609d97838a1645392fa2f49aa22005e6c07067"
-    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
+    repoEtag: W/"d886bbdc2fdbed6257d65157de5a72134b4c1ff541969914a0c9f9a584da943a"
+    releasesEtag: '"24201bf24691c18402146b3a22bb4b0ee1b677cd39dd2c5c20b2f6cb01304a2f"'
 discovery:
   method: 'fork-network:Jeffsteelflex/nightfire-port'
   confidence: 100

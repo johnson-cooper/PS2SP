@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-04-26T17:10:29Z'
   url: 'https://github.com/Tovarichtch/pcsx2/releases/tag/0.5'
 activity:
-  lastSynchronized: '2026-12-22T22:00:06.265Z'
+  lastSynchronized: '2026-12-23T22:01:49.630Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d18b658aa2151862520677e8623fc81b33279320c605896abac160bb0b1d018e"
-    releasesEtag: W/"aff2e3a85e3241f788b0f75bcb9146e90c1a80ee5eb516c08385f7066e089573"
+    repoEtag: W/"b108f0f5491a4e82b3539af3a64e484758a494da2ea61b08e347da5c0ca798aa"
+    releasesEtag: W/"b7eaaab5adcec6cc9710eabdcc0cadb55512c861e6eb28052b895c8a109a7fd6"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

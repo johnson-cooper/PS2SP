@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/gabrieltsants/PSMemoryManager/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-11-05T18:58:40.172Z'
-  lastSynchronized: '2026-12-22T22:01:01.217Z'
+  lastSynchronized: '2026-12-23T22:02:57.477Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"239ec23249de7b12d1466a47d0ededd563c4361ce78fd463b283730b0ffde709"
-    releasesEtag: W/"879e06e92e64186aba55b5e954b03acda47b0315b11b9f323b52dcd02f1f938b"
+    repoEtag: W/"46fc44c9631a0653a1012a9831d5dc1794e08fca765ee058e47f3d1c4795e5b7"
+    releasesEtag: W/"e2f8e5833d44e4b2de642c066f29c1bfdbf8026b5ee86b3fcc34eec3c51e8509"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

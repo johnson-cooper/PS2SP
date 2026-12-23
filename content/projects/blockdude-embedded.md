@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/joyrider3774/blockdude_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
-  lastSynchronized: '2026-12-22T21:58:34.665Z'
+  lastSynchronized: '2026-12-23T21:59:51.373Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74ba409c162c86644c0f8fd45e08e8715bacff9ee08d1a992a6a3cb5bfba2ed8"
-    releasesEtag: W/"450e913c084930e1df872d6e1ce67c6e7f2415aa04dff704c0e0c75efda80a2c"
+    repoEtag: W/"00bd2a15cc583a0a25fbfa52be5b2e5c6fc99712ad5dc002832d34d8416244c3"
+    releasesEtag: W/"9dd82ee3444e423a6bb08c905d981c37c56dec6ca801d98d4ffb6b5a49a23b93"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

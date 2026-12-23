@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T21:59:11.929Z'
+  lastSynchronized: '2026-12-23T22:00:38.359Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"abf38bdb0998d8aeb66b06473e4d74f274fc00aab84a39f9eeccb172ae0e92f0"
-    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
+    repoEtag: W/"ba4640f4556a5482076f9b206dda3ac38ac9e3bac1344a102b92621ab2d6c944"
+    releasesEtag: '"24201bf24691c18402146b3a22bb4b0ee1b677cd39dd2c5c20b2f6cb01304a2f"'
 discovery:
   method: 'fork-network:allkern/iris'
   confidence: 100

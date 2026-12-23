@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T22:01:26.511Z'
+  lastSynchronized: '2026-12-23T22:03:27.655Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5e28ebfaa15b92c11cfe2d06d52ac62a125ee55bf22a3f14f1ffd5c03e19f565"
-    releasesEtag: '"c584cde81704c05a7cdc174af31ce857ad5534f91baee0f5ad4ee0fa43a9bd95"'
+    repoEtag: W/"bef95b6adac39dbec17689caa8bf96bc9c9ff25355125b5f98810d852439746e"
+    releasesEtag: '"24201bf24691c18402146b3a22bb4b0ee1b677cd39dd2c5c20b2f6cb01304a2f"'
 discovery:
   method: 'fork-network:N0N0/USBInsanity'
   confidence: 95

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-23T16:24:31Z'
   url: 'https://github.com/SgtBilko76/ridgeracer5-vr/releases/tag/v0.3.0'
 activity:
-  lastSynchronized: '2026-12-22T22:01:10.824Z'
+  lastSynchronized: '2026-12-23T22:03:09.138Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2ff3bd4b78c55f4f9b9eec805807a9bee183880e5a9fc0b9e5b1e68c012f5f18"
-    releasesEtag: W/"9417f836a4f1b1c30869263ad540761d39dd80a12c5354dbacbe0c8904eac7af"
+    repoEtag: W/"a08f8b3885fdb1f4efae5cb1046f6f162dba19fdebd65d8e1107cb66e9f7f5e9"
+    releasesEtag: W/"8c0c5f014875570f8c220131c71c2bb4c3aac915335068a6748caaf3670419ae"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

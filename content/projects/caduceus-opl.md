@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Rian6/caduceus-opl/releases/tag/v0.1.1-snapshot.20261006'
 activity:
   lastChecked: '2026-10-06T16:57:53.557Z'
-  lastSynchronized: '2026-12-22T21:58:38.300Z'
+  lastSynchronized: '2026-12-23T21:59:56.072Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c8d2e3a6e50bf01ca2d6b7e2380aaf4c4cf9b948f839831dcbd251c7d429773"
-    releasesEtag: W/"01f80b78b99d32fee38286d93f1ab9bfff394aeb1848d647d81fc28b740731aa"
+    repoEtag: W/"9673f21807e90ff509ae5d6a963ebd67444f3b0e1c66c8421122c71c0cd6e2ca"
+    releasesEtag: W/"bbc3543fb51712fe155b0620befab60f76b288c96fa2e76cb9d5eb5bb2566f34"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

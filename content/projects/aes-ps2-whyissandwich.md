@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T10:56:09.470Z'
+  lastSynchronized: '2026-12-23T21:59:42.478Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6272aebc2ede9afbcaf70f0f8ccb7ff4a20a33b755f5cd496bc8e99dfaecacef"
+    releasesEtag: '"24201bf24691c18402146b3a22bb4b0ee1b677cd39dd2c5c20b2f6cb01304a2f"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: aruantec/AES_PS2
   source: aruantec/AES_PS2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/joyrider3774/rubido_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
-  lastSynchronized: '2026-12-22T22:01:13.383Z'
+  lastSynchronized: '2026-12-23T22:03:12.242Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82caa9b882445225629f79b9a03005eaed437cb1c48df59d979c6c0dcfec8428"
-    releasesEtag: W/"449216fd20d52098e3d2790a12116796bec11c50d517f0bdca19c0bda24a2b83"
+    repoEtag: W/"3c950298476aac2b4a0aada9475d0dbaba274402111b71345fb0013f2bb41d03"
+    releasesEtag: W/"d757177183006cb64eb59fb30b4962de6d1c2f298ae1a903c6801762de9caba4"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

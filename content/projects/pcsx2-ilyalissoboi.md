@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-30T15:59:53Z'
   url: 'https://github.com/ilyalissoboi/pcsx2/releases/tag/v2.9.200-sc3'
 activity:
-  lastSynchronized: '2026-12-22T21:59:58.800Z'
+  lastSynchronized: '2026-12-23T22:01:40.251Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a9f2c087a1e62a334f168df819959e428e6ed74145616ab95f6aeb38145d9d0e"
-    releasesEtag: W/"9e43271016f966a9f11b8c1ca9887453466ebb774970cda53119d818c208acc2"
+    repoEtag: W/"d865d84d1de3140842b0ca87f28e589ed713bd702592aa1083427c1a1ad04320"
+    releasesEtag: W/"4e6e9fbee6731f4ce29c4393abce7994818e0b26e3616756dbe19aeb444014f0"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

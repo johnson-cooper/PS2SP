@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-12-07T21:08:25Z'
   url: 'https://github.com/ShalltearFR/Grandia3-OpenSkies/releases/tag/beta'
 activity:
-  lastSynchronized: '2026-12-22T21:59:02.779Z'
+  lastSynchronized: '2026-12-23T22:00:26.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"81bfd4a072defe2f649812d39811fadf0eef3e63332fbe556b6580a3096df304"
-    releasesEtag: W/"30c01d20d6e0bf30f27db45c276a873d1b8586267d96ba796530c28dc8a31e19"
+    repoEtag: W/"fc6e999dc3d87aff76fbe1981bca017198aa8511192b007d77636b480e717e60"
+    releasesEtag: W/"ca6b39a34edcb79751a3ff9461e52e0f349d7cd0b400c8f54f871d4ae5e969db"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

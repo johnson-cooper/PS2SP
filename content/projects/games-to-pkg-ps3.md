@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/SKZEZO-KSA/GAMES-TO-PKG-PS3/releases/tag/V1'
 activity:
   lastChecked: '2026-12-17T21:30:49.931Z'
-  lastSynchronized: '2026-12-22T21:58:56.247Z'
+  lastSynchronized: '2026-12-23T22:00:18.068Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6bbde884677158735afdeddef4f2fbd471e7653a481562fe8d73c52fb81e9721"
-    releasesEtag: W/"89d78f6af29856e3e80bdeae0eb60d2444ec946aca911f0571eb6dad9cb2662f"
+    repoEtag: W/"d59cf50241c04a25a213ed9d6b33c9df9b9da58382c44c747266f2b9bc153391"
+    releasesEtag: W/"52f55ff0613c0e611ddcbc184d819c7e98f6a902e0f54ac9b07a06d722111bd9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

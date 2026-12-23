@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-16T04:22:11Z'
   url: 'https://github.com/shadwolf-labs/gunbuster-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-22T21:59:06.524Z'
+  lastSynchronized: '2026-12-23T22:00:31.517Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"69e880f050ed58c31ac488dd8e75816e046add7c63a693f09b1a8576bb57e25b"
-    releasesEtag: W/"a581319241148033ac9b1e83a6c06188829379069b464e10deba04c6e7658713"
+    repoEtag: W/"233589663a0425f4f2b195e8195356abd5169f0a18095779387943b4b3d47bfc"
+    releasesEtag: W/"35a142b80937c2e94c3f892f56c94d8bf40375dcd518d4369cb255ddf0c43b9b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

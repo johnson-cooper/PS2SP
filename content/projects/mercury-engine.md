@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-21T08:27:17Z'
   url: 'https://github.com/johnson-cooper/mercury-engine/releases/tag/v0.6.6'
 activity:
-  lastSynchronized: '2026-12-22T21:59:27.233Z'
+  lastSynchronized: '2026-12-23T22:00:57.478Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7aba835fe937955a946128de0dc5d2ae6623d36b3ec339f82b75daa783e4af29"
-    releasesEtag: W/"1e976eef9013b652516037b24ea3678b2ecb1540f400756e2e5a5e3b47b30b20"
+    repoEtag: W/"361e3b14160f6f7cf958b243349c79db8d70b1e9d49ae5fbae7a06a4c01b7474"
+    releasesEtag: W/"56fec0216507d8a155dbec2383cf7422a283fdbf2c3186deea219640a7e6f831"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100
