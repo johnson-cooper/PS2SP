@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-23T18:13:38.289Z"
+        "lastScannedAt": "2026-12-23T23:32:11.071Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-23T18:13:38.289Z",
-    "finishedAt": "2026-12-23T18:15:43.849Z",
+    "startedAt": "2026-12-23T23:32:11.071Z",
+    "finishedAt": "2026-12-23T23:34:17.332Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 5,
-    "queued": 4,
-    "ignored": 140,
+    "published": 25,
+    "queued": 1,
+    "ignored": 105,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9211,7 +9211,33 @@
       "nekochochas-creator/drakengard-2-espanol-latino",
       "mrbrentske/metalslug3d-recomp",
       "phaethonsensei/pac-man_arduino_wifi_ps2_web",
-      "pokemongodb/ps2-claims"
+      "pokemongodb/ps2-claims",
+      "k1ngst0m/bianca",
+      "mango77x/mhforever",
+      "skysverse/parappa2-recomp",
+      "jackbiller/ps2-web-recomp",
+      "ps2bench/ps2isobench",
+      "jeejfaafq1-deu/resident-evil-4-decomp",
+      "retro-trans/scandal",
+      "eonsilversun/mhforever",
+      "stormy-dev/mhforever",
+      "skadi92/mhforever",
+      "renan-me86/mhforever",
+      "020kiki/mhforever",
+      "sh0t4r0/mhforever",
+      "lewonkie/mhforever",
+      "ksavila/mhforever",
+      "dwebb-ux/mhforever-orbis",
+      "jsavila154/mh_hibana",
+      "yusepp/mhforever",
+      "francl35/mhforever",
+      "feliciaifu/mhforever",
+      "allwarsgit/mhforever",
+      "pablo1517/mhforever",
+      "pinahhf/mhforever-cam",
+      "ibonplix/mhforever",
+      "sodomon2/mhforever",
+      "dexter201/mhforever"
     ]
   }
 }
