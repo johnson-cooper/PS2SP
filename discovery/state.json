@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-23T02:56:49.070Z"
+        "lastScannedAt": "2026-12-23T10:56:09.470Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-23T02:56:49.070Z",
-    "finishedAt": "2026-12-23T02:58:46.864Z",
+    "startedAt": "2026-12-23T10:56:09.470Z",
+    "finishedAt": "2026-12-23T10:58:25.022Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 8,
-    "queued": 2,
-    "ignored": 135,
+    "published": 3,
+    "queued": 5,
+    "ignored": 138,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9196,7 +9196,16 @@
       "seg71/rezbt",
       "azzulin/tales-of-the-abyss-karma-edition",
       "blindadventurer/thirdageaccess",
-      "croissantpigbear/xerabora"
+      "croissantpigbear/xerabora",
+      "open-ape/ae3-port",
+      "luccashenrique1/capivarii",
+      "matheusmb1999/dossie-playstation-2-bi",
+      "jaxztheginger/dq8-randomizer",
+      "shadwolf-labs/evaayanamiraisingproj-ps2-en",
+      "shadwolf-labs/evadetective-ps2-en",
+      "shadwolf-labs/evagfsteel2-ps2-en",
+      "shadwolf-labs/evasecretof-ps2-en",
+      "bigevilmods/ps2-hub"
     ]
   }
 }

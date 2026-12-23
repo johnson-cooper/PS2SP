@@ -1,0 +1,16 @@
+{
+  "repository": "SomeoneIsWorking/avpe-decomp",
+  "repositoryId": "1508253879",
+  "url": "https://github.com/SomeoneIsWorking/avpe-decomp",
+  "description": "Aliens Versus Predator: Extinction (PS2, USA) decompilation: splat config, symbol map and RE notes. Bring your own disc.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-23T10:56:09.470Z",
+  "checkedAt": "2026-12-23T10:56:09.470Z"
+}
