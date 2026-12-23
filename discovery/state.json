@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-22T22:28:05.463Z"
+        "lastScannedAt": "2026-12-23T02:56:49.070Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-22T22:28:05.463Z",
-    "finishedAt": "2026-12-22T22:30:17.462Z",
+    "startedAt": "2026-12-23T02:56:49.070Z",
+    "finishedAt": "2026-12-23T02:58:46.864Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 12,
-    "queued": 5,
-    "ignored": 133,
+    "published": 8,
+    "queued": 2,
+    "ignored": 135,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9181,7 +9181,22 @@
       "joseph-digiovanni/ps2ld",
       "tecnobit-videojuegos/relivebt-controller",
       "ariszou/vcs-decomp",
-      "hoju/relivebt-controller-ps3-beeps"
+      "hoju/relivebt-controller-ps3-beeps",
+      "uaibrain-lab/arara",
+      "devin-thomas/balatro-ps2",
+      "mutantbloodcell/classicube-apollo",
+      "segatakenshiro/initiald-ps2-eng",
+      "segatakenshiro/initiald-ps2-ita-patch",
+      "nacholuver1/kessen1-recomp",
+      "54ac/ps2-hl-tools",
+      "euserxitseloconuconpensa-crypto/ps2_legacy",
+      "cgiangreco/ps2-orb-clock.js",
+      "croissantpigbear/retro-shelf",
+      "vlaeminck/revolt-ps2-engine",
+      "seg71/rezbt",
+      "azzulin/tales-of-the-abyss-karma-edition",
+      "blindadventurer/thirdageaccess",
+      "croissantpigbear/xerabora"
     ]
   }
 }
