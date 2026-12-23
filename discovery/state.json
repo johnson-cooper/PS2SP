@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-23T10:56:09.470Z"
+        "lastScannedAt": "2026-12-23T18:13:38.289Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-23T10:56:09.470Z",
-    "finishedAt": "2026-12-23T10:58:25.022Z",
+    "startedAt": "2026-12-23T18:13:38.289Z",
+    "finishedAt": "2026-12-23T18:15:43.849Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 3,
-    "queued": 5,
-    "ignored": 138,
+    "published": 5,
+    "queued": 4,
+    "ignored": 140,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9205,7 +9205,13 @@
       "shadwolf-labs/evadetective-ps2-en",
       "shadwolf-labs/evagfsteel2-ps2-en",
       "shadwolf-labs/evasecretof-ps2-en",
-      "bigevilmods/ps2-hub"
+      "bigevilmods/ps2-hub",
+      "whyissandwich/aes_ps2",
+      "sneedvibez/championsofnorrath_recomp",
+      "nekochochas-creator/drakengard-2-espanol-latino",
+      "mrbrentske/metalslug3d-recomp",
+      "phaethonsensei/pac-man_arduino_wifi_ps2_web",
+      "pokemongodb/ps2-claims"
     ]
   }
 }

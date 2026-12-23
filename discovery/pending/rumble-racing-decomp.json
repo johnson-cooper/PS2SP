@@ -1,0 +1,16 @@
+{
+  "repository": "1155dosilicon/rumble-racing-decomp",
+  "repositoryId": "1446628085",
+  "url": "https://github.com/1155dosilicon/rumble-racing-decomp",
+  "description": "Recompilação estática de Rumble Racing (PS2) para Windows x86_64, em desenvolvimento. Não inclui o jogo: exige a sua própria cópia do disco.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-23T18:13:38.289Z",
+  "checkedAt": "2026-12-23T18:13:38.289Z"
+}
