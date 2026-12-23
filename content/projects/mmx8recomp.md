@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-12T21:34:49Z'
+  lastCommit: '2026-12-23T15:04:36Z'
 latestRelease:
-  tag: v0.4.1
-  name: Mega Man X8 Recomp v0.4.1 — widescreen status bar fixes
-  publishedAt: '2026-12-12T21:34:49Z'
-  url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.4.1'
+  tag: v0.5.1
+  name: Mega Man X8 Recomp v0.5.1
+  publishedAt: '2026-12-15T17:30:15Z'
+  url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.5.1'
 activity:
-  lastSynchronized: '2026-12-13T17:43:55.857Z'
+  lastSynchronized: '2026-12-23T17:18:42.124Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2009cfd424b9a224a9664ca55d8274cc05e156142099e144f9e29ecececd8ca0"
-    releasesEtag: W/"0374784561c2a9481612d033d4bc066347fe4b4cad6e2908aad6133030d2aa86"
+    repoEtag: W/"25185f85338ec2dad95787b7ae5c2130d18c2d81b4c47a3abc3f9bd57e9549ba"
+    releasesEtag: W/"dd5d6dccad6bee3e22cb5de5eb0e917d5f3cac208317aba5b41d4ef4caec2a01"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

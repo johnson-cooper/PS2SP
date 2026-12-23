@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T17:44:23.515Z'
+  lastSynchronized: '2026-12-23T17:19:13.074Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f8bd8cbd3e03d64c7044c1e3413f31406ede5d02034f62ee00e1d34fd03466f1"
-    releasesEtag: '"472070cd17a2ba0041d69b6a8427d98beb6a406f08123aef6e1f68ab5645477c"'
+    repoEtag: W/"faa3ae73358ec9b3458b5db35764d214be9d15c2a85b4d42d982c1f8cec4a459"
+    releasesEtag: '"e14d145882049f477891a2f93974716338670f9cc71ddbb4804f376e3c9c9283"'
 discovery:
   method: 'fork-network:ASI-Factory/PCSX2-Fork-With-Plugins'
   confidence: 95

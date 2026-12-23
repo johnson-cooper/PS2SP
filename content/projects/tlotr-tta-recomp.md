@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 16
   forks: 0
-  lastCommit: '2026-12-06T18:10:52Z'
+  lastCommit: '2026-12-22T00:55:45Z'
 latestRelease:
-  tag: v0.1.10
-  name: TLOTR_TTA_Recomp 0.1.10
-  publishedAt: '2026-12-05T13:18:42Z'
-  url: 'https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.10'
+  tag: v0.1.13
+  name: TLOTR_TTA_Recomp 0.1.13
+  publishedAt: '2026-12-22T01:07:31Z'
+  url: 'https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.13'
 activity:
-  lastSynchronized: '2026-12-13T17:45:56.289Z'
+  lastSynchronized: '2026-12-23T17:20:51.890Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"291cbe48ee82cb0c8dbbdeb4ff49810b7dcc47ead4da85278aecbf0aa25af704"
-    releasesEtag: W/"c6828fc088cc457af3b6b7283953f05ab50b055a13b94c709d167a06375ab2cc"
+    repoEtag: W/"be3ebbf8e4bda91d4a82c37059675488ad6118767e014f20854c31b9f91eaf15"
+    releasesEtag: W/"ef79e341aa41b4261681e042c975c0368f939d401fa4c5a1e0ef134b08b176d7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-06T22:08:15Z'
   url: 'https://github.com/portretrogames/smw-ps2/releases/tag/v0.18.2'
 activity:
-  lastSynchronized: '2026-12-13T17:45:50.632Z'
+  lastSynchronized: '2026-12-23T17:20:45.882Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"99752628c2fe528ab891076c8e69c92caef56a91f3583185f7e84492a527b279"
-    releasesEtag: W/"df671dc8bed1115ef036103b22ea0fec01b6f74959359ff460e22940d2d2c95a"
+    repoEtag: W/"8a2d16529ebc9940a15116ca8e00e4d272e33a0c30ff40cfc2d98880c03b4107"
+    releasesEtag: W/"630166773a96714a3bec6260a8032706c08251ed6df38ded4ed0f3996af67b43"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

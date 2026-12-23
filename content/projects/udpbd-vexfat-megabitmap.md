@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T17:45:58.397Z'
+  lastSynchronized: '2026-12-23T17:20:54.174Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a88411921d06f87e82f4a2ff468992de41a4b66023f82eabd2e1eadd543e53f3"
-    releasesEtag: '"472070cd17a2ba0041d69b6a8427d98beb6a406f08123aef6e1f68ab5645477c"'
+    repoEtag: W/"66b96d6b4e4471901cd30956a7a7b99bd15d2d8abb009ca1b54e3e958bedecd6"
+    releasesEtag: '"e14d145882049f477891a2f93974716338670f9cc71ddbb4804f376e3c9c9283"'
 discovery:
   method: 'fork-network:awaken1ng/udpbd-vexfat'
   confidence: 95

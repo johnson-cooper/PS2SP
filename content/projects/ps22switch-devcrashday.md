@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-09T15:59:05Z'
   url: 'https://github.com/DevCrashDay/ps22switch/releases/tag/test'
 activity:
-  lastSynchronized: '2026-12-13T17:45:12.119Z'
+  lastSynchronized: '2026-12-23T17:20:04.461Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b1ccf2677779ceb01242af78237b0dabbb99af82c5b8f7beda9396a576291fea"
-    releasesEtag: W/"bb4e9c27d08da4a7745e52c98cebb13370c182f4b2881c9dd4e386df886a3089"
+    repoEtag: W/"9999bfba0c287baf4e58d345b179d17bae6d1cfae5cc857724fd885e54d2caa6"
+    releasesEtag: W/"512cea2d42638e73f43530dc2cfd054ba454a3b3f6c18ce3620c624d11ded4e8"
 discovery:
   method: 'fork-network:exoteric33/ps2-native-recomp'
   confidence: 95
