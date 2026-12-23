@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-05-14T06:40:06Z'
   url: 'https://github.com/PSRewired/Memdusa/releases/tag/v1.0.2'
 activity:
-  lastSynchronized: '2026-12-21T02:05:50.298Z'
+  lastSynchronized: '2026-12-23T02:21:55.137Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c046778b45a75e385fa4075dcf1e384400f37523bef78e324dc30c240e2b962e"
-    releasesEtag: W/"d697e12b318a6a9514cb7d9ad522a6a8b17462985420d99507b06c3bcdc53bb9"
+    repoEtag: W/"4ed3848f870ec5975707694794a1fb278ca9f10cc2d11dd1d494ea6d2dbe8615"
+    releasesEtag: W/"2b34fa07276d2371c692f6bade81f99d394d0c51f3bc916c3162ccee8c5cf3cf"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

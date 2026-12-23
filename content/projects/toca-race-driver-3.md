@@ -26,20 +26,20 @@ repository:
   defaultBranch: main
   stars: 14
   forks: 0
-  lastCommit: '2026-12-21T00:04:34Z'
+  lastCommit: '2026-12-22T16:55:46Z'
 latestRelease:
-  tag: v1.0.19
-  name: TOCA Race Driver 3 Recomp v1.0.19
-  publishedAt: '2026-12-21T00:04:35Z'
-  url: 'https://github.com/PipeKnight/toca-race-driver-3/releases/tag/v1.0.19'
+  tag: v1.0.22
+  name: TOCA Race Driver 3 Recomp v1.0.22
+  publishedAt: '2026-12-22T16:55:46Z'
+  url: 'https://github.com/PipeKnight/toca-race-driver-3/releases/tag/v1.0.22'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-21T02:07:45.746Z'
+  lastSynchronized: '2026-12-23T02:24:12.911Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9758a64f436799ad4bc79410bd65f05544d98fbe67b83c60ca42c73b1bda9163"
-    releasesEtag: W/"e0147de511e94a39af50b64c9616575033d2f5bbc868f9eaa12a2c077f8c6a02"
+    repoEtag: W/"7feebee9c5b8e1caf48e90e343a542f0b93840d2ffc35cc5fcf90c4f8c0f745b"
+    releasesEtag: W/"c31435f405bad7ef447630ab0416bf28ce5febaaf7523ec06a56a7d4624854d6"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

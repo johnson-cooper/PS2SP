@@ -24,22 +24,20 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 1
-  lastCommit: '2026-12-20T20:44:32Z'
+  lastCommit: '2026-12-22T16:01:31Z'
 latestRelease:
-  tag: v2.95
-  name: >-
-    2.95
-    "IThinkMyParrentsAreAbusiveIFeelHorribleButAtleastIHaveIntelI350T2V2_2.0"
-  publishedAt: '2026-12-08T19:06:10Z'
-  url: 'https://github.com/celikfana-lab/anubis-solver/releases/tag/v2.95'
+  tag: v2.115
+  name: 2.115 "loliconStandsForLolipopAsInAndroid5andConAsInConsole"
+  publishedAt: '2026-12-21T15:53:28Z'
+  url: 'https://github.com/celikfana-lab/anubis-solver/releases/tag/v2.115'
 activity:
   lastChecked: '2026-12-05T19:30:23.867Z'
-  lastSynchronized: '2026-12-21T02:05:02.634Z'
+  lastSynchronized: '2026-12-23T02:20:57.646Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9071d7e56e7b3bf46ca098c3006d2c1f505e167ff6bd7cb00122c4a8032b08a3"
-    releasesEtag: W/"dc510f6d83911cf9ac8afbdca780818064bb10c80c622443231f9cff512d5c4c"
+    repoEtag: W/"baa21de183758c46f0f7089ee7ff55663177d361529572f700c4ba7fc28f4771"
+    releasesEtag: W/"5ab70966d9d8487cf3028a20bc2c951ccc5fcf132b6bb23f2081615bb4f34da0"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

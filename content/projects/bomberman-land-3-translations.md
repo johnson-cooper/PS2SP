@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/gs-nasc/bomberman-land-3-translations/releases/tag/1.0'
 activity:
   lastChecked: '2026-11-11T18:03:48.531Z'
-  lastSynchronized: '2026-12-21T02:05:13.834Z'
+  lastSynchronized: '2026-12-23T02:21:10.695Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a8ddd96768ea407977763b4b11087aeca321f66366c4597d0b58fe2b5597a796"
-    releasesEtag: W/"7f3fd8c14784d6efa0582a4b8806996dc60f8ff49f72c4bd2729989d846c37b5"
+    repoEtag: W/"b49c56cffa6adba4d03284bac892e351ddf2535cfe47845cc1d117fc06a94928"
+    releasesEtag: W/"01e3b7daccd156666def1b50b6dd5c1f02832157df5255f681aef21d1646acff"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

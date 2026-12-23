@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T02:07:04.345Z'
+  lastSynchronized: '2026-12-23T02:23:23.317Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c1b716f9567499a7f4f07c483a82e68096145388e36e8351033e399871e3b9f4"
-    releasesEtag: '"610d18d16b9721dad775f1f227ed9173b79140a5fe0dc778751f4a93d048aaed"'
+    repoEtag: W/"eb31bedd1110dbf4a747ae29045ddf6bdeaab33b7c70dd948de844752f840a9b"
+    releasesEtag: '"02e2f90d2025cd38e560c4b3c87bf456bd22af3827aa67d98f3068a0cef34eac"'
 discovery:
   method: 'fork-network:SvenGDK/Open-PS2-Loader'
   confidence: 100

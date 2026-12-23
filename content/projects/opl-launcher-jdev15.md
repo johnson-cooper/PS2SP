@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2024-03-26T22:47:22Z'
   url: 'https://github.com/jdev15/OPL-Launcher/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T02:06:17.778Z'
+  lastSynchronized: '2026-12-23T02:22:28.246Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a0b1a980f3c7c3ece11ecb8aa529ce393bdf73774d1aea8ddae80cd242da206"
-    releasesEtag: W/"23011a287ee00584175e87ba0e8eb345c715e4d0880710a4a70c6ae4ed75c9c7"
+    repoEtag: W/"011a27437449d18fab9c5324c06896683b241d6ffa81199f13616fb31c25005e"
+    releasesEtag: W/"063c17d783ac38de4a9501796bbf4cc2faa892ed5be5c2f3e8762e50d552e2e2"
 discovery:
   method: 'fork-network:ps2homebrew/OPL-Launcher'
   confidence: 100

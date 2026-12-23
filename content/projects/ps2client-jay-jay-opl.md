@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2021-07-22T12:14:12Z'
   url: 'https://github.com/Jay-Jay-OPL/ps2client/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T02:07:08.447Z'
+  lastSynchronized: '2026-12-23T02:23:27.984Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a41e47dbc6081bbe3473744882f68452f223d092cb35eda17fed686e42f183de"
-    releasesEtag: W/"b562ff289f1392044667c33c1b1f6c2ed8d48d87347faff4295cdf1b1d006c5d"
+    repoEtag: W/"ef3211666b91169261ec22d86c9d2c80551f28795c39ef02944322d77e11900c"
+    releasesEtag: W/"d993a922a6c4fb3125faacc6ddf2c921fff82450f05ba77078ab63fd6338076e"
 discovery:
   method: 'fork-network:ps2dev/ps2client'
   confidence: 95

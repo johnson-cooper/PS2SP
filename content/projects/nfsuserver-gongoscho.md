@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T02:05:56.070Z'
+  lastSynchronized: '2026-12-23T02:22:02.175Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cc460568cba8f9cb5a6bed36e4c64f819793ad59bb09090c52c2a06329752aa5"
-    releasesEtag: '"610d18d16b9721dad775f1f227ed9173b79140a5fe0dc778751f4a93d048aaed"'
+    repoEtag: W/"10e1c5adba3011efd45ca33ea9d06a1b86ff61d2b7161f861b46844f3d270445"
+    releasesEtag: '"02e2f90d2025cd38e560c4b3c87bf456bd22af3827aa67d98f3068a0cef34eac"'
 discovery:
   method: 'fork-network:HarpyWar/nfsuserver'
   confidence: 95

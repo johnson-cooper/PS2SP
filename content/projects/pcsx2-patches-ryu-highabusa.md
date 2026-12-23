@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-06-28T03:33:47Z'
   url: 'https://github.com/ryu-highabusa/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T02:06:36.563Z'
+  lastSynchronized: '2026-12-23T02:22:50.810Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d7f9cb55732b6ff8315e202619afd420fb1a90cf93ab36f060b60ad54731957"
-    releasesEtag: W/"78bf5c0f8a4fbeccc3e396baddd66bfe537069c4f2a68643ff213683db40c495"
+    repoEtag: W/"b32587871093fbf643e23ab5dd5707ab3b6fda33c981bcfcbe58f10fb1bbdc78"
+    releasesEtag: W/"bac5cc95be9db3eca79cd82e8029f7636c77f32572f410b6c5be5a38454c6489"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

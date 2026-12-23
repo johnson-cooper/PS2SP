@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T02:05:08.386Z'
+  lastSynchronized: '2026-12-23T02:21:04.412Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"96fad4f4248bebdaa27e8b20ed9cf9c893ad321be439e3935ba8d2b7bff05103"
-    releasesEtag: '"610d18d16b9721dad775f1f227ed9173b79140a5fe0dc778751f4a93d048aaed"'
+    repoEtag: W/"d86969bbf6cc526e0ea10e18c7302adb413880726cc28609d50a98f965731fd1"
+    releasesEtag: '"02e2f90d2025cd38e560c4b3c87bf456bd22af3827aa67d98f3068a0cef34eac"'
 discovery:
   method: 'fork-network:PalindromicBreadLoaf/ARMSX2-NX'
   confidence: 95

@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 11
+  stars: 12
   forks: 0
   lastCommit: '2026-11-23T16:26:37Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR/releases/tag/v0.1.9
 activity:
   lastChecked: '2026-11-14T19:29:01.311Z'
-  lastSynchronized: '2026-12-21T02:05:43.666Z'
+  lastSynchronized: '2026-12-23T02:21:47.488Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc32ae18274f79888c4e90fdda400aad0fb690baf397226412e62374d8ec86e2"
-    releasesEtag: W/"897a002ee728eea61056b04255b590c0f5bc37aab02aaeb659f6cd8496b290f9"
+    repoEtag: W/"c9c074b8e78d60e546404d7dddc215de391ee896554d23f423ae9f39274b1286"
+    releasesEtag: W/"1ef380a0c69a2aa7fd315e5e7975e6d6215861a5426ea44b29f41cdf33f0f54a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
