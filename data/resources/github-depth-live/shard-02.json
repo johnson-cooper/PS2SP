@@ -51099,6 +51099,21 @@
         ]
       },
       {
+        "name": "fcr--/ps2-covers@main — tools",
+        "url": "https://github.com/fcr--/ps2-covers/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fcr--/ps2-covers",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "fczuardi/Open-PS2-Loader@main-with-1333-reverted — modules/network/httpclient",
         "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/main-with-1333-reverted/modules/network/httpclient",
         "keywords": [

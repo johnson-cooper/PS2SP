@@ -49783,6 +49783,21 @@
         ]
       },
       {
+        "name": "fcr--/ps2-covers@zeronotsukaima-maigo — tools",
+        "url": "https://github.com/fcr--/ps2-covers/tree/zeronotsukaima-maigo/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fcr--/ps2-covers",
+          "zeronotsukaima-maigo",
+          "tools"
+        ]
+      },
+      {
         "name": "fczuardi/Open-PS2-Loader@master — modules/isofs",
         "url": "https://github.com/fczuardi/Open-PS2-Loader/tree/master/modules/isofs",
         "keywords": [
