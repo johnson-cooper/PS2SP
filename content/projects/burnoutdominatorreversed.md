@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-19T18:02:24Z'
   url: 'https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.6.1'
 activity:
-  lastSynchronized: '2026-12-20T22:24:55.701Z'
+  lastSynchronized: '2026-12-24T22:55:14.785Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"48ab335261f95fefdfbfd876ca045d4680ee3e1ade510ad1d4a22fe418af078b"
-    releasesEtag: W/"fe3b048d2c8543549557df6e640df944d8d569c81083790c230f0f0540ef0031"
+    repoEtag: W/"255c4248e2cd634289d21cfec54729432beaf27382e7eb98d080ad11650e62b0"
+    releasesEtag: W/"0f146cadc9da7dd028bf566a5c9a482f27c22883c482684726550adb7e126336"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

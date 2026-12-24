@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T22:28:04.731Z'
+  lastSynchronized: '2026-12-24T22:58:21.682Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0376575fbf46a35e12ea80dbfb203aa4e4447e64dd22326569763f13ba262917"
-    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
+    repoEtag: W/"3a3903aafcccc1579e6efbe4708f1c3f756fd3bf000e6b5d761ba73c5b258a28"
+    releasesEtag: '"2809be2c4ee3d6ad79254e4db5cc24cef2c23c8578b8d20fdaa4d9192e9d57f4"'
 discovery:
   method: 'fork-network:alex-free/tonyhax'
   confidence: 100

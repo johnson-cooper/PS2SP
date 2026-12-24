@@ -17,7 +17,7 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: passs0/RECVX-macOS
+  repository: passs0/recvx-macos
   repositoryId: '1487443422'
   url: 'https://github.com/passs0/recvx-enhanced-port'
 repository:
@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-20T22:23:40Z'
+  lastCommit: '2026-12-24T01:02:08Z'
 latestRelease:
   tag: v0.8.5
-  name: v0.8.5
+  name: recvx-macos v0.8.5
   publishedAt: '2026-12-15T00:04:42Z'
-  url: 'https://github.com/passs0/RECVX-macOS/releases/tag/v0.8.5'
+  url: 'https://github.com/passs0/recvx-macos/releases/tag/v0.8.5'
 activity:
   lastChecked: '2026-12-07T23:18:12.764Z'
-  lastSynchronized: '2026-12-20T22:27:52.803Z'
+  lastSynchronized: '2026-12-24T22:58:08.499Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f8277ec3cc53d1f2a178458cb1151e811a506801ada9ef120447ea052c0800d8"
-    releasesEtag: W/"19bdf5a1646a543b62511e9c764fa83eb76c6741b7647e3bd450104dcc846c77"
+    repoEtag: W/"628c58f48a3d4b7492a41db9e2149893bc0d356cef38f9163bd214eede2e4dda"
+    releasesEtag: W/"c1d75bc32c8cdc49c52b60e6e66510c4720bb98513ad02e092c6b764f3db0255"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

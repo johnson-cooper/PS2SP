@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-14T10:52:44Z'
   url: 'https://github.com/TheBozos/Moto_GP4_Recomp/releases/tag/v0.1.4'
 activity:
-  lastSynchronized: '2026-12-20T22:25:54.023Z'
+  lastSynchronized: '2026-12-24T22:56:11.107Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"04d52ddb16717ebd7477830cd295dc3d80724620a0e3bd56e4e7eeeafa092c7b"
-    releasesEtag: W/"75fbd912f0ad860f18210710c48c5290094617ccff9f9dcbce9a9f7b9e14ae9a"
+    repoEtag: W/"bd8278f014742f8821c8f09678cd6f0d793f4cac18ece7d2391f1af0e2ce6a6b"
+    releasesEtag: W/"a2b7e1717f8310de46ac1972cdb6d587c120e86905a905204ee986b24ae81bac"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

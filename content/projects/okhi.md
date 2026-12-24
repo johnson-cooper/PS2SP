@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/therealdreg/okhi/releases/tag/v9'
 activity:
   lastChecked: '2026-09-29T19:41:17.144Z'
-  lastSynchronized: '2026-12-20T22:25:59.026Z'
+  lastSynchronized: '2026-12-24T22:56:16.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"963f3bcb736050c3275aafcd793c6859e9b8e0933887bcfff6b64bd6291a29b8"
-    releasesEtag: W/"3c1099944dd9f45fef049e501ca82d7c12e4a97f31469ece83892ee39fd1beed"
+    repoEtag: W/"d5d3fc542e9e175629029b8f48704aaa9efd3595ff68bc4a7ee31883f6e575ea"
+    releasesEtag: W/"4714a174750f9c38fd6b5d78345f675bf6c58610663645201003122c69a1a2b7"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 80

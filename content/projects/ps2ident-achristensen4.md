@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T22:27:19.663Z'
+  lastSynchronized: '2026-12-24T22:57:35.944Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"069a8eb0e0babfb094cb3c2e961761e86b187710cea7d888d5166fda4d1e9182"
-    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
+    repoEtag: W/"bfd9d07152b0a548900e9eb01c7ab576c95cd18bc83c5796712e023faff56077"
+    releasesEtag: '"2809be2c4ee3d6ad79254e4db5cc24cef2c23c8578b8d20fdaa4d9192e9d57f4"'
 discovery:
   method: 'fork-network:ps2homebrew/PS2Ident'
   confidence: 100

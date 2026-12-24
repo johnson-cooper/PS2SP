@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/aleph-void/AV-Ghidra-SLEIGH-Sony-EmotionEngine/releases/tag/ghidra-rare-v1.0.0
 activity:
-  lastSynchronized: '2026-12-20T22:25:30.418Z'
+  lastSynchronized: '2026-12-24T22:55:47.531Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e989ce70f32b3e36f7827202ce708beebddf252bf3882ce0bb65de6bcca015bb"
-    releasesEtag: W/"bc3b947672d8be2bcd9f556385166472ac2112f84ac2af0159dd0f2256e04206"
+    repoEtag: W/"d19ca3f4c687dd118970693f887d6e9d93e500c27bcdd8e5528b5f1d237eb21a"
+    releasesEtag: W/"7f4b2df5b86e9f0c38cc68f49273fe3d6d06a2e5369c443a29e94ebd348ada35"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

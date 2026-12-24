@@ -27,19 +27,19 @@ repository:
   defaultBranch: lwnbd_irx_fix
   stars: 0
   forks: 0
-  lastCommit: '2026-11-26T13:33:23Z'
+  lastCommit: '2026-12-22T20:43:12Z'
 latestRelease:
   tag: 2218_nbd_fix
   name: v1.2.0 beta 2218 + NBD server fix
   publishedAt: '2025-11-24T19:34:28Z'
   url: 'https://github.com/sly547/Open-PS2-Loader/releases/tag/2218_nbd_fix'
 activity:
-  lastSynchronized: '2026-12-20T22:26:07.367Z'
+  lastSynchronized: '2026-12-24T22:56:24.702Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41465bd031e00425cd52294098cabab250ab9e0df049e651a9d5c89cc6066486"
-    releasesEtag: W/"ec1f8441bc8dd16588db1407f0e67bddc52746f080c95e617e729200aa6ffad7"
+    repoEtag: W/"7da35e9345c4642d7e6f914589248897624a73d56401173351cd067a504909ae"
+    releasesEtag: W/"f97290c6a8e33abb2016d385884f17aaaaa0151505095844aea243455f40fa55"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

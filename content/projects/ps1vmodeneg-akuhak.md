@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-01-26T13:35:45Z'
   url: 'https://github.com/AKuHAK/PS1VModeNeg/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T22:26:53.317Z'
+  lastSynchronized: '2026-12-24T22:57:10.362Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e55ae8f2ad44a5267a47c04a1e7be74df4bf58c65d95ef49cd47f80dd4e242d2"
-    releasesEtag: W/"7cb528107a28cacd1621b9e9e6dad688e15b7868e3b9e998fdf94630361cdd94"
+    repoEtag: W/"2f27f26486dce06f8f7bdb81c0e4d0ac9eb4d8e180ddb97d64f893c4fcc259ea"
+    releasesEtag: W/"99dad23fa245c5f387b94819b1a9d53aabfcf855d7849039aad4c6484aba0bf6"
 discovery:
   method: 'fork-network:ps2homebrew/PS1VModeNeg'
   confidence: 100

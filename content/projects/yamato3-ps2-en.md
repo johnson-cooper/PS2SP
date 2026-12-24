@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-13T17:13:10Z'
   url: 'https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.4'
 activity:
-  lastSynchronized: '2026-12-20T22:28:15.845Z'
+  lastSynchronized: '2026-12-24T22:58:32.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0edf00c21451dd6995b75bc337c8ea76c1e2b38779cb0e4a0d2951cde792b1c6"
-    releasesEtag: W/"3692f16e9287688b13d28d39f601eace2bd454480f6f4c5d4f2138a547091242"
+    repoEtag: W/"06a65515e692f0fcc393b3a52f79b92eda9906b96c7dba00fec77d2beb18f9fb"
+    releasesEtag: W/"d93c176d371d98ab6acf9a91d50db31bef525c3043af13223ade295847f3df1a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

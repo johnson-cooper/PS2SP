@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 3
   forks: 0
-  lastCommit: '2026-12-18T06:49:56Z'
+  lastCommit: '2026-12-23T13:30:57Z'
 latestRelease:
-  tag: v0.1.2beta6
-  name: Repair update
-  publishedAt: '2026-12-09T14:41:56Z'
-  url: 'https://github.com/ANNIX-AMMU/ANNUMSX2/releases/tag/v0.1.2beta6'
+  tag: Initial-update1
+  name: ''
+  publishedAt: '2026-12-23T07:18:45Z'
+  url: 'https://github.com/ANNIX-AMMU/ANNUMSX2/releases/tag/Initial-update1'
 activity:
-  lastSynchronized: '2026-12-20T22:24:39.284Z'
+  lastSynchronized: '2026-12-24T22:54:58.421Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b2b63a34144196cc002e02e1adf47f4a2e01b6819d08745a0211ce551eb28c2e"
-    releasesEtag: W/"8d7b5d9222dd5ec4a6f5b31e64f8fe5f51e514cb76c1e56661896a6246f3badd"
+    repoEtag: W/"be88d69bb6a7b564a1f9bc00aba8efe60bc50c7028d0f9a3fcc96547753f5eb9"
+    releasesEtag: W/"4dd021e270dee8f936cecaf77a4b9579426d165c702d428e42100f5cb290bdad"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

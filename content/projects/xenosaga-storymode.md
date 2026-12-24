@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-26T18:50:21Z'
   url: 'https://github.com/dunjeon/Xenosaga-StoryMode/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-20T22:28:13.893Z'
+  lastSynchronized: '2026-12-24T22:58:30.492Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2299c690a03e358938bd8cdba07b75f8463c37f1bdda6232cbb70a614e0b8b30"
-    releasesEtag: W/"42fa811fdd34db93774bd9833850e4e185e926b4f54eb336cfbc3d7c2c4cdb90"
+    repoEtag: W/"f2bf2bb259bb2293f7daa9fab778a45a9566b0750dbde12cd6abcef66c463c02"
+    releasesEtag: W/"2991e834ea47703c375e665fa1cd4fc9ffba6ccef5f91e4b767672af2c6484d5"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

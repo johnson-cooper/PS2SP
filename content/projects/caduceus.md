@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Rian6/caduceus/releases/tag/v1.2.1'
 activity:
   lastChecked: '2026-09-29T00:28:21.949Z'
-  lastSynchronized: '2026-12-20T22:24:58.800Z'
+  lastSynchronized: '2026-12-24T22:55:17.753Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b48f8f6e003289baeab33194d666dc89618540f469912adac3866ea3241e56a9"
-    releasesEtag: W/"fd1d4dcb242c9f9c6559b75e3e86c1f462908a2e0aa69c7e2013997440f7007f"
+    repoEtag: W/"e280938950069f77dd54b3932c00162dd17ad0edf0e9246591e42c8b2c6deea5"
+    releasesEtag: W/"0a81f9987572c9526e904cc19f68dc059985f4f3bbb2b7ad166beb26c426f3b5"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

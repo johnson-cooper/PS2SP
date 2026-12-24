@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-04-07T06:26:48Z'
   url: 'https://github.com/intycat/Butterscotch-MiyooCFW/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-20T22:24:57.702Z'
+  lastSynchronized: '2026-12-24T22:55:16.557Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0c406ac5f01e45a8a9aa0c8aabaea9ffc527163b1c2a5749b1d396c12c4619c1"
-    releasesEtag: W/"6e562daa534ac4521b9e92bde5aa69df989273fbeaccf2a60760087718444c6f"
+    repoEtag: W/"a180898cc2593617099ec1083d2af8cf3859148f1a26cad79b78245be5207314"
+    releasesEtag: W/"4337c11dafec068c9cef924eb900c51669c4aacb2c941e6ef846a6a741e710c4"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

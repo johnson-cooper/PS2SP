@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/SpecMyDec/Spy-Hunter-Studio/releases/tag/v1.26.0'
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
-  lastSynchronized: '2026-12-20T22:28:01.947Z'
+  lastSynchronized: '2026-12-24T22:58:18.174Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7294535556d9a94646a8e0e3876d3e2d99ab4e2b5947c08bb7194941fa45eb82"
-    releasesEtag: W/"ff5b1a7b36d640d93fa9a4941ea897d662e9f5e4b027db4a520bc4b05ec2b1ae"
+    repoEtag: W/"9b31e8ac958c76c8d406e2b9d3be1156a458f0bd50a52c550899b40a45a62ea2"
+    releasesEtag: W/"7d43c369a296ff01a3679407f11ba4dc405b525cbc0339d4d9866f657645b5f5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

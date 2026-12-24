@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 118
+  stars: 119
   forks: 6
   lastCommit: '2026-12-20T15:39:09Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-12T11:29:09Z'
   url: 'https://github.com/bucanero/apollo-ps2/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-20T22:24:37.738Z'
+  lastSynchronized: '2026-12-24T22:54:56.830Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"04bdf63e4550799a582b4b17bc2f018099ac6a1333b7dd056d1c204d2975a813"
-    releasesEtag: W/"be79db0a2a72e2be88c1c2c651afa2ade6c78c6fece75f8b86ddf97dbd7a01b1"
+    repoEtag: W/"54219c732f3ec6630b3ae538909356a4ae1054f41077f59370d5d3c8f1b65ddd"
+    releasesEtag: W/"19bc7c9be3bfeaaadb0e6368ea88c0472a493479bdc0e89285af0ecfd288e413"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

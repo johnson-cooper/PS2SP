@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-01-07T22:26:40Z'
   url: 'https://github.com/KrossX/pcsx2/releases/tag/v1.7.0-dev'
 activity:
-  lastSynchronized: '2026-12-20T22:26:22.057Z'
+  lastSynchronized: '2026-12-24T22:56:39.499Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"429c2a017d2f2b0b0ee06190d306e01e3caccfd1480618f15879f6ee5695de6c"
-    releasesEtag: W/"94743aa7ee29a120f0d36e184784843b279e9ea5071371c213c6ab09c54d34b7"
+    repoEtag: W/"f9b829d2711920103176619317d26ee63f7d472cf91988d76947608da86dd475"
+    releasesEtag: W/"c587fa15648c3dca175c50371ef04b2cef8e842bb4ebb1cb8cdfc21a72e7ccd6"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -14,25 +14,25 @@ homepage: 'https://armsx2.net/'
 source:
   provider: github
   repository: henyckma/ARMSX2
-  repositoryId: '1316618003'
+  repositoryId: '1506016355'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-10-01T17:11:48Z'
+  lastCommit: '2026-12-21T18:10:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T22:24:43.544Z'
+  lastSynchronized: '2026-12-24T22:55:02.748Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c47be1ba204c9b8a82806969a306e019e459d5055bda227d340c643be5b5226"
-    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
+    repoEtag: W/"6448c6ebfc4e3ff81fc715fcd4343e2cf793fcb865703bb9265ef417e6ceee45"
+    releasesEtag: '"2809be2c4ee3d6ad79254e4db5cc24cef2c23c8578b8d20fdaa4d9192e9d57f4"'
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

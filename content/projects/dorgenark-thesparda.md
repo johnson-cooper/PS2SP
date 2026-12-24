@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T22:25:14.622Z'
+  lastSynchronized: '2026-12-24T22:55:32.535Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"287d93ed02c8911485e34da0fd8d7002fa0383c96d6d377b52665cc0135d316e"
-    releasesEtag: '"41bcbdf1352471f1261527b33cba33aa83de1d824451fb2206e528eefc95f7d4"'
+    repoEtag: W/"c659c39359e929b492762c73a150c7fb9a00fe02f9bdcc85bf39f37383be99ce"
+    releasesEtag: '"2809be2c4ee3d6ad79254e4db5cc24cef2c23c8578b8d20fdaa4d9192e9d57f4"'
 discovery:
   method: 'fork-network:DahSidiAbdallah/dorgenark'
   confidence: 100
