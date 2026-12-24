@@ -3436,6 +3436,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-pif-textures",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-wad-audit",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit"
+        ]
+      },
+      {
         "name": "glampert/quake-ps2 — branch: main",
         "url": "https://github.com/glampert/quake-ps2/tree/main",
         "keywords": [
@@ -56687,6 +56713,66 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-textures — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@main — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/main/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "main",
+          "native"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — labs/genvmclab",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/labs/genvmclab",
         "keywords": [
@@ -75364,6 +75450,21 @@
           "kingnobody8/ps2sdk-ports",
           "master",
           "sdlmixer/src"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp — src/sdk",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp",
+          "src/sdk"
         ]
       },
       {

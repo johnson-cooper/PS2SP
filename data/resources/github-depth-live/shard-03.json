@@ -56146,6 +56146,111 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9207-direct-layout-20261013 — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9207-direct-layout-20261013/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9207-direct-layout-20261013",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-research-20261013 — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-research-20261013/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-research-20261013",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation-followup — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation-followup/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation-followup",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-texture-matches — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-texture-matches/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-texture-matches",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-texture-matches — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-texture-matches/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-texture-matches",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-markers — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-markers/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-markers",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-markers — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-markers/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-markers",
+          "src/libgcc"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -66286,6 +66391,21 @@
           "israpps/prboom-plus",
           "master",
           "prboom2/src"
+        ]
+      },
+      {
+        "name": "israpps/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/israpps/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "israpps/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

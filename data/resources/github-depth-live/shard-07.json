@@ -3462,6 +3462,45 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-9207-direct-layout-20261013",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9207-direct-layout-20261013",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9207-direct-layout-20261013"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-9228-research-20261013",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-research-20261013",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-research-20261013"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-nested-position-correlation-followup",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation-followup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation-followup"
+        ]
+      },
+      {
         "name": "gogoasa-c/jak-project — branch: gh-readonly-queue/master/pr-2202-722ffa3f1922e118bc54a7ac2d9862d4f0f3a6cd",
         "url": "https://github.com/gogoasa-c/jak-project/tree/gh-readonly-queue/master/pr-2202-722ffa3f1922e118bc54a7ac2d9862d4f0f3a6cd",
         "keywords": [
@@ -55222,6 +55261,96 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-viewer-tool-20261013 — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-viewer-tool-20261013/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-viewer-tool-20261013",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-all-placement-audit — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-all-placement-audit/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-all-placement-audit",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-collision-preview — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-collision-preview/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-collision-preview",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-global-pif-matches — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-global-pif-matches/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-global-pif-matches",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-instance-audit — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-instance-audit/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-instance-audit",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-launcher-deps-20261013 — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-launcher-deps-20261013/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-launcher-deps-20261013",
+          "native"
+        ]
+      },
+      {
         "name": "gioan777/ps2sdk-ports@master — ode/OPCODE",
         "url": "https://github.com/gioan777/ps2sdk-ports/tree/master/ode/OPCODE",
         "keywords": [
@@ -80624,6 +80753,21 @@
           "Lucassilvade/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "LucianoDoS/slendytubbies-ps2@main — ps2",
+        "url": "https://github.com/LucianoDoS/slendytubbies-ps2/tree/main/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LucianoDoS/slendytubbies-ps2",
+          "main",
+          "ps2"
         ]
       },
       {

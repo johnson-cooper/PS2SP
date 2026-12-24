@@ -3176,6 +3176,19 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-nested-boundaries",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-boundaries",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-boundaries"
+        ]
+      },
+      {
         "name": "gmh5225/eegs — branch: master",
         "url": "https://github.com/gmh5225/eegs/tree/master",
         "keywords": [
@@ -4512,6 +4525,19 @@
           "repository",
           "Killertamagotchi/sd2psXtd-firmware",
           "feat/ps2/mx4sio_experiments"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp — branch: module-decomp",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kira-502/dotr-decomp",
+          "module-decomp"
         ]
       },
       {
@@ -9143,6 +9169,19 @@
         ]
       },
       {
+        "name": "t0mg/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/t0mg/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "t0mg/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "taserz/pcsx2 — branch: 0.9.8",
         "url": "https://github.com/taserz/pcsx2/tree/0.9.8",
         "keywords": [
@@ -9231,6 +9270,19 @@
           "repository",
           "thatsprettygood/PSBBN-Definitive-Project",
           "release-v2.11"
+        ]
+      },
+      {
+        "name": "Thecat1080/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/Thecat1080/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Thecat1080/PS2-OPL-CFG-Database",
+          "master"
         ]
       },
       {
@@ -55889,6 +55941,21 @@
         ]
       },
       {
+        "name": "fuzzyghosty/PS2Ident@master — romdrv",
+        "url": "https://github.com/fuzzyghosty/PS2Ident/tree/master/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/PS2Ident",
+          "master",
+          "romdrv"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp@grok/w3-0017 — tools",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/w3-0017/tools",
         "keywords": [
@@ -56518,6 +56585,21 @@
           "thirdparty/libzip",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-update — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-update/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-update",
+          "src/libm"
         ]
       },
       {
@@ -74708,6 +74790,21 @@
         ]
       },
       {
+        "name": "kattimasen-ops/decomp_wots2-port-test@kattimasen-ops-patch-1 — mods",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/kattimasen-ops-patch-1/mods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "kattimasen-ops-patch-1",
+          "mods"
+        ]
+      },
+      {
         "name": "Kauan1936/tyra@144-cross-platform-with-x86-architecture — engine",
         "url": "https://github.com/Kauan1936/tyra/tree/144-cross-platform-with-x86-architecture/engine",
         "keywords": [
@@ -75635,6 +75732,36 @@
           "kingnobody8/ps2sdk",
           "master",
           "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — docs",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "docs"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — src/sdk",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "src/sdk"
         ]
       },
       {

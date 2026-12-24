@@ -55869,6 +55869,81 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9207-direct-layout-20261013 — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9207-direct-layout-20261013/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9207-direct-layout-20261013",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-research-20261013 — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-research-20261013/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-research-20261013",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-viewer-tool-20261013 — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-viewer-tool-20261013/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-viewer-tool-20261013",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-collision-preview — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-collision-preview/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-collision-preview",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation-followup — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation-followup/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation-followup",
+          "src/game"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/iopcore/imgdrv",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
         "keywords": [
@@ -118738,6 +118813,21 @@
           "siramok/ARMSX2",
           "master",
           "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SirBraga/ps2-native-gs@main — include/runtime/gs",
+        "url": "https://github.com/SirBraga/ps2-native-gs/tree/main/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirBraga/ps2-native-gs",
+          "main",
+          "include/runtime/gs"
         ]
       },
       {

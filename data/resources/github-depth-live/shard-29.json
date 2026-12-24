@@ -3228,6 +3228,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-pif-texture-matches",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-texture-matches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-texture-matches"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-position-markers",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-markers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-markers"
+        ]
+      },
+      {
         "name": "gnaomo/Open-PS2-Loader — branch: gh-pages",
         "url": "https://github.com/gnaomo/Open-PS2-Loader/tree/gh-pages",
         "keywords": [
@@ -56198,6 +56224,21 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-gltf-axis-fix — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-gltf-axis-fix/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-gltf-axis-fix",
+          "src/libm"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/debug/ps2link",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/debug/ps2link",
         "keywords": [
@@ -80439,6 +80480,21 @@
         ]
       },
       {
+        "name": "LucianoDoS/slendytubbies-ps2@main — tools",
+        "url": "https://github.com/LucianoDoS/slendytubbies-ps2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LucianoDoS/slendytubbies-ps2",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "Lucretia-forks/gcc-ps2@master — gcc/testsuite/g++.old-deja/g++.robertl",
         "url": "https://github.com/Lucretia-forks/gcc-ps2/tree/master/gcc/testsuite/g%2B%2B.old-deja/g%2B%2B.robertl",
         "keywords": [
@@ -84073,6 +84129,21 @@
           "mcodilla/pcsx2",
           "mcodilla/my_branch",
           "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "mcoirault/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/mcoirault/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mcoirault/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

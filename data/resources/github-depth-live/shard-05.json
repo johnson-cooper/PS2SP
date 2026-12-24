@@ -55894,6 +55894,51 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9207-direct-layout-20261013 — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9207-direct-layout-20261013/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9207-direct-layout-20261013",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-research-20261013 — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-research-20261013/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-research-20261013",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation-followup — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation-followup/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation-followup",
+          "src/libm"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/hdd/xhdd",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
         "keywords": [
@@ -73085,6 +73130,21 @@
           "katelynn620/pcsx2",
           "master",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "kattimasen-ops/decomp_wots2-port-test@master — src/game",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/master/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "master",
+          "src/game"
         ]
       },
       {

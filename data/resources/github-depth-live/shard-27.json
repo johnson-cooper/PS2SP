@@ -4398,6 +4398,19 @@
         ]
       },
       {
+        "name": "kattimasen-ops/decomp_wots2-port-test — branch: master",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "master"
+        ]
+      },
+      {
         "name": "KayleaS/psx-pi-smbshare — branch: master",
         "url": "https://github.com/KayleaS/psx-pi-smbshare/tree/master",
         "keywords": [
@@ -55886,6 +55899,51 @@
           "GhostCoder6969/wrench",
           "fix-docs-spelling",
           "thirdparty"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-global-pif-matches — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-global-pif-matches/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-global-pif-matches",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-gltf-axis-fix — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-gltf-axis-fix/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-gltf-axis-fix",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-instance-audit — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-instance-audit/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-instance-audit",
+          "src/libm"
         ]
       },
       {

@@ -3267,6 +3267,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-all-placement-audit",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-all-placement-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-all-placement-audit"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-launcher-deps-20261013",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-launcher-deps-20261013",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-launcher-deps-20261013"
+        ]
+      },
+      {
         "name": "gnaomo/neutrino — branch: ci",
         "url": "https://github.com/gnaomo/neutrino/tree/ci",
         "keywords": [
@@ -55594,6 +55620,21 @@
           "gh-fork-dump/Open-PS2-Loader",
           "master",
           "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-gltf-axis-fix — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-gltf-axis-fix/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-gltf-axis-fix",
+          "native"
         ]
       },
       {
@@ -124603,6 +124644,21 @@
         ]
       },
       {
+        "name": "t0mg/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/t0mg/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "t0mg/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
+        ]
+      },
+      {
         "name": "talafhas/ARMSX2@dynamic-ee-cyclerate — 3rdparty/discord-rpc",
         "url": "https://github.com/talafhas/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/discord-rpc",
         "keywords": [
@@ -125322,6 +125378,21 @@
           "thatsprettygood/PSBBN-Definitive-Project",
           "release-v2.11",
           "assets/neutrino"
+        ]
+      },
+      {
+        "name": "Thecat1080/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/Thecat1080/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Thecat1080/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

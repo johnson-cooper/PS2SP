@@ -5737,6 +5737,19 @@
         ]
       },
       {
+        "name": "LucianoDoS/slendytubbies-ps2 — branch: main",
+        "url": "https://github.com/LucianoDoS/slendytubbies-ps2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "LucianoDoS/slendytubbies-ps2",
+          "main"
+        ]
+      },
+      {
         "name": "lunaticwhat/OSD-XMB — branch: main",
         "url": "https://github.com/lunaticwhat/OSD-XMB/tree/main",
         "keywords": [
@@ -55400,6 +55413,66 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-all-placement-audit — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-all-placement-audit/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-all-placement-audit",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-launcher-deps-20261013 — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-launcher-deps-20261013/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-launcher-deps-20261013",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-texture-matches — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-texture-matches/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-texture-matches",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-markers — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-markers/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-markers",
+          "tools"
+        ]
+      },
+      {
         "name": "gioan777/ps2sdk-ports@master — libjpeg_ps2_addons",
         "url": "https://github.com/gioan777/ps2sdk-ports/tree/master/libjpeg_ps2_addons",
         "keywords": [
@@ -73346,6 +73419,21 @@
         ]
       },
       {
+        "name": "kattimasen-ops/decomp_wots2-port-test@master — mods",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/master/mods",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "master",
+          "mods"
+        ]
+      },
+      {
         "name": "Kauan1936/tyra@tyrav1-rocket_league — src/unit_tests",
         "url": "https://github.com/Kauan1936/tyra/tree/tyrav1-rocket_league/src/unit_tests",
         "keywords": [
@@ -80890,6 +80978,21 @@
           "lukestagoll/pcsx2",
           "master",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "luskbo/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/luskbo/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "luskbo/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

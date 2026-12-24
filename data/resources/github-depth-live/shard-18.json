@@ -5490,6 +5490,19 @@
         ]
       },
       {
+        "name": "luskbo/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/luskbo/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "luskbo/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "M4tth4ck333/ps2 — branch: libretroization",
         "url": "https://github.com/M4tth4ck333/ps2/tree/libretroization",
         "keywords": [
@@ -56158,6 +56171,36 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "src/game"
+        ]
+      },
+      {
         "name": "gioan777/ps2sdk-ports@master — expat/examples",
         "url": "https://github.com/gioan777/ps2sdk-ports/tree/master/expat/examples",
         "keywords": [
@@ -74035,6 +74078,21 @@
           "kingnobody8/ps2sdk-ports",
           "master",
           "sdlgfx/Test"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@main — docs",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/main/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "main",
+          "docs"
         ]
       },
       {
@@ -118978,6 +119036,21 @@
           "siramok/ARMSX2",
           "master",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "SirBraga/ps2-native-gs@main — tools",
+        "url": "https://github.com/SirBraga/ps2-native-gs/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirBraga/ps2-native-gs",
+          "main",
+          "tools"
         ]
       },
       {

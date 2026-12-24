@@ -7921,6 +7921,19 @@
         ]
       },
       {
+        "name": "SirBraga/ps2-native-gs — branch: main",
+        "url": "https://github.com/SirBraga/ps2-native-gs/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SirBraga/ps2-native-gs",
+          "main"
+        ]
+      },
+      {
         "name": "slevengood/libsmb2 — branch: builtin-ntlmssp",
         "url": "https://github.com/slevengood/libsmb2/tree/builtin-ntlmssp",
         "keywords": [
@@ -55395,6 +55408,36 @@
           "GhostCoder6969/wrench",
           "fix-docs-spelling",
           "src"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "src/libm"
         ]
       },
       {

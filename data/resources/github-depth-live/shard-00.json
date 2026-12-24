@@ -56179,6 +56179,51 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-boundaries — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-boundaries/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-boundaries",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@main — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "main",
+          "src/game"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/debug/udptty-ingame",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
         "keywords": [
@@ -74603,6 +74648,21 @@
           "kingnobody8/ps2sdk",
           "master",
           "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@main — src/game",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "main",
+          "src/game"
         ]
       },
       {

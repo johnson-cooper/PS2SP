@@ -3553,6 +3553,19 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-position-correlation",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation"
+        ]
+      },
+      {
         "name": "glitchfox/libsmb2 — branch: ioctl",
         "url": "https://github.com/glitchfox/libsmb2/tree/ioctl",
         "keywords": [
@@ -74751,6 +74764,36 @@
         ]
       },
       {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — src/game",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "src/game"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — tools",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "tools"
+        ]
+      },
+      {
         "name": "KnoxKontor-Network/OPL-PS2-XBOX360input@master — modules/iopcore/patches/iremsndpatch",
         "url": "https://github.com/KnoxKontor-Network/OPL-PS2-XBOX360input/tree/master/modules/iopcore/patches/iremsndpatch",
         "keywords": [
@@ -139842,6 +139885,21 @@
           "Ziemas/sly1",
           "split989",
           "disc"
+        ]
+      },
+      {
+        "name": "ziggythehamster/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/ziggythehamster/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ziggythehamster/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

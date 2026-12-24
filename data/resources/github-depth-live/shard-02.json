@@ -8740,6 +8740,19 @@
         ]
       },
       {
+        "name": "t0mg/PS2-OPL-CFG-Database — branch: patch-1",
+        "url": "https://github.com/t0mg/PS2-OPL-CFG-Database/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "t0mg/PS2-OPL-CFG-Database",
+          "patch-1"
+        ]
+      },
+      {
         "name": "tagg7/pcsx2_patches — branch: hot-shots-tennis",
         "url": "https://github.com/tagg7/pcsx2_patches/tree/hot-shots-tennis",
         "keywords": [
@@ -55274,6 +55287,21 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "src/game"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/network/SMSTCPIP",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/network/SMSTCPIP",
         "keywords": [
@@ -73063,6 +73091,21 @@
         ]
       },
       {
+        "name": "kattimasen-ops/decomp_wots2-port-test@kattimasen-ops-patch-1 — include/game",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/kattimasen-ops-patch-1/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "kattimasen-ops-patch-1",
+          "include/game"
+        ]
+      },
+      {
         "name": "Kauan1936/tyra@master — tutorials/05-animation",
         "url": "https://github.com/Kauan1936/tyra/tree/master/tutorials/05-animation",
         "keywords": [
@@ -73720,6 +73763,21 @@
           "kingnobody8/ps2sdk",
           "master",
           "iop/sio/mx4sio_bd_mini"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp — docs",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp",
+          "docs"
         ]
       },
       {
