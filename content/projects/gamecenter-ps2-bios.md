@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-29T14:55:49Z'
+  lastCommit: '2026-12-24T14:01:04Z'
 latestRelease:
-  tag: v0.1.0
-  name: v0.1.0
-  publishedAt: '2026-11-29T14:16:24Z'
-  url: 'https://github.com/2ez4gcx/gamecenter-ps2-bios/releases/tag/v0.1.0'
+  tag: v0.1.1
+  name: Game Center PS2 BIOS v0.1.1
+  publishedAt: '2026-12-24T14:01:41Z'
+  url: 'https://github.com/2ez4gcx/gamecenter-ps2-bios/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-12-23T17:18:05.618Z'
+  lastSynchronized: '2026-12-24T17:45:57.890Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5ae48eb886d71f1290a4b0dde3b317ec1e5f12b6d178e46708fa029dd3b93432"
-    releasesEtag: W/"2b0904f93482c8d596dafe6d3003ca3bc50718586bb70521603a56f9909114c7"
+    repoEtag: W/"b699ea6ce209981b99248937ff9f906e07ab96709271a3b21708549889cc84b7"
+    releasesEtag: W/"a8975d7926d623f2421bebd73a942f99a263e5ebaa20507f919e161109ad7de7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

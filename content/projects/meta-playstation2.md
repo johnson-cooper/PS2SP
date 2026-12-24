@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-22T11:10:13Z'
   url: 'https://github.com/andreacampanella/meta-playstation2/releases/tag/1.2'
 activity:
-  lastSynchronized: '2026-12-23T17:18:39.550Z'
+  lastSynchronized: '2026-12-24T17:46:30.387Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a47115763029c3f296b6afab4039f33dc47d8216a6b4959dd07ccab2f1787dc5"
-    releasesEtag: W/"98f7e5e6ede4852cd361b12f6da4c9f0c471d47cd1e0ad15189eb0d177b432c2"
+    repoEtag: W/"735663ed47b4af75a94d70294782b74c4b2e23aeb17d8c3d057bc67ac1f8927f"
+    releasesEtag: W/"cfdabcd19a44c934e4aa38ba4790bb69dc98b50a33eaf628c5bb851f6351efa7"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

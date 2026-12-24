@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/Miguel0827/Crash-Wrath-of-Cortex-PC/releases/tag/v1.3.1'
 activity:
   lastChecked: '2026-11-12T08:50:51.748Z'
-  lastSynchronized: '2026-12-23T17:17:49.635Z'
+  lastSynchronized: '2026-12-24T17:45:41.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"361a7659bcfdc6c2d72c0d811f8b13294931ddb3b2b1e5274b8b32aa9e0a16ac"
-    releasesEtag: W/"235f594b63055278154bb5bc7e9bd0db86fb10d0869a84dfbd713f8509372c96"
+    repoEtag: W/"b75c137d7778aadc76608b4fb74b0e99bb0adda79ea97c0bbd8ac13d42191fad"
+    releasesEtag: W/"6fb680dbdaa2eef7c063298410c35b933055cd8f9a74934aaba876e0e0b3402b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

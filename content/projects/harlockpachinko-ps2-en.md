@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-09T03:26:32Z'
+  lastCommit: '2026-12-24T09:05:47Z'
 latestRelease:
-  tag: v1.0
-  name: CR Fever Captain Harlock English v1.0
-  publishedAt: '2026-12-09T02:45:27Z'
-  url: 'https://github.com/shadwolf-labs/harlockpachinko-ps2-en/releases/tag/v1.0'
+  tag: v1.1
+  name: CR Fever Captain Harlock English v1.1
+  publishedAt: '2026-12-24T08:38:59Z'
+  url: 'https://github.com/shadwolf-labs/harlockpachinko-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-23T17:18:10.393Z'
+  lastSynchronized: '2026-12-24T17:46:02.843Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6d5e8851ff0ccf537202e181125fcc7bd9f6d21736c67c52ce30916fbd4fffcb"
-    releasesEtag: W/"96d864282d44798b3fb1ba83dac3cd91c4c183ab0805b164409afd513a251abc"
+    repoEtag: W/"1a28bb2274c08bbc6b12b85d426bc601eea27facc867b708421e791e0a322b9e"
+    releasesEtag: W/"905d3a8951794f594670668e9fbab4c4ea2d77e5f51e990bf230d0dfae992768"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

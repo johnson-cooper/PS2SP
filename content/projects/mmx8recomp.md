@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 0
-  lastCommit: '2026-12-23T15:04:36Z'
+  lastCommit: '2026-12-24T16:45:28Z'
 latestRelease:
   tag: v0.5.1
   name: Mega Man X8 Recomp v0.5.1
   publishedAt: '2026-12-15T17:30:15Z'
   url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.5.1'
 activity:
-  lastSynchronized: '2026-12-23T17:18:42.124Z'
+  lastSynchronized: '2026-12-24T17:46:32.837Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"25185f85338ec2dad95787b7ae5c2130d18c2d81b4c47a3abc3f9bd57e9549ba"
-    releasesEtag: W/"dd5d6dccad6bee3e22cb5de5eb0e917d5f3cac208317aba5b41d4ef4caec2a01"
+    repoEtag: W/"d48c78f43bfada5f45b92498b97b8798993f8ddae274314157731cc988887a73"
+    releasesEtag: W/"323548215de8da6be5b6ac1e0b2616212ec79431d90e1502fcebae7ba70ff1b0"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

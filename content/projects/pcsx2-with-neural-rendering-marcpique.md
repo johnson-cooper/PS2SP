@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/MarcPique/PCSX2-with-Neural-Rendering/releases/tag/v0.1.1-neural
 activity:
-  lastSynchronized: '2026-12-23T17:19:24.482Z'
+  lastSynchronized: '2026-12-24T17:47:14.053Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f60469409d072ea3b1dcdea184630e788d1cd3c6919fd678775d9c31b1ed83ae"
-    releasesEtag: W/"291ce1d42e47d7f773a9094d478b52c01dbbb66757a904c1b043becb10ecfc81"
+    repoEtag: W/"bcb34f012b5decc19042fc26a92afe27e19637a04c60b768e5355fc20e7ba037"
+    releasesEtag: W/"f276e612c9702bf6063128d38fed9bd640e712e71611acebeb137582c2e66005"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

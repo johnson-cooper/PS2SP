@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/nonunsaram/sonic-mega-collection-plus-ps2-korean/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-23T17:20:48.711Z'
+  lastSynchronized: '2026-12-24T17:48:35.767Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"da0cc03a86265a96fcb2d0ded02c6b22eba6bda8443ced15d75525970641ca3b"
-    releasesEtag: W/"2a7a24d49ce86acb5d22e8c386eb21f7683851f735c410ea5ec93c01462fba55"
+    repoEtag: W/"8322fe16dcbf07aa3a53f78844d2a1749c6e066bec19af78c174f906a40c593f"
+    releasesEtag: W/"d2d48c6498731e96963643bfd2febd03466fbcb8d72b0a93d12cad0142bd6da8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

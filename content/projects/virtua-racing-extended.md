@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 13
   forks: 1
-  lastCommit: '2026-12-20T19:16:55Z'
+  lastCommit: '2026-12-23T20:27:01Z'
 latestRelease:
-  tag: v0.7.1
-  name: Virtua Racing Extended v0.7.1 (early release)
-  publishedAt: '2026-12-07T07:21:25Z'
-  url: 'https://github.com/ppeltriaux/virtua-racing-extended/releases/tag/v0.7.1'
+  tag: v0.7.2
+  name: Virtua Racing Extended v0.7.2 (early release)
+  publishedAt: '2026-12-23T20:27:02Z'
+  url: 'https://github.com/ppeltriaux/virtua-racing-extended/releases/tag/v0.7.2'
 activity:
   lastChecked: '2026-12-06T01:15:11.752Z'
-  lastSynchronized: '2026-12-23T17:20:55.961Z'
+  lastSynchronized: '2026-12-24T17:48:42.884Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a4fba9c56b681d606e6e9b07850f07086a28f6586d115a57fe754684e84354e8"
-    releasesEtag: W/"86504f17486d766b9dcafc70a692ec7c066bf1e166469412aeb46fe652d9e16b"
+    repoEtag: W/"ef79f302885da9bd1de64d6b76fc5d1263728373870e6706ad28a8030252c1a3"
+    releasesEtag: W/"b874762d8640c7edf50775766ca46d313689446002a1bd400547f3dad854186d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

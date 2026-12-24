@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-01-04T19:41:33Z'
   url: 'https://github.com/joaco05/linuxPS2/releases/tag/ps2-main-packagentsc'
 activity:
-  lastSynchronized: '2026-12-23T17:18:37.665Z'
+  lastSynchronized: '2026-12-24T17:46:28.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"68df3778adf820d69fb0ffea259d997a7f3f1ff6fd76b581b2780e8c5e84d4d6"
-    releasesEtag: W/"ad990d90bceda283ab6af8c99b765df3e73ae3735ab950a5b0de298af696eaaf"
+    repoEtag: W/"2139e0b96da288532f1aabc2829128fd6eb35df7f6409ee74f5777792180a084"
+    releasesEtag: W/"25863e7813bd763b81413b9222977d5bd831a37a2f8074a356619cc0618eadce"
 discovery:
   method: 'fork-network:frno7/linux'
   confidence: 100

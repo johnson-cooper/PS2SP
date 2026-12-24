@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-06-18T10:22:59Z'
   url: 'https://github.com/aderumier/pcsx2x6/releases/tag/test'
 activity:
-  lastSynchronized: '2026-12-23T17:19:26.944Z'
+  lastSynchronized: '2026-12-24T17:47:16.138Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7599ad7204f4e7f9c266e706f2e216df6245cc2c87be3901fa629bbc247932e8"
-    releasesEtag: W/"deaa8873600da9182543ff9192a954196d5ca401852f91c4217bae3f903d355a"
+    repoEtag: W/"d088b56cfbeb64e4098877b1d2f6570c6004509bdf2e02bada29c63711654be5"
+    releasesEtag: W/"21a425e43011536c75551c86390d87f9e9ea017ba141b7c72c2e612dfcc4faec"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

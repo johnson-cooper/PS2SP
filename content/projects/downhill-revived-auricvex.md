@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T17:17:54.951Z'
+  lastSynchronized: '2026-12-24T17:45:47.252Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"288309e3854d5fcc076ff812dea8edf05f08f3d4fcf0eba0020ef9057c6a75c8"
-    releasesEtag: '"e14d145882049f477891a2f93974716338670f9cc71ddbb4804f376e3c9c9283"'
+    repoEtag: W/"d29320196171dbe73c02bdb85b305266eb925734238966b8db87b132cd76df33"
+    releasesEtag: '"dfa46df3adef3cb768667de4fef739be83772cd1479e28a847309631f88c6119"'
 discovery:
   method: 'fork-network:skuza-oss/downhill-revived'
   confidence: 100

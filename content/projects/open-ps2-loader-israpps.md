@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-11-06T15:17:56Z'
   url: 'https://github.com/israpps/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-23T17:18:57.763Z'
+  lastSynchronized: '2026-12-24T17:46:48.760Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8361a71c8fa716e66295158b2bbe4d099d112c6eec2e36240c3fa49375feb355"
-    releasesEtag: W/"daf7927ad3ed8f187f25a2c81dbd04ae93d19e62bb636bad81ed0c09df6edd0f"
+    repoEtag: W/"26aca72bee5d98d0825b789690b9b28005e071b841d67d9279d789182f23ddfc"
+    releasesEtag: W/"bdf2abd1270fe0ff3dedbf95f64f03f89a17dc305eb11ba36d0b30760c98de59"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

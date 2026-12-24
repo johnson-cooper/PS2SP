@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-01-15T12:48:25Z'
   url: 'https://github.com/ps2-mmce/Open-PS2-Loader/releases/tag/OPL-MMCE-beta-2'
 activity:
-  lastSynchronized: '2026-12-23T17:19:02.558Z'
+  lastSynchronized: '2026-12-24T17:46:53.309Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d9779591dc72350e516242ffab84abf77bb4790fe82f75be3fc1081c76ca50d"
-    releasesEtag: W/"528007356837af540d41c166985b04fa510ddacdf5a8155c836168c95253aaab"
+    repoEtag: W/"def1bb79cfc3dd40521f668fbf93b0cd032815ba34b09ebc4c6ff9a6d77f3c6f"
+    releasesEtag: W/"9889b0f49c07ff6effe4d2eada5b5902a8b2e4624a820262c15d75c33f788999"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

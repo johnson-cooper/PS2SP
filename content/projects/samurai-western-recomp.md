@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/omegakatana92/Samurai-Western-Recomp/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-30T02:08:54.184Z'
-  lastSynchronized: '2026-12-23T17:20:41.807Z'
+  lastSynchronized: '2026-12-24T17:48:28.997Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cbdea92d9173b3024e2f2854b7a3505295a6e830c8aba4fc34c3b7c612fa482e"
-    releasesEtag: W/"57d8b4d8c7bdcdf06f635e18e54cb7c6559888b5c56467fb2adf5a35a06d8dec"
+    repoEtag: W/"29abae43e636ec9ae4ef98722e21d7e0dcc3fca94d8c82fe45c6ee28dbc47d0b"
+    releasesEtag: W/"36398559e40295f25251a2a2407c0cac0e036545acc5b86d962a7dd41ea8c5fc"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

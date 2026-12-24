@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2023-06-26T23:53:18Z'
   url: 'https://github.com/israpps/ps2link/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-23T17:20:09.126Z'
+  lastSynchronized: '2026-12-24T17:47:56.428Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3130a1817d1a0be7dd70fb75a8a4ffe94e6d2091cdf2de68d597ba40f3fc334"
-    releasesEtag: W/"b42a68b82ab0e7ff5836d3c3d2878ab1f47f3eb70361ee8a5a57b6acbc4873b0"
+    repoEtag: W/"98cd497de222b739f80fb11c4e9f2a0bb8eabe396ca6766d315ea1af2edd5c0d"
+    releasesEtag: W/"8046ca522f02d95052d14bc514f859806ed65187b1d1f26ce0b35148094b2450"
 discovery:
   method: 'fork-network:ps2dev/ps2link'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/AndreicoderHacks/minictaft-ps2/releases/tag/Minicraft-ps2'
 activity:
   lastChecked: '2026-09-29T00:29:20.249Z'
-  lastSynchronized: '2026-12-23T17:18:40.840Z'
+  lastSynchronized: '2026-12-24T17:46:31.675Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19d45fe4b1f76956f59484f6540e84b0efc832eec0834f8b33bcc0e8cb9fd567"
-    releasesEtag: W/"5d52741ddefb8f35eb6761ff85e7f80a45e60309dfc9766309643786662ed84e"
+    repoEtag: W/"e8a29595ad946b56916094d73b48247ace9089d9fdcfa4757bb729468c138dee"
+    releasesEtag: W/"7683e6411875681e900f2be653b0d7a41481a60c665bc9c03286eabf2db4eca6"
 discovery:
   method: github-search
   confidence: 100
