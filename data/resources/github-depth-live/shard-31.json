@@ -9572,6 +9572,19 @@
         ]
       },
       {
+        "name": "w1lddog2/ps2-covers — branch: main",
+        "url": "https://github.com/w1lddog2/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "w1lddog2/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "wangjian199074/libsmb2 — branch: small",
         "url": "https://github.com/wangjian199074/libsmb2/tree/small",
         "keywords": [
@@ -108981,6 +108994,21 @@
           "ps2homebrew/libmp3",
           "master",
           "libmad"
+        ]
+      },
+      {
+        "name": "ps2homebrew/neocdps2@add-license — src/gs",
+        "url": "https://github.com/ps2homebrew/neocdps2/tree/add-license/src/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/neocdps2",
+          "add-license",
+          "src/gs"
         ]
       },
       {

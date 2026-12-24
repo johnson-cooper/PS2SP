@@ -110367,6 +110367,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/neocdps2@add-license — src/gs/tool",
+        "url": "https://github.com/ps2homebrew/neocdps2/tree/add-license/src/gs/tool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/neocdps2",
+          "add-license",
+          "src/gs/tool"
+        ]
+      },
+      {
         "name": "ps2homebrew/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/K",
         "url": "https://github.com/ps2homebrew/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/K",
         "keywords": [

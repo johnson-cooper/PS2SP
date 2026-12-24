@@ -107596,6 +107596,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/neocdps2@add-license — src/mz80",
+        "url": "https://github.com/ps2homebrew/neocdps2/tree/add-license/src/mz80",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/neocdps2",
+          "add-license",
+          "src/mz80"
+        ]
+      },
+      {
         "name": "ps2homebrew/neocdps2@master — src/gs",
         "url": "https://github.com/ps2homebrew/neocdps2/tree/master/src/gs",
         "keywords": [
