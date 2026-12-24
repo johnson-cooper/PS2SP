@@ -1135,6 +1135,19 @@
         ]
       },
       {
+        "name": "brayanspagnol/ps2-web — branch: ui-settings",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/ui-settings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "brayanspagnol/ps2-web",
+          "ui-settings"
+        ]
+      },
+      {
         "name": "brkzlr/Open-PS2-Loader — branch: master",
         "url": "https://github.com/brkzlr/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -13887,6 +13900,21 @@
           "3D-ICON/ps2sdk-ports",
           "revert-3-master",
           "libmikmod"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/psp",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/psp"
         ]
       },
       {

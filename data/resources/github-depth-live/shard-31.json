@@ -186,6 +186,19 @@
         ]
       },
       {
+        "name": "acrespodelgado/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/acrespodelgado/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "acrespodelgado/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "acts-1631/pcsx2 — branch: gs_auto_render_rework",
         "url": "https://github.com/acts-1631/pcsx2/tree/gs_auto_render_rework",
         "keywords": [
@@ -20353,6 +20366,21 @@
         ]
       },
       {
+        "name": "anthony0030/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/anthony0030/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anthony0030/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
+        ]
+      },
+      {
         "name": "anxiousintrovert/Chronicle-Android@android-port — tools/mwcc-debug",
         "url": "https://github.com/anxiousintrovert/Chronicle-Android/tree/android-port/tools/mwcc-debug",
         "keywords": [
@@ -26761,6 +26789,21 @@
           "bralynnb/pcsx2",
           "master",
           "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — plugins",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "plugins"
         ]
       },
       {
@@ -38918,6 +38961,21 @@
           "DerpyManMT/tyra-SOG",
           "master",
           "tutorials/10-sprite-sheet"
+        ]
+      },
+      {
+        "name": "Desanusor/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/Desanusor/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Desanusor/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {
@@ -143073,22 +143131,7 @@
         ]
       },
       {
-        "name": "rickgaiser/ps2sdk-ports@master — submodule: libtap",
-        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/master/libtap",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "rickgaiser/ps2sdk-ports",
-          "master",
-          "libtap",
-          "git://github.com/mlafeldt/libtap.git"
-        ]
-      },
-      {
-        "name": "SolomLorr/PS2---pfsshell@master — submodule: external/dokany",
+        "name": "ps2homebrew/pfsshell@master — submodule: external/dokany",
         "url": "https://github.com/dokan-dev/dokany",
         "keywords": [
           "PS2",
@@ -143129,6 +143172,21 @@
           "parrado/pfsshell",
           "phy1um/pfsshell",
           "SolomLorr/PS2---pfsshell"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2sdk-ports@master — submodule: libtap",
+        "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "rickgaiser/ps2sdk-ports",
+          "master",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
         ]
       },
       {

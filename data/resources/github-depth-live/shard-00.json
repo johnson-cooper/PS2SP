@@ -10204,6 +10204,36 @@
         ]
       },
       {
+        "name": "1247847495/ps2-packer@master — lzma",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "lzma"
+        ]
+      },
+      {
+        "name": "1247847495/ps2-packer@master — stub",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/stub",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "stub"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive@main — src/modules/cdfs_stream",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/main/src/modules/cdfs_stream",
         "keywords": [
@@ -13489,6 +13519,21 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/gba",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/gba"
+        ]
+      },
+      {
         "name": "545u/sly1@545u-dev — scripts",
         "url": "https://github.com/545u/sly1/tree/545u-dev/scripts",
         "keywords": [
@@ -15001,6 +15046,21 @@
           "acklavidian/decomp_wots2",
           "master",
           "lib/sol/examples"
+        ]
+      },
+      {
+        "name": "acrespodelgado/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/acrespodelgado/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "acrespodelgado/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {
@@ -25374,6 +25434,21 @@
           "bralynnb/pcsx2",
           "master",
           "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web@shelf-idle — games",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/shelf-idle/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brayanspagnol/ps2-web",
+          "shelf-idle",
+          "games"
         ]
       },
       {

@@ -13651,6 +13651,36 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/gc",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/vita",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/vita"
+        ]
+      },
+      {
         "name": "73chn1c/neutrino@ci — iop/fakemod",
         "url": "https://github.com/73chn1c/neutrino/tree/ci/iop/fakemod",
         "keywords": [
@@ -25703,6 +25733,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "iop_modules/ds34usb"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {

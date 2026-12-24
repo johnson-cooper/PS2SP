@@ -13995,6 +13995,21 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps3",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps3"
+        ]
+      },
+      {
         "name": "545u/sly1@main — config",
         "url": "https://github.com/545u/sly1/tree/main/config",
         "keywords": [
@@ -25691,6 +25706,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "native_module_template"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — site",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {
@@ -142821,22 +142851,7 @@
         ]
       },
       {
-        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
-        "url": "https://github.com/Purplesmaug96/Atg",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Purplesmaug96/Butterscotch",
-          "x360-xdk",
-          "vendor/Atg",
-          "https://github.com/Purplesmaug96/Atg.git"
-        ]
-      },
-      {
-        "name": "SolomLorr/PS2---pfsshell@master — submodule: external/meson_toolchains",
+        "name": "ps2homebrew/pfsshell@master — submodule: external/meson_toolchains",
         "url": "https://github.com/uyjulian/meson_toolchains",
         "keywords": [
           "PS2",
@@ -142879,6 +142894,21 @@
           "pfsfuse-dokany",
           "phy1um/pfsshell",
           "SolomLorr/PS2---pfsshell"
+        ]
+      },
+      {
+        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
+        "url": "https://github.com/Purplesmaug96/Atg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Purplesmaug96/Butterscotch",
+          "x360-xdk",
+          "vendor/Atg",
+          "https://github.com/Purplesmaug96/Atg.git"
         ]
       },
       {

@@ -654,6 +654,19 @@
         ]
       },
       {
+        "name": "anthony0030/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/anthony0030/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "anthony0030/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "apolyaker92/libsmb2 — branch: master",
         "url": "https://github.com/apolyaker92/libsmb2/tree/master",
         "keywords": [
@@ -1028,6 +1041,19 @@
           "repository",
           "BRAGme/TomClancyModStudio",
           "master"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web — branch: shelf-idle",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/shelf-idle",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "brayanspagnol/ps2-web",
+          "shelf-idle"
         ]
       },
       {
@@ -2042,6 +2068,19 @@
           "repository",
           "Demetari/ChronicleTwo",
           "match-cmenuquestview-selectmax"
+        ]
+      },
+      {
+        "name": "Desanusor/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/Desanusor/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Desanusor/PS2-OPL-CFG-Database",
+          "master"
         ]
       },
       {
@@ -10480,6 +10519,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2-packer@master — stub/zlib",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/stub/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "stub/zlib"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSUMS",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSUMS",
         "keywords": [
@@ -13297,6 +13351,21 @@
           "374606829/EmuCoreX",
           "main",
           "app/src/main/cpp/3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/xbox360",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/xbox360"
         ]
       },
       {
@@ -25598,6 +25667,51 @@
           "bralynnb/pcsx2",
           "master",
           "updater"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web@main — games",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/main/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brayanspagnol/ps2-web",
+          "main",
+          "games"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web@main — tools",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brayanspagnol/ps2-web",
+          "main",
+          "tools"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

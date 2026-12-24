@@ -10979,6 +10979,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2-packer@master — stub/lz4",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/stub/lz4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "stub/lz4"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSSMB",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSSMB",
         "keywords": [
@@ -13781,6 +13796,36 @@
           "3D-ICON/ps2sdk-ports",
           "revert-3-master",
           "sdlgfx/Test/fonts"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps2",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/xbox",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/xbox"
         ]
       },
       {
@@ -22716,6 +22761,21 @@
           "beadbeed/ARMSX2",
           "outbreak-vr-frame",
           "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "BeardedKraken13/PS1-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/BeardedKraken13/PS1-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BeardedKraken13/PS1-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

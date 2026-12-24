@@ -13560,6 +13560,36 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/atari_st",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ios",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ios"
+        ]
+      },
+      {
         "name": "76716C86/libsmb2@master — cmake/Modules",
         "url": "https://github.com/76716C86/libsmb2/tree/master/cmake/Modules",
         "keywords": [

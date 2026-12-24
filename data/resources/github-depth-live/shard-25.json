@@ -10155,6 +10155,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2-packer@master — stub/lzma",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/stub/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "stub/lzma"
+        ]
+      },
+      {
         "name": "1247847495/wLaunchELF_R3Z@master — scripts/srxfixup",
         "url": "https://github.com/1247847495/wLaunchELF_R3Z/tree/master/scripts/srxfixup",
         "keywords": [
@@ -25612,6 +25627,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "iop_modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {

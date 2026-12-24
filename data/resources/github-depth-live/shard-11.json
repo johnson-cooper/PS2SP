@@ -13718,6 +13718,36 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps4",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/wii",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/wii"
+        ]
+      },
+      {
         "name": "73chn1c/neutrino@fix/dev9-expbay-warmstart-slim — iop/fhi_bd",
         "url": "https://github.com/73chn1c/neutrino/tree/fix/dev9-expbay-warmstart-slim/iop/fhi_bd",
         "keywords": [
@@ -26569,6 +26599,21 @@
           "braito4/ico-pc",
           "codex/remastered-display",
           "android/app"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web@ui-settings — games",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/ui-settings/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brayanspagnol/ps2-web",
+          "ui-settings",
+          "games"
         ]
       },
       {

@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2-packer — branch: master",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2-packer",
+          "master"
+        ]
+      },
+      {
         "name": "2025gilbertinho-source/Open-PS2-Loader — branch: copilot/apply-missing-labels-and-comments",
         "url": "https://github.com/2025gilbertinho-source/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments",
         "keywords": [
@@ -13532,6 +13545,36 @@
           "3D-ICON/ps2sdk-ports",
           "revert-3-master",
           "expat"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — doc",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "doc"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/android",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/android"
         ]
       },
       {

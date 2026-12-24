@@ -264,6 +264,19 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube — branch: master",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master"
+        ]
+      },
+      {
         "name": "76716C86/libsmb2 — branch: dcerpc",
         "url": "https://github.com/76716C86/libsmb2/tree/dcerpc",
         "keywords": [
@@ -13870,6 +13883,21 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — src/freetype",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/src/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "src/freetype"
+        ]
+      },
+      {
         "name": "73chn1c/neutrino@ci — ee/loader",
         "url": "https://github.com/73chn1c/neutrino/tree/ci/ee/loader",
         "keywords": [
@@ -25868,6 +25896,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "src/vu1"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
         ]
       },
       {

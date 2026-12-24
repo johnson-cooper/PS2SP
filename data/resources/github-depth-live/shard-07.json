@@ -13589,6 +13589,51 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/32x",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/32x"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/android/app",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/android/app"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/nds",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/nds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/nds"
+        ]
+      },
+      {
         "name": "73chn1c/neutrino@ci — iop/cdvdman_esr2",
         "url": "https://github.com/73chn1c/neutrino/tree/ci/iop/cdvdman_esr2",
         "keywords": [
@@ -36413,6 +36458,21 @@
           "danielt3/binutils-gdb",
           "users/ppalka/readline-6.3-update",
           "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "dardenbt/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/dardenbt/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dardenbt/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {
@@ -140446,35 +140506,6 @@
         ]
       },
       {
-        "name": "paradajz/Stroom@master — submodule: third_party/ps2sdk",
-        "url": "https://github.com/ps2dev/ps2sdk",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "NathanNeurotic/pfsshell",
-          "cache_pol",
-          "external/ps2sdk",
-          "https://github.com/ps2dev/ps2sdk.git",
-          "cache_pol2",
-          "ext2",
-          "master",
-          "pfs2tar-improvements",
-          "work/pfsshell-8mb-windows",
-          "ps2homebrew/pfsshell",
-          "copilot/fix-pfsshell-build-issue",
-          "copilot/replace-fuse-with-fuse3",
-          "362053534/pfsshell",
-          "Hajime0512/pfsshell",
-          "jkopanski/pfsshell",
-          "mwtremblay/pfsshell",
-          "paradajz/Stroom",
-          "third_party/ps2sdk"
-        ]
-      },
-      {
         "name": "pauloost/OrionSX.@orionsx/stage1-preview — submodule: subprojects/dlg",
         "url": "https://github.com/nyorain/dlg",
         "keywords": [
@@ -140607,6 +140638,35 @@
           "pauloost/OrionSX.",
           "orionsx/stage1-base",
           "orionsx/stage1-preview"
+        ]
+      },
+      {
+        "name": "ps2homebrew/pfsshell@master — submodule: external/ps2sdk",
+        "url": "https://github.com/ps2dev/ps2sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "NathanNeurotic/pfsshell",
+          "cache_pol",
+          "external/ps2sdk",
+          "https://github.com/ps2dev/ps2sdk.git",
+          "cache_pol2",
+          "ext2",
+          "master",
+          "pfs2tar-improvements",
+          "work/pfsshell-8mb-windows",
+          "ps2homebrew/pfsshell",
+          "copilot/fix-pfsshell-build-issue",
+          "copilot/replace-fuse-with-fuse3",
+          "362053534/pfsshell",
+          "Hajime0512/pfsshell",
+          "jkopanski/pfsshell",
+          "mwtremblay/pfsshell",
+          "paradajz/Stroom",
+          "third_party/ps2sdk"
         ]
       },
       {

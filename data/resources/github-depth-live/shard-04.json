@@ -1057,6 +1057,19 @@
         ]
       },
       {
+        "name": "briightcore/decomp.wtf — branch: main",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "briightcore/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "bucanero/libsmb2 — branch: master",
         "url": "https://github.com/bucanero/libsmb2/tree/master",
         "keywords": [
@@ -13592,6 +13605,36 @@
           "3D-ICON/ps2sdk-ports",
           "revert-3-master",
           "sdlgfx/Test"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/n64",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps1",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps1"
         ]
       },
       {

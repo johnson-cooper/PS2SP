@@ -13695,6 +13695,36 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/saturn",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/saturn"
+        ]
+      },
+      {
         "name": "545u/sly1@main — include/sdk",
         "url": "https://github.com/545u/sly1/tree/main/include/sdk",
         "keywords": [
@@ -25991,6 +26021,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "src/cgltf/test"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {
