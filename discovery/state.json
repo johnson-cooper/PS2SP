@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-23T23:32:11.071Z"
+        "lastScannedAt": "2026-12-24T03:43:19.738Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-23T23:32:11.071Z",
-    "finishedAt": "2026-12-23T23:34:17.332Z",
+    "startedAt": "2026-12-24T03:43:19.738Z",
+    "finishedAt": "2026-12-24T03:45:29.912Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 25,
+    "published": 6,
     "queued": 1,
-    "ignored": 105,
+    "ignored": 141,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9237,7 +9237,14 @@
       "pinahhf/mhforever-cam",
       "ibonplix/mhforever",
       "sodomon2/mhforever",
-      "dexter201/mhforever"
+      "dexter201/mhforever",
+      "zaim9002/apex-ps2",
+      "maria-rcks/bcsx2",
+      "xakervrakax522/gta-vcs-recomp",
+      "xriseless/half-life-psp",
+      "frostman/libsmb2",
+      "creijon/openvcl",
+      "megabitmap/ps2-snl"
     ]
   }
 }
