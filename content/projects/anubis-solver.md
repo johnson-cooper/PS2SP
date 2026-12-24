@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/celikfana-lab/anubis-solver/releases/tag/v2.115'
 activity:
   lastChecked: '2026-12-05T19:30:23.867Z'
-  lastSynchronized: '2026-12-23T02:20:57.646Z'
+  lastSynchronized: '2026-12-24T02:39:28.838Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"baa21de183758c46f0f7089ee7ff55663177d361529572f700c4ba7fc28f4771"
-    releasesEtag: W/"5ab70966d9d8487cf3028a20bc2c951ccc5fcf132b6bb23f2081615bb4f34da0"
+    repoEtag: W/"8acd27b7fdd0e39163804c300a71127d5e038d220760383e5127c3e0fd5bcbd4"
+    releasesEtag: W/"728d9159533a9c76ef8a28758da08e9a410f969dc71b8b3e5aa822f2d713084a"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

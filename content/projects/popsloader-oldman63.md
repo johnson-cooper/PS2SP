@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-07-27T18:10:08Z'
   url: 'https://github.com/oldman63/POPSLoader/releases/tag/rolling-release'
 activity:
-  lastSynchronized: '2026-12-23T02:23:08.259Z'
+  lastSynchronized: '2026-12-24T02:41:46.633Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"acff6a3f06f0c6708e533352b501b8a634ef1f11ef72405472a2a23fc5b1c0f0"
-    releasesEtag: W/"d84a68375917df188b11d1199564a25d9feafba0cd36e7cce3421c93357bcfb2"
+    repoEtag: W/"304f5dbdd840d0edb1e8065a20e231d3b092bcfb04caaa8890df0575886e7eab"
+    releasesEtag: W/"f4a13b323197467018c877c4e9a232b767b668a5399eb4d4fd65c9e76f912e5f"
 discovery:
   method: 'fork-network:NathanNeurotic/POPSLoader'
   confidence: 95

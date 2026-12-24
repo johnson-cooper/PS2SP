@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/CLXV11/ROMForge/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-12-07T23:18:12.764Z'
-  lastSynchronized: '2026-12-23T02:23:58.901Z'
+  lastSynchronized: '2026-12-24T02:42:38.672Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"700720359402c1eb6b11eb2cafa1909a50842e0229a1b17fb713e29fbcac5716"
-    releasesEtag: W/"445431c6c817ad84b739125701fb1d4e866f101b3a76b210061b080f2066d7a8"
+    repoEtag: W/"1f11fd5923c798a2e3cd82addc4efe738886c6582d570811f49a48ea27ea5d33"
+    releasesEtag: W/"0a6992bc71ede81771fb0355d84d66fc0ede2b09a0d0cabdaafd19f1d6aae3ed"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

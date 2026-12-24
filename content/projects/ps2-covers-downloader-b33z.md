@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T02:23:12.450Z'
+  lastSynchronized: '2026-12-24T02:41:50.722Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d08a6670cc67b5f78abaf22519937c426fe85eda7ebf71135eeada0b5113a7a"
-    releasesEtag: '"02e2f90d2025cd38e560c4b3c87bf456bd22af3827aa67d98f3068a0cef34eac"'
+    repoEtag: W/"3ad94213edc5f986d709df208479004648eede3c84dcefe6a7a956d7866c9038"
+    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
 discovery:
   method: 'fork-network:xlenore/ps2-covers'
   confidence: 100

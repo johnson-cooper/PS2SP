@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-15T22:22:08Z'
   url: 'https://github.com/Warksmith/sd2psXtd_firmware/releases/tag/1.5.0-based'
 activity:
-  lastSynchronized: '2026-12-23T02:24:00.829Z'
+  lastSynchronized: '2026-12-24T02:42:40.798Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb882022242613f0c342a060ebec7c6569b21c14f96129f395bad9d1b4a3471a"
-    releasesEtag: W/"c2eba46f2f2b18a4dfe10c494bcda6612f55dacc2c1334a21bcaea029b827ba0"
+    repoEtag: W/"806ed3f2ec29416b79005b670598a75d6015238144e82276a191220f80842f10"
+    releasesEtag: W/"97baa64991767d67fa43a950f71d82753253fa9f1000821186b21f5f75c33714"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

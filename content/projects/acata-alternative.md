@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 11
+  stars: 12
   forks: 2
   lastCommit: '2026-12-18T14:54:40Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-18T14:54:40Z'
   url: 'https://github.com/PS2Homebrew-arcade/acata-alternative/releases/tag/v0.0.0'
 activity:
-  lastSynchronized: '2026-12-23T02:20:55.559Z'
+  lastSynchronized: '2026-12-24T02:39:26.874Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2238b90a984faa875e8d4a950c8d1caf17a6f8bfc5d175fc9e053393a2714725"
-    releasesEtag: W/"fed249196e6a97e1f069b29d334381aac4b269a98c735e66443577cd980ad100"
+    repoEtag: W/"07e73c3f120eae7264b148226cd65a9be4aba807e744e5129be6e796a4be0ca6"
+    releasesEtag: W/"bd72afa5a63d775f433e91e9b7206736ef4f3a9dc5a48f4d8bc3cdd1e2040779"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 95

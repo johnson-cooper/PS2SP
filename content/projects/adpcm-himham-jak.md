@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2022-09-17T01:15:03Z'
   url: 'https://github.com/himham-jak/adpcm/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-23T02:20:56.240Z'
+  lastSynchronized: '2026-12-24T02:39:27.615Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"69770c794925f4ec57b78c154c8f1e592e9eb012ae984dc76297fb7faf1298ef"
-    releasesEtag: W/"894ea594b326d82d85d9edaa361d6c3ca7002ae7652436f9ecfcd5771896f407"
+    repoEtag: W/"2fabe1705882a01d587787b6fda39e82e8745d5fed55708052b3b18a3a61f2cd"
+    releasesEtag: W/"3e322ffbe6e206538130dda71faa17a43196d57e60fac9cea56ed6be22753482"
 discovery:
   method: 'fork-network:ps2dev/ps2sdk'
   confidence: 95

@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/TheSparda/Suikoden-4-Editor/releases/tag/v1.6.5'
 activity:
   lastChecked: '2026-11-15T23:11:00.640Z'
-  lastSynchronized: '2026-12-23T02:24:08.275Z'
+  lastSynchronized: '2026-12-24T02:42:48.488Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28516aecc92547b28244543e8f2b989eac28eea949c3c8f6bf2bbced214b1a24"
-    releasesEtag: W/"c67bf5343b804eb78a0ce1a14962b68dfdf7d3a6c2a5c16caaf014016f656d6d"
+    repoEtag: W/"53ed4b4b86e0a63b35bf3c7e3f16c3c800458352b90794f7938804dabea1640c"
+    releasesEtag: W/"2e6b13af9e0314bd3f234756d6d08b9331a5fe8e4cee86898c5985ae5304e5da"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

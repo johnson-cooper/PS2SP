@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-22T20:26:27Z'
+  lastCommit: '2026-12-24T02:35:01Z'
 latestRelease:
   tag: af6b9d5
   name: DQ8Recomp af6b9d5
   publishedAt: '2026-12-22T20:26:28Z'
   url: 'https://github.com/NathanMaia/DQ8-Recompiled/releases/tag/af6b9d5'
 activity:
-  lastSynchronized: '2026-12-23T02:21:26.898Z'
+  lastSynchronized: '2026-12-24T02:39:58.568Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ef0f29e093b16e39d95cc9812df55513948a5d8c92f823274bf2a1f906f7c602"
-    releasesEtag: W/"050c77e2e30fd00ebecfa4629ec26975880e43b41db9d4686e2e6cdf2fe55db2"
+    repoEtag: W/"d4b0a1a560f5e4daa1e4b3ebff7d6a391c4d874ac7eb21565aca2c281e8254c6"
+    releasesEtag: W/"15965e39ed59785c5528713b7142dc8304bc138446c348fbd7269fbbf2c62eb5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

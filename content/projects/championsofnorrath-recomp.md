@@ -23,10 +23,10 @@ source:
   url: 'https://github.com/SneedVibez/ChampionsOfNorrath_Recomp'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-23T13:47:18Z'
 latestRelease:
   tag: null
   name: null
@@ -34,8 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-23T10:56:09.470Z'
+  lastSynchronized: '2026-12-24T02:39:48.046Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3ac87b2b8c3516d0f7ab282027e863dcedf384a15855de7811b825cd68ebb2fd"
+    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -51,5 +55,4 @@ relationships:
   forkOf: TheBozos/ChampionsOfNorrath_Recomp
   source: TheBozos/ChampionsOfNorrath_Recomp
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

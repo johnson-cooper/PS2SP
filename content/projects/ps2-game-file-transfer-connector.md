@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/R3BU1LD/PS2-Game-File-Transfer-Connector/releases/tag/PS2-FTP-CONNECTOR-VERSION-1-0
 activity:
-  lastSynchronized: '2026-12-23T02:23:18.868Z'
+  lastSynchronized: '2026-12-24T02:41:57.749Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6837f5efe7b13730ce6c070a68d254b1f1f547b086b65a9baefdb247de6d6fed"
-    releasesEtag: W/"60a5aba5b9f65c5f6ea91ef7ab847ac7ba04e5d1227d3508e0fdb0445cea0f7d"
+    repoEtag: W/"f19a904a76f2cb78e40da16fd458daf32fe3644e9b3962982f578f335ed79310"
+    releasesEtag: W/"026b349996cf12d80144c79ffa5b0a79b90e367494418e7825d9abfa9005d107"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

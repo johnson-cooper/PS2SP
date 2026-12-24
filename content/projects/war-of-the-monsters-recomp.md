@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.4.1'
 activity:
   lastChecked: '2026-10-29T22:00:32.843Z'
-  lastSynchronized: '2026-12-23T02:24:20.977Z'
+  lastSynchronized: '2026-12-24T02:43:01.618Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c4de6d9e3b617d52a478cffdbf1fc347172a297b0926726be96c735504952085"
-    releasesEtag: W/"f6cc622d4f5422cd75ce9c3d3012f649b42000bdc275bd9e26b2575d131fd454"
+    repoEtag: W/"9c003365a57fc150990a366e24161616a060b3c793e596937acd9a1dcb5c96b2"
+    releasesEtag: W/"b3d9c30ca753c9fdc904e76e519793e519fd01ba1946b9c19bc633d15485b8b2"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 90

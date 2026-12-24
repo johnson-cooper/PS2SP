@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-07-27T22:08:28Z'
   url: 'https://github.com/zengelan/Open-PS2-LoaderFritz/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-23T02:22:24.133Z'
+  lastSynchronized: '2026-12-24T02:40:59.960Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e645b0b149f2a5427d0fd6dca13540a5e5806efb723e5bf63841f7ecbcb102d8"
-    releasesEtag: W/"3e21d92303258b7dc448e75a0fd48a2663df2159b2c08c850233177ed6851d29"
+    repoEtag: W/"97b55337df820b26c78356d8ee89331382043ca6da28ca7b78f87cfd589be98b"
+    releasesEtag: W/"9c894d7acfb48b32a4ea8fa15e15d582d0e1637785f6304f9a269ee738d8e444"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100
