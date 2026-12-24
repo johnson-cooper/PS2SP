@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-24T17:56:33.565Z"
+        "lastScannedAt": "2026-12-24T23:16:00.121Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-24T17:56:33.565Z",
-    "finishedAt": "2026-12-24T17:58:36.761Z",
+    "startedAt": "2026-12-24T23:16:00.121Z",
+    "finishedAt": "2026-12-24T23:18:02.141Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 6,
-    "queued": 11,
-    "ignored": 126,
+    "published": 14,
+    "queued": 4,
+    "ignored": 130,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9265,7 +9265,18 @@
       "null-ref-exc/pcsx2-mcp",
       "geoffwoollams/ps2-pogue",
       "linkinito/rac1-decomp",
-      "shadwolf-labs/zgundam-vs-ps2-en"
+      "shadwolf-labs/zgundam-vs-ps2-en",
+      "icey9527/armsx2",
+      "someoneisworking/avpe",
+      "josephinoo/downhill-revived-vita",
+      "lemiur/european-tennis-pro-decomp",
+      "haritos90/gta-sa-3ds",
+      "lemiur/mtv-music-generator-2-decomp",
+      "zakponeck/orange-ps2",
+      "kingaz0/ps2-y2k-theme",
+      "goodshepherd23/starocean3-recomp",
+      "senoka/sw1-complete-edition",
+      "ddthor13/gta-sa-o3ds"
     ]
   }
 }
