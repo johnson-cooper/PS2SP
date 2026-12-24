@@ -1,0 +1,16 @@
+{
+  "repository": "legitaxes/kingdom-hearts-ui",
+  "repositoryId": "1509861630",
+  "url": "https://github.com/legitaxes/kingdom-hearts-ui",
+  "description": "Authentic 2002 PlayStation 2 Kingdom Hearts 1 Pause Menu UI skill, framework-free CSS design system, and menu SFX kit.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-24T10:57:03.582Z",
+  "checkedAt": "2026-12-24T10:57:03.582Z"
+}

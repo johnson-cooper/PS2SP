@@ -1,0 +1,16 @@
+{
+  "repository": "PipeKnight/the-fast-and-the-furious",
+  "repositoryId": "1509759038",
+  "url": "https://github.com/PipeKnight/the-fast-and-the-furious",
+  "description": "The Fast and the Furious: static recompilation. Early development, no release yet. Translated locally from your own PlayStation 2 disc image using ps2-native-recomp.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-24T10:57:03.582Z",
+  "checkedAt": "2026-12-24T10:57:03.582Z"
+}
