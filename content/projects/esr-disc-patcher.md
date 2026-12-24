@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-10-18T01:48:57Z'
   url: 'https://github.com/Dougwan/ESR-Disc-Patcher/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-02T10:54:13.882Z'
+  lastSynchronized: '2026-12-24T10:24:29.388Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"de021435aa374153167e4f475a432c3338aed041c92c124ed100217ae5484168"
-    releasesEtag: W/"20c682298e771f20fc0c3d740451eb4e05b15a8a3a276a061ec0216671195310"
+    repoEtag: W/"f026f73418be61cbea35b3ab6a882959bbcd88dca8a0fe8a93e6f5ea194a4a7d"
+    releasesEtag: W/"d54072389883a4588ffc9d336f12757c433957f4021ed97b3ea40083cfbdefe7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

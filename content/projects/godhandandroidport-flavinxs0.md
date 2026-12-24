@@ -27,19 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-13T05:41:40Z'
+  lastCommit: '2026-12-13T04:00:32Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.0.1
+  name: God Hand NATIVE PORT
+  publishedAt: '2026-12-13T04:00:32Z'
+  url: 'https://github.com/flavinxs0/GodHandAndroidPort/releases/tag/v0.0.1'
 activity:
-  lastSynchronized: '2026-12-02T10:54:28.970Z'
+  lastSynchronized: '2026-12-24T10:24:42.886Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5be36f60b62578fe89e8b2df9d290e860c1d945de28d0a514474c6b401383768"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"ff54171e5952a5e4de678ad259a902729fc96cf938e29de0c06d6a7beef7491f"
+    releasesEtag: W/"52c7ca59e0219175dc78e4cb3f25cc18874672de5a999269bdf645a7497428bc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

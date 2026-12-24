@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2022-04-07T16:08:50Z'
   url: 'https://github.com/israpps/opentuna-installer/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-02T10:55:20.139Z'
+  lastSynchronized: '2026-12-24T10:25:25.775Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0508036aa45b711c0f32baf99d57932a70e9e159e1fc9bff878734e438115842"
-    releasesEtag: W/"dba19de944f716a2f1cd6d71fa4e94b0d9c237e954463799925949d2671e3f2f"
+    repoEtag: W/"3e418b0ba9192a8e87af9c9158125c456a16b9abaaff7b4a6d71ea5f1d36fb2f"
+    releasesEtag: W/"64990715e5834e82f709fdbecf97433f68a3fcd6b7bf454361b3dd4c9ae5b03c"
 discovery:
   method: 'fork-network:ps2homebrew/opentuna-installer'
   confidence: 95

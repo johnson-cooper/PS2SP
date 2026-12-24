@@ -29,7 +29,7 @@ source:
 repository:
   archived: false
   defaultBranch: ftp
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-09-28T19:30:26Z'
 latestRelease:
@@ -39,12 +39,12 @@ latestRelease:
   url: 'https://github.com/oMrRexD/wLaunchELF_R3Z_FTP/releases/tag/r14'
 activity:
   lastChecked: '2026-09-29T00:33:03.832Z'
-  lastSynchronized: '2026-12-02T10:57:21.720Z'
+  lastSynchronized: '2026-12-24T10:27:05.437Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"034547fd5755a0e72f326ea94acdf52d9d73a8e6df36a1175a53de2368d2cd75"
-    releasesEtag: W/"3f6cf355fff75e65352853e788f232013023d530bcee70949f459c061769f9ac"
+    repoEtag: W/"4ce8a5c36fce796b85c748cf9ba5265b65e2443b6928855b28e99b56c8ae0884"
+    releasesEtag: W/"8688604c03117a6555cdd1af9eb1b5f12d9d2744e4c5fc4d569eb6b1a7f11f1d"
 discovery:
   method: github-maintained-fork
   confidence: 100

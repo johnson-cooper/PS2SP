@@ -20,16 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T22:19:14Z'
+  lastCommit: '2026-12-08T15:19:36Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v2026.12.08
+  name: OSD-XMB 2026.12.08 - In-process video mode switching
+  publishedAt: '2026-12-08T15:19:45Z'
+  url: 'https://github.com/nSan11ty/OSD-XMB/releases/tag/v2026.12.08'
 activity:
-  lastSynchronized: '2026-12-07T23:18:12.764Z'
+  lastSynchronized: '2026-12-24T10:25:29.956Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ce7b8a7b631fdb5602058e37f204263353f9f60a1790900eab1715e111cff595"
+    releasesEtag: W/"d7512ef529e50cd38510bd98fe01f97513963e04bb0aade431621dd06a5be549"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: HiroTex/OSD-XMB
   source: HiroTex/OSD-XMB
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

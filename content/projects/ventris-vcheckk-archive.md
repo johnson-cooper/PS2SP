@@ -33,9 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-03T21:50:01.848Z'
+  lastSynchronized: '2026-12-24T10:27:04.274Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4ede48a93a287557696f4d48dd7e23e1b55371efe2aa7ff458d1248dfe0220ef"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:bquenin/ventris'
   confidence: 95
@@ -51,5 +54,4 @@ relationships:
   forkOf: bquenin/ventris
   source: bquenin/ventris
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

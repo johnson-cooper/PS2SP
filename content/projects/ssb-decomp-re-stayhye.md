@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T10:57:12.765Z'
+  lastSynchronized: '2026-12-24T10:26:57.858Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0bb3876d7da795ba3d36ac7270ef95e056233eb281c2ca19f1d8d4cde7d33050"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"2a8b4ef5a28ab3857308f6b10c8e66cbd79e332c36b91fee8fe4c0bbad1ae9ac"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:johnson-cooper/ssb-decomp-re'
   confidence: 95

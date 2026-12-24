@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-18T22:52:56Z'
   url: 'https://github.com/RodrigoRosa95/PS2-Henbox/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-02T10:56:28.067Z'
+  lastSynchronized: '2026-12-24T10:26:19.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6361fc05bedc4c26356d1dcb1a108eb129852d8b58d59ac368f6f20480c75434"
-    releasesEtag: W/"b04b262646bf80875b422c9da5f20cc8776d7fa623d2b52fb4c02834a0c5e9ee"
+    repoEtag: W/"d37a8f2933dae270bf0828104bddf062836fc1ba4a2a7265b8ee9268ce6dddfd"
+    releasesEtag: W/"db09185b7466665ea280f9dbe7473e2ffcc89eebb7ae9f58ef5418b70c6c0946"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

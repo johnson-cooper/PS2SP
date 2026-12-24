@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: android-beta
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-16T12:49:33Z'
+  lastCommit: '2026-12-20T04:17:43Z'
 latestRelease:
-  tag: beta-6
-  name: Beta 6
-  publishedAt: '2026-12-16T12:49:33Z'
-  url: 'https://github.com/kebestzy/android-decomp-wots2/releases/tag/beta-6'
+  tag: v1.1
+  name: WOTS2 1.1
+  publishedAt: '2026-12-20T04:17:43Z'
+  url: 'https://github.com/kebestzy/android-decomp-wots2/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-16T21:44:54.955Z'
+  lastSynchronized: '2026-12-24T10:24:21.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6d8064aa2540a867b4c57c97429c9de3bce0bd6fe9bf5a2ba3f69b156f232dbd"
-    releasesEtag: W/"9b762abdf721f87a6603cb19d0c6a80e2f563e765e00a31f3e929b1c106434ac"
+    repoEtag: W/"a5881858e65482157218d5bd025a5d8d011d461596e71ce88c26ce169c2ddbdf"
+    releasesEtag: W/"72804a0514615169e7e900b87d6aa07f42c4234da40fee54f383774426cb8041"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

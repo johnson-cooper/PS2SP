@@ -29,12 +29,12 @@ latestRelease:
   url: 'https://github.com/Thesoim/ARMSX2-Gold/releases/tag/v1.0'
 activity:
   lastChecked: '2026-09-29T00:28:56.778Z'
-  lastSynchronized: '2026-12-02T10:53:41.772Z'
+  lastSynchronized: '2026-12-24T10:24:01.005Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"76268fc6538217402c86075a7e129811bade0be933dab56dd18c9b549498543c"
-    releasesEtag: W/"d35f9f35f46bc178597b4daef4304615620af691f44b11e3d28796a2614bfa7a"
+    repoEtag: W/"628f181cfe129fcd5eb10d86aa99bf55c3ac50478a42667be75fb87e3b0cf044"
+    releasesEtag: W/"1e6acea6e9acedfd4a4d82d587c447f7cb14b0b184275f8e98a6de66f93ff2dd"
 discovery:
   method: github-search
   confidence: 100

@@ -18,8 +18,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
-  forks: 1
+  stars: 5
+  forks: 0
   lastCommit: '2026-10-20T01:04:36Z'
 latestRelease:
   tag: 3.0.0
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-20T01:04:36Z'
   url: 'https://github.com/ticohq/tico-NetherSX2/releases/tag/3.0.0'
 activity:
-  lastSynchronized: '2026-12-02T10:57:16.797Z'
+  lastSynchronized: '2026-12-24T10:27:01.370Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b1aeb38e27e51098d0cad133148b43ad46a5c9a22c28fabc2cb6cf9fb15e80a2"
-    releasesEtag: W/"96c40d8b5a490825d0ff14c082c5ffa55fc78c3fd79f4e72cd508ca76845166d"
+    repoEtag: W/"281a9d361587b0e10db04747ff5ab7b5b6f1e4a0b3d4b3e33dbceb741532d64a"
+    releasesEtag: W/"d230f55eb888db47f4b94fd266bf0643255152bfc6b77a83a8fc860583e5a716"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

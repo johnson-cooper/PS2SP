@@ -13,7 +13,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,24 @@ source:
   url: 'https://github.com/mechplaysgames/Def-Jam-Vendetta-Remix-Public'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 11
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-23T22:08:40Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.2.9-test
+  name: 'v0.2.9-test: AMD cards on Linux, ultrawide screens, and fixes'
+  publishedAt: '2026-12-23T22:08:40Z'
+  url: >-
+    https://github.com/mechplaysgames/Def-Jam-Vendetta-Remix-Public/releases/tag/v0.2.9-test
 activity:
   lastChecked: '2026-12-02T22:03:09.053Z'
+  lastSynchronized: '2026-12-24T10:24:24.204Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"079bdf9463308893ad689e6eb80cfdbc96418a85b5b9e0427186e958a8c837df"
+    releasesEtag: W/"e074ce16f3a5e7f487a7f6b598e3cb2b7ab684fc0382a61001e841f4cfb19e35"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -20,16 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-22T18:51:56Z'
+  lastCommit: '2026-12-23T16:15:12Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T22:28:05.463Z'
+  lastSynchronized: '2026-12-24T10:26:08.538Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"78a64417ae1446ad71a65e6fc17e83b8a7bd3cd48fa286866ff7b1d8dcb98183"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

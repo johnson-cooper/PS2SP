@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/iamchuck504/SOTC-Recomps2'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
-  forks: 0
-  lastCommit: null
+  defaultBranch: main
+  stars: 11
+  forks: 1
+  lastCommit: '2026-12-13T01:28:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v2026.12.12
+  name: SOTC-Recomps2 v2026.12.12
+  publishedAt: '2026-12-13T01:28:16Z'
+  url: 'https://github.com/iamchuck504/SOTC-Recomps2/releases/tag/v2026.12.12'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-24T10:26:56.223Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"eae8714c0a316aa4160d567ac15bfed6ca2e10a977bd0bac248c9e6fcadf6f49"
+    releasesEtag: W/"938d44a4c842f991e8c5b95b0deb0c0ef0aa875bc464c34c8885b25dc3ad000e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

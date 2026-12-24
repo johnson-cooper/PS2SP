@@ -15,7 +15,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://www.youtube.com/channel/UCR1G2QWHp9VRzJGIlWVlXgA'
 source:
   provider: github
   repository: KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition
@@ -23,19 +23,24 @@ source:
   url: 'https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-09T21:14:41Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v3.5
+  name: Kiing's Court 2026 Remaster 3.5
+  publishedAt: '2026-12-04T05:50:21Z'
+  url: >-
+    https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/tag/v3.5
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
+  lastSynchronized: '2026-12-24T10:25:10.602Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"462c19c4d720a72717b7e30f28eb57fcd0f857335378e9dfd828504afb7aad7a"
+    releasesEtag: W/"2ae1e4a05ba9b2d4b2d42a8bc3938eed27c49e0dcf548239a6e8029910f8a30e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -48,5 +53,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

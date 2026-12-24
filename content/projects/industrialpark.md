@@ -26,20 +26,20 @@ repository:
   defaultBranch: master
   stars: 62
   forks: 13
-  lastCommit: '2026-12-02T04:42:06Z'
+  lastCommit: '2026-12-13T05:38:36Z'
 latestRelease:
-  tag: v2026.12.02
-  name: Industrial Park v2026.12.02
-  publishedAt: '2026-12-02T04:13:29Z'
-  url: 'https://github.com/igorseabra4/IndustrialPark/releases/tag/v2026.12.02'
+  tag: v2026.12.04
+  name: Industrial Park v2026.12.04
+  publishedAt: '2026-12-04T18:33:00Z'
+  url: 'https://github.com/igorseabra4/IndustrialPark/releases/tag/v2026.12.04'
 activity:
   lastChecked: '2026-09-30T09:02:30.410Z'
-  lastSynchronized: '2026-12-02T10:54:36.444Z'
+  lastSynchronized: '2026-12-24T10:24:50.535Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f0b392f9ded432652b497d000fc1f13c9bf387f3d1c2e6a7b99dc09acd53049"
-    releasesEtag: W/"363c04731ab19e96bc67ae778f299dc70ca60d7146ac7dc7b19f33bbe64f2f54"
+    repoEtag: W/"0f8456299b50ef4f94f51f885fbcb685373fdb60a6007da66d511d27ef83ce2c"
+    releasesEtag: W/"ab09ff853ca3b1c6a769da02fbb224b16327db3da089e49537e9168c231573af"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

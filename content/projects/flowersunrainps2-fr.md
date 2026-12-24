@@ -14,7 +14,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: jabberwockyfool/FSRPS2-FR
+  repository: vigrousity/FSRPS2-FR
   repositoryId: '1439661610'
   url: 'https://github.com/jabberwockyfool/FlowerSunRainPS2-FR'
 repository:
@@ -22,20 +22,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-30T12:26:20Z'
+  lastCommit: '2026-12-15T22:56:52Z'
 latestRelease:
   tag: V1.0
   name: F.S.R Patch FR V1.0
   publishedAt: '2026-10-30T12:26:20Z'
-  url: 'https://github.com/jabberwockyfool/FSRPS2-FR/releases/tag/V1.0'
+  url: 'https://github.com/vigrousity/FSRPS2-FR/releases/tag/V1.0'
 activity:
   lastChecked: '2026-10-30T16:14:43.736Z'
-  lastSynchronized: '2026-12-02T10:54:15.213Z'
+  lastSynchronized: '2026-12-24T10:24:31.421Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fa77a2481ab2944263bb46aedbcb7f6f1fe1e39089ea5abb366dc298d55d4c7f"
-    releasesEtag: W/"f24f26dd881a8e4b0f3038330c0eaf1189743f0cd3a2cc50df13a6235628c7a9"
+    repoEtag: W/"f45f7fc5d01e1998407bb69e858db6776fdf94b3cbb4e3fea3e9fb818e173e9a"
+    releasesEtag: W/"a9c27062f022b9c63354d388e542f6e2046ac6a6dccfda27003a175a393863b9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

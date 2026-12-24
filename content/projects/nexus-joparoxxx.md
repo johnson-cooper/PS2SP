@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T14:00:38Z'
+  lastCommit: '2026-12-20T13:08:43Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T18:51:25.760Z'
+  lastSynchronized: '2026-12-24T10:25:15.144Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"20156ad6ee51613284ae5ea46b8182d122f338a0440df6812be0cfe6dbe0ad89"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: sashkinbro/EmuCoreX
   source: sashkinbro/EmuCoreX
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

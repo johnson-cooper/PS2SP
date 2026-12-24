@@ -15,24 +15,27 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: Nicolasalucin/saint-seiya-sanctuary-recomp
+  repository: Nicolasalucin/saint-seiya-sanctuary-decomp
   repositoryId: '1482313342'
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-08T23:17:39Z'
+  lastCommit: '2026-12-15T05:38:31Z'
 latestRelease:
-  tag: v0.6.0
-  name: v0.6.0 (preliminar)
-  publishedAt: '2026-12-08T21:11:27Z'
+  tag: v0.8.1
+  name: v0.8.1
+  publishedAt: '2026-12-15T05:38:45Z'
   url: >-
-    https://github.com/Nicolasalucin/saint-seiya-sanctuary-recomp/releases/tag/v0.6.0
+    https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp/releases/tag/v0.8.1
 activity:
-  lastSynchronized: '2026-12-09T06:10:07.582Z'
+  lastSynchronized: '2026-12-24T10:26:48.482Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"795d0b5c2234914c3b8771794913fce375af63a2bcbd2967d429dab23647d6f5"
+    releasesEtag: W/"1754101e0e051ee3eb1fdb0ab3c1e58406f2b22af08f7c65053f74c95ff22e4d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

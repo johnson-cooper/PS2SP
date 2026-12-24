@@ -19,7 +19,7 @@ source:
   repositoryId: '1443541430'
   url: 'https://github.com/everfeel/rayman-revolution-decomp'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 5
   forks: 0
@@ -31,12 +31,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-11-03T00:02:44.895Z'
-  lastSynchronized: '2026-12-02T10:56:54.461Z'
+  lastSynchronized: '2026-12-24T10:26:42.249Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"669b552fe63a802233a6524ca25c1846ad6e8b2c74b998dc1b5403e34cc277a4"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"b0dcab5dab0c4068fb669c39f93de13364ac30a9d93da66915cfce93a51bad39"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

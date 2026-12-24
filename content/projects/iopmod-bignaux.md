@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2022-03-28T15:12:44Z'
   url: 'https://github.com/bignaux/iopmod/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-08T08:36:21.177Z'
+  lastSynchronized: '2026-12-24T10:24:51.253Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"dd6dfed2fcfea8bb76557e30cdda1578d900a725571ce1d4ea92d177884e571e"
+    releasesEtag: W/"6bfe795e9c3fcec5ba38c5f45959eda3f3fba042e5f98aa735cc39c84971c4b2"
 discovery:
   method: 'fork-network:frno7/iopmod'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: frno7/iopmod
   source: frno7/iopmod
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

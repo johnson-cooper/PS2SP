@@ -11,7 +11,7 @@ tags:
   - fork
 features: []
 authors: []
-license: null
+license: Unlicense
 homepage: null
 source:
   provider: github
@@ -20,10 +20,10 @@ source:
   url: 'https://github.com/interkosmos/Fortran-code-on-GitHub'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-24T09:21:40Z'
 latestRelease:
   tag: null
   name: null
@@ -31,8 +31,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-08T20:52:51.158Z'
+  lastSynchronized: '2026-12-24T10:24:31.977Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2b537ed96c4f13ffa5d2f80cfda056df128519d094db4dfb80daee81c272113f"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75
@@ -48,5 +52,4 @@ relationships:
   forkOf: Beliavsky/Fortran-code-on-GitHub
   source: Beliavsky/Fortran-code-on-GitHub
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -21,8 +21,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 23
-  forks: 0
+  stars: 25
+  forks: 1
   lastCommit: '2026-10-30T17:40:59Z'
 latestRelease:
   tag: v1.0.0
@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/TekRantGaming/cartoon-network-racing-recompiled/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-02T10:53:59.119Z'
+  lastSynchronized: '2026-12-24T10:24:14.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e931b099f6ccf1ee8f16c8df8f60b57975e7536eb0df79f06a152833fc7f458f"
-    releasesEtag: W/"6dc1f8f0980d5f689b75e1dcf106e244176cea2840225be3d44737ac53d77e97"
+    repoEtag: W/"af179eeefea4f3f1f8874be87a0472ebe4980ffe04fd33ab115a5b62e730b221"
+    releasesEtag: W/"8808dbee7b9bef46ab39b8f592d2bc916fcf8269f0c19b156d25823853f4c9a7"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

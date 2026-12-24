@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: AGPL-3.0
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/arielxflores/DBZ-Infinite-World-Vita'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 17
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-05T06:54:12Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.1
+  name: '1.1'
+  publishedAt: '2026-12-05T06:54:12Z'
+  url: 'https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-04T11:17:25.694Z'
+  lastSynchronized: '2026-12-24T10:24:20.365Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"83aa14410ef289c7ad34ddf1318ed1ca6b47c93f8d16d3aee7a44b369562cfc8"
+    releasesEtag: W/"2169e26ea774999f4e8b5348bf85425ff7ee103523a4b75a0a0fdaf4910ddcce"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

@@ -22,16 +22,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T04:46:16Z'
+  lastCommit: '2026-12-19T20:31:46Z'
 latestRelease:
   tag: preview-cba18d0
   name: Stim Link - Vista previa cba18d0
   publishedAt: '2026-12-19T04:46:16Z'
   url: 'https://github.com/AnonymoDGH/stim-link/releases/tag/preview-cba18d0'
 activity:
-  lastSynchronized: '2026-12-19T08:36:54.264Z'
+  lastSynchronized: '2026-12-24T10:26:59.128Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"892f69baae087620a29d83bcc55d118f419eb503aa9bcaef6f3869e8378e87f9"
+    releasesEtag: W/"62c2ca2a010aed0e8a57257a56930779574d19868ad54fc88405d7f74ea2d523"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

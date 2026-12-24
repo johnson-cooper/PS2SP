@@ -23,7 +23,7 @@ source:
   repository: ooPo/ps2toolchain
   repositoryId: '285467160'
 repository:
-  archived: false
+  archived: true
   defaultBranch: master
   stars: 1
   forks: 0
@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T10:56:47.488Z'
+  lastSynchronized: '2026-12-24T10:26:35.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ed8f32db2c1cd54ff7111a1b719d9c9234bf42ba3cf9be1a3482e2aaaf038bab"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"b45604909f4bac069afa52c7bc1221e52ad200df506a942ca838c38dcc831e2d"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:ps2dev/ps2toolchain'
   confidence: 95

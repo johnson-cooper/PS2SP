@@ -18,9 +18,9 @@ source:
 repository:
   archived: false
   defaultBranch: stereoscopy
-  stars: 27
-  forks: 3
-  lastCommit: '2026-12-01T05:38:47Z'
+  stars: 31
+  forks: 4
+  lastCommit: '2026-12-22T01:23:11Z'
 latestRelease:
   tag: v2.8.2-stereoscopic
   name: v2.8.2-stereoscopic
@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/tag/v2.8.2-stereoscopic
 activity:
-  lastSynchronized: '2026-12-02T10:55:48.132Z'
+  lastSynchronized: '2026-12-24T10:25:48.390Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"185c336f7b5751745a7c2b25fa32b2bb0a77e9cf54b63de108cb3350156b4386"
-    releasesEtag: W/"15583536d480501415282ea9eb18e37b700688b1efa0b2a9e8e42f29f0ed6987"
+    repoEtag: W/"483cd0222cfafce5a30af5fb0f2c0a0dab0d9eebf6c54e271b2072634ed6598b"
+    releasesEtag: W/"020b989993d725fc086371d5916e2f88b87457013e5ac72097a8ecf9b66271cd"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

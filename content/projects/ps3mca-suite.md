@@ -13,7 +13,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/3xHelix/ps3mca-suite'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 4
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-15T22:48:53Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.9.3
+  name: PS3MCA Suite 0.9.3
+  publishedAt: '2026-12-15T22:48:53Z'
+  url: 'https://github.com/3xHelix/ps3mca-suite/releases/tag/v0.9.3'
 activity:
   lastChecked: '2026-12-02T22:03:09.053Z'
+  lastSynchronized: '2026-12-24T10:26:36.602Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5a2ccbf839d0e1b7fdb337cb7a0a9b4751d3b850d9e15660360b26efc8d28fae"
+    releasesEtag: W/"6104784a59034dcc3d522110556a714a9e5466aec830771b3881b227698eb7b0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

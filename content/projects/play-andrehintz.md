@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T18:16:32.202Z'
+  lastSynchronized: '2026-12-24T10:25:51.977Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3c4f04df1177e5892d1911d054d108b9a9085f10e1922af2587b67df974dfa97"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:libretro-mirrors/Play-'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: libretro-mirrors/Play-
   source: jpd002/Play-
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

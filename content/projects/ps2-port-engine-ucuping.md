@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T10:56:15.852Z'
+  lastSynchronized: '2026-12-24T10:26:11.342Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f9b8afe6d00fbd3039f70333619ca351cef78dae90c4e4f99a8fdeb7f808fd7"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"030e8323964cc10d56bd6b8f4c1efa8ece063f3eb4aee7393e72ce7e3b6d1d2a"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:danielgomesvieira2000/ps2-port-engine'
   confidence: 100

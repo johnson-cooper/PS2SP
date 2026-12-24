@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T10:56:22.091Z'
+  lastSynchronized: '2026-12-24T10:26:15.429Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd788b2703029ae857220b23d180cd588826046eaeaa78dfcf5f28671c36c41e"
-    releasesEtag: '"773d7c4350eb33776489588ae51ba1248f026c37687ca336c3d887075246d43d"'
+    repoEtag: W/"e2178c15552c6f6c7047a986119407e27ca39278460035dc7836afb461cf0886"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:royilkom-alt/PS2Apple'
   confidence: 100

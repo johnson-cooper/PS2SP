@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/xRiseless/Half-Life-PSP'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-24T08:53:47Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.1
+  name: Half-Life for PSP — Sleep and Resume Fix
+  publishedAt: '2026-12-24T08:53:47Z'
+  url: 'https://github.com/xRiseless/Half-Life-PSP/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-12-23T23:32:11.071Z'
+  lastSynchronized: '2026-12-24T10:24:47.615Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"333f3a31e7a6384a5df638a9d46ca93ea9736fd7a3384d09c9c61812b0afd934"
+    releasesEtag: W/"57d62bba1b4127a5c7277d0dac64fb0343b7f3297dd7b7e2abd0e7ab86f53938"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

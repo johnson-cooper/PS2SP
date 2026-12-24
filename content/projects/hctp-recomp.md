@@ -23,8 +23,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 75
-  forks: 2
+  stars: 86
+  forks: 3
   lastCommit: '2026-11-25T04:14:31Z'
 latestRelease:
   tag: v0.3.7
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/BigDaddyJRich/hctp-recomp/releases/tag/v0.3.7'
 activity:
   lastChecked: '2026-11-04T22:12:45.517Z'
-  lastSynchronized: '2026-12-02T10:54:33.193Z'
+  lastSynchronized: '2026-12-24T10:24:48.194Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8720340e9544f35c102a8179a45db69c8bfcd24b7e2af636e340ff7dab21601"
-    releasesEtag: W/"67d78a71cd8abbf8d25e18aab9acebe283f53a8b9318767d4d9bbce7cbcaddc8"
+    repoEtag: W/"c7f649a6936909fe04b920987ea06067be1f7487276182e9b4c0468e496a1339"
+    releasesEtag: W/"45f1149aeb84d75362dffa10a6b5be1519c4ccf34ade31ee2d768344bd401a9b"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

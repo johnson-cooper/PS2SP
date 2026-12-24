@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-05T02:40:27.130Z'
+  lastSynchronized: '2026-12-24T10:26:52.428Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"28222a235a1a18e22c580889c7ee7ce6519ad0c52323458a04861fff072050fa"
+    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
 discovery:
   method: 'fork-network:robvagin/shar-psp-engine'
   confidence: 95
@@ -50,5 +53,4 @@ relationships:
   forkOf: robvagin/shar-psp-engine
   source: robvagin/shar-psp-engine
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
