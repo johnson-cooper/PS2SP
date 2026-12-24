@@ -1,0 +1,16 @@
+{
+  "repository": "PipeKnight/battle-gear-3",
+  "repositoryId": "1509758884",
+  "url": "https://github.com/PipeKnight/battle-gear-3",
+  "description": "Battle Gear 3: static recompilation. Early development, no release yet. Translated locally from your own PlayStation 2 disc image using ps2-native-recomp.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-24T17:56:33.565Z",
+  "checkedAt": "2026-12-24T17:56:33.565Z"
+}

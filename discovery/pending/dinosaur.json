@@ -1,0 +1,16 @@
+{
+  "repository": "markfullalove/DINosaur",
+  "repositoryId": "1510126396",
+  "url": "https://github.com/markfullalove/DINosaur",
+  "description": "Use a vintage AT or PS/2 keyboard over USB with an ESP32-S3",
+  "score": 80,
+  "evidence": [
+    "ps2-homebrew topic",
+    "PS2-specific topic"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-24T17:56:33.565Z",
+  "checkedAt": "2026-12-24T17:56:33.565Z"
+}

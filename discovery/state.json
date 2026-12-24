@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-24T10:57:03.582Z"
+        "lastScannedAt": "2026-12-24T17:56:33.565Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-24T10:57:03.582Z",
-    "finishedAt": "2026-12-24T10:59:05.908Z",
+    "startedAt": "2026-12-24T17:56:33.565Z",
+    "finishedAt": "2026-12-24T17:58:36.761Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 12,
-    "queued": 8,
-    "ignored": 130,
+    "published": 6,
+    "queued": 11,
+    "ignored": 126,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9252,7 +9252,20 @@
       "ninaanacarolinabotelho123-lab/minecraft-",
       "dahsidiabdallah/pctx",
       "absolutexyzero/ps2-port-engine",
-      "matheusfreitas490/resident-evil-4-ps2-decomp"
+      "matheusfreitas490/resident-evil-4-ps2-decomp",
+      "daiuno/armsx2",
+      "daveleone/eternal-ring-recomp",
+      "shadwolf-labs/evabatorchestra-ps2-en",
+      "shadwolf-labs/evagfsteelse-ps2-en",
+      "lemiur/go-go-golf-japan-decomp",
+      "shadwolf-labs/gundam-one-year-war-ps2-en",
+      "potatorecomp/motogp08-ps2recomp",
+      "galvarinodev/nightshade-hibana-vita",
+      "szjagosz/omarchy-ps2-midnight-theme",
+      "null-ref-exc/pcsx2-mcp",
+      "geoffwoollams/ps2-pogue",
+      "linkinito/rac1-decomp",
+      "shadwolf-labs/zgundam-vs-ps2-en"
     ]
   }
 }

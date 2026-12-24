@@ -1,0 +1,16 @@
+{
+  "repository": "khalilxmodz-stack/PCSX360",
+  "repositoryId": "1510363166",
+  "url": "https://github.com/khalilxmodz-stack/PCSX360",
+  "description": "PlayStation 2 Emulator for Xbox 360",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-24T17:56:33.565Z",
+  "checkedAt": "2026-12-24T17:56:33.565Z"
+}
