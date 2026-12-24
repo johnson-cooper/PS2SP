@@ -22688,6 +22688,21 @@
         ]
       },
       {
+        "name": "benwithjamin/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "benwithjamin/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "Bernard2806/Simple-Media-System@master — iop",
         "url": "https://github.com/Bernard2806/Simple-Media-System/tree/master/iop",
         "keywords": [
@@ -24470,6 +24485,36 @@
           "BorisVanin/libsmb2",
           "test",
           "examples"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "site/tools"
         ]
       },
       {

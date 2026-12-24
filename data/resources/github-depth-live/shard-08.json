@@ -1148,6 +1148,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: version-bump-0.10.7",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs — branch: ssaa-textures",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/ssaa-textures",
         "keywords": [
@@ -25713,6 +25726,36 @@
           "3rdparty/vulkan-headers",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "site"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/app/static/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/app/static/demo"
         ]
       },
       {

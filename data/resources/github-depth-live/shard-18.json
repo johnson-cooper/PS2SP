@@ -15561,6 +15561,21 @@
         ]
       },
       {
+        "name": "aisloppytoppy/decomp.wtf@main — plugins",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
         "name": "AITUS95/pcsx2-reliquary@fix/marvel-nemesis-communication-boundaries — 3rdparty/d3d12memalloc",
         "url": "https://github.com/AITUS95/pcsx2-reliquary/tree/fix/marvel-nemesis-communication-boundaries/3rdparty/d3d12memalloc",
         "keywords": [
@@ -23129,6 +23144,21 @@
         ]
       },
       {
+        "name": "benwithjamin/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "benwithjamin/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "bignaux/hdl-dump@0.8.x — svr/ee",
         "url": "https://github.com/bignaux/hdl-dump/tree/0.8.x/svr/ee",
         "keywords": [
@@ -24962,6 +24992,51 @@
           "bozothegeek/ps2",
           "libretroization",
           "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — src/decompnet/app/static/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — projects/demo-fork/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "projects/demo-fork/tools"
         ]
       },
       {

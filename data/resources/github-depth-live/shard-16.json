@@ -24722,6 +24722,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@main — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — projects/demo-fork/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@clut-forwarding — dump",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/clut-forwarding/dump",
         "keywords": [

@@ -1044,6 +1044,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: main",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "BRAGme/pcsx2-rtx-remix — branch: 2.4.x",
         "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/2.4.x",
         "keywords": [
@@ -24360,6 +24373,21 @@
         ]
       },
       {
+        "name": "benwithjamin/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "benwithjamin/decomp.wtf",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "bigianb/quake2-for-ps2@master — src/game",
         "url": "https://github.com/bigianb/quake2-for-ps2/tree/master/src/game",
         "keywords": [
@@ -26022,6 +26050,36 @@
           "bozothegeek/ps2",
           "libretroization",
           "common"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "plugins"
         ]
       },
       {

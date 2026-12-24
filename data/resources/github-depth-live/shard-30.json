@@ -1018,6 +1018,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: methodology-guides-lemiur",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur"
+        ]
+      },
+      {
         "name": "brad0/libsmb2 — branch: master",
         "url": "https://github.com/brad0/libsmb2/tree/master",
         "keywords": [
@@ -25420,6 +25433,21 @@
           "bozothegeek/ps2",
           "libretroization",
           "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "site/tools"
         ]
       },
       {

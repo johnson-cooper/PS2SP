@@ -25016,6 +25016,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — docker",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "docker"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@hier-binning — sandbox",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/hier-binning/sandbox",
         "keywords": [

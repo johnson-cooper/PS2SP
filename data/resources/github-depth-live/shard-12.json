@@ -7531,6 +7531,32 @@
         ]
       },
       {
+        "name": "ps2homebrew/PS2Ident — branch: add-license",
+        "url": "https://github.com/ps2homebrew/PS2Ident/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/PS2Ident",
+          "add-license"
+        ]
+      },
+      {
+        "name": "ps2homebrew/sioshell — branch: add-license",
+        "url": "https://github.com/ps2homebrew/sioshell/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/sioshell",
+          "add-license"
+        ]
+      },
+      {
         "name": "psp2dev/ps2toolchain-dvp — branch: main",
         "url": "https://github.com/psp2dev/ps2toolchain-dvp/tree/main",
         "keywords": [
@@ -24883,6 +24909,21 @@
           "BorisVanin/libsmb2",
           "fix/remove-smpq-amiga",
           "tests"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

@@ -927,6 +927,19 @@
         ]
       },
       {
+        "name": "benwithjamin/decomp.wtf — branch: main",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "benwithjamin/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "BigQ517/libsmb2 — branch: sp2",
         "url": "https://github.com/BigQ517/libsmb2/tree/sp2",
         "keywords": [
@@ -15411,6 +15424,21 @@
           "thirdparty/cxxopts",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {

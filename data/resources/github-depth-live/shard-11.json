@@ -25906,6 +25906,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@main — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "site"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "plugins"
+        ]
+      },
+      {
         "name": "Br4k2n/TyraTCPIP-implementation@master — engine/src/loaders",
         "url": "https://github.com/Br4k2n/TyraTCPIP-implementation/tree/master/engine/src/loaders",
         "keywords": [

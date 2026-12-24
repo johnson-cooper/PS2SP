@@ -24938,6 +24938,51 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "site"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@vram-copy-rewrite — sandbox",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/vram-copy-rewrite/sandbox",
         "keywords": [

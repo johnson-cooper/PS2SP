@@ -25258,6 +25258,21 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — projects/demo-fork",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@aa1-rewrite — gs",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/aa1-rewrite/gs",
         "keywords": [

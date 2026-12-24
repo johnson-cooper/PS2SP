@@ -24403,6 +24403,21 @@
         ]
       },
       {
+        "name": "benwithjamin/decomp.wtf@main — plugins",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "benwithjamin/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
         "name": "Bernard2806/Simple-Media-System@master — utils/Loader",
         "url": "https://github.com/Bernard2806/Simple-Media-System/tree/master/utils/Loader",
         "keywords": [
@@ -26110,6 +26125,21 @@
           "BorisVanin/libsmb2",
           "usmb2",
           "examples"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
@@ -109861,6 +109891,21 @@
           "ps2homebrew/PMAP",
           "copilot/fix-init-skew-failure",
           "PMAP-unix"
+        ]
+      },
+      {
+        "name": "ps2homebrew/PS2Ident@add-license — usbhdfsdfsv",
+        "url": "https://github.com/ps2homebrew/PS2Ident/tree/add-license/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/PS2Ident",
+          "add-license",
+          "usbhdfsdfsv"
         ]
       },
       {

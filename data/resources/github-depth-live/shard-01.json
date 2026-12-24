@@ -329,6 +329,19 @@
         ]
       },
       {
+        "name": "aisloppytoppy/decomp.wtf — branch: main",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "aisloppytoppy/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "AKuHAK/binutils-gdb — branch: binutils-2_27-branch",
         "url": "https://github.com/AKuHAK/binutils-gdb/tree/binutils-2_27-branch",
         "keywords": [
@@ -25331,6 +25344,36 @@
           "BorisVanin/libsmb2",
           "yaml",
           "lib"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "plugins"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — docker",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "docker"
         ]
       },
       {

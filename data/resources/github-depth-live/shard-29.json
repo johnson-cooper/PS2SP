@@ -8155,6 +8155,19 @@
         ]
       },
       {
+        "name": "ps2homebrew/quake1_ps2 — branch: add-license",
+        "url": "https://github.com/ps2homebrew/quake1_ps2/tree/add-license",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2homebrew/quake1_ps2",
+          "add-license"
+        ]
+      },
+      {
         "name": "ps2homebrew/sioshell — branch: master",
         "url": "https://github.com/ps2homebrew/sioshell/tree/master",
         "keywords": [
@@ -23001,6 +23014,21 @@
           "BenV/tyra",
           "remove-image-size-restrictions",
           "tutorials/03-minecraft"
+        ]
+      },
+      {
+        "name": "benwithjamin/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "benwithjamin/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {

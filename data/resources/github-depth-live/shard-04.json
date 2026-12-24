@@ -1044,6 +1044,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: wt/t_414f00e1",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1"
+        ]
+      },
+      {
         "name": "BRAGme/pcsx2-rtx-remix — branch: gs_rt_ds_combined_blit",
         "url": "https://github.com/BRAGme/pcsx2-rtx-remix/tree/gs_rt_ds_combined_blit",
         "keywords": [
@@ -24773,6 +24786,21 @@
           "BorkTecno/sd2psXtd.github.io",
           "main",
           "memcard_browser"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — docker",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "docker"
         ]
       },
       {

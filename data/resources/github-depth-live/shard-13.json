@@ -16197,6 +16197,51 @@
         ]
       },
       {
+        "name": "aisloppytoppy/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — site/tools",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "AITUS95/pcsx2-reliquary@fix/gs-zero-stride-floor-aliasing — 3rdparty/des",
         "url": "https://github.com/AITUS95/pcsx2-reliquary/tree/fix/gs-zero-stride-floor-aliasing/3rdparty/des",
         "keywords": [
@@ -25969,6 +26014,36 @@
           "Boobuh/PSBBN-Definitive-Project",
           "PSBBN-Definitive-Project-v4.2",
           "games/APPS"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — docker",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "docker"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — src/decompnet/app",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "src/decompnet/app"
         ]
       },
       {

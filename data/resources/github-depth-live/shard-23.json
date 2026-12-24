@@ -25786,6 +25786,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/app",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "Br4k2n/TyraTCPIP-implementation@master — tutorials/09-manual-mode",
         "url": "https://github.com/Br4k2n/TyraTCPIP-implementation/tree/master/tutorials/09-manual-mode",
         "keywords": [
