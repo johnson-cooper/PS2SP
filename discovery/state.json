@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-25T11:06:53.475Z"
+        "lastScannedAt": "2026-12-25T17:56:47.457Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-25T11:06:53.475Z",
-    "finishedAt": "2026-12-25T11:08:54.941Z",
+    "startedAt": "2026-12-25T17:56:47.457Z",
+    "finishedAt": "2026-12-25T17:58:27.623Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 9,
-    "queued": 9,
-    "ignored": 133,
+    "published": 13,
+    "queued": 4,
+    "ignored": 132,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9299,7 +9299,17 @@
       "suddenlythis/inaka-kurashi-ps2-english",
       "buiibuii1/super-dragon-ball-z-recompile",
       "jadekitten/the-fear-english",
-      "buiibuii1/ultimate-ninja-3-recompile"
+      "buiibuii1/ultimate-ninja-3-recompile",
+      "getchuman/ae2-decomp",
+      "no-thanks-bro/god-hand-decomp",
+      "ihernux/god-of-war-1-ps2-turkce-yama",
+      "no-thanks-bro/god-of-war-decomp",
+      "frioux/grandia2-decomp",
+      "farz0/gta-sa-ps2-recompiled",
+      "skyriekyuo/home-console-sunset-aqua-suite",
+      "etr6315-88/pcsx2",
+      "fifthfox/scummvm-ps2-plus",
+      "metalmouse2022-dev/splintercell-ps2-1-4-chn-localization"
     ]
   }
 }
