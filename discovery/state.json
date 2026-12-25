@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-24T23:16:00.121Z"
+        "lastScannedAt": "2026-12-25T03:23:36.924Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-24T23:16:00.121Z",
-    "finishedAt": "2026-12-24T23:18:02.141Z",
+    "startedAt": "2026-12-25T03:23:36.924Z",
+    "finishedAt": "2026-12-25T03:25:32.088Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 14,
-    "queued": 4,
-    "ignored": 130,
+    "published": 7,
+    "queued": 2,
+    "ignored": 136,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9276,7 +9276,21 @@
       "kingaz0/ps2-y2k-theme",
       "goodshepherd23/starocean3-recomp",
       "senoka/sw1-complete-edition",
-      "ddthor13/gta-sa-o3ds"
+      "ddthor13/gta-sa-o3ds",
+      "xaskasdf/atv2-decomp",
+      "clozapine07/full-metal-alchemist-3-recomp",
+      "danielnuld/melee-ps2",
+      "fatbalddad/nuld",
+      "anwortho/opticraft-ps2-usb",
+      "certainlyjay-dot/parappa2",
+      "fatihmerta/ps2-launcher-aero",
+      "usa-reddragon/relift",
+      "fatbalddad/riptopl",
+      "muorosaaa/sugar-sugar-rune-ps2-en-patch",
+      "lemiur/super-bust-a-move-europe-decomp",
+      "lemiur/super-bust-a-move-usa-decomp",
+      "lemiur/super-puzzle-bobble-korea-decomp",
+      "classiphil/trackcard-ps2"
     ]
   }
 }
