@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2dev — branch: master",
+        "url": "https://github.com/1247847495/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "362053534/Fceumm-PS2 — branch: test_new_gcc_errors",
         "url": "https://github.com/362053534/Fceumm-PS2/tree/test_new_gcc_errors",
         "keywords": [
@@ -10767,6 +10780,36 @@
           "1247847495/PS2-Launcher",
           "main",
           "labs/smblab"
+        ]
+      },
+      {
+        "name": "1247847495/ps2gl@master — examples/logo",
+        "url": "https://github.com/1247847495/ps2gl/tree/master/examples/logo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2gl",
+          "master",
+          "examples/logo"
+        ]
+      },
+      {
+        "name": "1247847495/PS2HDDTester@master — hddtester",
+        "url": "https://github.com/1247847495/PS2HDDTester/tree/master/hddtester",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/PS2HDDTester",
+          "master",
+          "hddtester"
         ]
       },
       {
@@ -110530,6 +110573,158 @@
         ]
       },
       {
+        "name": "ps2max32/neutrino@callback-fixes — iop/spu2init",
+        "url": "https://github.com/ps2max32/neutrino/tree/callback-fixes/iop/spu2init",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "callback-fixes",
+          "iop/spu2init"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@callback-fixes — lab/ee/cdbreak",
+        "url": "https://github.com/ps2max32/neutrino/tree/callback-fixes/lab/ee/cdbreak",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "callback-fixes",
+          "lab/ee/cdbreak"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-cb-serial — lab/iop",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-cb-serial/lab/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-cb-serial",
+          "lab/iop"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-cb-timer — ee/ee_core",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-cb-timer/ee/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-cb-timer",
+          "ee/ee_core"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — ee/packer",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/ee/packer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "ee/packer"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — iop/cdvdman_esr2",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/iop/cdvdman_esr2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "iop/cdvdman_esr2"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — iop/nfs/unfs4",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/iop/nfs/unfs4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "iop/nfs/unfs4",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — iop/smb",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/iop/smb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "iop/smb"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-seek — iop/memcheck",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-seek/iop/memcheck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-seek",
+          "iop/memcheck"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-seek — iop/patch_membo",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-seek/iop/patch_membo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-seek",
+          "iop/patch_membo"
+        ]
+      },
+      {
         "name": "ps2max32/neutrino@ci — iop/gapfill",
         "url": "https://github.com/ps2max32/neutrino/tree/ci/iop/gapfill",
         "keywords": [
@@ -110542,6 +110737,111 @@
           "ps2max32/neutrino",
           "ci",
           "iop/gapfill"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@compat-212 — lab/iop",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-212/lab/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "compat-212",
+          "lab/iop"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@compat-fixes — iop/ministack",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-fixes/iop/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "compat-fixes",
+          "iop/ministack"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@driver-options — iop/udpfs",
+        "url": "https://github.com/ps2max32/neutrino/tree/driver-options/iop/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "driver-options",
+          "iop/udpfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@esr-bios-disktype — iop/imgdrv",
+        "url": "https://github.com/ps2max32/neutrino/tree/esr-bios-disktype/iop/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "esr-bios-disktype",
+          "iop/imgdrv"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@fakemod-terminate-args — iop/udpfs",
+        "url": "https://github.com/ps2max32/neutrino/tree/fakemod-terminate-args/iop/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "fakemod-terminate-args",
+          "iop/udpfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@fakemod-terminate-args — lab",
+        "url": "https://github.com/ps2max32/neutrino/tree/fakemod-terminate-args/lab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "fakemod-terminate-args",
+          "lab"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@launcher-state — iop/imgdrv",
+        "url": "https://github.com/ps2max32/neutrino/tree/launcher-state/iop/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "launcher-state",
+          "iop/imgdrv"
         ]
       },
       {
@@ -110587,6 +110887,143 @@
           "ps2max32/neutrino",
           "master",
           "iop/hdlfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@master — iop/mmce/mmceman",
+        "url": "https://github.com/ps2max32/neutrino/tree/master/iop/mmce/mmceman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "master",
+          "iop/mmce/mmceman",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@master — lab/ee/spustate",
+        "url": "https://github.com/ps2max32/neutrino/tree/master/lab/ee/spustate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "master",
+          "lab/ee/spustate"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@net-recovery — iop/mc_emu",
+        "url": "https://github.com/ps2max32/neutrino/tree/net-recovery/iop/mc_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "net-recovery",
+          "iop/mc_emu"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@net-recovery — iop/mmce",
+        "url": "https://github.com/ps2max32/neutrino/tree/net-recovery/iop/mmce",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "net-recovery",
+          "iop/mmce"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@power-button — iop/nfs",
+        "url": "https://github.com/ps2max32/neutrino/tree/power-button/iop/nfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "power-button",
+          "iop/nfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@power-button — iop/smap",
+        "url": "https://github.com/ps2max32/neutrino/tree/power-button/iop/smap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "power-button",
+          "iop/smap"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@uya-iop-alloc — iop/cdvdman_emu",
+        "url": "https://github.com/ps2max32/neutrino/tree/uya-iop-alloc/iop/cdvdman_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "uya-iop-alloc",
+          "iop/cdvdman_emu"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@uya-iop-alloc — lab/iop/memmap",
+        "url": "https://github.com/ps2max32/neutrino/tree/uya-iop-alloc/lab/iop/memmap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "uya-iop-alloc",
+          "lab/iop/memmap"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@uya-jp-kr — iop/ministack",
+        "url": "https://github.com/ps2max32/neutrino/tree/uya-jp-kr/iop/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "uya-jp-kr",
+          "iop/ministack"
         ]
       },
       {
