@@ -680,6 +680,19 @@
         ]
       },
       {
+        "name": "atlasbez-dot/rac2-gc-decomp — branch: codex/rc2-decomp-contributions",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-decomp-contributions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-decomp-contributions"
+        ]
+      },
+      {
         "name": "Auglyn/pcsx2 — branch: dependabot/github_actions/ci-deps-9e7c201158",
         "url": "https://github.com/Auglyn/pcsx2/tree/dependabot/github_actions/ci-deps-9e7c201158",
         "keywords": [
@@ -859,6 +872,19 @@
           "repository",
           "bloppers/sly1",
           "phasemem"
+        ]
+      },
+      {
+        "name": "Bluebull7/ps2dev — branch: master",
+        "url": "https://github.com/Bluebull7/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Bluebull7/ps2dev",
+          "master"
         ]
       },
       {
@@ -1080,6 +1106,19 @@
           "repository",
           "changsongyang/retronas",
           "main"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc — branch: more_warnings",
+        "url": "https://github.com/chaoticgd/ccc/tree/more_warnings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "chaoticgd/ccc",
+          "more_warnings"
         ]
       },
       {
@@ -14855,6 +14894,21 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — 3rdparty/glad",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@endianness-tests — cmake/Modules",
         "url": "https://github.com/adamwilt/libsmb2/tree/endianness-tests/cmake/Modules",
         "keywords": [
@@ -18570,6 +18624,21 @@
         ]
       },
       {
+        "name": "AmeerArsala/decomp.wtf@main — site/tools",
+        "url": "https://github.com/AmeerArsala/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AmeerArsala/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
         "name": "andercard0/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/andercard0/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [
@@ -21584,6 +21653,171 @@
           "atila1223/Open-PS2-Loader",
           "master",
           "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-private-adapt-20261020 — symbol_addrs",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-private-adapt-20261020/symbol_addrs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-private-adapt-20261020",
+          "symbol_addrs"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-0675708204cd — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-0675708204cd/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-0675708204cd",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-375b90d996db — nonmatching/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-375b90d996db/nonmatching/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-375b90d996db",
+          "nonmatching/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-5f34db52749b — src/us2/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-5f34db52749b/src/us2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-5f34db52749b",
+          "src/us2/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-aab3269813b1 — tools/compiler/sdk",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-aab3269813b1/tools/compiler/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-aab3269813b1",
+          "tools/compiler/sdk"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-d43c3b99b984 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-d43c3b99b984/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-d43c3b99b984",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-d43c3b99b984 — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-d43c3b99b984/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-d43c3b99b984",
+          "tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-f1a49fabe9b2 — src/pal/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2/src/pal/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2",
+          "src/pal/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-f1a49fabe9b2 — symbol_addrs",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2/symbol_addrs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2",
+          "symbol_addrs"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261028 — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261028/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261028",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261020 — nonmatching",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261020/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261020",
+          "nonmatching"
         ]
       },
       {
@@ -26927,6 +27161,51 @@
           "casrielasriel/Butterscotch",
           "audiofix",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "catsandsoup/eod-recomp@main — docs/mockups/polish",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/docs/mockups/polish",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "docs/mockups/polish"
+        ]
+      },
+      {
+        "name": "catsandsoup/eod-recomp@main — docs/mockups/workshop",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/docs/mockups/workshop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "docs/mockups/workshop"
+        ]
+      },
+      {
+        "name": "catsandsoup/eod-recomp@main — tools/native_kit",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/tools/native_kit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "tools/native_kit"
         ]
       },
       {

@@ -15233,6 +15233,21 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — 3rdparty/chdr/libchdr",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/chdr/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/chdr/libchdr"
+        ]
+      },
+      {
         "name": "acostadanilo23/xerabora-fix-lang@fix/translations-pt-br — client/tools",
         "url": "https://github.com/acostadanilo23/xerabora-fix-lang/tree/fix/translations-pt-br/client/tools",
         "keywords": [
@@ -22006,6 +22021,141 @@
         ]
       },
       {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-claude-20261020 — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-claude-20261020/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-claude-20261020",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-375b90d996db — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-375b90d996db/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-375b90d996db",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-d43c3b99b984 — src/pal/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-d43c3b99b984/src/pal/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-d43c3b99b984",
+          "src/pal/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-eb5786c389d6 — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-eb5786c389d6/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-eb5786c389d6",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261027 — ports/pal-functional/src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261027/ports/pal-functional/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261027",
+          "ports/pal-functional/src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261027 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261027/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261027",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261028-1711 — nonmatching/functional",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261028-1711/nonmatching/functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261028-1711",
+          "nonmatching/functional"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261028-1711 — ports/pal-functional",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261028-1711/ports/pal-functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261028-1711",
+          "ports/pal-functional"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@master — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/master/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "master",
+          "tools/compiler"
+        ]
+      },
+      {
         "name": "Atomicend2/tyra@187-docker-image-ps2sdk-update — engine",
         "url": "https://github.com/Atomicend2/tyra/tree/187-docker-image-ps2sdk-update/engine",
         "keywords": [
@@ -27589,6 +27739,21 @@
           "Cereal-Killa/Open-PS2-Loader",
           "master",
           "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc@dwarf_types — testdata",
+        "url": "https://github.com/chaoticgd/ccc/tree/dwarf_types/testdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chaoticgd/ccc",
+          "dwarf_types",
+          "testdata"
         ]
       },
       {

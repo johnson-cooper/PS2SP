@@ -927,6 +927,19 @@
         ]
       },
       {
+        "name": "atlasbez-dot/rac2-gc-decomp — branch: codex/rc2-sync-a655afb63823",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-a655afb63823",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-a655afb63823"
+        ]
+      },
+      {
         "name": "Atomicend2/tyra — branch: 144-cross-platform-with-x86-architecture",
         "url": "https://github.com/Atomicend2/tyra/tree/144-cross-platform-with-x86-architecture",
         "keywords": [
@@ -15427,6 +15440,21 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — pcsx2/Docs",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/pcsx2/Docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "pcsx2/Docs"
+        ]
+      },
+      {
         "name": "acklavidian/decomp_wots2@master — lib/sol/tools",
         "url": "https://github.com/acklavidian/decomp_wots2/tree/master/lib/sol/tools",
         "keywords": [
@@ -19018,6 +19046,21 @@
         ]
       },
       {
+        "name": "AmeerArsala/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/AmeerArsala/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AmeerArsala/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "amirsdream/HDL-Batch-installer@main — Database",
         "url": "https://github.com/amirsdream/HDL-Batch-installer/tree/main/Database",
         "keywords": [
@@ -22036,6 +22079,141 @@
           "atila1223/Open-PS2-Loader",
           "master",
           "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-private-adapt-20261020 — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-private-adapt-20261020/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-private-adapt-20261020",
+          "tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-20261019 — nonmatching",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-20261019/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-20261019",
+          "nonmatching"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-20261019 — ports/pal-functional",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-20261019/ports/pal-functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-20261019",
+          "ports/pal-functional"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-375b90d996db — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-375b90d996db/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-375b90d996db",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-a655afb63823 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-a655afb63823/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-a655afb63823",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-f1a49fabe9b2 — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2",
+          "tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261020 — tools/compiler/sdk",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261020/tools/compiler/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261020",
+          "tools/compiler/sdk"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261026 — nonmatching",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261026/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261026",
+          "nonmatching"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261026 — ports/pal-functional",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261026/ports/pal-functional",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261026",
+          "ports/pal-functional"
         ]
       },
       {
@@ -25928,6 +26106,21 @@
         ]
       },
       {
+        "name": "BrOrlandi/ps2-web-recomp@main — runtime/src/iop",
+        "url": "https://github.com/BrOrlandi/ps2-web-recomp/tree/main/runtime/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BrOrlandi/ps2-web-recomp",
+          "main",
+          "runtime/src/iop"
+        ]
+      },
+      {
         "name": "BrownNPC/MagicBetaClient@master — vendored/SDL_mixer/Xcode/iOS/SDL3.framework",
         "url": "https://github.com/BrownNPC/MagicBetaClient/tree/master/vendored/SDL_mixer/Xcode/iOS/SDL3.framework",
         "keywords": [
@@ -27543,6 +27736,21 @@
         ]
       },
       {
+        "name": "catsandsoup/eod-recomp@main — tools/world_editor/native",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/tools/world_editor/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "tools/world_editor/native"
+        ]
+      },
+      {
         "name": "catsandsoup/PS2Recomp@archive/2026-10-09-audio — ps2xStudio",
         "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-audio/ps2xStudio",
         "keywords": [
@@ -27870,6 +28078,21 @@
           "chadalvarez/libsmb2",
           "master",
           "lib"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc@more_warnings — thirdparty/getopt",
+        "url": "https://github.com/chaoticgd/ccc/tree/more_warnings/thirdparty/getopt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chaoticgd/ccc",
+          "more_warnings",
+          "thirdparty/getopt"
         ]
       },
       {

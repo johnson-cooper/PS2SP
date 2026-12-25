@@ -4,6 +4,19 @@
     "description": "Continuously refreshed branch index across every published GitHub PS2 project, including forks and forks-of-forks.",
     "links": [
       {
+        "name": "1247847495/ps2homebrew — branch: main",
+        "url": "https://github.com/1247847495/ps2homebrew/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2homebrew",
+          "main"
+        ]
+      },
+      {
         "name": "362053534/BDMAssault — branch: main",
         "url": "https://github.com/362053534/BDMAssault/tree/main",
         "keywords": [
@@ -641,6 +654,19 @@
         ]
       },
       {
+        "name": "AKuHAK/ps2dev — branch: v1.0",
+        "url": "https://github.com/AKuHAK/ps2dev/tree/v1.0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AKuHAK/ps2dev",
+          "v1.0"
+        ]
+      },
+      {
         "name": "AKuHAK/ps2dev_forwarder — branch: master",
         "url": "https://github.com/AKuHAK/ps2dev_forwarder/tree/master",
         "keywords": [
@@ -901,6 +927,32 @@
         ]
       },
       {
+        "name": "atlasbez-dot/rac2-gc-decomp — branch: codex/rc2-private-adapt-20261020",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-private-adapt-20261020",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-private-adapt-20261020"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp — branch: codex/rc2-sync-f1a49fabe9b2",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2"
+        ]
+      },
+      {
         "name": "Auglyn/pcsx2 — branch: flathub-oops",
         "url": "https://github.com/Auglyn/pcsx2/tree/flathub-oops",
         "keywords": [
@@ -937,6 +989,19 @@
           "repository",
           "AWBuchanan7/retronas",
           "main"
+        ]
+      },
+      {
+        "name": "axolotljose/ps2dev — branch: master",
+        "url": "https://github.com/axolotljose/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "axolotljose/ps2dev",
+          "master"
         ]
       },
       {
@@ -21873,6 +21938,21 @@
         ]
       },
       {
+        "name": "ashrid/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/ashrid/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ashrid/decomp.wtf",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "asmblur/ps2cdvd@main — isofs",
         "url": "https://github.com/asmblur/ps2cdvd/tree/main/isofs",
         "keywords": [
@@ -22200,6 +22280,216 @@
           "atila1223/Open-PS2-Loader",
           "master",
           "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-claude-20261020 — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-claude-20261020/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-claude-20261020",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-claude-20261020 — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-claude-20261020/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-claude-20261020",
+          "tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-private-adapt-20261020 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-private-adapt-20261020/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-private-adapt-20261020",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-96927f872c70 — nonmatching/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-96927f872c70/nonmatching/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-96927f872c70",
+          "nonmatching/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-96927f872c70 — src/pal/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-96927f872c70/src/pal/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-96927f872c70",
+          "src/pal/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-aab3269813b1 — ports/pal-functional/src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-aab3269813b1/ports/pal-functional/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-aab3269813b1",
+          "ports/pal-functional/src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-aab3269813b1 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-aab3269813b1/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-aab3269813b1",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-e2fd139376b2 — nonmatching/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-e2fd139376b2/nonmatching/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-e2fd139376b2",
+          "nonmatching/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-e2fd139376b2 — src/pal/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-e2fd139376b2/src/pal/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-e2fd139376b2",
+          "src/pal/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-eb5786c389d6 — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-eb5786c389d6/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-eb5786c389d6",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-eb5786c389d6 — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-eb5786c389d6/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-eb5786c389d6",
+          "tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-f1a49fabe9b2 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@master — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/master/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "master",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@master — tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "master",
+          "tools"
         ]
       },
       {
@@ -27595,6 +27885,21 @@
           "celiocasttro/OSDMenu",
           "main",
           "launcher/iop/udpfs/udpfs"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc@dwarf_types — thirdparty/rapidjson",
+        "url": "https://github.com/chaoticgd/ccc/tree/dwarf_types/thirdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chaoticgd/ccc",
+          "dwarf_types",
+          "thirdparty/rapidjson"
         ]
       },
       {
@@ -142650,48 +142955,7 @@
     "description": "Git submodules discovered inside PS2 repositories and their branches, including cross-host dependencies and repositories nested inside repositories.",
     "links": [
       {
-        "name": "Anonymous941/tonyhax@v1.4 — submodule: freepsxboot/FreePSXBoot",
-        "url": "https://github.com/brad-lin/FreePSXBoot",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "NathanNeurotic/tonyhax",
-          "gpuscale",
-          "freepsxboot/FreePSXBoot",
-          "https://github.com/brad-lin/FreePSXBoot",
-          "jptest",
-          "v1.4",
-          "alex-free/tonyhax",
-          "Anonymous941/tonyhax"
-        ]
-      },
-      {
-        "name": "hacan359/xerabora@main — submodule: opl",
-        "url": "https://github.com/hacan359/Open-PS2-Loader",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "hacan359/xerabora",
-          "main",
-          "opl",
-          "https://github.com/hacan359/Open-PS2-Loader.git",
-          "NathanNeurotic/xerabora",
-          "oMrRexD/xerabora-android",
-          "android-app",
-          "battery-reminder",
-          "acostadanilo23/xerabora-fix-lang",
-          "fix/translations-es",
-          "fix/translations-pt-br"
-        ]
-      },
-      {
-        "name": "UltimateBatDave/pcsx2@gs_wrchacking — submodule: 3rdparty/wil",
+        "name": "achterx/ps2@libretroization — submodule: 3rdparty/wil",
         "url": "https://github.com/microsoft/wil",
         "keywords": [
           "PS2",
@@ -142798,7 +143062,49 @@
           "MetalGooseSolid/pcsx2",
           "pedrothalissonferreirabraga-wq/pcsx2",
           "RAZIELGOD777/pcsx2",
-          "UltimateBatDave/pcsx2"
+          "UltimateBatDave/pcsx2",
+          "achterx/ps2"
+        ]
+      },
+      {
+        "name": "Anonymous941/tonyhax@v1.4 — submodule: freepsxboot/FreePSXBoot",
+        "url": "https://github.com/brad-lin/FreePSXBoot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "NathanNeurotic/tonyhax",
+          "gpuscale",
+          "freepsxboot/FreePSXBoot",
+          "https://github.com/brad-lin/FreePSXBoot",
+          "jptest",
+          "v1.4",
+          "alex-free/tonyhax",
+          "Anonymous941/tonyhax"
+        ]
+      },
+      {
+        "name": "hacan359/xerabora@main — submodule: opl",
+        "url": "https://github.com/hacan359/Open-PS2-Loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "hacan359/xerabora",
+          "main",
+          "opl",
+          "https://github.com/hacan359/Open-PS2-Loader.git",
+          "NathanNeurotic/xerabora",
+          "oMrRexD/xerabora-android",
+          "android-app",
+          "battery-reminder",
+          "acostadanilo23/xerabora-fix-lang",
+          "fix/translations-es",
+          "fix/translations-pt-br"
         ]
       },
       {

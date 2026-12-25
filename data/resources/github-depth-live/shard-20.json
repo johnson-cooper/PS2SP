@@ -15222,6 +15222,36 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "achterx/ps2@libretroization — 3rdparty/lz4",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/lz4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/lz4"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@endianness-tests — examples",
         "url": "https://github.com/adamwilt/libsmb2/tree/endianness-tests/examples",
         "keywords": [
@@ -18871,6 +18901,21 @@
         ]
       },
       {
+        "name": "AmeerArsala/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/AmeerArsala/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AmeerArsala/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "amirsdream/HDL-Batch-installer@main — translations/catalogs",
         "url": "https://github.com/amirsdream/HDL-Batch-installer/tree/main/translations/catalogs",
         "keywords": [
@@ -21975,6 +22020,126 @@
           "atikarim2021-png/Open-PS2-Loader",
           "v1.1.z",
           "ee_core"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-decomp-contributions — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-decomp-contributions/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-decomp-contributions",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-375b90d996db — symbol_addrs",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-375b90d996db/symbol_addrs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-375b90d996db",
+          "symbol_addrs"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-5ae7e3649312 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-5ae7e3649312/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-5ae7e3649312",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-83bb1bb4b00c — ports",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-83bb1bb4b00c/ports",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-83bb1bb4b00c",
+          "ports"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-96927f872c70 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-96927f872c70/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-96927f872c70",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-dcfcd1f90746 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-dcfcd1f90746/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-dcfcd1f90746",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-e2fd139376b2 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-e2fd139376b2/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-e2fd139376b2",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261020 — ports/pal-functional/src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261020/ports/pal-functional/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261020",
+          "ports/pal-functional/src/game"
         ]
       },
       {
@@ -26153,6 +26318,36 @@
           "BSzili/libsmb2",
           "master",
           "examples"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2@claude/campaign-maps-tag-inventory-0fd862 — engine/src/vu1",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/claude/campaign-maps-tag-inventory-0fd862/engine/src/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BuechlerA/halo-ps2",
+          "claude/campaign-maps-tag-inventory-0fd862",
+          "engine/src/vu1"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2@main — tools",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BuechlerA/halo-ps2",
+          "main",
+          "tools"
         ]
       },
       {
@@ -142302,6 +142497,70 @@
     "description": "Git submodules discovered inside PS2 repositories and their branches, including cross-host dependencies and repositories nested inside repositories.",
     "links": [
       {
+        "name": "achterx/ps2@libretroization — submodule: pcsx2/GS/parallel-gs",
+        "url": "https://github.com/Arntzen-Software/parallel-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "DiscoStarslayer/pcsx2-reliquary",
+          "feature/arcade-io",
+          "pcsx2/GS/parallel-gs",
+          "https://github.com/Arntzen-Software/parallel-gs.git",
+          "feature/chd-hdd",
+          "feature/cue-file-support",
+          "feature/deadlocked-shadows",
+          "feature/radioo-fork-sync",
+          "fix/socket-tcp-recovery",
+          "fix/utility-disk-1.0",
+          "maekawa-mugi/pcsx2-basement",
+          "main",
+          "adlt3ch/ps2",
+          "libretroization",
+          "https://github.com/Arntzen-Software/parallel-gs",
+          "aStenciledBee/ps2",
+          "BloodotakuZ/Lrps2-Lockstep",
+          "bozothegeek/ps2",
+          "bslenul/ps2",
+          "fix-sw-with-vk",
+          "codingncaffeine/ps2",
+          "ee-on-libretro-thread",
+          "higher-samplerate",
+          "parallel-gs",
+          "refactor-branch",
+          "crazyqk2019/libretro-pcsx2",
+          "DocMAX/ps2",
+          "fix-cso-crash",
+          "EboChain/pcsx2-libretro",
+          "hunterk/ps2",
+          "patch-1",
+          "jeapostrophe/ps2",
+          "lazepeda01/ps2",
+          "M4tth4ck333/ps2",
+          "parkerlreed/ps2",
+          "pstef/ps2",
+          "rubin55/libretro-lrps2",
+          "ryanmilvenan/ps2",
+          "feat/multitap-support",
+          "SachaDev34FR/ps2",
+          "spluto-dot/LRPS2",
+          "sysfce2/libretro-ps2",
+          "warmenhoven/ps2",
+          "AITUS95/pcsx2-reliquary",
+          "fix/marvel-nemesis-communication-boundaries",
+          "StillPlay2/pcsx2-full1",
+          "fix/dev9-smap-tx-requests",
+          "fix/ee-ram-icache-timing",
+          "fix/gs-playonline-background",
+          "jcsix694/def-jam-vendetta-recomp",
+          "master",
+          "third_party/parallel-gs",
+          "achterx/ps2"
+        ]
+      },
+      {
         "name": "Anonymous941/tonyhax@master-1 — submodule: crosstool-ng",
         "url": "https://github.com/crosstool-ng/crosstool-ng",
         "keywords": [
@@ -142408,69 +142667,6 @@
           "experiment/seven-mappers-vn210-jy-downclock",
           "experiment/seven-mappers-vn214-release-candidate",
           "experiment/seven-mappers-vn216-consolidated"
-        ]
-      },
-      {
-        "name": "jcsix694/def-jam-vendetta-recomp@master — submodule: third_party/parallel-gs",
-        "url": "https://github.com/Arntzen-Software/parallel-gs",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "DiscoStarslayer/pcsx2-reliquary",
-          "feature/arcade-io",
-          "pcsx2/GS/parallel-gs",
-          "https://github.com/Arntzen-Software/parallel-gs.git",
-          "feature/chd-hdd",
-          "feature/cue-file-support",
-          "feature/deadlocked-shadows",
-          "feature/radioo-fork-sync",
-          "fix/socket-tcp-recovery",
-          "fix/utility-disk-1.0",
-          "maekawa-mugi/pcsx2-basement",
-          "main",
-          "adlt3ch/ps2",
-          "libretroization",
-          "https://github.com/Arntzen-Software/parallel-gs",
-          "aStenciledBee/ps2",
-          "BloodotakuZ/Lrps2-Lockstep",
-          "bozothegeek/ps2",
-          "bslenul/ps2",
-          "fix-sw-with-vk",
-          "codingncaffeine/ps2",
-          "ee-on-libretro-thread",
-          "higher-samplerate",
-          "parallel-gs",
-          "refactor-branch",
-          "crazyqk2019/libretro-pcsx2",
-          "DocMAX/ps2",
-          "fix-cso-crash",
-          "EboChain/pcsx2-libretro",
-          "hunterk/ps2",
-          "patch-1",
-          "jeapostrophe/ps2",
-          "lazepeda01/ps2",
-          "M4tth4ck333/ps2",
-          "parkerlreed/ps2",
-          "pstef/ps2",
-          "rubin55/libretro-lrps2",
-          "ryanmilvenan/ps2",
-          "feat/multitap-support",
-          "SachaDev34FR/ps2",
-          "spluto-dot/LRPS2",
-          "sysfce2/libretro-ps2",
-          "warmenhoven/ps2",
-          "AITUS95/pcsx2-reliquary",
-          "fix/marvel-nemesis-communication-boundaries",
-          "StillPlay2/pcsx2-full1",
-          "fix/dev9-smap-tx-requests",
-          "fix/ee-ram-icache-timing",
-          "fix/gs-playonline-background",
-          "jcsix694/def-jam-vendetta-recomp",
-          "master",
-          "third_party/parallel-gs"
         ]
       },
       {

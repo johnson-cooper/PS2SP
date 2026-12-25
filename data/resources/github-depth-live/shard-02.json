@@ -706,6 +706,19 @@
         ]
       },
       {
+        "name": "AKuHAK/ps2dev — branch: patch-2",
+        "url": "https://github.com/AKuHAK/ps2dev/tree/patch-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AKuHAK/ps2dev",
+          "patch-2"
+        ]
+      },
+      {
         "name": "AKuHAK/ps2sdk-ports — branch: libsmb2",
         "url": "https://github.com/AKuHAK/ps2sdk-ports/tree/libsmb2",
         "keywords": [
@@ -1044,6 +1057,19 @@
         ]
       },
       {
+        "name": "bignaux/ps2dev — branch: timestamp",
+        "url": "https://github.com/bignaux/ps2dev/tree/timestamp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bignaux/ps2dev",
+          "timestamp"
+        ]
+      },
+      {
         "name": "BigQ517/libsmb2 — branch: ps2ips",
         "url": "https://github.com/BigQ517/libsmb2/tree/ps2ips",
         "keywords": [
@@ -1223,6 +1249,32 @@
           "repository",
           "BRAGme/pcsx2-rtx-remix",
           "rc_0.9.6"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2 — branch: claude/confident-jang-5899c6",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/claude/confident-jang-5899c6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BuechlerA/halo-ps2",
+          "claude/confident-jang-5899c6"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2 — branch: claude/silly-galileo-affa37",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/claude/silly-galileo-affa37",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BuechlerA/halo-ps2",
+          "claude/silly-galileo-affa37"
         ]
       },
       {
@@ -15385,6 +15437,23 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — 3rdparty/wil",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/wil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/wil",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@dce-unfragment-ioctl — lib",
         "url": "https://github.com/adamwilt/libsmb2/tree/dce-unfragment-ioctl/lib",
         "keywords": [
@@ -22316,6 +22385,156 @@
         ]
       },
       {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-decomp-contributions — nonmatching/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-decomp-contributions/nonmatching/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-decomp-contributions",
+          "nonmatching/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-decomp-contributions — symbol_addrs",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-decomp-contributions/symbol_addrs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-decomp-contributions",
+          "symbol_addrs"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-private-adapt-20261020 — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-private-adapt-20261020/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-private-adapt-20261020",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-20261019 — ports",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-20261019/ports",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-20261019",
+          "ports"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-dcfcd1f90746 — src/us2/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-dcfcd1f90746/src/us2/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-dcfcd1f90746",
+          "src/us2/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-f1a49fabe9b2 — src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-f1a49fabe9b2/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-f1a49fabe9b2",
+          "src/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261027 — nonmatching",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261027/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261027",
+          "nonmatching"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261028 — src/pal/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261028/src/pal/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261028",
+          "src/pal/game"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-openrac-20261028-1711 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-openrac-20261028-1711/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-openrac-20261028-1711",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261026 — ports",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261026/ports",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261026",
+          "ports"
+        ]
+      },
+      {
         "name": "Atomicend2/tyra@187-docker-image-ps2sdk-update — tutorials/01-hello",
         "url": "https://github.com/Atomicend2/tyra/tree/187-docker-image-ps2sdk-update/tutorials/01-hello",
         "keywords": [
@@ -27516,6 +27735,36 @@
         ]
       },
       {
+        "name": "catsandsoup/eod-recomp@main — docs/mockups/feats_dares",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/docs/mockups/feats_dares",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "docs/mockups/feats_dares"
+        ]
+      },
+      {
+        "name": "catsandsoup/eod-recomp@main — tools/creation_kit",
+        "url": "https://github.com/catsandsoup/eod-recomp/tree/main/tools/creation_kit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "catsandsoup/eod-recomp",
+          "main",
+          "tools/creation_kit"
+        ]
+      },
+      {
         "name": "catsandsoup/PS2Recomp@archive/2026-10-09-mtgs — ps2xIOP/src/modules",
         "url": "https://github.com/catsandsoup/PS2Recomp/tree/archive/2026-10-09-mtgs/ps2xIOP/src/modules",
         "keywords": [
@@ -27828,6 +28077,36 @@
           "Cereal-Killa/Open-PS2-Loader",
           "master",
           "modules/mcemu"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc@dwarf_types — thirdparty/googletest/include/gtest/internal/custom",
+        "url": "https://github.com/chaoticgd/ccc/tree/dwarf_types/thirdparty/googletest/include/gtest/internal/custom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chaoticgd/ccc",
+          "dwarf_types",
+          "thirdparty/googletest/include/gtest/internal/custom"
+        ]
+      },
+      {
+        "name": "chaoticgd/ccc@main — thirdparty/demanglegnu",
+        "url": "https://github.com/chaoticgd/ccc/tree/main/thirdparty/demanglegnu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "chaoticgd/ccc",
+          "main",
+          "thirdparty/demanglegnu"
         ]
       },
       {
@@ -29347,6 +29626,21 @@
           "chicha1986/TonyHawksProStrcpy",
           "main",
           "Playstation 2/Tony Hawk's Pro Skater 4"
+        ]
+      },
+      {
+        "name": "Chrisser73/ps2-save-tool@main — web/backend/app",
+        "url": "https://github.com/Chrisser73/ps2-save-tool/tree/main/web/backend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Chrisser73/ps2-save-tool",
+          "main",
+          "web/backend/app"
         ]
       },
       {
