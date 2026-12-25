@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-06-30T11:21:52Z'
   url: 'https://github.com/JonathanDotCel/bootcard_igr/releases/tag/0.1'
 activity:
-  lastSynchronized: '2026-12-11T03:28:31.078Z'
+  lastSynchronized: '2026-12-25T03:07:29.910Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0263831388f175fd6a65620117242ef77f0263e7db2374633abef02523e8c490"
-    releasesEtag: W/"e67cde291bc6fff73936dc3ed4c6a8040d53aacee1dc64555b81e7495b4523ff"
+    repoEtag: W/"d93da2c45854f3c64238fdc3b5251b3ccb601b9d50650f4125b9cdffd3f3edae"
+    releasesEtag: W/"bab8d55d1f94e5768a6177ebea8e103931dd5e14764890626a64ad6672b0810b"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

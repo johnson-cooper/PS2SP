@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-04-28T12:06:02Z'
   url: 'https://github.com/calos9999/Funtuna-Fork/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-11T03:28:47.871Z'
+  lastSynchronized: '2026-12-25T03:07:50.410Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f96b5a9dc9774d07a1ee796d47bc5ad0ef49a649c89fed7552228d7104553fc"
-    releasesEtag: W/"dd5d443ad356ca8a3c987bd19911b8ac5872f23c7b32fede3df25b8572297e90"
+    repoEtag: W/"811bef2f243fb69efccee90c562a32e3d2ddef16bd0067ad82639226b85e18d4"
+    releasesEtag: W/"8eed67c65fad354cb538592dd4065257c0a7f192d47ebdfb7dff00145466d423"
 discovery:
   method: 'fork-network:israpps/Funtuna-Fork'
   confidence: 100

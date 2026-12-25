@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-03-06T23:44:30Z'
   url: 'https://github.com/fjtrujy/mmceman/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-11T03:29:12.704Z'
+  lastSynchronized: '2026-12-25T03:08:20.055Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17e5b9c7b37b73808d4498033aab803d3f5c5650a911345ba101be7f56c95d02"
-    releasesEtag: W/"e28fef179ccc45b7831419f8ecc65d275bb3789bb0ee49b107d115242b88030b"
+    repoEtag: W/"d80ec439aac146f75c684f4ca99c446c6514549d2eb9e5f8237c3379439f59eb"
+    releasesEtag: W/"e25329d1777c5c76a7df1096dd63c34dd52e8fbba7dcf2ff289327ff5c69d87d"
 discovery:
   method: 'fork-network:ps2-mmce/mmceman'
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:29:49.716Z'
+  lastSynchronized: '2026-12-25T03:09:05.207Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2eb044d38390090d7953fcc594627ba58f3804fcd0f240193b200047887e1749"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"85f112c89ed903acdc1a68a82698aa87a097898b841f14d1af8a04fbf7589ae5"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:ps2homebrew/pgen'
   confidence: 100

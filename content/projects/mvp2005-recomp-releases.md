@@ -21,23 +21,25 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 23
+  stars: 25
   forks: 0
-  lastCommit: '2026-11-27T21:12:04Z'
+  lastCommit: '2026-12-24T22:04:17Z'
 latestRelease:
-  tag: v1.6.2
-  name: 'MVP Baseball 2005 Recomp v1.6.2: rosters apply right away, new player faces'
-  publishedAt: '2026-11-27T04:19:20Z'
+  tag: v1.7.0
+  name: >-
+    MVP Baseball 2005 Recomp v1.7.0 — Quick settings, press-to-bind, settings
+    search, a new Android touch pad and a Vulkan shader cache
+  publishedAt: '2026-12-12T20:59:24Z'
   url: >-
-    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v1.6.2
+    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v1.7.0
 activity:
   lastChecked: '2026-11-21T08:46:04.198Z'
-  lastSynchronized: '2026-12-11T03:29:14.230Z'
+  lastSynchronized: '2026-12-25T03:08:21.894Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"21ecb083270a9bbc3ad2a963ca0aa29cc74b5a3c66cddd5647d94141fa1ee4b5"
-    releasesEtag: W/"42d6bcda24b35a6365e422dcfab051dda19ce2fb20f04d77eac6840094a593cc"
+    repoEtag: W/"9f32e0d65156e58f42103c16bbf0cb936e8991aa7190ec5338b51553909ad1b5"
+    releasesEtag: W/"264b487990aeed8298ecfa6ba14695ddb2ab4a19564c65569487f0f7a25ad6f2"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-07T18:26:06Z'
   url: 'https://github.com/VINSERTF128/FreeDVDBoot-2.13E/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-12-11T03:28:44.202Z'
+  lastSynchronized: '2026-12-25T03:07:46.238Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4dcfa06ff4a6ed52f57aaebc412819f580a123cc8b4c95edc1bebe9315806ec1"
-    releasesEtag: W/"02928001a8efc994321a686b380546746cae368c6e5538c041949175033c74d3"
+    repoEtag: W/"e7863a7ee403efa801b544265d8b230deb3d1fb8352a5c928c6158ccb4464511"
+    releasesEtag: W/"52a9a35439465b029809cf447087ee41a9f99b4f4b4e8060cd2c3a50afddbdb8"
 discovery:
   method: 'fork-network:CTurt/FreeDVDBoot'
   confidence: 100

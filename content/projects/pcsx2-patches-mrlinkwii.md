@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T22:05:09Z'
+  lastCommit: '2026-12-18T22:37:31Z'
 latestRelease:
   tag: latest
   name: Latest Build
   publishedAt: '2026-07-03T20:16:49Z'
   url: 'https://github.com/Mrlinkwii/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-11T03:29:42.259Z'
+  lastSynchronized: '2026-12-25T03:08:56.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c9b750679f88d9c65314038aae950575d3fc378edf64151028102e15bb8452f"
-    releasesEtag: W/"aaebd561c4aad0bc8ecabb59e36944f2fc7b9c68340a4bc9c371f0cf74826e9a"
+    repoEtag: W/"8630611a6a682e5e313eaa6dd3aab73ffebf85c7e6dabc4bed8a71d2171e06c6"
+    releasesEtag: W/"37bef91fde28c9205e38fb9c7cd209f3129a17b06113a90e17243cc4d4c10f4b"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

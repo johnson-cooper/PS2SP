@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-05T06:02:17Z'
   url: 'https://github.com/nxs8739/ClassiCube-GC/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-11T03:28:34.716Z'
+  lastSynchronized: '2026-12-25T03:07:34.172Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"847c90850bba6b2b1c1ad8979ae46ed25b3edaee38eaf53cf1bb9dddbc3a39e1"
-    releasesEtag: W/"37b474f7616610519e94ddcb074e980b75f07c57a8cef020f912d58d522c0a13"
+    repoEtag: W/"70f5f45a9b39e99a7a4efd6a70dcd6ae91961553e7d3c77bd077dd11b9090322"
+    releasesEtag: W/"6bff4fff1e6f63d3443580f73502c32cd692f3302f389d9f535580ac803cd1b0"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

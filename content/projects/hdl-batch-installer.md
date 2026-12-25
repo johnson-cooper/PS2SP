@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 333
+  stars: 337
   forks: 23
   lastCommit: '2026-03-25T20:24:04Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/israpps/HDL-Batch-installer/releases/tag/Latest'
 activity:
   lastChecked: '2026-09-29T00:27:03.559Z'
-  lastSynchronized: '2026-12-11T03:28:53.427Z'
+  lastSynchronized: '2026-12-25T03:07:56.905Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e52705ce410b6506be69e0afa4a0545b43371cd159a27bea50c592f343f5cdf2"
-    releasesEtag: W/"ea5afc23fce3936a5e6ca250395e24e4b9cb7f34161221d2a19227eb8a2f110e"
+    repoEtag: W/"51f482c7699af9e2593bebf1cb6978b737130a397afae42360900a1fcfedc25f"
+    releasesEtag: W/"e13016ca6359c1c1c44f952fce3b9233652bf577b7088248f819d28da964f917"
 discovery:
   method: curated
   confidence: 100

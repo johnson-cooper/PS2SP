@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:29:09.212Z'
+  lastSynchronized: '2026-12-25T03:08:15.366Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d84dbd41bd2a8578123c61b0ad8c6d69cf2d08e385a39357cf9635713b6a2949"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"6bc9559022947ca6be9a935a785289bcf1154e40fe640e7b5daa15c16875a1dc"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:anthoo582/mario-kart-64-ps2'
   confidence: 100

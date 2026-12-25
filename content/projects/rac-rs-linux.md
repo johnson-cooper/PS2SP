@@ -37,12 +37,12 @@ latestRelease:
     https://github.com/DeSynkro/rac-rs-features/releases/tag/rac-rs-features-0.4.1
 activity:
   lastChecked: '2026-10-19T23:56:10.760Z'
-  lastSynchronized: '2026-12-11T03:30:45.668Z'
+  lastSynchronized: '2026-12-25T03:10:11.211Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aee39a0dc8cf30fddec98f00ca95c55f3941985bf885aa43ebec01c1a5bc2ccb"
-    releasesEtag: W/"6a6ca433f7080547309866d7fb04f21c7373bbf3e39b6c0163c074509984b538"
+    repoEtag: W/"aeeef678714888af3c840d8201e56800ca459d6889e8ab4cf18ec98e141d35fa"
+    releasesEtag: W/"707106a68be57c0425f8c0d057788546091829d4ef4fa6d7c9f3c3d3193c7691"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

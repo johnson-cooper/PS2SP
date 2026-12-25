@@ -22,20 +22,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-29T01:33:48Z'
+  lastCommit: '2026-12-16T15:47:06Z'
 latestRelease:
-  tag: v1.1.0
-  name: v1.1.0
-  publishedAt: '2026-11-29T01:10:00Z'
-  url: 'https://github.com/horizonends/controllertester/releases/tag/v1.1.0'
+  tag: v1.1.1
+  name: v1.1.1
+  publishedAt: '2026-12-16T15:47:09Z'
+  url: 'https://github.com/horizonends/controllertester/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-29T03:17:31.498Z'
-  lastSynchronized: '2026-12-11T03:28:35.702Z'
+  lastSynchronized: '2026-12-25T03:07:35.730Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9d55893bc884ff740a2b45d9d94a143e0eb74ece9ceca026ef36fa48104af7c8"
-    releasesEtag: W/"9c6e9f6341ccd7af0a0c88b7c92713d539bc9ba94406996be1f763ee064e6ca0"
+    repoEtag: W/"838fb2d5a2bc0f1a6de2638a8ead9b24b81d497eb553a68c03bb597e6a3b705a"
+    releasesEtag: W/"9cdc9cb7a3625b794034d54be527715e559d912f13d85fc50e1f314e3fcb3947"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

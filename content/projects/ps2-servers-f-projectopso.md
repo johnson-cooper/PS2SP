@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T07:06:41.347Z'
+  lastSynchronized: '2026-12-25T03:09:25.896Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"971159a0451c02711fcf44f827f0e6a24a1d551ed9b0a1f5bf3c51abc5901b45"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: NathanNeurotic/PS2-Servers
   source: NathanNeurotic/PS2-Servers
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

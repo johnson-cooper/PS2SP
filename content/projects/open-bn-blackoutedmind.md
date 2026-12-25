@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-11T03:53:07Z'
+  lastCommit: '2026-12-21T19:48:37Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-25T03:08:31.484Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"03756b351ee63b77e39eb5b154c4483dcb3dbe1285f0ff0db4fc94f110c4bdf0"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: CosmicScale/open-bn
   source: MatteoTurri/open-bn
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

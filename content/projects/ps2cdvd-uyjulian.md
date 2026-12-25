@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:30:11.602Z'
+  lastSynchronized: '2026-12-25T03:09:31.278Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eed258c4520648255928c67e425bf958185c4af808ab5867b9c8f4029b3d6f71"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"eb0f0f112d9625880c6983e24e4b3fb7b71716c58cc6ce046e52424149323fd4"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:asmblur/ps2cdvd'
   confidence: 95

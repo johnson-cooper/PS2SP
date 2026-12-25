@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2022-05-26T19:21:15Z'
   url: 'https://github.com/wisi-w/DKWDRV/releases/tag/1.7.2'
 activity:
-  lastSynchronized: '2026-12-11T03:28:38.769Z'
+  lastSynchronized: '2026-12-25T03:07:39.030Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd9c93ff24b152a1d6b711b60411c6d6dada6138f71bcd73245cd7b22cfc91b1"
-    releasesEtag: W/"e61ca49bae4dd148dc84d04475b3d3a506ade875b7dd29e39c5b254470903b7d"
+    repoEtag: W/"7d290b6f48f4afee468b4be4c31bc32eb9a1a5b55a08634a2dc2a5d6532de110"
+    releasesEtag: W/"28eec9b095657a63c9739de2cd4afe120635f4b1f4ff617901b97c5543d074a5"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 95

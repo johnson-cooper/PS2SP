@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:28:40.717Z'
+  lastSynchronized: '2026-12-25T03:07:42.238Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4d1ea89486a969b4060875d08181d6d18ad845a72c8124d24490f0ead05e840c"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"7de64c04e42c260ebc5b7dc081c24a052e8ebf4212bd66fc21a5a44afc016221"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:ps2homebrew/dreamgl'
   confidence: 95

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:29:01.868Z'
+  lastSynchronized: '2026-12-25T03:08:07.081Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7e8743e67b6d1753987cc800be28d8e213bdd1804fc166927af5c249831e6018"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"ff0bad1da6a51475fea7a8d751be4a936c3f9887edb9cccffcad2211bdb3daad"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:israpps/KELFBinder'
   confidence: 100

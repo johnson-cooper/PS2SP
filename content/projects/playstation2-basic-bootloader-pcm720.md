@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-06-13T18:01:08Z'
   url: 'https://github.com/pcm720/PlayStation2-Basic-BootLoader/releases/tag/osdmenu'
 activity:
-  lastSynchronized: '2026-12-11T03:29:55.002Z'
+  lastSynchronized: '2026-12-25T03:09:11.282Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"780f68344fbbb6255a24ab83cd1a7fe6635f35fd79d7d64275949bcef76a85ba"
-    releasesEtag: W/"60b2ee3d2a28b151bb67cc26db80db02d96a108d6e95c93f9f9e5884955e0c3a"
+    repoEtag: W/"8880497488a5ee4b2b247fced5978fd6721a93bd6d56af75f0c5eb5e61cddc57"
+    releasesEtag: W/"21e80a039f8a5a8dcb0eaa862747ecc9f7e7383e0a733c976f792582a784dba4"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

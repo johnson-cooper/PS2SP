@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:29:08.217Z'
+  lastSynchronized: '2026-12-25T03:08:14.261Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"03262f2e39f9fbcfabdccb5331262a8ec6a91f826dc56812a4c0d3ee13b72adc"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"b03cdf7f1117fd9d4dbf321f0df59e43f1ae34ff2277cef7e1051d680cc0693e"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:frno7/linux'
   confidence: 100

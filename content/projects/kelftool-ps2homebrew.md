@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-01-07T21:50:05Z'
   url: 'https://github.com/ps2homebrew/kelftool/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-11T03:29:02.531Z'
+  lastSynchronized: '2026-12-25T03:08:07.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"39998fa1a07614c61077e59a7ecc39759e4a7a22b71ab1fdbe72df5569a851c0"
-    releasesEtag: W/"d48b8561f3f0978e13f393a3d671175069b9eb0075cb45022aca9567c0d26612"
+    repoEtag: W/"333e8b3899141eb2a995085ad857fa06003656734efc0802c542aefc14aa5b43"
+    releasesEtag: W/"272fa3b027ecfe7c57a0ace3487791bc8989e423740619dc973e009d2190ce15"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

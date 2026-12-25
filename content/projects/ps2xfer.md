@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Telvin7632/ps2xfer/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-11-26T22:35:59.439Z'
-  lastSynchronized: '2026-12-11T03:30:40.440Z'
+  lastSynchronized: '2026-12-25T03:10:03.570Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9aeca0f5a5aec5ef02752ca0677ffa0b0ddcd24235a89e0d41cf52434b5af6b1"
-    releasesEtag: W/"26221c5271c22585b2fdb69cc9262a26d74230bb61eea2824a34b71df4917165"
+    repoEtag: W/"55ab41137d07a342f5ee75863be77fec7848b890452bb1c34d25a94f7c6849c9"
+    releasesEtag: W/"bd9bcd770f27cba2b25abc22b594cb30c547e3e54fb3edb5791143afe2b1a4f5"
 discovery:
   method: 'pending-promotion:starred:NathanNeurotic'
   confidence: 85

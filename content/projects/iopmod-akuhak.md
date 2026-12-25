@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:28:56.668Z'
+  lastSynchronized: '2026-12-25T03:08:01.321Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2a2ff8ed57487a8b05e218532d5fd1a10888c11a8af744762cc5feb9d45652a2"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"21976a3a79fdb2a381c8228b931190c7b866b7ced5f8dd46bf3aa50e322c4fd9"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:frno7/iopmod'
   confidence: 100

@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T21:49:19Z'
+  lastCommit: '2026-12-19T09:53:15Z'
 latestRelease:
   tag: v0.1.0-preview
   name: mmceman.irx for ReNavi (v0.1.0-preview)
   publishedAt: '2026-12-07T21:49:19Z'
   url: 'https://github.com/ReNavi-ps2/mmceman/releases/tag/v0.1.0-preview'
 activity:
-  lastSynchronized: '2026-12-11T03:29:13.265Z'
+  lastSynchronized: '2026-12-25T03:08:20.678Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9e88073949695cb90dad1b10a484cb67f7bd6317be437a71f6a9428fc727d72a"
-    releasesEtag: W/"828c21ca6bbcce808ec40f7b170f4266f663d2e22c7bb1765a8f34a3a3ce84df"
+    repoEtag: W/"fe221735f6dc56c65465c83bce25969d836f48c52e152893750eb61b6ef22181"
+    releasesEtag: W/"b2e6dcf09db2f4bff308582d3719ddf2401a47f6998374e500b436e9780d3bfd"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

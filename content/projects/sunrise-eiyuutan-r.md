@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/retro-trans/Sunrise-Eiyuutan-R/releases/tag/v0.8.0'
 activity:
   lastChecked: '2026-11-03T21:16:47.802Z'
-  lastSynchronized: '2026-12-11T03:30:52.575Z'
+  lastSynchronized: '2026-12-25T03:10:19.383Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2332ebaa5ce40e024041f334a8543498947235e5c0848374ea88d5160bcd0cd"
-    releasesEtag: W/"0f99db9f316a760b6b0816e2478052b4884f10f0180235588966e484f438ef46"
+    repoEtag: W/"fb682cbf69c491402343ace5b1334b35f2986ad69590684f71dc33560ebdfc80"
+    releasesEtag: W/"ecb2092fc4ad08cfc5ec6f406a718874639f3201386727ecfbe1d37e873c55b5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

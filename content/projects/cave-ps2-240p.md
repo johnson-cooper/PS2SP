@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-11-19T22:56:11Z'
 latestRelease:
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-19T22:56:11Z'
   url: 'https://github.com/calcification/cave-ps2-240p/releases/tag/v0.1.0-beta.1'
 activity:
-  lastSynchronized: '2026-12-11T03:28:33.599Z'
+  lastSynchronized: '2026-12-25T03:07:32.900Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e7bcfe806d2ad2ca9aba81324511a89ab661fc3c2d20b104478f0aad9bedbffd"
-    releasesEtag: W/"e1dd94048fbe103c8064265fe816a9933128d55e18577062da93c5a61998a6e4"
+    repoEtag: W/"012216084e346897c20b842df63ab0c00c16a802ae6faa01eb11e43df8df2c7c"
+    releasesEtag: W/"5dec1644605ed019a001694b8e053fe7ade86cd46437d8b8eb781747cd75f8de"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

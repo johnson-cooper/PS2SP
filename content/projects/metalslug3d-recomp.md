@@ -13,7 +13,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/MrBrentSke/MetalSlug3D-Recomp'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 3
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-23T10:38:09Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: v0.1.0 - First test version (alpha)
+  publishedAt: '2026-12-23T10:38:10Z'
+  url: 'https://github.com/MrBrentSke/MetalSlug3D-Recomp/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-12-23T10:56:09.470Z'
+  lastSynchronized: '2026-12-25T03:08:16.435Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"23affc12c7fbd7026b0dd6c4befc074abd24d228c7740f8f7f12b2ba4df0e108"
+    releasesEtag: W/"f9d8fbc4e3176b08210aec0233b03d1f384df7218180cc490cc7fad493294601"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

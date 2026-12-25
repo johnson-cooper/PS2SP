@@ -22,16 +22,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-13T18:22:59Z'
+  lastCommit: '2026-12-13T19:50:13Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-13T18:28:47.019Z'
+  lastSynchronized: '2026-12-25T03:08:29.839Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"44475609a4c3d0d99fafcf52ef249ac740d9093fd8feff38b9266e4f5e33911b"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: danielnuld/nuld
   source: danielnuld/nuld
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

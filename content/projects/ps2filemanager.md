@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-10-21T23:40:31Z'
   url: 'https://github.com/VeroSilvaa/PS2FileManager/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-12-11T03:30:15.814Z'
+  lastSynchronized: '2026-12-25T03:09:36.211Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e3ab3a8270732632bfdb86e6f768de786ab50868b7a060589b8c2642099dfe27"
-    releasesEtag: W/"189bd9cc5d78850bbc3f88a5cbf88b9cea071c37ad4eda7ed17b4ab414ba9893"
+    repoEtag: W/"307e838a0dd37682e9aee6c89f8b198da6a72d6e01b6d60cbd9c9a061756e729"
+    releasesEtag: W/"468c73c46adc272d4a094db5a4e3df66e02dcc05fc2754a3bc5fd6ed11c26517"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

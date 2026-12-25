@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T03:28:22.064Z'
+  lastSynchronized: '2026-12-25T03:07:18.318Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4062fed1aa3e96d11da9e9587587c696b285c0162e45b2214d4393e958614ca8"
-    releasesEtag: '"f74279bfc962cce32e021cfafa009b4882e7fdafa6c0b6ae9c403e85c5eadc52"'
+    repoEtag: W/"a0c879cb1aa325b1c40b8c8e94ba115ef747a58801f11451e2023d3208dcf345"
+    releasesEtag: '"e7a3a7e6f135f69ee4dcc1e6ada34f1c8cd92cf9b3165d8c43f0028d900e19f2"'
 discovery:
   method: 'fork-network:chewi/apascan'
   confidence: 100
