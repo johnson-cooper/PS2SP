@@ -1,0 +1,16 @@
+{
+  "repository": "VadimVF2312/getaway-black-monday-nx",
+  "repositoryId": "1511227163",
+  "url": "https://github.com/VadimVF2312/getaway-black-monday-nx",
+  "description": "Static recompilation of The Getaway: Black Monday (PS2) for Nintendo Switch homebrew. Source and build kit only, no game data.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-25T11:06:53.475Z",
+  "checkedAt": "2026-12-25T11:06:53.475Z"
+}

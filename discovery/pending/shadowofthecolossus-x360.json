@@ -1,0 +1,16 @@
+{
+  "repository": "EduDicaseGameplay/ShadowOfTheColossus-X360",
+  "repositoryId": "1511103272",
+  "url": "https://github.com/EduDicaseGameplay/ShadowOfTheColossus-X360",
+  "description": "Unofficial native Xbox 360 port of Shadow of the Colossus (PS2), in development. Not an emulator: the game runs as a native .xex with the console's own graphics, sound and controller. Includes Brazilian Portuguese, Xbox button icons and up to 720p. Playable on real hardware. No game data included; you need your own copy.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-25T11:06:53.475Z",
+  "checkedAt": "2026-12-25T11:06:53.475Z"
+}

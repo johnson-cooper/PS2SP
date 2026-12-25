@@ -1,0 +1,16 @@
+{
+  "repository": "metalmouse2022-dev/PSUA-chn-localization",
+  "repositoryId": "1436601753",
+  "url": "https://github.com/metalmouse2022-dev/PSUA-chn-localization",
+  "description": "PS2《梦幻之星宇宙：伊尔米纳斯的野心》汉化技术文档与工具 | PS2 Phantasy Star Universe: Ambition of the Illuminus zh-CN localization docs & tools",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-25T11:06:53.475Z",
+  "checkedAt": "2026-12-25T11:06:53.475Z"
+}

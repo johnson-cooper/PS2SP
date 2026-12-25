@@ -1,0 +1,16 @@
+{
+  "repository": "midiboyzz/nfsmw-psp",
+  "repositoryId": "1509298823",
+  "url": "https://github.com/midiboyzz/nfsmw-psp",
+  "description": "Porting the PS2 version of Need for Speed: Most Wanted (2005) to the PSP 2000-3000+",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-25T11:06:53.475Z",
+  "checkedAt": "2026-12-25T11:06:53.475Z"
+}

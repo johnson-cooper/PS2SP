@@ -1,0 +1,16 @@
+{
+  "repository": "metalmouse2022-dev/playstation-universal-converter",
+  "repositoryId": "1466506437",
+  "url": "https://github.com/metalmouse2022-dev/playstation-universal-converter",
+  "description": "PlayStation 万能转换姬：PS1/PSP/PS2 镜像转换与 PSP 图标背景编辑 | PS1/PSP/PS2 disc image converter & PSP icon/background editor for Windows",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-25T11:06:53.475Z",
+  "checkedAt": "2026-12-25T11:06:53.475Z"
+}
