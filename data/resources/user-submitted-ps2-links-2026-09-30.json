@@ -84,6 +84,26 @@
           "loader",
           "PS2"
         ]
+      },
+      {
+        "name": "TrackCard — PS2 Audio CD Player with Memory Card Display",
+        "url": "https://github.com/classiphil/trackcard-ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "TrackCard",
+          "homebrew",
+          "audio CD",
+          "CD player",
+          "CD-DA",
+          "optical output",
+          "S/PDIF",
+          "44.1 kHz",
+          "PSxMemCard Gen2",
+          "sd2psXtd",
+          "MMCE",
+          "memory card"
+        ]
       }
     ]
   },
