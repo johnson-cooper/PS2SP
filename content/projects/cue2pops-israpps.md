@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2022-10-20T19:01:34Z'
   url: 'https://github.com/israpps/cue2pops/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-12-24T17:45:42.964Z'
+  lastSynchronized: '2026-12-25T17:46:39.478Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d28bbb8cc7bb0aa265ad9d9564147cee96bafc49b541a1433361fe252a9d61d"
-    releasesEtag: W/"93602c3d0cab5155e97cb052fb286f46f67ca9ba101feff42a2d1f625c52f683"
+    repoEtag: W/"6bf8663260ed29b6ebae063655200eb9f71cf10bd3a47d427529af67441c8bc6"
+    releasesEtag: W/"bf9ee674dc5deaeb1aade17d7ada85c6203394b53c524923139fee8983600aa4"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

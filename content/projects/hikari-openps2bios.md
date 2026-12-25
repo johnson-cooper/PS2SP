@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-18T02:40:48Z'
   url: 'https://github.com/hikari1965/HIKARI-OPENPS2bios/releases/tag/v0.10'
 activity:
-  lastSynchronized: '2026-12-24T17:46:07.856Z'
+  lastSynchronized: '2026-12-25T17:47:01.199Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aaeef9783d59f8d8f87260dec779fa2b8911c87c1bc754e9adff3d330196294e"
-    releasesEtag: W/"df5f06800c5e4dbc02ea3dea43cff75d090f14188ae0ec7cc556e32368aae15d"
+    repoEtag: W/"d14bc7bb301c285dc4ac04166ea7739b87f6e45b08e8984851409a631e5519df"
+    releasesEtag: W/"9f323237f0e3c8fe8909f540b7357a4050e240f93ae9d8bc7df879d7009e3ea4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

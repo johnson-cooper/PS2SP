@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Smartkin/PS2ImageMaker/releases/tag/v0.4'
 activity:
   lastChecked: '2026-10-27T21:29:01.337Z'
-  lastSynchronized: '2026-12-24T17:47:55.580Z'
+  lastSynchronized: '2026-12-25T17:48:35.777Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"41413172610effa265df4004daee1910412135151bec8a980ca18418b28e5537"
-    releasesEtag: W/"e945f6f16313096845f4fc0e91a0395c7ffbafb0579c013122b8a7441538c7a1"
+    repoEtag: W/"3699eccdfce50b8c626d895bbd2bb554a05f0759c8185564a772706d0e1cc9b5"
+    releasesEtag: W/"67ca2509bf85dd822a2c6c4b221d792aa43fb754c3cddac2eee34c3e051ce8c7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

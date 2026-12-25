@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-24T14:01:41Z'
   url: 'https://github.com/2ez4gcx/gamecenter-ps2-bios/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-12-24T17:45:57.890Z'
+  lastSynchronized: '2026-12-25T17:46:52.057Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b699ea6ce209981b99248937ff9f906e07ab96709271a3b21708549889cc84b7"
-    releasesEtag: W/"a8975d7926d623f2421bebd73a942f99a263e5ebaa20507f919e161109ad7de7"
+    repoEtag: W/"4c5e799e69d64dffa2b98e546cd59fa81ad8352969f7bb599be7dec9f0cc7fac"
+    releasesEtag: W/"fa66c550fd71e2ffea14b9fc0c2ab60fa87a16586a0aa0dec1be8c06c2319f46"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

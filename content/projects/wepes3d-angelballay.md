@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T17:48:44.593Z'
+  lastSynchronized: '2026-12-25T17:49:19.092Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"42f276dad94bb0c124f7f448280e881f0f1c18d1c9f0735b9d5aea313406e7ba"
-    releasesEtag: '"dfa46df3adef3cb768667de4fef739be83772cd1479e28a847309631f88c6119"'
+    repoEtag: W/"8c957e77b6d403ecb1cfdfe06e088c1addce3b715a38559ac58b2040921106de"
+    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
 discovery:
   method: 'fork-network:FVitor7/wepes3d'
   confidence: 100

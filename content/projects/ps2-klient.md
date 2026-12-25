@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2018-12-14T00:29:42Z'
   url: 'https://github.com/gdomingues/ps2-klient/releases/tag/v0.3.0'
 activity:
-  lastSynchronized: '2026-12-24T17:47:43.877Z'
+  lastSynchronized: '2026-12-25T17:48:25.258Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9413269dc91d6c84bb226bb0867bf85247988277a989c27c74923c9c6b0e4fe5"
-    releasesEtag: W/"866059d6a9599363c02c6ec0fd61da44edafaf6850e2c9d72d1ba0d8e5ddfd62"
+    repoEtag: W/"7bb722c61b0d41d5cefa2f42da9dbaedf018768c41400581452dcbb85704ace6"
+    releasesEtag: W/"528a1d184fb3a85a284346d285bf34afe1db2de4fbb70937695a2ce8843f2c1f"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

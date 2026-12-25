@@ -21,19 +21,19 @@ repository:
   defaultBranch: master
   stars: 3707
   forks: 280
-  lastCommit: '2026-12-24T03:36:08Z'
+  lastCommit: '2026-12-25T08:02:35Z'
 latestRelease:
   tag: v0.3.9
   name: v0.3.9
   publishedAt: '2026-10-15T23:15:46Z'
   url: 'https://github.com/open-goal/jak-project/releases/tag/v0.3.9'
 activity:
-  lastSynchronized: '2026-12-24T17:46:19.238Z'
+  lastSynchronized: '2026-12-25T17:47:11.231Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"42648c441e1ef9f823a1c3294ae1bc262ac8eae8eade53b27c16f85dc2f67241"
-    releasesEtag: W/"de5f21b86aa884e052b65ea1c20565cd5aaceb2ea4173c31b9faa596c5bad107"
+    repoEtag: W/"43b5667f0916b292b59665a7e724e8dbf34632f2f907c1ea502b36a4a4588d36"
+    releasesEtag: W/"fb4f57b0a4f5feb1bc8f9e1e23f31580d1c571e2be4cb9eeaa71154412c80000"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

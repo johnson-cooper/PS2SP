@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/RanggaWbp/CheatDevicePS2/releases/tag/build-20260831-080217-100-86f7883
 activity:
-  lastSynchronized: '2026-12-24T17:45:39.354Z'
+  lastSynchronized: '2026-12-25T17:46:36.206Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a827f014cfed7d01c0c40de21bb32f22f34974d1723dabdb2a722a2d2c47fb36"
-    releasesEtag: W/"c91ef5125bc6705eedb566fedf41dd8f18c95b28c677adbafce6cfa9884f21bf"
+    repoEtag: W/"7626728326cfab63e38c84d8166bdb369c88a127208f2158cc4c26b2ab169980"
+    releasesEtag: W/"62a86ddb86b79cb0b272f9fcf537720e5b3da79ec75b1d9cc94b6b81f0716c57"
 discovery:
   method: 'fork-network:israpps/CheatDevicePS2'
   confidence: 100

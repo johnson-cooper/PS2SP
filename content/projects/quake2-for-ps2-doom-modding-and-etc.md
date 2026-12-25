@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T17:48:21.074Z'
+  lastSynchronized: '2026-12-25T17:48:58.234Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"23593870ee72142715eb6e7fd62a5422dcce7144661dcc9897347e1a7829ca1c"
-    releasesEtag: '"dfa46df3adef3cb768667de4fef739be83772cd1479e28a847309631f88c6119"'
+    repoEtag: W/"745477678a94d3bd15e21759c2b25ee4272dbba33785322c78d7503eb495f5e0"
+    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
 discovery:
   method: 'fork-network:glampert/quake2-ps2'
   confidence: 100

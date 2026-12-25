@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T17:48:03.527Z'
+  lastSynchronized: '2026-12-25T17:48:42.721Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"67f83e8276cf4902402a2a013f18b1d5e7f5c17542838423f6339dba4523932f"
-    releasesEtag: '"dfa46df3adef3cb768667de4fef739be83772cd1479e28a847309631f88c6119"'
+    repoEtag: W/"ddd9dc8b6f70e87375c1298ed089c6588da4a9a8b25a13158cac498619a23743"
+    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
 discovery:
   method: 'fork-network:ps2dev/ps2sdk'
   confidence: 100

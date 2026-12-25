@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/adamix95-lab/PSX_DVR_ISO_MANAGER/releases/tag/1.2'
 activity:
   lastChecked: '2026-11-08T02:43:01.487Z'
-  lastSynchronized: '2026-12-24T17:48:19.151Z'
+  lastSynchronized: '2026-12-25T17:48:56.642Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bfd57d8904c942807c0a68e69bc57b126f07530d14739d453cf3d53f3f6fd652"
-    releasesEtag: W/"b8b1b9541984d2c3d2af8f7090c5ccbe732b17c3b3811da0bb3cec6674b35160"
+    repoEtag: W/"d49b3a00a14735037240887913da1c56ec25873d1721b777cba92b95dbf07a33"
+    releasesEtag: W/"7195926437a8abc3f68173d0960e3597580bba1268dc95bc89340ed8e7686f66"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75
