@@ -3592,6 +3592,19 @@
         ]
       },
       {
+        "name": "iansomintac/decomp.wtf — branch: main",
+        "url": "https://github.com/iansomintac/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "iansomintac/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "id-330/Open-PS2-Loader — branch: master",
         "url": "https://github.com/id-330/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -73530,6 +73543,21 @@
         ]
       },
       {
+        "name": "kaueyago/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/kaueyago/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kaueyago/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
         "name": "KClough/ico-pc@main — port/audio",
         "url": "https://github.com/KClough/ico-pc/tree/main/port/audio",
         "keywords": [
@@ -95581,6 +95609,531 @@
           "newsky123/libsmb2",
           "master",
           "examples"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@chore/gitignore-instance-state — benchmarks/real-lanes",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/chore/gitignore-instance-state/benchmarks/real-lanes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "chore/gitignore-instance-state",
+          "benchmarks/real-lanes"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@chore/gitignore-instance-state — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/chore/gitignore-instance-state/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "chore/gitignore-instance-state",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@dev — plugins",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/dev/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "dev",
+          "plugins"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@diff-tool-output — local-tools/decomp-permuter",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/diff-tool-output/local-tools/decomp-permuter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "diff-tool-output",
+          "local-tools/decomp-permuter"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/local-tools-and-okf-tools — local-tools/keystone",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/local-tools-and-okf-tools/local-tools/keystone",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/local-tools-and-okf-tools",
+          "local-tools/keystone"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/local-tools-and-okf-tools — src/decompnet/app",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/local-tools-and-okf-tools/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/local-tools-and-okf-tools",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/plan-gap-fixes — benchmarks/rollout",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/plan-gap-fixes/benchmarks/rollout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/plan-gap-fixes",
+          "benchmarks/rollout"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@fix/post-merge-audit — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/fix/post-merge-audit/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "fix/post-merge-audit",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@needs-symbols — local-tools/armips",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/needs-symbols/local-tools/armips",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "needs-symbols",
+          "local-tools/armips"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/anthropic-models-opencode-8009ba — local-tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/anthropic-models-opencode-8009ba/local-tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/anthropic-models-opencode-8009ba",
+          "local-tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/anthropic-models-opencode-8009ba — local-tools/ghidraboy",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/anthropic-models-opencode-8009ba/local-tools/ghidraboy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/anthropic-models-opencode-8009ba",
+          "local-tools/ghidraboy"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/auto-fixer-button — benchmarks/rollout",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/auto-fixer-button/benchmarks/rollout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/auto-fixer-button",
+          "benchmarks/rollout"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/auto-fixer-button — local-tools/binwalk",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/auto-fixer-button/local-tools/binwalk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/auto-fixer-button",
+          "local-tools/binwalk"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/auto-fixer-gb-gba — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/auto-fixer-gb-gba/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/auto-fixer-gb-gba",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/decomp-handwritten-assembly-29f635 — local-tools/gfxdis",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/decomp-handwritten-assembly-29f635/local-tools/gfxdis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/decomp-handwritten-assembly-29f635",
+          "local-tools/gfxdis"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/decomp-handwritten-assembly-29f635 — projects/demo-fork/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/decomp-handwritten-assembly-29f635/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/decomp-handwritten-assembly-29f635",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/disconnect-all — local-tools/ghidra-gamecube-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/disconnect-all/local-tools/ghidra-gamecube-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/disconnect-all",
+          "local-tools/ghidra-gamecube-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/friendly-kirch-a820b4 — local-tools/asm-processor",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/friendly-kirch-a820b4/local-tools/asm-processor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/friendly-kirch-a820b4",
+          "local-tools/asm-processor"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/friendly-kirch-a820b4 — local-tools/ds-rom",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/friendly-kirch-a820b4/local-tools/ds-rom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/friendly-kirch-a820b4",
+          "local-tools/ds-rom"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/friendly-kirch-a820b4 — local-tools/findcode",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/friendly-kirch-a820b4/local-tools/findcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/friendly-kirch-a820b4",
+          "local-tools/findcode"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/friendly-kirch-a820b4 — local-tools/ghidra-delinker",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/friendly-kirch-a820b4/local-tools/ghidra-delinker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/friendly-kirch-a820b4",
+          "local-tools/ghidra-delinker"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/function-research-fix-buttons — benchmarks/perf-test",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/function-research-fix-buttons/benchmarks/perf-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/function-research-fix-buttons",
+          "benchmarks/perf-test"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/mac-only — benchmarks/fixtures",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/mac-only/benchmarks/fixtures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/mac-only",
+          "benchmarks/fixtures"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/map-fix-research-native — src/decompnet/app/static/demo",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/map-fix-research-native/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/map-fix-research-native",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/pensive-almeida-3b6ce0 — src/decompnet/app/static/demo",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/pensive-almeida-3b6ce0/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/pensive-almeida-3b6ce0",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/relaxed-satoshi-8d8f47 — local-tools/ido-static-recomp",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/relaxed-satoshi-8d8f47/local-tools/ido-static-recomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/relaxed-satoshi-8d8f47",
+          "local-tools/ido-static-recomp"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/researcher-model-setting — plugins",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/researcher-model-setting/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/researcher-model-setting",
+          "plugins"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/sync-dev-branch-30c965 — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/sync-dev-branch-30c965/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/sync-dev-branch-30c965",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@no-helper-resume — local-tools/ghidra-nds-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/no-helper-resume/local-tools/ghidra-nds-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "no-helper-resume",
+          "local-tools/ghidra-nds-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@no-helper-resume — local-tools/mgba",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/no-helper-resume/local-tools/mgba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "no-helper-resume",
+          "local-tools/mgba"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@no-helper-resume — site/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/no-helper-resume/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "no-helper-resume",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@room-compiler-sync — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/room-compiler-sync/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "room-compiler-sync",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@room-respects-set-asides — local-tools/decomp-permuter",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/room-respects-set-asides/local-tools/decomp-permuter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "room-respects-set-asides",
+          "local-tools/decomp-permuter"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@tools-prebuilt — local-tools/keystone",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/tools-prebuilt/local-tools/keystone",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "tools-prebuilt",
+          "local-tools/keystone"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@tools-prebuilt — src/decompnet/app",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/tools-prebuilt/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "tools-prebuilt",
+          "src/decompnet/app"
         ]
       },
       {
