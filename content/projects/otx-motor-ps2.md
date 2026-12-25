@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-25T19:37:48Z'
   url: 'https://github.com/otavix010/otx-motor-ps2/releases/tag/v0.1.36'
 activity:
-  lastSynchronized: '2026-12-24T10:25:30.549Z'
+  lastSynchronized: '2026-12-25T10:34:07.898Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7c16694f77fe4f4995b00cecd0277401d4a81494dac1d2a7b00572a8e58e5a8b"
-    releasesEtag: W/"596f90ba30bf97fb15f2e2b8f4c12a8687e1eb9557dd933805056be320f123e7"
+    repoEtag: W/"0fb1445da6ae80e8f7d207349ff222cc148cdf6835ea0407f700f9761d7f7e6d"
+    releasesEtag: W/"bb2eff789fd8fd272d887aa6f77210de6550399786181ea5d0f37033c63a4df6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

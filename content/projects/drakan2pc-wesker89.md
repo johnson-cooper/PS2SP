@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T10:24:27.586Z'
+  lastSynchronized: '2026-12-25T10:33:04.107Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3325378b80f873ae3e7e8b3a2d0d18c191d4d8e7d274dcbdc05cb64130ede641"
-    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
+    repoEtag: W/"2875212b578c8513d39b5e459bfd964a93c193197c3318fa4d9c36b7727b57e1"
+    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
 discovery:
   method: 'fork-network:chrisvjrooyen/Drakan2PC'
   confidence: 100

@@ -37,12 +37,12 @@ latestRelease:
   url: 'https://github.com/mystyq/Stable-Open-PS2-Loader/releases/tag/release'
 activity:
   lastChecked: '2026-09-29T00:31:46.870Z'
-  lastSynchronized: '2026-12-24T10:26:58.484Z'
+  lastSynchronized: '2026-12-25T10:35:37.846Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"db3589a1ba5204942a1230604f2c04c901dc88eb494a8d6da84b1380ef26ce0f"
-    releasesEtag: W/"6e3de66bc50f71b504b4e8799eee09e5a191d52e8c6419d05d047637e9931a4e"
+    repoEtag: W/"4982cfc347503b67795702c288deb02fad303e8b7428c10bc40945cf96eb45f4"
+    releasesEtag: W/"6022b1dadd589a7628c71448d4bb422f9707fe9d9278f71c8bd5ce3afa088d90"
 discovery:
   method: github-maintained-fork
   confidence: 100

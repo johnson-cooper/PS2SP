@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/tag/v2.8.2-stereoscopic
 activity:
-  lastSynchronized: '2026-12-24T10:25:48.390Z'
+  lastSynchronized: '2026-12-25T10:34:26.195Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"483cd0222cfafce5a30af5fb0f2c0a0dab0d9eebf6c54e271b2072634ed6598b"
-    releasesEtag: W/"020b989993d725fc086371d5916e2f88b87457013e5ac72097a8ecf9b66271cd"
+    repoEtag: W/"3e94589bc68d957cee40f61f72f55940ff3eed25008b800a89a5d6f2af3c9975"
+    releasesEtag: W/"ed9a941b45447ce88564fafb117f331721c85378e1b6e297cf9fa8d842ac5f9e"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

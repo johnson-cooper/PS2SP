@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-24T04:54:41Z'
+  lastCommit: '2026-12-25T09:10:41Z'
 latestRelease:
   tag: v2026.12.15
   name: shmupX 2026.12.15 (RC0.121526)
   publishedAt: '2026-12-15T23:08:32Z'
   url: 'https://github.com/shmupX/shmupX.github.io/releases/tag/v2026.12.15'
 activity:
-  lastSynchronized: '2026-12-24T10:26:53.011Z'
+  lastSynchronized: '2026-12-25T10:35:31.750Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"36d03b71222b22f1d6b2f5e50fbe17bc1d910eaba434308177edbfdabf17adb4"
-    releasesEtag: W/"6d7ae6045546584571915f6bd8553883ab9fa797e5aec6cebae41f21428888f0"
+    repoEtag: W/"8bea441392d8ebdab9c0bf753c850e6bbdc367205c63ec2ab42a3949b657bbf1"
+    releasesEtag: W/"017f1b31f47c9251591914f5f19cea4f5008e9a21c347ab74e3ab4024182b6b0"
 discovery:
   method: pending-recheck
   confidence: 95

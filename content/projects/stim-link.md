@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-19T04:46:16Z'
   url: 'https://github.com/AnonymoDGH/stim-link/releases/tag/preview-cba18d0'
 activity:
-  lastSynchronized: '2026-12-24T10:26:59.128Z'
+  lastSynchronized: '2026-12-25T10:35:38.434Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"892f69baae087620a29d83bcc55d118f419eb503aa9bcaef6f3869e8378e87f9"
-    releasesEtag: W/"62c2ca2a010aed0e8a57257a56930779574d19868ad54fc88405d7f74ea2d523"
+    repoEtag: W/"f5a23b77fd96c8d95f0d302d6fa56d5134265cca518f7b25084f821a58ff308b"
+    releasesEtag: W/"175e68a84f11bc6280d06068b7e7c973a9c2f738fd0e5ddf6a6d9cb56eced9e4"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

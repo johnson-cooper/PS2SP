@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-28T02:01:20Z'
   url: 'https://github.com/LIME99902/jak-project/releases/tag/vr-build-6'
 activity:
-  lastSynchronized: '2026-12-24T10:24:56.409Z'
+  lastSynchronized: '2026-12-25T10:33:32.642Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a7ec647dbf36bfef704620f475d60ad1813ceaf4fe07ed2f467753fc686311b"
-    releasesEtag: W/"5ecf96c7f111ae4513d5896f94699f427178a9e85f75f058549f5619d8cd428e"
+    repoEtag: W/"2f8ca03c0fb21e2b023efd04e94abb0cb551ccd13424e0ed32f2dbfd9aa43479"
+    releasesEtag: W/"d21f4090f6b97acedbc0c424f8318d4644003cdab1459b463a1cc807fce77242"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

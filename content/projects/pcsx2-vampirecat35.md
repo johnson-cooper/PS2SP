@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-11T19:29:49Z'
   url: 'https://github.com/vampirecat35/pcsx2/releases/tag/gcae2810ee'
 activity:
-  lastSynchronized: '2026-12-24T10:25:48.986Z'
+  lastSynchronized: '2026-12-25T10:34:26.908Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5c2a754386f10adb40396fd440d7519f6797265904752cc701ae7e2ea5d34e92"
-    releasesEtag: W/"c48c50a2f684cc064327a9c35b31865ed31d8f7b0f528e099ab79c45d8edde4c"
+    repoEtag: W/"4a97da6a086fcf6cfb89e22e1a64e9f52cef70b525e063dab6d7111407873b94"
+    releasesEtag: W/"fc9f4e907f44911e73f811a85f763be9cb719003ff51a6a153f859a3f8cbb0cf"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

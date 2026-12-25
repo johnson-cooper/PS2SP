@@ -20,20 +20,20 @@ repository:
   archived: false
   defaultBranch: main
   stars: 51
-  forks: 4
-  lastCommit: '2026-12-23T04:10:47Z'
+  forks: 5
+  lastCommit: '2026-12-25T07:48:00Z'
 latestRelease:
   tag: v1.0.4
   name: PS2 Servers v1.0.4
   publishedAt: '2026-12-17T16:39:24Z'
   url: 'https://github.com/NathanNeurotic/PS2-Servers/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-12-24T10:26:12.497Z'
+  lastSynchronized: '2026-12-25T10:34:51.089Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"25bb810fd4647d8545348129ef744e3376798038c07ca2cac966018d83beb381"
-    releasesEtag: W/"a7a3416545f3a84397d4d0897a0b5fb60190fb580260b6a9e9f5cb742f002ce1"
+    repoEtag: W/"3084718d779bf1d7ae7b43183f38928a574099089f6d0ac366f44ba46068b222"
+    releasesEtag: W/"c2a8a2fd04c0f9c1d3c23427c793d6ff0810f1f0eb2b15687cfe26c4a576c126"
 discovery:
   method: curated-owner
   confidence: 100

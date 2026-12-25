@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/decomp-meadow/ee-gcc-macos/releases/tag/2.9-ee-991111-01-r2
 activity:
-  lastSynchronized: '2026-12-24T10:24:28.261Z'
+  lastSynchronized: '2026-12-25T10:33:04.733Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1b817eaebfa096876b1f21a8be069f43ad1f64aaf1df3695925c1827c70a90ab"
-    releasesEtag: W/"2655717cbb863b418abf8fb41e23a64f68e8d0046dd352d60bd8eb0c102051bd"
+    repoEtag: W/"507aaaf6a988b720f96ad11f8e387c8b35ba9148d6a9a103f56caf4bc087ee28"
+    releasesEtag: W/"0971e5ccc680688667fef9903a9d0a9a2d03218950fea80fce3579d484ac0d16"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

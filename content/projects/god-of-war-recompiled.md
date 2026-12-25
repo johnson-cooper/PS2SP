@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/almost-drowned-rat/God-of-War-Recompiled/releases/tag/v0.4.0
 activity:
-  lastSynchronized: '2026-12-24T10:24:42.335Z'
+  lastSynchronized: '2026-12-25T10:33:18.690Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ab58d6b04d96be9071452ff36d6822646f9339d740fff20e72510cfa020f07a5"
-    releasesEtag: W/"036d8815fc1ebee3a4f9ee76f37ad457579059705037393bd045cd589af5e398"
+    repoEtag: W/"cb4d58535abcd6b07cb95e77a21dcb418304bcd60e1e96cecce601921927e193"
+    releasesEtag: W/"0f2954df25b5067ac8df157a74317c60a871d009962437f4a9938b459732864a"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

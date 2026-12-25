@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-19T03:39:37Z'
   url: 'https://github.com/ooPo/ps2mcp/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-24T10:26:22.932Z'
+  lastSynchronized: '2026-12-25T10:35:01.801Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"84f4cb331937da2ede60cbadd4cbe7aa19df2a3def0f992ce51cfd8a04d38799"
-    releasesEtag: W/"be3a63242436ef358018ea1a98362539f7fcdba56148813bdb937f97cf51a8e9"
+    repoEtag: W/"801ab408a2044f644e524a6495f5b6c0208f562b92ea2e23ef9d02c87275d09f"
+    releasesEtag: W/"f05e9ec4a720d06f3e70a1534c6426e3bde2a8f256fc20ab02e53ffc3c579499"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

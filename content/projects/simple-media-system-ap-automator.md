@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T10:26:53.596Z'
+  lastSynchronized: '2026-12-25T10:35:32.389Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e4637a7be9b40427aa22c506c4eb61b99aece615567d7772835b8f99c3d6bcca"
-    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
+    repoEtag: W/"f0beb1397fcb714f7b0036475308c8e16d34851b0d59b3a02056b2856ec3dd47"
+    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
 discovery:
   method: 'fork-network:TheMrIron2/Simple-Media-System'
   confidence: 100

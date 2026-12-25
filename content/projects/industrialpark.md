@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/igorseabra4/IndustrialPark/releases/tag/v2026.12.04'
 activity:
   lastChecked: '2026-09-30T09:02:30.410Z'
-  lastSynchronized: '2026-12-24T10:24:50.535Z'
+  lastSynchronized: '2026-12-25T10:33:26.643Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0f8456299b50ef4f94f51f885fbcb685373fdb60a6007da66d511d27ef83ce2c"
-    releasesEtag: W/"ab09ff853ca3b1c6a769da02fbb224b16327db3da089e49537e9168c231573af"
+    repoEtag: W/"48d7ee159052a875667b2fea6568eff629c40a9de3109c6b123df773989f7ef7"
+    releasesEtag: W/"20ed848699c6bac7327e3608acda8a0686af11cb86607499e3e37398d53651ba"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

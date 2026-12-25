@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-08T15:19:45Z'
   url: 'https://github.com/nSan11ty/OSD-XMB/releases/tag/v2026.12.08'
 activity:
-  lastSynchronized: '2026-12-24T10:25:29.956Z'
+  lastSynchronized: '2026-12-25T10:34:07.326Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ce7b8a7b631fdb5602058e37f204263353f9f60a1790900eab1715e111cff595"
-    releasesEtag: W/"d7512ef529e50cd38510bd98fe01f97513963e04bb0aade431621dd06a5be549"
+    repoEtag: W/"b93672a052cdb86bb6c81fc384c372479c12cb63bed41ef2e8ed930b4129e066"
+    releasesEtag: W/"5f20a0cf424b75fba2311e1329fc017534b04c0ab13f94b8502e350271471fb2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

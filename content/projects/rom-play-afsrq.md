@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-23T03:35:01Z'
   url: 'https://github.com/afsrq/ROM-Play/releases/tag/v0.30.0'
 activity:
-  lastSynchronized: '2026-12-24T10:26:46.354Z'
+  lastSynchronized: '2026-12-25T10:35:25.166Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"884c063443d2aa6ceb9e5c5a449f3c6c7ee583472f397a4dcc569401f4ba6c9d"
-    releasesEtag: W/"9954d2747a44746f4091fe80035619437339e271b21969ff63089e9a51693b32"
+    repoEtag: W/"8271cd084146a7f75dcb482b4891936722a9b32ea5f60c67cc2c3a82fc14ee30"
+    releasesEtag: W/"2377407416dffb11dc5cce845d1ea62663f6d51f2aedc060e5b33092b2f5d69b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

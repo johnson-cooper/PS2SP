@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-22T14:43:38Z'
   url: 'https://github.com/ViZoRRetrogames/FBAPS2/releases/tag/v0.41-beta'
 activity:
-  lastSynchronized: '2026-12-24T10:24:30.418Z'
+  lastSynchronized: '2026-12-25T10:33:07.063Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"815e9c5b51eed1667c694d7b1af74855968c257b3abfd601b6849cebd0ac7809"
-    releasesEtag: W/"e3eca89d9fda13d0c4fe82d6a3e8c567021d60deba072d212692608c5761bf9e"
+    repoEtag: W/"e155977511ede7ae94fb89d527d7279cae4c33662efb9adcd2c6ffe6984dc0f9"
+    releasesEtag: W/"c3bb86ffd04ccccedf4ffce000070e8726074c725e07ab52888da06eb07be954"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

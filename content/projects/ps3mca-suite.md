@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/3xHelix/ps3mca-suite/releases/tag/v0.9.3'
 activity:
   lastChecked: '2026-12-02T22:03:09.053Z'
-  lastSynchronized: '2026-12-24T10:26:36.602Z'
+  lastSynchronized: '2026-12-25T10:35:15.701Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a2ccbf839d0e1b7fdb337cb7a0a9b4751d3b850d9e15660360b26efc8d28fae"
-    releasesEtag: W/"6104784a59034dcc3d522110556a714a9e5466aec830771b3881b227698eb7b0"
+    repoEtag: W/"b3477c186e9345f3966f4df6c51f734840b67cefe32f05019b1315dbafbecf6f"
+    releasesEtag: W/"208e2f093a622b6b23046ff826a3d7bf8a4df894be289c49d722cf22ae90b84f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

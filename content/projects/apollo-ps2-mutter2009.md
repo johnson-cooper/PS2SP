@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T10:23:57.688Z'
+  lastSynchronized: '2026-12-25T10:32:33.872Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e727c3eeb323dbd0f78f880c432655a865764bad7e76c14ab9ddb735e522db9b"
-    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
+    repoEtag: W/"e08a7292dee38c14b280a7949d9c2075b0456c738cd47d6fc9f1b6d07bb5ca37"
+    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
 discovery:
   method: 'fork-network:bucanero/apollo-ps2'
   confidence: 100

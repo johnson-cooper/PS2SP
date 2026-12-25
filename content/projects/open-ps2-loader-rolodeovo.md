@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2020-09-19T17:53:03Z'
   url: 'https://github.com/RoloDeOvo/Open-PS2-Loader/releases/tag/modular-pademu'
 activity:
-  lastSynchronized: '2026-12-24T10:25:23.419Z'
+  lastSynchronized: '2026-12-25T10:34:00.456Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"843011c6654b932eebb6c3aea5fd4d0f32c157a8f870058b38c1d389180ee422"
-    releasesEtag: W/"fc4c6c7aa224bdef28c516df42ade0b5ea74fdf7260cb75449490f271120ff9d"
+    repoEtag: W/"8bcc83ef9bfd48a6db1f5678a641d426e9d3a48674921330726a5c1c9226afc6"
+    releasesEtag: W/"797794ee76e94781d260aff2a8a11f00f4c6a04becfe6b28d0fc36cde9e98c9a"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

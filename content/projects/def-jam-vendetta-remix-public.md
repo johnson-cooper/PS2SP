@@ -25,7 +25,7 @@ repository:
   defaultBranch: main
   stars: 11
   forks: 0
-  lastCommit: '2026-12-23T22:08:40Z'
+  lastCommit: '2026-12-24T16:00:58Z'
 latestRelease:
   tag: v0.2.9-test
   name: 'v0.2.9-test: AMD cards on Linux, ultrawide screens, and fixes'
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/mechplaysgames/Def-Jam-Vendetta-Remix-Public/releases/tag/v0.2.9-test
 activity:
   lastChecked: '2026-12-02T22:03:09.053Z'
-  lastSynchronized: '2026-12-24T10:24:24.204Z'
+  lastSynchronized: '2026-12-25T10:33:00.806Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"079bdf9463308893ad689e6eb80cfdbc96418a85b5b9e0427186e958a8c837df"
-    releasesEtag: W/"e074ce16f3a5e7f487a7f6b598e3cb2b7ab684fc0382a61001e841f4cfb19e35"
+    repoEtag: W/"3de3f85f4c0c20a8e75e37efc83a9c7d2ee6601c31e7a52b6a8e3acfeb340da3"
+    releasesEtag: W/"4247d060dcd0d379226b3b3a3c2220ea083ae4488998d94ca01db4b00a48ad11"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

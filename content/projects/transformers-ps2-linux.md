@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-14T13:28:31Z'
   url: 'https://github.com/kadraa-png/transformers-ps2-linux/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-24T10:27:01.905Z'
+  lastSynchronized: '2026-12-25T10:35:41.377Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c3ed703134d5e3d379542c38c3cc1a1db96c19d14a5c723f82603f9720606b48"
-    releasesEtag: W/"57a3714e7c527f6998a76778d07225bbfbcf22f0e6afaffad80a8b6e7e9f5690"
+    repoEtag: W/"1c0f3dac138e7b95b651ee2c5678cd504a69bc21f9155f3e045d0b58f154136e"
+    releasesEtag: W/"d57c765f0c0471d23818da17bde81bed7463067572a07753903c2895d4998365"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

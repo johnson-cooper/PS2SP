@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 157
+  stars: 156
   forks: 10
   lastCommit: '2026-12-04T16:42:42Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-12-04T16:42:42Z'
   url: 'https://github.com/GioPixelGH/Crash-Twinsanity-Windows/releases/tag/v1.4.1'
 activity:
-  lastSynchronized: '2026-12-24T10:24:19.285Z'
+  lastSynchronized: '2026-12-25T10:32:55.711Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3373cbdb86106de4f00d3cf04dfe92936f4af6914b2235c10e4c43a0a240d0db"
-    releasesEtag: W/"28e14dc18e0a143a5dcdb94d5d8fe0635cd22787cab3b6255d43e57bb88eeab8"
+    repoEtag: W/"e759e2398ffc58be4c6d22e6d902e4908f1f9adaf90d969fcd7fd2d6f5306699"
+    releasesEtag: W/"dab0409cf91fe0a8ec9b5d8eaef78fedad52a09cf9c2bf1c9ed0e0e550f0448a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

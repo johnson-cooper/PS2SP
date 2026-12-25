@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/vigrousity/FSRPS2-FR/releases/tag/V1.0'
 activity:
   lastChecked: '2026-10-30T16:14:43.736Z'
-  lastSynchronized: '2026-12-24T10:24:31.421Z'
+  lastSynchronized: '2026-12-25T10:33:07.711Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f45f7fc5d01e1998407bb69e858db6776fdf94b3cbb4e3fea3e9fb818e173e9a"
-    releasesEtag: W/"a9c27062f022b9c63354d388e542f6e2046ac6a6dccfda27003a175a393863b9"
+    repoEtag: W/"0d1da23da1bff52e5339db1217f1459eea5f1d5dd1fe5afa95b0fdb3eada2573"
+    releasesEtag: W/"c63f9f0e85a930163eff1544c1d378d3c21a282140a0a831b4e86471ffe715fe"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

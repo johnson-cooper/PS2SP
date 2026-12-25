@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/valdersentor-oss/ps2-opl-linux-manager/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-24T10:26:10.302Z'
+  lastSynchronized: '2026-12-25T10:34:48.801Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6482da2cff7b439c22b8514837b5978f4c39091fdb3d0485020ce49c94f547a9"
-    releasesEtag: W/"0e0e849068e0da881ac44d6bfe815a8f0ce1b72893a5c99da347d1c6042911cc"
+    repoEtag: W/"fe7f3aead97e2ba653297c1325b27221dfa522d6e3a3a0c1ed51d250d677914e"
+    releasesEtag: W/"02ceb1aecf815ca00b653b8f89e472b734c046d9b8fb45badaa1a88baf75da7c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

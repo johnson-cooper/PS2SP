@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/TecnoBit-Videojuegos/ReLiveBT-Controller/releases/tag/v1.0
 activity:
   lastChecked: '2026-12-22T17:15:33.305Z'
-  lastSynchronized: '2026-12-24T10:26:42.865Z'
+  lastSynchronized: '2026-12-25T10:35:21.570Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6f8f4b49b3690e4277c44d3fcf9ab429a7c5b572c7404bfd95ffabfd0c624bd"
-    releasesEtag: W/"c454a110f0bff304ce64e88848138b94deb7752e1c298ed4653b824e7a26c4b4"
+    repoEtag: W/"d70ce95f64ca270166fffb93fe2ff62a815c5ac1d6d53695dbecb9caeb6bf964"
+    releasesEtag: W/"125ed485118e8b5b20dc3a17a6522977ee05b36825173f467f1c25aa650f3d5f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-06-19T11:05:55Z'
   url: 'https://github.com/calos9999/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-24T10:25:16.463Z'
+  lastSynchronized: '2026-12-25T10:33:53.285Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"efae33673add53b5e472baebc083367cf45bcd5b757675c5c7a38925ee4e76b4"
-    releasesEtag: W/"37ae3cc022440fecdecfe601bafc034544426fe8987393b80eab2f473b09f6b5"
+    repoEtag: W/"bc96d0daafa542f4d38e0a7f4afe5ca7ab05af358e41e89ea25b128b596e34d2"
+    releasesEtag: W/"5bb3a7b6bc833a3031a4e872afc9ad1298efec37fffd4b8aaf55da739021e6df"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-20T04:17:43Z'
   url: 'https://github.com/kebestzy/android-decomp-wots2/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-24T10:24:21.574Z'
+  lastSynchronized: '2026-12-25T10:32:58.134Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5881858e65482157218d5bd025a5d8d011d461596e71ce88c26ce169c2ddbdf"
-    releasesEtag: W/"72804a0514615169e7e900b87d6aa07f42c4234da40fee54f383774426cb8041"
+    repoEtag: W/"4534a2b63464c58bf79656da8c45532a4a773abc4b203d049551c74423671774"
+    releasesEtag: W/"c92552761f98e3db9f08d16ae17498b5db21e40db9c21e62124ac1cc03bff2ee"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

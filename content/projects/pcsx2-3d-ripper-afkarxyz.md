@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-17T00:37:46Z'
   url: 'https://github.com/afkarxyz/pcsx2-3d-ripper/releases/tag/v2.8.2-3d-ripper'
 activity:
-  lastSynchronized: '2026-12-24T10:25:31.169Z'
+  lastSynchronized: '2026-12-25T10:34:08.515Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"be5747e072eca8ec5aaa3aab2c13b5058ad9d8ebe4354703cffee9e70f964bd9"
-    releasesEtag: W/"07105c0b773a149ff229bd37fbd07e3091dae37e6b9b79d50c8de1095b6fda44"
+    repoEtag: W/"35012bc1db1b54502c6cc91257aecad949171814e2a01f3e21357d9a263585a9"
+    releasesEtag: W/"05d5c6797f7439d5163cf390fc17822bf8cad3d9f465dbc34092b43887b4e5db"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

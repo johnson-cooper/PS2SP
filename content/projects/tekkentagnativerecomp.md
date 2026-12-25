@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 7
+  stars: 8
   forks: 0
-  lastCommit: '2026-12-24T01:24:00Z'
+  lastCommit: '2026-12-24T13:37:04Z'
 latestRelease:
-  tag: v0.3.1
-  name: Tekken Tag Native Recomp v0.3.1
-  publishedAt: '2026-12-24T01:24:20Z'
-  url: 'https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/tag/v0.3.1'
+  tag: v0.3.2
+  name: Tekken Tag Native Recomp v0.3.2 — TIGRE DE HIERRO
+  publishedAt: '2026-12-24T13:37:22Z'
+  url: 'https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/tag/v0.3.2'
 activity:
-  lastSynchronized: '2026-12-24T10:27:00.256Z'
+  lastSynchronized: '2026-12-25T10:35:39.573Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd2498f97926f54f5250a6ed903dfa7cb8c357c7b425873b4059febf43de7bd5"
-    releasesEtag: W/"ea67cac0673bbd959307ff4be0d88fdcdc97c43258e5dfc53ba43bf39ec2fbc1"
+    repoEtag: W/"986339e4cd848a8ee7a80b18892b97b6b1faf88753f8772b98d6cce77951d553"
+    releasesEtag: W/"4a380571d0938c20a5980b6be81fc5606de88d01aefecfd0d716686e3ec6ac20"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

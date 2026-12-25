@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T10:26:55.725Z'
+  lastSynchronized: '2026-12-25T10:35:34.831Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9e6b4f02c879d026d73d83ec8a7e49eb82d6c4d1ff91329e7ffc65be5693d4a8"
-    releasesEtag: '"f279d0fef862c82adeb68ca1f94a760ecf2b17cb8477d558c38e1157cae363dc"'
+    repoEtag: W/"bc08043f7696829a4e0c7bce566ad09c644545140ab1dd7304f9538b765fce2c"
+    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
 discovery:
   method: 'fork-network:ReyFxck/SNESticleRevive'
   confidence: 100

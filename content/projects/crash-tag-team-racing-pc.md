@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC/releases/tag/v1.4.1'
 activity:
   lastChecked: '2026-11-12T00:59:54.175Z'
-  lastSynchronized: '2026-12-24T10:24:18.678Z'
+  lastSynchronized: '2026-12-25T10:32:55.116Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad8999145dac07c9264e937fa963ca5557c93eb7c1433b81a9a1368a488027ca"
-    releasesEtag: W/"0d9ce266367c47bdfc280923add52ea7115c17a36f41ecb055520b3167e77a75"
+    repoEtag: W/"6bf9691b1b6e68628cbbc0be5ff008ed84ee83f60698f0e61d432c2e8f8863c9"
+    releasesEtag: W/"dc84b329f68a7666720b0e0450475a1a64ae80a2dbf0cf378a9eb4d3f06eee6c"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

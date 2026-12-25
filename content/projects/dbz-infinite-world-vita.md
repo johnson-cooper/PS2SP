@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-04T11:17:25.694Z'
-  lastSynchronized: '2026-12-24T10:24:20.365Z'
+  lastSynchronized: '2026-12-25T10:32:56.853Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"83aa14410ef289c7ad34ddf1318ed1ca6b47c93f8d16d3aee7a44b369562cfc8"
-    releasesEtag: W/"2169e26ea774999f4e8b5348bf85425ff7ee103523a4b75a0a0fdaf4910ddcce"
+    repoEtag: W/"720eecde49c96239a2988e955d13ae169888f2c4fcc7ae0290615520d7813b66"
+    releasesEtag: W/"bf1b3657a783ad3d9ec2cd250fd43248d0dd47a88812ac93ee426e46c102d1c5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

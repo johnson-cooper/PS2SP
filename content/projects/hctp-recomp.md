@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/BigDaddyJRich/hctp-recomp/releases/tag/v0.3.7'
 activity:
   lastChecked: '2026-11-04T22:12:45.517Z'
-  lastSynchronized: '2026-12-24T10:24:48.194Z'
+  lastSynchronized: '2026-12-25T10:33:24.172Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c7f649a6936909fe04b920987ea06067be1f7487276182e9b4c0468e496a1339"
-    releasesEtag: W/"45f1149aeb84d75362dffa10a6b5be1519c4ccf34ade31ee2d768344bd401a9b"
+    repoEtag: W/"9938de26aa722dbe68c9a79486ac5797849b6d2d12a6a3ad736a04d3ea79348c"
+    releasesEtag: W/"1d43bfa51e18d184e9c11279576417e66c4dc16b60ad7952cc86c465ad2757c1"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

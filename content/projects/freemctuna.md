@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: Free-McTuna-OpenTuna-Installer-AIO
   stars: 30
-  forks: 4
+  forks: 5
   lastCommit: '2025-06-16T13:03:27Z'
 latestRelease:
   tag: UMCS-OPENTUNA-4eddc244
@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/FreeMcTuna/releases/tag/UMCS-OPENTUNA-4eddc244
 activity:
-  lastSynchronized: '2026-12-24T10:24:40.619Z'
+  lastSynchronized: '2026-12-25T10:33:16.956Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2fbc2494375ad8cbb644d953f145d2059e4f816c09298333cbee43a7fad5f57f"
-    releasesEtag: W/"43a4d19b84f3baaab8c2ceceb257dacae1a6ebd6f9dd770faea0742341da83ce"
+    repoEtag: W/"0593d2c6712fa9a9f40259d5e2ac4675b866c3aa1a1306b3df054a8815d62bf9"
+    releasesEtag: W/"af38d1c40fd78d1829368de590d8c97964ae9ade1911b92b32d5c454f6309bcf"
 discovery:
   method: curated-owner
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/VeroSilvaa/PS2DEV-Windows/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-31T01:03:27.533Z'
-  lastSynchronized: '2026-12-24T10:26:17.735Z'
+  lastSynchronized: '2026-12-25T10:34:56.419Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ccbdf6d3e8a8c08dc7d766ce8c2d4e074b60df715a50947e581d290e8ca94e08"
-    releasesEtag: W/"15e0157f25e72c30ffba00cb0d0a0f02da7cff34af89d332293184de3d896ce6"
+    repoEtag: W/"4fa7bf92ab00a001689ab5b16add30de7cc536521ae19e04edd6f494000c5d92"
+    releasesEtag: W/"d1c4ed3ccc96da827a0fb7320de8bdb94adfa8617446fcde6e5627c3b9f2f199"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75

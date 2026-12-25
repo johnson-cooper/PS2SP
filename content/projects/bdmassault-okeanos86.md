@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-08T12:32:52Z'
   url: 'https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.1'
 activity:
-  lastSynchronized: '2026-12-24T10:24:10.284Z'
+  lastSynchronized: '2026-12-25T10:32:46.481Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0fc9f309ba303ec9a4e65cad260851b8dfc55e014bfe1c04d5c25c1e744c767f"
-    releasesEtag: W/"7e82ad94a0a707953b7525ec597c38bf330627f415ddebf7cfa494ec69fff3b6"
+    repoEtag: W/"608d1d7726c277cc3ea8d774401216838a80ecc9857f841fb041867f42d2ead5"
+    releasesEtag: W/"661f73a1e1b613dca18174e561430b2d77937b2f899614221c63d103f9e062a9"
 discovery:
   method: 'fork-network:israpps/BDMAssault'
   confidence: 100
