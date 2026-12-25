@@ -171,6 +171,7 @@ export const KNOWN_UPSTREAM_CATEGORIES = {
   "TheMorc/MilkyTrackerPS2": ["media", "ports"],
   "ravenDS/singstar-toolbox": ["media", "host-tools"],
   "4574130823/PS2-Audio-Extractor": ["media", "host-tools"],
+  "classiphil/trackcard-ps2": ["media", "hardware"],
 
   // Save Tools
   "bucanero/apollo-ps2": ["save-tools"],
@@ -702,7 +703,7 @@ export function inferCategories({ slug = "", name = "", summary = "", tags = [],
   const matched = new Set();
 
   // Media
-  if (/\b(?:media player|audio player|music player|video player|sound player|multimedia|mp3|sound library|tracker|movie player|sms player|audioplayer|singstar)\b/.test(text)) {
+  if (/\b(?:media player|audio player|audio cd player|cd player|cd-da|music player|video player|sound player|multimedia|mp3|sound library|tracker|movie player|sms player|audioplayer|singstar)\b/.test(text)) {
     matched.add("media");
   }
 
