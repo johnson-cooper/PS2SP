@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-17T00:47:41Z'
   url: 'https://github.com/lineage-shell/lineage-ps2-for-ps5/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-24T22:56:06.147Z'
+  lastSynchronized: '2026-12-25T22:56:59.500Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f3e6be4a964c7f8b58de5d92f4ea44d94b60bfc92a182b28c80d5d8b671dd87"
-    releasesEtag: W/"ea8a25679499f8f75091092191d9139a3486deb459471ebed4f2e8d04b5d8c1a"
+    repoEtag: W/"200756571c98a0b1d8680273f173d078863f6e705d564aac1015b59d4dae1237"
+    releasesEtag: W/"9986ec6033364331f6b5e3315ed2ea3798a0b12409a4c131526d149ef65b253a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

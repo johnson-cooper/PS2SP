@@ -25,7 +25,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-24T01:02:08Z'
+  lastCommit: '2026-12-25T09:01:20Z'
 latestRelease:
   tag: v0.8.5
   name: recvx-macos v0.8.5
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/passs0/recvx-macos/releases/tag/v0.8.5'
 activity:
   lastChecked: '2026-12-07T23:18:12.764Z'
-  lastSynchronized: '2026-12-24T22:58:08.499Z'
+  lastSynchronized: '2026-12-25T22:59:21.484Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"628c58f48a3d4b7492a41db9e2149893bc0d356cef38f9163bd214eede2e4dda"
-    releasesEtag: W/"c1d75bc32c8cdc49c52b60e6e66510c4720bb98513ad02e092c6b764f3db0255"
+    repoEtag: W/"75380d54c4f4c698b133d3ba3948261675c75915de7b8d09a033b14d96bfdf21"
+    releasesEtag: W/"e55c4526a7562c425bf812e55ce2f567c0d4db77d53846bb42f2747d2464e6fa"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

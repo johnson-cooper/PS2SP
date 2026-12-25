@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-13T12:23:34Z'
   url: 'https://github.com/mininxd/PS2-memcards-editor/releases/tag/v1.6.0'
 activity:
-  lastSynchronized: '2026-12-24T22:57:22.960Z'
+  lastSynchronized: '2026-12-25T22:58:28.406Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"37c83f7bafa9ab56f750d0e545cc079511b81bd0a4e2bdfc411f33c376f6ba4a"
-    releasesEtag: W/"a60e93c0db40cb60ec6071cb762132783e9c986fac5db738f5cf61a6881d0838"
+    repoEtag: W/"0c60ea84c52f55c13fdff55d0d590f93f5c3b2310813ce1183b29d39aeab41db"
+    releasesEtag: W/"6a3df708126a8dd27a7c87c8017874f1bb7939a610201d424a7a81a805ca7478"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

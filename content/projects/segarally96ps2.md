@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-20T15:41:02Z'
   url: 'https://github.com/Migcar69/segarally96ps2/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-24T22:58:15.026Z'
+  lastSynchronized: '2026-12-25T22:59:29.542Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd7d0c6d8f10e13cb4e3ce7295c5f98894f009e0317a8a4a890401681f6d1847"
-    releasesEtag: W/"916e00fa5849bfcae3fa190d90f917cda513fbebf4581f0364d8f72970fa124b"
+    repoEtag: W/"2488d652649f80182a5a4a7090392947fa7c6e89a45a42b3ea512803a1c02114"
+    releasesEtag: W/"ad0f8c6b2fada700ce7bf3c971d3ffd9c4d218042a92ae3e5efd6384043d06b9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

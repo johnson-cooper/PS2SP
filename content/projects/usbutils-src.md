@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-11T01:36:17Z'
   url: 'https://github.com/AldySan/USBUtils_src/releases/tag/v0.0.11'
 activity:
-  lastSynchronized: '2026-12-24T22:58:25.572Z'
+  lastSynchronized: '2026-12-25T22:59:41.492Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd8c7f5f7df98fe878fc3b159abd312b19cbbbac8250ee8c1a7f8a4a897b19e0"
-    releasesEtag: W/"4fe8f30de1b3853554794d9fa08d644c70c6efe371b188d26282e4bd1074d699"
+    repoEtag: W/"04299f06e5ad627a0386187263e7061d018df8f8f60ef7431ed0746c20394b99"
+    releasesEtag: W/"7776f0002bf3e9c0762d78b62f047ed822241f130a8a4d3f840b8ae635403d02"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

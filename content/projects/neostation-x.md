@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-21T18:30:16Z'
   url: 'https://github.com/Savigonn/NeoStation-X/releases/tag/v2.4'
 activity:
-  lastSynchronized: '2026-12-24T22:56:12.321Z'
+  lastSynchronized: '2026-12-25T22:57:07.147Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3727dae8009a6fdb9ea9b14b29818b81160ad4a81f192a55610af512f35ff4c0"
-    releasesEtag: W/"2fd9d721c52cff89c0acdf6e2740308fe7d1dd1118efc94d592e0f5a31af3e5c"
+    repoEtag: W/"04881a863e953779188ee2a589174a4f2b6d0d8877f90c899a43232e9b4a2cd8"
+    releasesEtag: W/"081d55dcf9c63185647ef55e21852578c325e150823fce56516a61ce02fdfced"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

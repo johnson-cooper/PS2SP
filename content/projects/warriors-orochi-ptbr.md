@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-23T03:12:45Z'
+  lastCommit: '2026-12-25T04:49:45Z'
 latestRelease:
-  tag: v2.0
-  name: Warriors Orochi (PS2 USA) — PT-BR 2.0
-  publishedAt: '2026-12-23T00:34:06Z'
-  url: 'https://github.com/Seugildinho/warriors-orochi-ptbr/releases/tag/v2.0'
+  tag: v2.1
+  name: Warriors Orochi (PS2 USA) — PT-BR 2.1
+  publishedAt: '2026-12-25T04:49:45Z'
+  url: 'https://github.com/Seugildinho/warriors-orochi-ptbr/releases/tag/v2.1'
 activity:
-  lastSynchronized: '2026-12-24T22:58:26.193Z'
+  lastSynchronized: '2026-12-25T22:59:42.191Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2f531c8ab5cc1f4b960da3920088e76fcb5e443c342df9385ecbef87eb1ca55"
-    releasesEtag: W/"56a035e1cd4271a60ec4c9227974fedceedf2e46744985f7031ef694202677e6"
+    repoEtag: W/"029a949347fbcedbf494a4d7c2dfc7be8ffa0a2fa9dad510bc5487ff5b4f6fb2"
+    releasesEtag: W/"2ee49ad2c9458f76152808904b2c7dc39775637371d76c2ddfe8b7388a583a30"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

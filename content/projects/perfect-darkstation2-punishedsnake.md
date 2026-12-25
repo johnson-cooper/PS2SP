@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/PunishedSnake/perfect-darkstation2/releases/tag/tools-spu2bank-v1
 activity:
-  lastSynchronized: '2026-12-24T22:56:53.872Z'
+  lastSynchronized: '2026-12-25T22:57:54.665Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3de3dad2e9c2eddcb033f4364bfa52cfcf906d6f2cc9fc84344e670d7afb0d82"
-    releasesEtag: W/"6786fb6935ab9a824d38697841dff3e09d562ec41338d5d90fc5466ac65391e1"
+    repoEtag: W/"748d33ef7e50060f9781c04aeb5f8d6db4541090710030b81590539339a26606"
+    releasesEtag: W/"c9499aa2eed8220108e9051dbdae314bbd18309d440f2d23e6b57bf1a1dfb494"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

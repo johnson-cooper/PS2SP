@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-11-01T22:51:48Z'
   url: 'https://github.com/rickgaiser/ps2link/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-24T22:57:38.351Z'
+  lastSynchronized: '2026-12-25T22:58:46.228Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a2c84e43fcfbc0b94c2cfcf9d775df9115213c635295ccaff7596bfd0b5d755f"
-    releasesEtag: W/"17d497d54f2d6331e7914882cc44c34b4a2c1357d60af532eb6cf42810fad17d"
+    repoEtag: W/"05e6f8b80ec0a7b97e6d20209f76f98bfda8e386e50fb1a23926eb59a5655030"
+    releasesEtag: W/"e5b60170a15bf713720c152bc69e19db27a932ca36a2d9428ad0b50cb6958549"
 discovery:
   method: 'fork-network:ps2dev/ps2link'
   confidence: 100

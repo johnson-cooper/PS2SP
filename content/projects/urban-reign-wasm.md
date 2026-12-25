@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-10-21T12:25:50Z'
   url: 'https://github.com/anmolverma5/urban-reign-wasm/releases/tag/v0.1.0-alpha.1'
 activity:
-  lastSynchronized: '2026-12-24T22:58:25.064Z'
+  lastSynchronized: '2026-12-25T22:59:40.812Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"42fde889cd5b6bff28594e8f69774a7b43114d59fa27bd4de1a0068e61b13720"
-    releasesEtag: W/"bf0933b19cdb6eb7d5a1570c07c814a99f7fef0895852a51b1dce89641acd158"
+    repoEtag: W/"d23b9dd9c54cc7b45f44a57b3b09df6fab3787032fbdca43bf764d5dfa0620c5"
+    releasesEtag: W/"df70112223e6fcd2fe18ea894b159afade22047c1639208328d483cdcecf806d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

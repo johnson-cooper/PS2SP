@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T22:56:10.129Z'
+  lastSynchronized: '2026-12-25T22:57:04.539Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80e68566bee4ac3cd23b617aebb54c35828d400b292c1b9dd4170a3c05e1a260"
-    releasesEtag: '"2809be2c4ee3d6ad79254e4db5cc24cef2c23c8578b8d20fdaa4d9192e9d57f4"'
+    repoEtag: W/"2b65d46e67afd5f4bd20ed35d12beeb5387acef863d45a6178251f6a4e8d4e46"
+    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
 discovery:
   method: 'fork-network:Mango77x/MHForever'
   confidence: 95
