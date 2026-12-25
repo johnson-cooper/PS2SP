@@ -1,0 +1,16 @@
+{
+  "repository": "pedrohenrique505/digimon-rumble-arena-2-recomp",
+  "repositoryId": "1444894919",
+  "url": "https://github.com/pedrohenrique505/digimon-rumble-arena-2-recomp",
+  "description": "[WIP] Static recompilation of Digimon Rumble Arena 2 (PS2, SLUS-21067) to a native Linux executable: EE MIPS R5900 to C++ plus a runtime replacing GS, VU1, IOP and SPU2. Bring your own disc.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-25T23:12:52.396Z",
+  "checkedAt": "2026-12-25T23:12:52.396Z"
+}
