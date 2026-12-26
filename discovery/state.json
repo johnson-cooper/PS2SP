@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-26T16:40:27.115Z"
+        "lastScannedAt": "2026-12-26T20:28:54.017Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-26T16:40:27.115Z",
-    "finishedAt": "2026-12-26T16:42:20.758Z",
+    "startedAt": "2026-12-26T20:28:54.017Z",
+    "finishedAt": "2026-12-26T20:31:02.482Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 4,
-    "ignored": 133,
+    "published": 10,
+    "queued": 5,
+    "ignored": 127,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9358,7 +9358,19 @@
       "luhaouyu/silenthillcollection-private",
       "luhaouyu/silenthillcollection",
       "retrom-project/tabstationtoo",
-      "kevin8082/tutorial-ps2-windows-nbd-wsl2-iscsi"
+      "kevin8082/tutorial-ps2-windows-nbd-wsl2-iscsi",
+      "bettercallshiv/armsx2",
+      "khanhthin90-pixel/avops2",
+      "mrslopster/banjo-kazooie-ps2",
+      "bauntiiii/bofv-decomp",
+      "havaianasdestruido/claude-animation-skills-pt-br",
+      "081944/godhand-android-port",
+      "tremxneo/openspades-ps2",
+      "anwortho/opticraft-oea-v3",
+      "matcxz/ps2cl",
+      "skiletro/romp",
+      "lemiur/xmen-next-dimension-usa-decomp",
+      "itxtoledo/openspades-ps2"
     ]
   }
 }

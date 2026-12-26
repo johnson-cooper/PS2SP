@@ -1,0 +1,16 @@
+{
+  "repository": "Dnawrkshp/libdl",
+  "repositoryId": "338682907",
+  "url": "https://github.com/Dnawrkshp/libdl",
+  "description": "Small C library for developing integrated programs for Ratchet Deadlocked PS2",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README contains PS2 development/toolchain evidence"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-26T20:28:54.017Z",
+  "checkedAt": "2026-12-26T20:28:54.017Z"
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "jfussell94/SquaredCircle06",
+  "repositoryId": "1512817276",
+  "url": "https://github.com/jfussell94/SquaredCircle06",
+  "description": "Unofficial native PC port of the PS2 wrestling game SvR 2006. Work in progress. Requires your own game disc.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-26T20:28:54.017Z",
+  "checkedAt": "2026-12-26T20:28:54.017Z"
+}
