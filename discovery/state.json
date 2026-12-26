@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-26T03:23:32.969Z"
+        "lastScannedAt": "2026-12-26T10:38:21.377Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-26T03:23:32.969Z",
-    "finishedAt": "2026-12-26T03:25:22.024Z",
+    "startedAt": "2026-12-26T10:38:21.377Z",
+    "finishedAt": "2026-12-26T10:40:23.136Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 11,
-    "queued": 1,
-    "ignored": 131,
+    "published": 9,
+    "queued": 2,
+    "ignored": 135,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9337,7 +9337,18 @@
       "lemiur/wreckless-usa-decomp",
       "lemiur/xgra-prototype-decomp",
       "lemiur/xgra-usa-decomp",
-      "yassen345/yasssx2"
+      "yassen345/yasssx2",
+      "shigeakiasai/armsx2",
+      "mtlgames/black-matrix-ii-en",
+      "lemiur/dakar-2-europe-decomp",
+      "thcolin/ico-nx",
+      "hamzalopode/mhforever",
+      "chhaugen/pcsx2-winusb",
+      "fatbalddad/ps2-servers",
+      "j3rr7/ps2-web-recomp",
+      "virtualonno/turismo2000",
+      "lemiur/xgiii-europe-decomp",
+      "lemiur/xgiii-usa-decomp"
     ]
   }
 }

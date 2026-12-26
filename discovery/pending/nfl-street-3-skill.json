@@ -1,0 +1,16 @@
+{
+  "repository": "blakeyoung81/nfl-street-3-skill",
+  "repositoryId": "1512108752",
+  "url": "https://github.com/blakeyoung81/nfl-street-3-skill",
+  "description": "How NFL Street 3 (PS2, SLUS-21482) works inside: notes, tools and a Claude skill",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-26T10:38:21.377Z",
+  "checkedAt": "2026-12-26T10:38:21.377Z"
+}
