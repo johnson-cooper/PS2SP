@@ -7219,6 +7219,19 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2 — branch: mingw-w64",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "oltolm/pcsx2",
+          "mingw-w64"
+        ]
+      },
+      {
         "name": "oMrRexD/Open-PS2-Loader — branch: ra/fix-launch-network",
         "url": "https://github.com/oMrRexD/Open-PS2-Loader/tree/ra/fix-launch-network",
         "keywords": [
@@ -8360,6 +8373,19 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.8.2"
+        ]
+      },
+      {
+        "name": "psxdev/ps2dev — branch: test-macport",
+        "url": "https://github.com/psxdev/ps2dev/tree/test-macport",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2dev",
+          "test-macport"
         ]
       },
       {
@@ -99073,6 +99099,36 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
         "name": "omame-omame/pfsshell@master — fake_sdk",
         "url": "https://github.com/omame-omame/pfsshell/tree/master/fake_sdk",
         "keywords": [
@@ -105665,6 +105721,21 @@
           "poyguylolz/ClassiCube",
           "master",
           "misc/symbian"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
@@ -143948,6 +144019,21 @@
           "vu0_callms_improvs",
           "wildarms4_redux",
           "wildarms4"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — submodule: externals/ps2toolchain/ee/pthread",
+        "url": "https://github.com/ps2dev/pthread-embedded",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "externals/ps2toolchain/ee/pthread",
+          "https://github.com/ps2dev/pthread-embedded.git"
         ]
       },
       {

@@ -5945,6 +5945,32 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp — branch: feat/clear-agent-output-log",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp — branch: fix/helper-pick-order-and-stars",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars"
+        ]
+      },
+      {
         "name": "nalakawula/FreeDVDBoot — branch: gh-pages",
         "url": "https://github.com/nalakawula/FreeDVDBoot/tree/gh-pages",
         "keywords": [
@@ -89176,6 +89202,51 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/rom-export-extra-definitions — projects/demo-fork/tools",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/rom-export-extra-definitions — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions",
+          "site"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@gh-pages — _includes",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/gh-pages/_includes",
         "keywords": [
@@ -98579,6 +98650,81 @@
           "oldman63/wLaunchELF_R3Z",
           "neutrino",
           "iop/ds34bt"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — tools",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "tools"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — pcsx2/GS",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "pcsx2/GS"
         ]
       },
       {
@@ -143602,6 +143748,22 @@
           "patch-3",
           "3rdparty/xz/xz",
           "https://github.com/tukaani-project/xz.git"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — submodule: externals/ps2toolchain/ee/newlib-nano",
+        "url": "https://github.com/ps2dev/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "externals/ps2toolchain/ee/newlib",
+          "https://github.com/ps2dev/newlib.git",
+          "externals/ps2toolchain/ee/newlib-nano"
         ]
       },
       {

@@ -6348,6 +6348,19 @@
         ]
       },
       {
+        "name": "nehal-git/ps2dev — branch: master",
+        "url": "https://github.com/nehal-git/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "nehal-git/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "Nexhas28/decomp.wtf — branch: feat/plan-gap-fixes",
         "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/plan-gap-fixes",
         "keywords": [
@@ -83643,6 +83656,21 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "maruf4767/PlayStation2-Basic-BootLoader@codacy — embed",
         "url": "https://github.com/maruf4767/PlayStation2-Basic-BootLoader/tree/codacy/embed",
         "keywords": [
@@ -89236,6 +89264,66 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/android-support — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/android-support/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/android-support",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "site"
         ]
       },
       {
@@ -98700,6 +98788,66 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "pc"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/fmt",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/googletest",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/vulkan",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/winpixeventruntime"
         ]
       },
       {

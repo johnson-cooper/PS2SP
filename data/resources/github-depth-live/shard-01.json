@@ -5256,6 +5256,19 @@
         ]
       },
       {
+        "name": "MarcosFentanyl/ps2dev — branch: updateCI",
+        "url": "https://github.com/MarcosFentanyl/ps2dev/tree/updateCI",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MarcosFentanyl/ps2dev",
+          "updateCI"
+        ]
+      },
+      {
         "name": "MarcPique/PCSX2-with-Neural-Rendering — branch: neural-rendering",
         "url": "https://github.com/MarcPique/PCSX2-with-Neural-Rendering/tree/neural-rendering",
         "keywords": [
@@ -83748,6 +83761,21 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — site",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "site"
+        ]
+      },
+      {
         "name": "mars0884-chu/romancing-saga-minstrel-song-ps2@main — tools",
         "url": "https://github.com/mars0884-chu/romancing-saga-minstrel-song-ps2/tree/main/tools",
         "keywords": [
@@ -88818,6 +88846,111 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "projects/demo-ps4"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/rom-export-extra-definitions — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
@@ -98312,6 +98445,66 @@
           "Olsens11/POPSLoader",
           "master",
           "tools"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/imgui",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/vixl",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — pcsx2-gsrunner",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "pcsx2-gsrunner"
         ]
       },
       {

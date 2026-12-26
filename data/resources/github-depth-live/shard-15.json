@@ -5529,6 +5529,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: vita-sdl2",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/vita-sdl2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "vita-sdl2"
+        ]
+      },
+      {
         "name": "MoxAssault/retro-nas — branch: main",
         "url": "https://github.com/MoxAssault/retro-nas/tree/main",
         "keywords": [
@@ -86595,6 +86608,21 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@vita-sdl2 — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/vita-sdl2/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "vita-sdl2",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@revert-215-dev9_improvements_hdd — iop/dev9/dev9",
         "url": "https://github.com/monster860/ps2sdk/tree/revert-215-dev9_improvements_hdd/iop/dev9/dev9",
         "keywords": [
@@ -88454,6 +88482,21 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "projects/demo-ps4"
         ]
       },
       {
@@ -97861,6 +97904,36 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@master — 3rdparty/ccc",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/vulkan",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
         "name": "OmarB97/tyraX@blss-neural-upscaler — docs",
         "url": "https://github.com/OmarB97/tyraX/tree/blss-neural-upscaler/docs",
         "keywords": [
@@ -103849,6 +103922,21 @@
           "poyguylolz/ClassiCube",
           "master",
           "misc/wii"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — site",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {

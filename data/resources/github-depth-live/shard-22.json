@@ -5269,6 +5269,32 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: ps2-lag-input",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/ps2-lag-input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "ps2-lag-input"
+        ]
+      },
+      {
+        "name": "MonoBhvr/Butterscotch — branch: revert-615-physics",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/revert-615-physics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "revert-615-physics"
+        ]
+      },
+      {
         "name": "morenoruiz/ps2sdk-ports — branch: master",
         "url": "https://github.com/morenoruiz/ps2sdk-ports/tree/master",
         "keywords": [
@@ -87399,6 +87425,21 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@video — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/video/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "video",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@revert-203-master — ee/debug/samples/callstacktest",
         "url": "https://github.com/monster860/ps2sdk/tree/revert-203-master/ee/debug/samples/callstacktest",
         "keywords": [
@@ -89545,6 +89586,81 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/android-support — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/android-support/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/android-support",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/migrate-legacy-update-repo — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/migrate-legacy-update-repo/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/migrate-legacy-update-repo",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/migrate-legacy-update-repo — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/migrate-legacy-update-repo/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/migrate-legacy-update-repo",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/nonblocking-project-startup — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/nonblocking-project-startup/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/nonblocking-project-startup",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/windows-server-accept-reset — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/windows-server-accept-reset/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/windows-server-accept-reset",
+          "src/decompnet/app/routes"
         ]
       },
       {
@@ -99628,6 +99744,36 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@master — 3rdparty/winwil",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/libzip/lib",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
         "name": "OmarB97/tyraX@blss-neural-upscaler — examples/video-modes",
         "url": "https://github.com/OmarB97/tyraX/tree/blss-neural-upscaler/examples/video-modes",
         "keywords": [
@@ -106602,6 +106748,21 @@
           "PowerBeef/discpress",
           "dependabot/npm_and_yarn/tests/tests-94fd83ded7",
           "web"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {
@@ -144427,6 +144588,21 @@
           "pcsx-redux-support",
           "https://github.com/pcsx-redux/support",
           "alex-free/tonyhax"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — submodule: externals/extras/ps2-packer",
+        "url": "https://github.com/ps2dev/ps2-packer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "externals/extras/ps2-packer",
+          "https://github.com/ps2dev/ps2-packer"
         ]
       }
     ]

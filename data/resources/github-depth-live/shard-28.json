@@ -5672,6 +5672,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: dup-fix",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/dup-fix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "dup-fix"
+        ]
+      },
+      {
         "name": "mouse51502000/FreeDVDBoot — branch: master",
         "url": "https://github.com/mouse51502000/FreeDVDBoot/tree/master",
         "keywords": [
@@ -5864,6 +5877,19 @@
           "repository",
           "Myriachan/spc970-scmd4-mechadump",
           "main"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp — branch: fix/migrate-legacy-update-repo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/migrate-legacy-update-repo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "fix/migrate-legacy-update-repo"
         ]
       },
       {
@@ -87639,6 +87665,81 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/nonblocking-project-startup — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/nonblocking-project-startup/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/nonblocking-project-startup",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/windows-server-accept-reset — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/windows-server-accept-reset/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/windows-server-accept-reset",
+          "site"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@FIX-CI — 1965/irx/source/secrsif",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/FIX-CI/1965/irx/source/secrsif",
         "keywords": [
@@ -97580,6 +97681,21 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/rainterface",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/rainterface"
         ]
       },
       {

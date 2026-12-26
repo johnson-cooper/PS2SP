@@ -88013,6 +88013,21 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@revert-401-well512a — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/revert-401-well512a/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "revert-401-well512a",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@revert-203-master — iop/dev9/poweroff",
         "url": "https://github.com/monster860/ps2sdk/tree/revert-203-master/iop/dev9/poweroff",
         "keywords": [
@@ -89677,6 +89692,81 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/android-support — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/android-support/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/android-support",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "projects/demo-ps4"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "src/decompnet/app"
         ]
       },
       {
@@ -99757,6 +99847,81 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — updater",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "updater"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/ccc",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/fast_float",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — tests/ctest/common",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "omame-omame/pfsshell@master — iomanX",
         "url": "https://github.com/omame-omame/pfsshell/tree/master/iomanX",
         "keywords": [
@@ -106026,6 +106191,21 @@
           "poyguylolz/ClassiCube",
           "master",
           "misc/android/app"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — site/tools",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "site/tools"
         ]
       },
       {

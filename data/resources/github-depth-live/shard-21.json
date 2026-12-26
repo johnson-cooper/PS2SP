@@ -5672,6 +5672,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: copilot/research-gml-reals-implementation",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/copilot/research-gml-reals-implementation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "copilot/research-gml-reals-implementation"
+        ]
+      },
+      {
         "name": "muscularcandy67/jak-project — branch: v/add-finnish-mostly",
         "url": "https://github.com/muscularcandy67/jak-project/tree/v/add-finnish-mostly",
         "keywords": [
@@ -5734,6 +5747,19 @@
           "repository",
           "mystyq/wOPL",
           "art-tar/v2"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp — branch: fix/rom-export-extra-definitions",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions"
         ]
       },
       {
@@ -81044,6 +81070,21 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — site/tools",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
         "name": "maruf4767/PlayStation2-Basic-BootLoader@fix-opentuna-ci — embed",
         "url": "https://github.com/maruf4767/PlayStation2-Basic-BootLoader/tree/fix-opentuna-ci/embed",
         "keywords": [
@@ -87181,6 +87222,66 @@
           "mystyq/wOPL",
           "wOPL-base",
           "pc"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/clear-agent-output-log — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/helper-pick-order-and-stars — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "projects/demo"
         ]
       },
       {
@@ -96596,6 +96697,21 @@
           "Olsens11/POPSLoader",
           "master",
           ".research"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/rcheevos"
         ]
       },
       {
@@ -141425,7 +141541,7 @@
         ]
       },
       {
-        "name": "paradajz/Stroom@master — submodule: third_party/ps2link",
+        "name": "neoh4x0r/ps2dev@move-to-submodules — submodule: externals/extras/ps2link",
         "url": "https://github.com/ps2dev/ps2link",
         "keywords": [
           "PS2",
@@ -141436,7 +141552,11 @@
           "paradajz/Stroom",
           "master",
           "third_party/ps2link",
-          "https://github.com/ps2dev/ps2link.git"
+          "https://github.com/ps2dev/ps2link.git",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "externals/extras/ps2link",
+          "https://github.com/ps2dev/ps2link"
         ]
       },
       {

@@ -5880,6 +5880,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: survey_program",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/survey_program",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "survey_program"
+        ]
+      },
+      {
         "name": "mtenekeci/libsmb2 — branch: fix-utf8-leading-byte-shift",
         "url": "https://github.com/mtenekeci/libsmb2/tree/fix-utf8-leading-byte-shift",
         "keywords": [
@@ -5968,6 +5981,19 @@
           "repository",
           "mystyq/wOPL",
           "atad/init-stable"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp — branch: chore/org-transfer-decompteam",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam"
         ]
       },
       {
@@ -88356,6 +88382,81 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/clear-agent-output-log — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/helper-pick-order-and-stars — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/nonblocking-project-startup — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/nonblocking-project-startup/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/nonblocking-project-startup",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/windows-server-accept-reset — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/windows-server-accept-reset/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/windows-server-accept-reset",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — 1965/__Package/INSTALL/APPS",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/1965/__Package/INSTALL/APPS",
         "keywords": [
@@ -98801,6 +98902,36 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — tests/ctest/core/GS",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
         "name": "OmarB97/tyraX@claude/character-stairs-animation-36b4b9 — examples/material-lab",
         "url": "https://github.com/OmarB97/tyraX/tree/claude/character-stairs-animation-36b4b9/examples/material-lab",
         "keywords": [
@@ -105267,6 +105398,21 @@
           "PowerBeef/discpress",
           "main",
           "engine/mame/src/osd/modules"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — plugins",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "plugins"
         ]
       },
       {

@@ -5854,6 +5854,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: bytecode-experiments",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/bytecode-experiments",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "bytecode-experiments"
+        ]
+      },
+      {
         "name": "Mrlinkwii/iris — branch: master",
         "url": "https://github.com/Mrlinkwii/iris/tree/master",
         "keywords": [
@@ -7060,6 +7073,19 @@
           "repository",
           "Orphx/libsmb2",
           "dcerpc"
+        ]
+      },
+      {
+        "name": "Ouroboros27/ps2dev — branch: master",
+        "url": "https://github.com/Ouroboros27/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Ouroboros27/ps2dev",
+          "master"
         ]
       },
       {
@@ -89111,6 +89137,51 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — 1966/__Package/INSTALL/APPS",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/1966/__Package/INSTALL/APPS",
         "keywords": [
@@ -95757,6 +95828,21 @@
         ]
       },
       {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — makefiles/ps2toolchain/ee",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/move-to-submodules/makefiles/ps2toolchain/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "makefiles/ps2toolchain/ee"
+        ]
+      },
+      {
         "name": "NERODEX/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/NERODEX/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -98649,6 +98735,36 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/fmt",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — updater",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "updater"
         ]
       },
       {

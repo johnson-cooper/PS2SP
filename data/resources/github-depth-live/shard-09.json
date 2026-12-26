@@ -5451,6 +5451,19 @@
         ]
       },
       {
+        "name": "leticia-1/ps2dev — branch: master",
+        "url": "https://github.com/leticia-1/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "leticia-1/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "LightedDay/FreeDVDBoot — branch: master",
         "url": "https://github.com/LightedDay/FreeDVDBoot/tree/master",
         "keywords": [
@@ -7008,6 +7021,19 @@
           "repository",
           "NathanNeurotic/wOPL",
           "badges"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev — branch: move-to-submodules",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/move-to-submodules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules"
         ]
       },
       {
@@ -88960,6 +88986,51 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/agent-settings-view — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/agent-settings-view/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/agent-settings-view",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/android-support — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/android-support/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/android-support",
+          "projects/demo-ps4"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — 1966/irx/source/secrsif",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/1966/irx/source/secrsif",
         "keywords": [
@@ -99377,6 +99448,66 @@
           "oldman63/wLaunchELF_R3Z",
           "exploit-progress-bar",
           "iop/dev9_poweroff"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/rcheevos",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — tests/ctest",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — tools",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "tools"
         ]
       },
       {

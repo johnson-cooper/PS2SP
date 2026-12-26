@@ -6153,6 +6153,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: ps3-surfaces",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/ps3-surfaces",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "ps3-surfaces"
+        ]
+      },
+      {
         "name": "mrcodechef/libsmb2 — branch: chaining",
         "url": "https://github.com/mrcodechef/libsmb2/tree/chaining",
         "keywords": [
@@ -6956,6 +6969,19 @@
           "repository",
           "natughyfoxconn-maker/Open-PS2-Loader",
           "master_old"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev — branch: master",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "neoh4x0r/ps2dev",
+          "master"
         ]
       },
       {
@@ -90484,6 +90510,96 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/rom-export-extra-definitions — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions",
+          "projects/demo-ps4"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "discord"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — 1965/irx/source/secrman",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/1965/irx/source/secrman",
         "keywords": [
@@ -100113,6 +100229,36 @@
         ]
       },
       {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/rapidjson",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/simpleini",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
         "name": "OmarB97/tyraX@claude/character-stairs-animation-36b4b9 — examples/mirror-room",
         "url": "https://github.com/OmarB97/tyraX/tree/claude/character-stairs-animation-36b4b9/examples/mirror-room",
         "keywords": [
@@ -106204,6 +106350,21 @@
           "poyguylolz/ClassiCube",
           "master",
           "misc/xbox360"
+        ]
+      },
+      {
+        "name": "ppmguire/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/ppmguire/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ppmguire/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {

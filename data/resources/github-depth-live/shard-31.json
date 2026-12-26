@@ -5867,6 +5867,19 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp — branch: feat/fork-brief-asm-paging",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging"
+        ]
+      },
+      {
         "name": "natewalck/retronas — branch: main",
         "url": "https://github.com/natewalck/retronas/tree/main",
         "keywords": [
@@ -89659,6 +89672,81 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/rom-export-extra-definitions — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/rom-export-extra-definitions/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/rom-export-extra-definitions",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@gh-pages — _sass/lib/@primer/css/base",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/gh-pages/_sass/lib/%40primer/css/base",
         "keywords": [
@@ -99572,6 +99660,96 @@
           "Olsens11/POPSLoader",
           "master",
           "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/fast_float",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/zydis",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/googletest",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — pcsx2/ps2/Iop",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "pcsx2/ps2/Iop"
         ]
       },
       {

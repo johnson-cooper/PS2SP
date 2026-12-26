@@ -83391,6 +83391,36 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "Marrr313/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "maruf4767/PlayStation2-Basic-BootLoader@Debug — embed",
         "url": "https://github.com/maruf4767/PlayStation2-Basic-BootLoader/tree/Debug/embed",
         "keywords": [
@@ -87060,6 +87090,21 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@copilot/research-gml-reals-implementation — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/copilot/research-gml-reals-implementation/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "copilot/research-gml-reals-implementation",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@master — iop/hdd/apa-xosd",
         "url": "https://github.com/monster860/ps2sdk/tree/master/iop/hdd/apa-xosd",
         "keywords": [
@@ -88662,6 +88707,96 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/clear-agent-output-log — projects/demo-fork/tools",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/helper-pick-order-and-stars — projects/demo-fork/tools",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/nonblocking-project-startup — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/nonblocking-project-startup/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/nonblocking-project-startup",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/windows-server-accept-reset — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/windows-server-accept-reset/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/windows-server-accept-reset",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "src/decompnet/app/routes"
         ]
       },
       {
@@ -98019,6 +98154,51 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — tests/ctest",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/demangler",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — tests/ctest/core",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "tests/ctest/core"
         ]
       },
       {

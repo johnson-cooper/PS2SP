@@ -86882,6 +86882,21 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@revert-615-physics — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/revert-615-physics/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "revert-615-physics",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@master — ee/rpc/audsrv/samples",
         "url": "https://github.com/monster860/ps2sdk/tree/master/ee/rpc/audsrv/samples",
         "keywords": [
@@ -88711,6 +88726,66 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/agent-settings-view — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/agent-settings-view/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/agent-settings-view",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/nonblocking-project-startup — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/nonblocking-project-startup/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/nonblocking-project-startup",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/windows-server-accept-reset — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/windows-server-accept-reset/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/windows-server-accept-reset",
+          "projects/demo-fork"
         ]
       },
       {
@@ -95653,6 +95728,21 @@
           "neko68k/ps2rd",
           "test",
           "ee"
+        ]
+      },
+      {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — diagrams",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/move-to-submodules/diagrams",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "diagrams"
         ]
       },
       {

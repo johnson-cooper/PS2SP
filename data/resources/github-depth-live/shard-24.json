@@ -5607,6 +5607,19 @@
         ]
       },
       {
+        "name": "moirdaniel/ps2dev — branch: master",
+        "url": "https://github.com/moirdaniel/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "moirdaniel/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "mrcodechef/libsmb2 — branch: super-small",
         "url": "https://github.com/mrcodechef/libsmb2/tree/super-small",
         "keywords": [
@@ -84524,6 +84537,21 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "martravi/PMAP@eeprom — PMAP-linux",
         "url": "https://github.com/martravi/PMAP/tree/eeprom/PMAP-linux",
         "keywords": [
@@ -90036,6 +90064,21 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/migrate-legacy-update-repo — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/migrate-legacy-update-repo/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/migrate-legacy-update-repo",
+          "src/decompnet/app/routes"
         ]
       },
       {
@@ -99757,6 +99800,66 @@
           "oldman63/wLaunchELF_R3Z",
           "neutrino",
           "iop/ps2host"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/rainterface",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/freesurround",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/lzma",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — tests/ctest/core/GS",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "tests/ctest/core/GS"
         ]
       },
       {

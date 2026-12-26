@@ -5867,6 +5867,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: ps3/paletted-textures",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/ps3/paletted-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "ps3/paletted-textures"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk — branch: revert-203-master",
         "url": "https://github.com/monster860/ps2sdk/tree/revert-203-master",
         "keywords": [
@@ -5942,6 +5955,19 @@
           "repository",
           "Mwalker03/libsmb2",
           "small"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp — branch: fix/pc-import-own-compiler-pack",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack"
         ]
       },
       {
@@ -83626,6 +83652,21 @@
         ]
       },
       {
+        "name": "Marrr313/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/Marrr313/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Marrr313/decomp.wtf",
+          "main",
+          "projects/demo"
+        ]
+      },
+      {
         "name": "Masamune3210/pcsx2@archive/note-finished/magicgate-scmd-boundary-trace-20261016 — tests/ctest/common",
         "url": "https://github.com/Masamune3210/pcsx2/tree/archive/note-finished/magicgate-scmd-boundary-trace-20261016/tests/ctest/common",
         "keywords": [
@@ -89127,6 +89168,51 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/agent-settings-view — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/agent-settings-view/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/agent-settings-view",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/android-support — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/android-support/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/android-support",
+          "projects/zlib-n64/original"
         ]
       },
       {
@@ -96087,6 +96173,21 @@
         ]
       },
       {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — scripts",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/move-to-submodules/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "scripts"
+        ]
+      },
+      {
         "name": "NERODEX/Open-PS2-Loader@master — pc/opl2iso",
         "url": "https://github.com/NERODEX/Open-PS2-Loader/tree/master/pc/opl2iso",
         "keywords": [
@@ -98859,6 +98960,51 @@
           "oldman63/wLaunchELF_R3Z",
           "neutrino",
           "iop/oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/libchdr",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/discord-rpc",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — pcsx2",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "pcsx2"
         ]
       },
       {
@@ -143656,7 +143802,7 @@
         ]
       },
       {
-        "name": "paradajz/Stroom@master — submodule: third_party/ps2sdk-ports",
+        "name": "neoh4x0r/ps2dev@move-to-submodules — submodule: externals/ps2sdk-ports",
         "url": "https://github.com/ps2dev/ps2sdk-ports",
         "keywords": [
           "PS2",
@@ -143667,7 +143813,11 @@
           "paradajz/Stroom",
           "master",
           "third_party/ps2sdk-ports",
-          "https://github.com/ps2dev/ps2sdk-ports.git"
+          "https://github.com/ps2dev/ps2sdk-ports.git",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "externals/ps2sdk-ports",
+          "https://github.com/ps2dev/ps2sdk-ports"
         ]
       },
       {

@@ -85786,6 +85786,36 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch@backup/2026-11-27/soulmod-client-butterscotch — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/backup/2026-11-27/soulmod-client-butterscotch/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "backup/2026-11-27/soulmod-client-butterscotch",
+          "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "MonoBhvr/Butterscotch@ebot/instrumentation — src/android/frontend/app",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/ebot/instrumentation/src/android/frontend/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MonoBhvr/Butterscotch",
+          "ebot/instrumentation",
+          "src/android/frontend/app"
+        ]
+      },
+      {
         "name": "monster860/ps2sdk@revert-203-master — ee/graph/samples",
         "url": "https://github.com/monster860/ps2sdk/tree/revert-203-master/ee/graph/samples",
         "keywords": [
@@ -87328,6 +87358,96 @@
           "MYTHIK-blip/pcsx2",
           "master",
           "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — src/decompnet/app/static/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/agent-settings-view — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/agent-settings-view/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/agent-settings-view",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/restart-all-paused-agents — src/decompnet/app/routes",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/restart-all-paused-agents/src/decompnet/app/routes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/restart-all-paused-agents",
+          "src/decompnet/app/routes"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "projects/demo-ps4"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — projects/demo-ps4",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/projects/demo-ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "projects/demo-ps4"
         ]
       },
       {
@@ -97255,6 +97375,36 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@master — 3rdparty/glad",
+        "url": "https://github.com/oltolm/pcsx2/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/cpuinfo",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/cpuinfo"
         ]
       },
       {

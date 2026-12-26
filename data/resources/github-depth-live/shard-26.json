@@ -5919,6 +5919,32 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: native-scripts-test",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/native-scripts-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "native-scripts-test"
+        ]
+      },
+      {
+        "name": "MonoBhvr/Butterscotch — branch: undertale-lost-content-archive-edition",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/undertale-lost-content-archive-edition",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "undertale-lost-content-archive-edition"
+        ]
+      },
+      {
         "name": "mpetereit/xsg-i-decomp — branch: recover-batch-4",
         "url": "https://github.com/mpetereit/xsg-i-decomp/tree/recover-batch-4",
         "keywords": [
@@ -7193,6 +7219,19 @@
         ]
       },
       {
+        "name": "paulyc/ps2dev — branch: master",
+        "url": "https://github.com/paulyc/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "paulyc/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "PCSX2/pcsx2 — branch: gs_hazardchecks",
         "url": "https://github.com/PCSX2/pcsx2/tree/gs_hazardchecks",
         "keywords": [
@@ -8048,6 +8087,19 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.18.2"
+        ]
+      },
+      {
+        "name": "psxdev/ps2dev — branch: master",
+        "url": "https://github.com/psxdev/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2dev",
+          "master"
         ]
       },
       {
@@ -88789,6 +88841,126 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@chore/org-transfer-decompteam — projects/demo-fork/tools",
+        "url": "https://github.com/n-delic/decompdecomp/tree/chore/org-transfer-decompteam/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "chore/org-transfer-decompteam",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/agent-settings-view — site",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/agent-settings-view/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/agent-settings-view",
+          "site"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/clear-agent-output-log — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/clear-agent-output-log — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/clear-agent-output-log/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/clear-agent-output-log",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/helper-pick-order-and-stars — discord",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars/discord",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars",
+          "discord"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/helper-pick-order-and-stars — projects/demo",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/helper-pick-order-and-stars/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/helper-pick-order-and-stars",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/org-moderation-block-endpoint — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/org-moderation-block-endpoint/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/org-moderation-block-endpoint",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@main — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — Decrypted_FreeMcBoot",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/Decrypted_FreeMcBoot",
         "keywords": [
@@ -99124,6 +99296,51 @@
           "Olsens11/POPSLoader",
           "master",
           "iop/embed/BDMASSAULT_MX4SIO"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/libchdr",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/libzip",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/libzip"
         ]
       },
       {
