@@ -3072,6 +3072,19 @@
         ]
       },
       {
+        "name": "hakanrw/ps2dev — branch: master",
+        "url": "https://github.com/hakanrw/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hakanrw/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "Haker120/HDL-Batch-installer — branch: Haker120-patch-2",
         "url": "https://github.com/Haker120/HDL-Batch-installer/tree/Haker120-patch-2",
         "keywords": [
@@ -56228,6 +56241,21 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@dev — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
         "name": "gmh5225/raylib4PlayStation2@main — samples/shapes/collision_area",
         "url": "https://github.com/gmh5225/raylib4PlayStation2/tree/main/samples/shapes/collision_area",
         "keywords": [
@@ -73330,6 +73358,21 @@
           "joshlory/sly1",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
         ]
       },
       {

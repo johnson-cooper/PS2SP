@@ -3917,6 +3917,19 @@
         ]
       },
       {
+        "name": "ipsKenni/ps2dev — branch: master",
+        "url": "https://github.com/ipsKenni/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ipsKenni/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "israpps/Enceladus — branch: main",
         "url": "https://github.com/israpps/Enceladus/tree/main",
         "keywords": [
@@ -5084,6 +5097,19 @@
           "repository",
           "KrahJohlito/newlib",
           "unlabeled-1.50.6"
+        ]
+      },
+      {
+        "name": "KrahJohlito/ps2dev — branch: master",
+        "url": "https://github.com/KrahJohlito/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/ps2dev",
+          "master"
         ]
       },
       {
@@ -60678,6 +60704,21 @@
           "hamed-rezaee/pcsx2",
           "master",
           "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

@@ -3618,6 +3618,19 @@
         ]
       },
       {
+        "name": "HarpyWar/nfsuserver — branch: master",
+        "url": "https://github.com/HarpyWar/nfsuserver/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "HarpyWar/nfsuserver",
+          "master"
+        ]
+      },
+      {
         "name": "Harskov/fate-unlimited-codes-jp — branch: main",
         "url": "https://github.com/Harskov/fate-unlimited-codes-jp/tree/main",
         "keywords": [
@@ -4317,6 +4330,19 @@
           "repository",
           "Jay-Jay-OPL/newlib",
           "unlabeled-1.50.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/ps2dev — branch: master",
+        "url": "https://github.com/Jay-Jay-OPL/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/ps2dev",
+          "master"
         ]
       },
       {
@@ -60188,6 +60214,21 @@
         ]
       },
       {
+        "name": "HarpyWar/nfsuserver@master — nfsuserver",
+        "url": "https://github.com/HarpyWar/nfsuserver/tree/master/nfsuserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "HarpyWar/nfsuserver",
+          "master",
+          "nfsuserver"
+        ]
+      },
+      {
         "name": "HarveySoftware/pcsx2@master — 3rdparty/lzma",
         "url": "https://github.com/HarveySoftware/pcsx2/tree/master/3rdparty/lzma",
         "keywords": [
@@ -72847,6 +72888,21 @@
           "Jose64141/wLaunchELF",
           "master",
           "vmc_fs"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {

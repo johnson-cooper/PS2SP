@@ -3397,6 +3397,19 @@
         ]
       },
       {
+        "name": "hakanrw/ps2dev — branch: patch-1",
+        "url": "https://github.com/hakanrw/ps2dev/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hakanrw/ps2dev",
+          "patch-1"
+        ]
+      },
+      {
         "name": "Happy-Ferret-Entertainment/tyra — branch: master",
         "url": "https://github.com/Happy-Ferret-Entertainment/tyra/tree/master",
         "keywords": [
@@ -57407,6 +57420,21 @@
           "gmegidish/ps2sdk-ports",
           "master",
           "madplay/ee/src"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@dev — projects/demo-fork",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "projects/demo-fork"
         ]
       },
       {

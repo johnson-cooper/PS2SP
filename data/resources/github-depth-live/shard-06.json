@@ -3501,6 +3501,19 @@
         ]
       },
       {
+        "name": "hexapparition/ps2dev — branch: master",
+        "url": "https://github.com/hexapparition/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hexapparition/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "hgmdooly/Open-PS2-Loader — branch: main",
         "url": "https://github.com/hgmdooly/Open-PS2-Loader/tree/main",
         "keywords": [
@@ -54821,6 +54834,21 @@
           "gmegidish/ps2sdk-ports",
           "master",
           "sdlgfx/Test/fonts"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

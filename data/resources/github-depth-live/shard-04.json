@@ -3878,6 +3878,19 @@
         ]
       },
       {
+        "name": "israpps/ps2dev — branch: master",
+        "url": "https://github.com/israpps/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "israpps/ps2sdk-ports — branch: patch-5",
         "url": "https://github.com/israpps/ps2sdk-ports/tree/patch-5",
         "keywords": [
@@ -4291,6 +4304,19 @@
           "repository",
           "jegesmedve09/Free-BBN",
           "main"
+        ]
+      },
+      {
+        "name": "jendo42/ps2dev — branch: devel",
+        "url": "https://github.com/jendo42/ps2dev/tree/devel",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jendo42/ps2dev",
+          "devel"
         ]
       },
       {
@@ -57323,6 +57349,36 @@
           "gmegidish/ps2sdk-ports",
           "master",
           "ode/ode/src"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@dev — site",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "site"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {

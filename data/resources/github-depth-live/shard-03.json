@@ -3631,6 +3631,19 @@
         ]
       },
       {
+        "name": "ipsKenni/ps2dev — branch: patch-1",
+        "url": "https://github.com/ipsKenni/ps2dev/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ipsKenni/ps2dev",
+          "patch-1"
+        ]
+      },
+      {
         "name": "israpps/CheatDevicePS2 — branch: PS2DEVv1.0",
         "url": "https://github.com/israpps/CheatDevicePS2/tree/PS2DEVv1.0",
         "keywords": [
@@ -4135,6 +4148,19 @@
           "repository",
           "Jeffiest/Chronicle",
           "fix/options-polish"
+        ]
+      },
+      {
+        "name": "jendo42/ps2dev — branch: MJE-devel",
+        "url": "https://github.com/jendo42/ps2dev/tree/MJE-devel",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jendo42/ps2dev",
+          "MJE-devel"
         ]
       },
       {
@@ -56990,6 +57016,21 @@
           "gmegidish/ps2sdk-ports",
           "master",
           "sdlgfx/Test/imagefilter"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {

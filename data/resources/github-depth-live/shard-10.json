@@ -3527,6 +3527,19 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf — branch: main",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "gmh5225/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "gnaomo/Open-PS2-Loader — branch: copilot/apply-missing-labels-and-comments",
         "url": "https://github.com/gnaomo/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments",
         "keywords": [
@@ -5227,6 +5240,19 @@
           "repository",
           "KrahJohlito/newlib",
           "unlabeled-1.20.4"
+        ]
+      },
+      {
+        "name": "KrahJohlito/ps2dev — branch: ps2dev-2023-apng",
+        "url": "https://github.com/KrahJohlito/ps2dev/tree/ps2dev-2023-apng",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/ps2dev",
+          "ps2dev-2023-apng"
         ]
       },
       {
@@ -60778,6 +60804,21 @@
         ]
       },
       {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — src/decompnet/app",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "hamsterballs-gh/tyra@develop — src/engine/loaders",
         "url": "https://github.com/hamsterballs-gh/tyra/tree/develop/src/engine/loaders",
         "keywords": [
@@ -73608,6 +73649,21 @@
           "JoseAaronLopezGarcia/Open-PS2-Loader",
           "master",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — site/tools",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "site/tools"
         ]
       },
       {

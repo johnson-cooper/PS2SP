@@ -3826,6 +3826,19 @@
         ]
       },
       {
+        "name": "Hydrax90/PS2-Disc-Dumper — branch: main",
+        "url": "https://github.com/Hydrax90/PS2-Disc-Dumper/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Hydrax90/PS2-Disc-Dumper",
+          "main"
+        ]
+      },
+      {
         "name": "idiazraz/ufe3-recomp — branch: main",
         "url": "https://github.com/idiazraz/ufe3-recomp/tree/main",
         "keywords": [
@@ -55608,6 +55621,21 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@dev — src/decompnet/app",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "gmh5225/okhi@main — test",
         "url": "https://github.com/gmh5225/okhi/tree/main/test",
         "keywords": [
@@ -58920,6 +58948,21 @@
           "hamed-rezaee/pcsx2",
           "master",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — site",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "site"
         ]
       },
       {

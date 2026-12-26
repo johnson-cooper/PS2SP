@@ -4593,6 +4593,19 @@
         ]
       },
       {
+        "name": "jcmoore1977/ps2dev — branch: master",
+        "url": "https://github.com/jcmoore1977/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jcmoore1977/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "JDHalfrack/pcsx2 — branch: pcsx2_0.9.1",
         "url": "https://github.com/JDHalfrack/pcsx2/tree/pcsx2_0.9.1",
         "keywords": [
@@ -56156,6 +56169,21 @@
           "gmegidish/ps2sdk-ports",
           "master",
           "sdlgfx/Test/rotozoom"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@dev — projects/demo",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "projects/demo"
         ]
       },
       {

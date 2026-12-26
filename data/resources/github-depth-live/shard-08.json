@@ -4138,6 +4138,19 @@
         ]
       },
       {
+        "name": "ipsKenni/ps2dev — branch: updateCI",
+        "url": "https://github.com/ipsKenni/ps2dev/tree/updateCI",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ipsKenni/ps2dev",
+          "updateCI"
+        ]
+      },
+      {
         "name": "Irfanlesnar/PS2-Launcher — branch: codex/xbox-usb-final-stable",
         "url": "https://github.com/Irfanlesnar/PS2-Launcher/tree/codex/xbox-usb-final-stable",
         "keywords": [
@@ -4850,6 +4863,19 @@
           "repository",
           "Joseantonio920/gsKit",
           "master"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf — branch: main",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Joytis/decomp.wtf",
+          "main"
         ]
       },
       {
@@ -58178,6 +58204,21 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "gnaomo/neutrino@ci — lab/cdvd/ee",
         "url": "https://github.com/gnaomo/neutrino/tree/ci/lab/cdvd/ee",
         "keywords": [
@@ -61498,6 +61539,21 @@
           "HakuTheWolfSpirit/jak-project",
           "master",
           "goal_src/user"
+        ]
+      },
+      {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — plugins",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "plugins"
         ]
       },
       {

@@ -5022,6 +5022,19 @@
         ]
       },
       {
+        "name": "KrahJohlito/ps2dev — branch: ps2dev-2023-test",
+        "url": "https://github.com/KrahJohlito/ps2dev/tree/ps2dev-2023-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KrahJohlito/ps2dev",
+          "ps2dev-2023-test"
+        ]
+      },
+      {
         "name": "KyleSanderson/nhddl — branch: rewrite",
         "url": "https://github.com/KyleSanderson/nhddl/tree/rewrite",
         "keywords": [
@@ -56758,6 +56771,21 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@dev — site/tools",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "site/tools"
+        ]
+      },
+      {
         "name": "gmh5225/okhi@main — stuff/espcode/managed_components/espressif__esp_modem/port/linux/esp_event_mock",
         "url": "https://github.com/gmh5225/okhi/tree/main/stuff/espcode/managed_components/espressif__esp_modem/port/linux/esp_event_mock",
         "keywords": [
@@ -72720,6 +72748,21 @@
           "joshlory/sly1",
           "main",
           "tools/codematcher"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

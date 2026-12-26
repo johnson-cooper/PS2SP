@@ -59954,6 +59954,21 @@
         ]
       },
       {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — projects/demo-fork/tools",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
         "name": "hamsterballs-gh/tyra@assert — src/samples/cube",
         "url": "https://github.com/hamsterballs-gh/tyra/tree/assert/src/samples/cube",
         "keywords": [
@@ -73440,6 +73455,21 @@
           "JoseAaronLopezGarcia/Open-PS2-Loader",
           "master",
           "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — plugins",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "plugins"
         ]
       },
       {

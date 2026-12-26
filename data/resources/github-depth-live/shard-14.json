@@ -3878,6 +3878,19 @@
         ]
       },
       {
+        "name": "hakanrw/ps2dev — branch: fix_msys2",
+        "url": "https://github.com/hakanrw/ps2dev/tree/fix_msys2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hakanrw/ps2dev",
+          "fix_msys2"
+        ]
+      },
+      {
         "name": "Haker120/HDL-Batch-installer — branch: patch-5",
         "url": "https://github.com/Haker120/HDL-Batch-installer/tree/patch-5",
         "keywords": [
@@ -4356,6 +4369,19 @@
           "repository",
           "israpps/pcsx2",
           "Test"
+        ]
+      },
+      {
+        "name": "israpps/ps2dev — branch: patch-1",
+        "url": "https://github.com/israpps/ps2dev/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/ps2dev",
+          "patch-1"
         ]
       },
       {
@@ -72939,6 +72965,21 @@
           "jordimra/Open-PS2-Loader",
           "master",
           "pc"
+        ]
+      },
+      {
+        "name": "Joytis/decomp.wtf@main — site",
+        "url": "https://github.com/Joytis/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Joytis/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {

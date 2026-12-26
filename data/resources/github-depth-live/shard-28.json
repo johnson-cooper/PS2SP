@@ -55023,6 +55023,21 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
         "name": "gnaomo/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/ds34usb/iop",
         "url": "https://github.com/gnaomo/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/ds34usb/iop",
         "keywords": [

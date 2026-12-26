@@ -4073,6 +4073,19 @@
         ]
       },
       {
+        "name": "jacobleeharris/ps2dev — branch: master",
+        "url": "https://github.com/jacobleeharris/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jacobleeharris/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "jalegido/libsmb2 — branch: master",
         "url": "https://github.com/jalegido/libsmb2/tree/master",
         "keywords": [
@@ -4424,6 +4437,19 @@
         ]
       },
       {
+        "name": "jendo42/ps2dev — branch: master",
+        "url": "https://github.com/jendo42/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jendo42/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "jendo42/ps2toolchain — branch: master",
         "url": "https://github.com/jendo42/ps2toolchain/tree/master",
         "keywords": [
@@ -4447,6 +4473,19 @@
           "repository",
           "jendo42/ps2toolchain-ee",
           "MJE-devel"
+        ]
+      },
+      {
+        "name": "jeremyj563/ps2dev — branch: master",
+        "url": "https://github.com/jeremyj563/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jeremyj563/ps2dev",
+          "master"
         ]
       },
       {
@@ -55194,6 +55233,36 @@
         ]
       },
       {
+        "name": "gmh5225/decomp.wtf@dev — src/decompnet/app/static/demo",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/dev/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "dev",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "gmh5225/decomp.wtf@main — site",
+        "url": "https://github.com/gmh5225/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "gmh5225/decomp.wtf",
+          "main",
+          "site"
+        ]
+      },
+      {
         "name": "gmh5225/okhi@main — firmware/ps2/esp/test",
         "url": "https://github.com/gmh5225/okhi/tree/main/firmware/ps2/esp/test",
         "keywords": [
@@ -58673,6 +58742,21 @@
           "hamed-rezaee/pcsx2",
           "master",
           "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "hammadahmed217-cyber/decomp.wtf.test@main — projects/demo",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main",
+          "projects/demo"
         ]
       },
       {
