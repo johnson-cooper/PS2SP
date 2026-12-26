@@ -20,19 +20,19 @@ repository:
   defaultBranch: cps2_improvements
   stars: 3
   forks: 2
-  lastCommit: '2026-11-06T11:50:14Z'
+  lastCommit: '2026-12-24T13:40:33Z'
 latestRelease:
   tag: '0.1'
   name: NJEMU PS2 v0.1
   publishedAt: '2026-09-02T00:30:25Z'
   url: 'https://github.com/SumavisionQ5/NJEMU-PS2/releases/tag/0.1'
 activity:
-  lastSynchronized: '2026-12-23T10:01:04.574Z'
+  lastSynchronized: '2026-12-26T10:00:33.486Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5e7de94e2ac9ebb3a32da2724313175db1649a5a8d4eccc1a911e4d047975be3"
-    releasesEtag: W/"9d44636c93c83679ec91cbe18e459abfbdfbcaaa9df46a20f53fdcffe317fd7f"
+    repoEtag: W/"2ba30fec79490e6bcac3edd8f3a60cecf5fdcd01f1288961975de1bf80ef9be7"
+    releasesEtag: W/"1314f34b2d32b6387fde15031a82931e8322eee8c5081aff26b3eba68156537d"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

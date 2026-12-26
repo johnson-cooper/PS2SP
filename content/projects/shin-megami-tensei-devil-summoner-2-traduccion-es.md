@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/johanderohan/shin-megami-tensei-devil-summoner-2-traduccion-es/releases/tag/v1.0
 activity:
   lastChecked: '2026-12-08T08:36:21.177Z'
-  lastSynchronized: '2026-12-23T10:02:54.110Z'
+  lastSynchronized: '2026-12-26T10:02:20.279Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"334cc940dae377b2150d2043957013145e10df210741b48aa0111104421f28b2"
-    releasesEtag: W/"4975bf5f40040a7e4d9c8544f8705e6d986583b64571ec3375e3daf9606dd849"
+    repoEtag: W/"db30a4532a9bf303a908515e9b216da6fa4a221c3a830f2f71ac940de4f16aa4"
+    releasesEtag: W/"924f42bbc6e3d371751f20c998e0a7d692dcf80c1107c071f8e32a0c362d90b8"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-22T19:13:03Z'
   url: 'https://github.com/Snake-2006/DDLC-PS2/releases/tag/v0.1.8-beta'
 activity:
-  lastSynchronized: '2026-12-23T10:00:07.658Z'
+  lastSynchronized: '2026-12-26T09:59:36.372Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27ad6b3d445a95e1beb3346dfc41457641406cb16b7c2706cce987050600458f"
-    releasesEtag: W/"4a664e1d28b77291f9b8646b84935b1f06f5d7fab19d350d6d8183cf74184d6e"
+    repoEtag: W/"2921e03fdfe0befd70568aff08e4cfc47a12e2f7928afc0b9ef862c8aea64bfe"
+    releasesEtag: W/"b9be30062ec7069fe756dbab510ce447d08a65dcad71f5531e446e3d37867946"
 discovery:
   method: pending-recheck
   confidence: 100

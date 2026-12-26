@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-02-20T22:21:49Z'
   url: 'https://github.com/Daniel-McCarthy/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-23T10:01:36.322Z'
+  lastSynchronized: '2026-12-26T10:01:04.791Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e384ce9b0929233b114c42b433d799cffe80c62fb412600b0868e5823ff008e8"
-    releasesEtag: W/"256be448818a6dd1dd9a68e73d437899e3f3fbf963d46220886965c7f9b9767e"
+    repoEtag: W/"d1247d2b10bf9e4c84ec4d48a430315f283efeb74de1e79e334ba2a6663865e0"
+    releasesEtag: W/"90f31fbfff8bdd9476d6d781d27fd93fec43c5923af097dbedfb818d79bbb601"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

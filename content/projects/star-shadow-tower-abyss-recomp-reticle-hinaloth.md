@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T10:02:58.400Z'
+  lastSynchronized: '2026-12-26T10:02:24.413Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"078dde904ba13a0fa658e56fb24e62cf0761e3eff69eaf047339df0c9c11ae76"
-    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
+    repoEtag: W/"9f3f3e4a057f982105da0905594c8f448f156f28327d0b68c7ab4d5028803e1f"
+    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
 discovery:
   method: 'fork-network:crow15669/STAR-Shadow-Tower-Abyss-Recomp'
   confidence: 100

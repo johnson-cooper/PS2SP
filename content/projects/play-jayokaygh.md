@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T10:01:53.680Z'
+  lastSynchronized: '2026-12-26T10:01:22.028Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"756ba18c9716de9a0cf86ed706feff1df8f581d756b3a65e9ab7e3767d7463cf"
-    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
+    repoEtag: W/"c757bc547f44f7190521c55da447bb004d021d82db7d0a1e28d6c78c7777245c"
+    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100

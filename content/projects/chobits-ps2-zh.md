@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-28T08:41:14Z'
   url: 'https://github.com/whitsats/chobits-ps2-zh/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-23T10:00:04.057Z'
+  lastSynchronized: '2026-12-26T09:59:33.155Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b0d443342b67632622980c0eebf035f13f54881e3a4c71145584ecca33329f0"
-    releasesEtag: W/"5c5d224ba39a6e26fbbddf3d56cee754699815bbcec37ae7fe7fd2f83136fb73"
+    repoEtag: W/"0595c3dc4484fbc8921224d9d513350d5d3f7d1b36a5a351426e2230b4e6609c"
+    releasesEtag: W/"5a1cab6c0b58250fe9f45a42f1650cbdb3a2cbe552f2f04e06c882e9b0b2a849"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

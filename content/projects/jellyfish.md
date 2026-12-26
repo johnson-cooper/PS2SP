@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/sammwyy/jellyfish/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:04.358Z'
-  lastSynchronized: '2026-12-23T10:00:46.985Z'
+  lastSynchronized: '2026-12-26T10:00:15.187Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"81af37f478ee1152e41f2a69f1c57cf6a3855b088ab6942bd0da6ff6c28ac682"
-    releasesEtag: W/"091ba732f40a1f235a9e4741786466559003d1eb5cc2f4a5ee8af218fee758b3"
+    repoEtag: W/"059facdccccee9a302a4f6ca799c7416c1e94207a775e293c9e3202dcd4f12ff"
+    releasesEtag: W/"91a574035855c986b4bf5237d7d75871c0e609aecabdd6babb8eec5348e8bdf3"
 discovery:
   method: github-search
   confidence: 100

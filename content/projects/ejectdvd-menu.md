@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-16T05:49:55Z'
   url: 'https://github.com/BarkhelicTriangle/ejectdvd_menu/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-23T10:00:15.145Z'
+  lastSynchronized: '2026-12-26T09:59:43.657Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0cc89475520f9ca2001298b4db88f67a345bcd398783552d08b513a2f0d7dcb3"
-    releasesEtag: W/"cd93a0e95fbcc7358d7f9ea7a04fda7650e1710505d4f6c8834dba569a0a42da"
+    repoEtag: W/"3ec8b13b29689a5ef7eb1bc33b46dca76aa339e400d2ed5be3c687f48d9449b1"
+    releasesEtag: W/"3ff1ad3627e82372c7f616c19e3fba413ead3386c4950127b72132f03d74b4f0"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

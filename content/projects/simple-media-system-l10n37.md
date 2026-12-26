@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-08-09T00:16:15Z'
   url: 'https://github.com/L10N37/Simple-Media-System/releases/tag/test-media'
 activity:
-  lastSynchronized: '2026-12-23T10:02:54.759Z'
+  lastSynchronized: '2026-12-26T10:02:20.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b4745534a140f5faa91837a20050c06426e626a7a6d616e1dfb1463bad8a001"
-    releasesEtag: W/"dec7c9e1f918e19854fcfbc189f8731ee4a753c1e2b3edd697aac76ca1a20813"
+    repoEtag: W/"c524e65f329d031f84783adecaae666704c8403ec531cc250115459772d970d5"
+    releasesEtag: W/"9dbec57af97284d898506cc5c4ff13d7048d7814e6ba8e09b25fa2be1f284a1f"
 discovery:
   method: 'fork-network:NathanNeurotic/Simple-Media-System'
   confidence: 100

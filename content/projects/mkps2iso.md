@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-08T14:22:03Z'
   url: 'https://github.com/N4gtan/mkps2iso/releases/tag/v1.1.1'
 activity:
-  lastSynchronized: '2026-12-23T10:00:58.988Z'
+  lastSynchronized: '2026-12-26T10:00:28.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f1b607f3548439a52c316966b7c0fab61d49f5865c7d1c8da9c75396786db611"
-    releasesEtag: W/"5eb8dffa4d2028b77b88237e7e8b150cb36d8a17aa1bd5f9dc621200f92b714c"
+    repoEtag: W/"106b816fb6bb0844146aa85d415a65f33288e56dfe1d9c07e6da3497bc7e1f65"
+    releasesEtag: W/"0b9ecb76ed2b138e0c5ff6de77ad13ae3519a9e7f8a1b178b03b39c5b8728fa2"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

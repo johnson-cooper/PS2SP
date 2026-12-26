@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-29T15:03:39Z'
   url: 'https://github.com/2ez4gcx/gamecenter-ps2/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-23T10:00:25.208Z'
+  lastSynchronized: '2026-12-26T09:59:53.464Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"536fad7c39eca7fdfc39f1133ae40417ffcb3b79cc51c84778e047c8c457d5d5"
-    releasesEtag: W/"13bf5f5427bf6888300014767483bb60efcb083bc61ac3727c978f3b34d26ccb"
+    repoEtag: W/"ecc5e66832bde42d6163cf10c000d50fcfd3f7ffa6fb9e8736091027d8767664"
+    releasesEtag: W/"33e33bbc62643bc96516b83bc03996a8c63674535b5cbe158a3b66d272282ea3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

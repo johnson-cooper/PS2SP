@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
   lastCommit: '2026-12-12T20:38:18Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/lorransouzaaguiar/Digimon-World-Data-Squad-Recomp/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-23T10:00:10.450Z'
+  lastSynchronized: '2026-12-26T09:59:39.465Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6a4e84185063c9f8ebd1ecdf53f28af2e0b93edb8a42e11e79944708321ae56"
-    releasesEtag: W/"7de7a0ba016983995e022e99d68df4d4f3fd0f4d3510a84fe65085db373235b1"
+    repoEtag: W/"b4233ad99cbfb46310fdc2fdba857a546f1485b0bfae5682050928e057235a51"
+    releasesEtag: W/"f38d1e7c3e9b9426d2ed5b6aadf87e725264b6408d76c3946df45561345cefd8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

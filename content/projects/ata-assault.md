@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-06-22T05:12:00Z'
   url: 'https://github.com/saildot4k/ATA-Assault/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-23T09:59:50.744Z'
+  lastSynchronized: '2026-12-26T09:59:19.927Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7f911ae8a80f3e26ce6b317d0785371a77bfc31a47c262e308b4d4a43660d54a"
-    releasesEtag: W/"299fb06f64fa76239f68e0ab25061f8232701da6cf2e412aa1b5a43d3acc089f"
+    repoEtag: W/"5bbe33bb09b92f116aa39c5a0fdcffde1c0ae1a98bc884bbd27b5bdf08656884"
+    releasesEtag: W/"d746efd8efbfdf23f3b3a4c2002f710bcc4997b0a204b2b16a386920fddc7f31"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

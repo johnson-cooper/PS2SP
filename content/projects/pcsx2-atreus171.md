@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T10:01:30.323Z'
+  lastSynchronized: '2026-12-26T10:00:58.876Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8517191b599623255ec59684f3d599a621152768be87b913298ad3c25998923b"
-    releasesEtag: '"ea77e4b4d226e4f3936abfa77f1129368a05cbbf7686263e528ad1702efc4133"'
+    repoEtag: W/"8f020ba3d479ee182b1c391a0bc32c0299723b62bb887be3c6774209d72b144c"
+    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
 discovery:
   method: 'fork-network:JordanTheToaster/pcsx2'
   confidence: 100

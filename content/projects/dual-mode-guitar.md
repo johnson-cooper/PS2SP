@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/friedeas/dual-mode-guitar/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-12-17T02:49:59.228Z'
-  lastSynchronized: '2026-12-23T10:00:14.019Z'
+  lastSynchronized: '2026-12-26T09:59:42.755Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c5425b32318b226d40f8ee98402831bcf236e3f89070d0ce40f677e898427ec"
-    releasesEtag: W/"a37eb8a12025cac38328399f23f02e309bf88bb9919305dfdf900dead8cce7ca"
+    repoEtag: W/"aa3bbbc654537eebe352cb4c5aaf2a4e78f4fe8f56941f0cc5f7da9f4b92087f"
+    releasesEtag: W/"756c5e2a01e712009cfd813c9619ddeec9e3104d333bfb5428007fa000e915f4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

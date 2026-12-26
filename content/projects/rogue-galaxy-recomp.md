@@ -25,7 +25,7 @@ repository:
   defaultBranch: main
   stars: 118
   forks: 6
-  lastCommit: '2026-12-23T01:57:10Z'
+  lastCommit: '2026-12-26T01:28:49Z'
 latestRelease:
   tag: v0.4.1
   name: Rogue Galaxy Recompiled 0.4.1
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/victor-takai/rogue-galaxy-recomp/releases/tag/v0.4.1'
 activity:
   lastChecked: '2026-10-27T21:29:01.337Z'
-  lastSynchronized: '2026-12-23T10:02:51.633Z'
+  lastSynchronized: '2026-12-26T10:02:17.973Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"167e90787436789d5ed02b01d5e1b217a9878927b50497c9894569b6ca152d96"
-    releasesEtag: W/"ee8aad6086ee5b23540dd01b29a30934430f08b1c139903df4ec621cce86fe34"
+    repoEtag: W/"de51375ccda7a78b13ba8f3dd8c4232c4a8263f8a38554ca89754f15bc91d518"
+    releasesEtag: W/"338d30f708e73d5db6ff420b371ef6ea197a5efadddf45575b0784c96c03e9cd"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
