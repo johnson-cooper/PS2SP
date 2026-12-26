@@ -2045,6 +2045,32 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: enhance",
+        "url": "https://github.com/Deterous/PS2Ident/tree/enhance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "enhance"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident — branch: new",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "new"
+        ]
+      },
+      {
         "name": "dev4546b/ps2-lan-tunnel — branch: master",
         "url": "https://github.com/dev4546b/ps2-lan-tunnel/tree/master",
         "keywords": [
@@ -39858,6 +39884,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@2025 — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2025/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2025",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@coh_test — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/coh_test/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "coh_test",
+          "romdrv"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/dragonrise-rumble — modules/debug/udptty-ingame",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/dragonrise-rumble/modules/debug/udptty-ingame",
         "keywords": [
@@ -52607,6 +52663,21 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@gif-reset — examples",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "examples"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@upload-artifact-update — vmc_fs",
         "url": "https://github.com/F0bes/wLaunchELF/tree/upload-artifact-update/vmc_fs",
         "keywords": [
@@ -54992,6 +55063,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@new — romdrv",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/new/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "new",
+          "romdrv"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2link@fixGCC15 — ee",
         "url": "https://github.com/fjtrujy/ps2link/tree/fixGCC15/ee",
         "keywords": [
@@ -56287,6 +56373,81 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/iopcore/resetspu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/hdd/xhdd",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/network/SMSUTILS",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/imgdrv",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
         "name": "fuzzyghosty/PS2Ident@master — romdrv",
         "url": "https://github.com/fuzzyghosty/PS2Ident/tree/master/romdrv",
         "keywords": [
@@ -56314,6 +56475,51 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0017",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — native/movie-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/native/movie-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "native/movie-tests"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — native/movie-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/native/movie-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
+          "native/movie-tests"
         ]
       },
       {
@@ -57111,6 +57317,21 @@
           "glampert/doom3-bfg-ps2",
           "main",
           "src/tools/vscode_extensions/ps2-vcl"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — docs",
+        "url": "https://github.com/glampert/openvcl/tree/main/docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "docs"
         ]
       },
       {

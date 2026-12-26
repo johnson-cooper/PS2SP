@@ -1785,6 +1785,19 @@
         ]
       },
       {
+        "name": "Devcon4/ps2dev — branch: updateCI",
+        "url": "https://github.com/Devcon4/ps2dev/tree/updateCI",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Devcon4/ps2dev",
+          "updateCI"
+        ]
+      },
+      {
         "name": "devin-thomas/pcsx2 — branch: dma_gifbackpressure",
         "url": "https://github.com/devin-thomas/pcsx2/tree/dma_gifbackpressure",
         "keywords": [
@@ -2354,6 +2367,19 @@
           "repository",
           "dragos-dijmarescu/pcsx2",
           "2.0.x"
+        ]
+      },
+      {
+        "name": "DucRP/ps2dev — branch: master",
+        "url": "https://github.com/DucRP/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DucRP/ps2dev",
+          "master"
         ]
       },
       {
@@ -2952,6 +2978,19 @@
           "repository",
           "Gaarasu/pcsx2",
           "misc_auto_blend"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows — branch: linux-build-script",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script"
         ]
       },
       {
@@ -37787,6 +37826,21 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "projects/demo"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@main — nonmatching/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/main/nonmatching/game",
         "keywords": [
@@ -53760,6 +53814,51 @@
           "FunTuna-Team/wLaunchELF_ISR",
           "stable",
           "oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/opltestiso/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/debug/ioptrap",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/debug/ioptrap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/debug/ioptrap"
         ]
       },
       {

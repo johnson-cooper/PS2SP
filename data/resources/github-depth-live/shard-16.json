@@ -3722,6 +3722,19 @@
         ]
       },
       {
+        "name": "glampert/openvcl — branch: ci/sce-vcl-check",
+        "url": "https://github.com/glampert/openvcl/tree/ci/sce-vcl-check",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "glampert/openvcl",
+          "ci/sce-vcl-check"
+        ]
+      },
+      {
         "name": "GlitchedCode/Butterscotch — branch: main",
         "url": "https://github.com/GlitchedCode/Butterscotch/tree/main",
         "keywords": [
@@ -37986,6 +37999,21 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — plugins",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/dragonrise-rumble — labs/opltestiso/ee",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/dragonrise-rumble/labs/opltestiso/ee",
         "keywords": [
@@ -53964,6 +53992,96 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — ee_core",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — pc/iso2opl",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — pc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "pc"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — labs/lwnbdsvr",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/ds34bt/ee",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/eesync",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/eesync",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/eesync"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — mbr/EELOAD",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/mbr/EELOAD",
         "keywords": [
@@ -54968,6 +55086,21 @@
           "glampert/doom3-bfg-ps2",
           "main",
           "src/tools/resource_unpack"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — test/repro",
+        "url": "https://github.com/glampert/openvcl/tree/main/test/repro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "test/repro"
         ]
       },
       {

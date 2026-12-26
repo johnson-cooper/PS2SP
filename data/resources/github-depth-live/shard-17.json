@@ -55709,6 +55709,126 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/lwnbdsvr",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/ds34bt/ee",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/cdvdman",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/resetspu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/debug/udptty-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — labs/smblab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "labs/smblab"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp@claude/fix-data-symbol-reloc — tools",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/claude/fix-data-symbol-reloc/tools",
         "keywords": [
@@ -55751,6 +55871,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/match-tiny-r1",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — native/movie-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/native/movie-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "native/movie-tests"
         ]
       },
       {
@@ -56848,6 +56983,51 @@
           "gIzFer/okhi",
           "dev",
           "stuff/espcode/managed_components/espressif__esp_modem/test/target_ota/main"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — test/repro",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/test/repro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "test/repro"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — tools",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "tools"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — examples/triangle",
+        "url": "https://github.com/glampert/openvcl/tree/main/examples/triangle",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "examples/triangle"
         ]
       },
       {

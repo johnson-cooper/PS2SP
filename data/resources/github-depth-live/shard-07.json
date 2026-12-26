@@ -3007,6 +3007,19 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl — branch: box-elf",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "F0bes/ps2gl",
+          "box-elf"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF — branch: no_align_dirent",
         "url": "https://github.com/F0bes/wLaunchELF/tree/no_align_dirent",
         "keywords": [
@@ -3137,6 +3150,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2dev — branch: gsKitDependency",
+        "url": "https://github.com/fjtrujy/ps2dev/tree/gsKitDependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2dev",
+          "gsKitDependency"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2gl — branch: box-elf",
         "url": "https://github.com/fjtrujy/ps2gl/tree/box-elf",
         "keywords": [
@@ -3147,6 +3173,19 @@
           "repository",
           "fjtrujy/ps2gl",
           "box-elf"
+        ]
+      },
+      {
+        "name": "fjtrujy/PS2Ident — branch: master",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/PS2Ident",
+          "master"
         ]
       },
       {
@@ -3264,6 +3303,19 @@
           "repository",
           "FrederickCampbell/pcsx2",
           "texturefix-wildcard-aliases"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader — branch: main",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main"
         ]
       },
       {
@@ -38506,6 +38558,66 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@2026 — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2026/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2026",
+          "romdrv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@copilot/fix-bad-code-for-modern-ps2sdk — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/fix-bad-code-for-modern-ps2sdk/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "copilot/fix-bad-code-for-modern-ps2sdk",
+          "romdrv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@master — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/master/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "master",
+          "romdrv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/overlay-4-matches — src/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/overlay-4-matches/src/game",
         "keywords": [
@@ -50768,6 +50880,21 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — examples/logo",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/examples/logo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "examples/logo"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@master — oldlibs/ps2ftpd",
         "url": "https://github.com/F0bes/wLaunchELF/tree/master/oldlibs/ps2ftpd",
         "keywords": [
@@ -54662,6 +54789,36 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/opltestiso",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/opltestiso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/opltestiso"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/pademu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/pademu"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer_res",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer_res",
         "keywords": [
@@ -54764,6 +54921,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-integrate",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — native/audio-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/native/audio-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "native/audio-tests"
         ]
       },
       {

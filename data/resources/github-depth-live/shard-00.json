@@ -55693,6 +55693,96 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/genvmclab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/network/SMSTCPIP",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/bdmevent",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/mcemu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/mcemu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — labs/lwnbdsvr",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/ds34bt/ee",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — modules/mcsp",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/modules/mcsp",
         "keywords": [
@@ -55734,6 +55824,21 @@
           "repository internals",
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0040",
+          "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
           "tools"
         ]
       },
@@ -56545,6 +56650,21 @@
           "gIzFer/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__esp_modem/port/linux/esp_system_protocols_linux"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — examples/sprite",
+        "url": "https://github.com/glampert/openvcl/tree/main/examples/sprite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "examples/sprite"
         ]
       },
       {

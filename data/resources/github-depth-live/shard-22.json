@@ -1551,6 +1551,19 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: new_old",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new_old",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "new_old"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp — branch: feat/eight-overlay-matches",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/eight-overlay-matches",
         "keywords": [
@@ -2614,6 +2627,19 @@
           "repository",
           "eximpression/libsmb2",
           "super-small"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl — branch: gif-reset",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "F0bes/ps2gl",
+          "gif-reset"
         ]
       },
       {
@@ -38291,6 +38317,51 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@2026 — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2026/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2026",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@copilot/fix-bad-code-for-modern-ps2sdk — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/fix-bad-code-for-modern-ps2sdk/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "copilot/fix-bad-code-for-modern-ps2sdk",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@master — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/master/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "master",
+          "sysman"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/debug-menu-draw — src/libgcc",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/debug-menu-draw/src/libgcc",
         "keywords": [
@@ -50945,6 +51016,21 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — examples/performance",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/examples/performance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "examples/performance"
+        ]
+      },
+      {
         "name": "FableCraze/wLaunchELF_ISR@master — iop/oldlibs/ps2ftpd",
         "url": "https://github.com/FableCraze/wLaunchELF_ISR/tree/master/iop/oldlibs/ps2ftpd",
         "keywords": [
@@ -54968,6 +55054,51 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/network/httpclient",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/ds34usb/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/iopcore/cdvdman",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp@grok/match-0038-r1 — tools",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-0038-r1/tools",
         "keywords": [
@@ -54995,6 +55126,51 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0015",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — src/platform/native/graphics/ee",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/src/platform/native/graphics/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "src/platform/native/graphics/ee"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — include/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "include/game"
         ]
       },
       {

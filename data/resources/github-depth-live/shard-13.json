@@ -2188,6 +2188,19 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: coh_test",
+        "url": "https://github.com/Deterous/PS2Ident/tree/coh_test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "coh_test"
+        ]
+      },
+      {
         "name": "devin-thomas/pcsx2 — branch: 2.0.x",
         "url": "https://github.com/devin-thomas/pcsx2/tree/2.0.x",
         "keywords": [
@@ -2955,6 +2968,19 @@
         ]
       },
       {
+        "name": "Emulator-PCSX2/PCSX2 — branch: main",
+        "url": "https://github.com/Emulator-PCSX2/PCSX2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Emulator-PCSX2/PCSX2",
+          "main"
+        ]
+      },
+      {
         "name": "EngAbo3lia/pcsx2 — branch: master",
         "url": "https://github.com/EngAbo3lia/pcsx2/tree/master",
         "keywords": [
@@ -3121,6 +3147,19 @@
           "repository",
           "FIZL0/opentennis",
           "task/B951"
+        ]
+      },
+      {
+        "name": "fjtrujy/PS2Ident — branch: new",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/new",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/PS2Ident",
+          "new"
         ]
       },
       {
@@ -39037,6 +39076,51 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@coh_test — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/coh_test/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "coh_test",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@enhance — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/enhance/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "enhance",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@new — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "new",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/dragonrise-rumble — modules/hdd/xhdd",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/dragonrise-rumble/modules/hdd/xhdd",
         "keywords": [
@@ -53769,6 +53853,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@new — sysman",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/new/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "new",
+          "sysman"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2sdk-ports@adding_enet — aalib/src",
         "url": "https://github.com/fjtrujy/ps2sdk-ports/tree/adding_enet/aalib/src",
         "keywords": [
@@ -55105,6 +55204,36 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — labs/opltestiso/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/network/httpclient",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/httpclient"
+        ]
+      },
+      {
         "name": "fuzzyghosty/PS2Ident@master — sysman",
         "url": "https://github.com/fuzzyghosty/PS2Ident/tree/master/sysman",
         "keywords": [
@@ -55162,6 +55291,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/match-size54-r3",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — native/math-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "native/math-tests"
         ]
       },
       {

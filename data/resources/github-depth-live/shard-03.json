@@ -38833,6 +38833,51 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@copilot/switch-modern-sdk-docker-image — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/switch-modern-sdk-docker-image/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "copilot/switch-modern-sdk-docker-image",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@guid — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/guid/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "guid",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@new_old — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new_old/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "new_old",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/dragonrise-rumble — modules/bdmevent",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/dragonrise-rumble/modules/bdmevent",
         "keywords": [
@@ -55508,6 +55553,126 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/ds34bt",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/network/SMSTCPIP",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — pc/iso2opl",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — pc/opl2iso",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/network/smap-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer_res/1953/INSTALL/APPS",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer_res/1953/INSTALL/APPS",
         "keywords": [
@@ -56705,6 +56870,21 @@
           "GitKrishna-source/Open-PS2-Loader",
           "master",
           "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — examples/sprite",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/examples/sprite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "examples/sprite"
         ]
       },
       {

@@ -2084,6 +2084,19 @@
         ]
       },
       {
+        "name": "derco0n/ps2dev — branch: patch-1",
+        "url": "https://github.com/derco0n/ps2dev/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "derco0n/ps2dev",
+          "patch-1"
+        ]
+      },
+      {
         "name": "devin-thomas/pcsx2 — branch: dependabot/github_actions/ci-deps-eefdb6dedd",
         "url": "https://github.com/devin-thomas/pcsx2/tree/dependabot/github_actions/ci-deps-eefdb6dedd",
         "keywords": [
@@ -38133,6 +38146,36 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@test4 — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/test4/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "test4",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/overlay-4-matches — tools/extract",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/overlay-4-matches/tools/extract",
         "keywords": [
@@ -50368,6 +50411,21 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@master — vu1",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "vu1"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@no_align_dirent — ps2host",
         "url": "https://github.com/F0bes/wLaunchELF/tree/no_align_dirent/ps2host",
         "keywords": [
@@ -52738,6 +52796,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@master — sysman",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/master/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "master",
+          "sysman"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2sdk-ports@adding_enet — ode/ode/test",
         "url": "https://github.com/fjtrujy/ps2sdk-ports/tree/adding_enet/ode/ode/test",
         "keywords": [
@@ -54245,6 +54318,81 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/imgdrv",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/network/smbinit",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/network/smap-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/network/SMSTCPIP",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/network/SMSTCPIP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/SMSTCPIP"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — Changed source for external projects/gsKit/ee/gs",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/Changed%20source%20for%20external%20projects/gsKit/ee/gs",
         "keywords": [
@@ -55337,6 +55485,21 @@
           "glampert/doom3-bfg-ps2",
           "main",
           "src/tools/asset_reexport"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — examples/triangle-gasp",
+        "url": "https://github.com/glampert/openvcl/tree/main/examples/triangle-gasp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "examples/triangle-gasp"
         ]
       },
       {

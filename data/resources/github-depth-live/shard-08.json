@@ -3410,6 +3410,19 @@
         ]
       },
       {
+        "name": "fuzzyghosty/ps2dev — branch: master",
+        "url": "https://github.com/fuzzyghosty/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp — branch: grok/match-001-r1",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-001-r1",
         "keywords": [
@@ -39219,6 +39232,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@2025 — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2025/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2025",
+          "romdrv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@coh_test — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/coh_test/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "coh_test",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/usb-controller — modules/hdd/xhdd",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/usb-controller/modules/hdd/xhdd",
         "keywords": [
@@ -52608,6 +52651,51 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@gif-reset — examples/shared_code",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/examples/shared_code",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "examples/shared_code"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@master — examples/box",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/examples/box",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "examples/box"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@master — examples/logo",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/examples/logo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "examples/logo"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@check-mc-format-state — hdl_info",
         "url": "https://github.com/F0bes/wLaunchELF/tree/check-mc-format-state/hdl_info",
         "keywords": [
@@ -55368,6 +55456,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@new — usbhdfsdfsv",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/new/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "new",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2link@master — iop",
         "url": "https://github.com/fjtrujy/ps2link/tree/master/iop",
         "keywords": [
@@ -56635,6 +56738,186 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/smblab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/patches/cleareffects",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/patches/cleareffects",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/pademu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — pc/opl2iso",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/debug/ps2link",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/ds34bt/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/ds34usb/ee",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/vmc/genvmc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/vmc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/imgdrv",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/hdd/xhdd",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/network/SMSUTILS",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
         "name": "fuzzyghosty/PS2Ident@master — usbhdfsdfsv",
         "url": "https://github.com/fuzzyghosty/PS2Ident/tree/master/usbhdfsdfsv",
         "keywords": [
@@ -56692,6 +56975,51 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0022",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — native/graphics-harness",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "native/graphics-harness"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — native/graphics-harness",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
+          "native/graphics-harness"
         ]
       },
       {

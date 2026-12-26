@@ -49936,6 +49936,51 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — examples/tricked_out",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/examples/tricked_out",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "examples/tricked_out"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@gif-reset — examples/performance",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/examples/performance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "examples/performance"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@gif-reset — vu1",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "vu1"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@check-mc-format-state — vmc_fs",
         "url": "https://github.com/F0bes/wLaunchELF/tree/check-mc-format-state/vmc_fs",
         "keywords": [
@@ -53644,6 +53689,81 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/ds34usb/ee",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — pc/genvmc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/pc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "pc/genvmc"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — pc/iso2opl",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — ee_core",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "ee_core"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — Decrypted_FreeMcBoot",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/Decrypted_FreeMcBoot",
         "keywords": [
@@ -53686,6 +53806,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0018",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native/math-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native/math-tests"
         ]
       },
       {

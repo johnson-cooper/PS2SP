@@ -38811,6 +38811,51 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — site",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "site"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@enhance — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/enhance/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "enhance",
+          "romdrv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@new — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "new",
+          "romdrv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/four-overlay-matches — tools/extract",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/four-overlay-matches/tools/extract",
         "keywords": [
@@ -51328,6 +51373,36 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — examples/shared_code",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/examples/shared_code",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "examples/shared_code"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@master — examples/performance",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/examples/performance",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "examples/performance"
+        ]
+      },
+      {
         "name": "F0bes/ps2stuff@gif-ctrl-reg — tools/vu_reg_manager",
         "url": "https://github.com/F0bes/ps2stuff/tree/gif-ctrl-reg/tools/vu_reg_manager",
         "keywords": [
@@ -55107,6 +55182,51 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — ee_core",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/isofs",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/debug/udptty-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — FMCB_Configurator",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/FMCB_Configurator",
         "keywords": [
@@ -55193,6 +55313,66 @@
           "repository internals",
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-gp",
+          "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — include/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "include/game"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — include/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/include/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
+          "include/game"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
           "tools"
         ]
       },

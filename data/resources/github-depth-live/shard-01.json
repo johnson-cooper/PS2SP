@@ -38741,6 +38741,66 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@2026 — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2026/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2026",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@copilot/fix-bad-code-for-modern-ps2sdk — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/fix-bad-code-for-modern-ps2sdk/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "copilot/fix-bad-code-for-modern-ps2sdk",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@master — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/master/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "master",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@patch-1 — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/patch-1/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "patch-1",
+          "romdrv"
+        ]
+      },
+      {
         "name": "Dev-Leandr0/Open-PS2-Loader@feature/usb-controller — labs/smblab",
         "url": "https://github.com/Dev-Leandr0/Open-PS2-Loader/tree/feature/usb-controller/labs/smblab",
         "keywords": [
@@ -55356,6 +55416,96 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/bdmevent",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/bdmevent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/bdmevent"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — pc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "pc"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — labs/smblab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/smblab"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer_res/1964/INSTALL/APPS",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer_res/1964/INSTALL/APPS",
         "keywords": [
@@ -55413,6 +55563,36 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-pairs",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native/math-tests/tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native/math-tests/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native/math-tests/tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — native/movie-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/native/movie-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "native/movie-tests"
         ]
       },
       {

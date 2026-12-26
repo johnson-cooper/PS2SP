@@ -3150,6 +3150,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2dev — branch: multithread_CI",
+        "url": "https://github.com/fjtrujy/ps2dev/tree/multithread_CI",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2dev",
+          "multithread_CI"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2gl — branch: logo_pcsx2",
         "url": "https://github.com/fjtrujy/ps2gl/tree/logo_pcsx2",
         "keywords": [
@@ -39109,6 +39122,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@copilot/switch-modern-sdk-docker-image — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/switch-modern-sdk-docker-image/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "copilot/switch-modern-sdk-docker-image",
+          "romdrv"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@guid — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/guid/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "guid",
+          "romdrv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/eight-overlay-matches — src/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/eight-overlay-matches/src/game",
         "keywords": [
@@ -52414,6 +52457,36 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@gif-reset — examples/logo",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/examples/logo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "examples/logo"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@master — examples/shared_code",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/examples/shared_code",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "examples/shared_code"
+        ]
+      },
+      {
         "name": "F0bes/ps2stuff@gif-ctrl-reg — tools",
         "url": "https://github.com/F0bes/ps2stuff/tree/gif-ctrl-reg/tools",
         "keywords": [
@@ -56482,6 +56555,36 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/ds34bt",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/mcemu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/mcemu"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — Changed source for external projects/libcdvd/iop",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/Changed%20source%20for%20external%20projects/libcdvd/iop",
         "keywords": [
@@ -56554,6 +56657,36 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-neg",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — src/platform/native/graphics/gs",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/src/platform/native/graphics/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "src/platform/native/graphics/gs"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — native/tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/native/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "native/tools"
         ]
       },
       {

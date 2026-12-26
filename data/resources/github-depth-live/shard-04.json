@@ -1928,6 +1928,45 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: 2026",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2026",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "2026"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident — branch: copilot/fix-bad-code-for-modern-ps2sdk",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/fix-bad-code-for-modern-ps2sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "copilot/fix-bad-code-for-modern-ps2sdk"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident — branch: master",
+        "url": "https://github.com/Deterous/PS2Ident/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "master"
+        ]
+      },
+      {
         "name": "DiscoStarslayer/pcsx2-reliquary — branch: feature/deadlocked-shadows",
         "url": "https://github.com/DiscoStarslayer/pcsx2-reliquary/tree/feature/deadlocked-shadows",
         "keywords": [
@@ -2682,6 +2721,19 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl — branch: master",
+        "url": "https://github.com/F0bes/ps2gl/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "F0bes/ps2gl",
+          "master"
+        ]
+      },
+      {
         "name": "failedtodev/ps2sdk — branch: master",
         "url": "https://github.com/failedtodev/ps2sdk/tree/master",
         "keywords": [
@@ -2968,6 +3020,19 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader — branch: master",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp — branch: grok/w3-003e",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/w3-003e",
         "keywords": [
@@ -3082,6 +3147,19 @@
           "repository",
           "Gaarasu/pcsx2",
           "memory-card-destroyer-9000"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows — branch: linux-build",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build"
         ]
       },
       {
@@ -38435,6 +38513,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@new_old — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new_old/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "new_old",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@test5 — romdrv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/test5/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "test5",
+          "romdrv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/eight-overlay-matches — tools/extract",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/eight-overlay-matches/tools/extract",
         "keywords": [
@@ -55913,6 +56021,96 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — labs/opltestiso",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/labs/opltestiso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/ds34usb/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/cdvdman",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/udnl-t300",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/udnl-t300",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/udnl-t300"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — launcher2/init",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/launcher2/init",
         "keywords": [
@@ -56000,6 +56198,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-set",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — src/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "src/game"
         ]
       },
       {
@@ -57020,6 +57233,21 @@
           "gIzFer/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__mdns"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — examples/triangle_strip",
+        "url": "https://github.com/glampert/openvcl/tree/main/examples/triangle_strip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "examples/triangle_strip"
         ]
       },
       {

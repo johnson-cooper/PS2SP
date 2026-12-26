@@ -3280,6 +3280,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2dev — branch: master",
+        "url": "https://github.com/fjtrujy/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2toolchain-iop — branch: fix_windows_compilation",
         "url": "https://github.com/fjtrujy/ps2toolchain-iop/tree/fix_windows_compilation",
         "keywords": [
@@ -3381,6 +3394,19 @@
           "repository",
           "FuxorLuck/pcsx2_patches",
           "patch-10"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader — branch: v1.1.z",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z"
         ]
       },
       {
@@ -39004,6 +39030,21 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/debug-menu-draw — src/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/debug-menu-draw/src/game",
         "keywords": [
@@ -52144,6 +52185,36 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — glut",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/glut",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "glut"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@gif-reset — examples/tricked_out",
+        "url": "https://github.com/F0bes/ps2gl/tree/gif-reset/examples/tricked_out",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "gif-reset",
+          "examples/tricked_out"
+        ]
+      },
+      {
         "name": "FamasNdn777/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/N",
         "url": "https://github.com/FamasNdn777/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/N",
         "keywords": [
@@ -54544,6 +54615,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@master — usbhdfsdfsv",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/master/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "master",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2sdk-ports@adding_enet — libid3tag/ee/src",
         "url": "https://github.com/fjtrujy/ps2sdk-ports/tree/adding_enet/libid3tag/ee/src",
         "keywords": [
@@ -55623,6 +55709,81 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — labs/lwnbdsvr",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "labs/lwnbdsvr"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/network/SMSUTILS",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/debug/ps2link",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/resetspu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — pc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "pc"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer",
         "keywords": [
@@ -55635,6 +55796,66 @@
           "FVSCyber/FreeMcBoot-Installer",
           "master",
           "installer"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native/tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native/tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — native/math-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "native/math-tests"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — src/platform/native/graphics/gs",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/src/platform/native/graphics/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "src/platform/native/graphics/gs"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — native/math-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
+          "native/math-tests"
         ]
       },
       {

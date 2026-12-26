@@ -2136,6 +2136,32 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: copilot/switch-modern-sdk-docker-image",
+        "url": "https://github.com/Deterous/PS2Ident/tree/copilot/switch-modern-sdk-docker-image",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "copilot/switch-modern-sdk-docker-image"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident — branch: guid",
+        "url": "https://github.com/Deterous/PS2Ident/tree/guid",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "guid"
+        ]
+      },
+      {
         "name": "devin-thomas/pcsx2 — branch: 2.2.x",
         "url": "https://github.com/devin-thomas/pcsx2/tree/2.2.x",
         "keywords": [
@@ -40056,6 +40082,21 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/four-overlay-matches — src/libgcc",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/four-overlay-matches/src/libgcc",
         "keywords": [
@@ -56521,6 +56562,21 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/pademu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/pademu"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp@grok/match-0028-r3 — tools",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-0028-r3/tools",
         "keywords": [
@@ -56578,6 +56634,36 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-0038",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native/graphics-harness",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native/graphics-harness"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — native/audio-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/native/audio-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "native/audio-tests"
         ]
       },
       {
@@ -57463,6 +57549,36 @@
           "gIzFer/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__mdns/examples/query_advertise"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — examples/pdk",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/examples/pdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "examples/pdk"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — examples/triangle_strip",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/examples/triangle_strip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "examples/triangle_strip"
         ]
       },
       {

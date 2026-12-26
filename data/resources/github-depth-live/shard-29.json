@@ -2006,6 +2006,19 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident — branch: 2025",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2025",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Deterous/PS2Ident",
+          "2025"
+        ]
+      },
+      {
         "name": "developersu/Tihwin — branch: master",
         "url": "https://github.com/developersu/Tihwin/tree/master",
         "keywords": [
@@ -38483,6 +38496,21 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@2025 — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/2025/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "2025",
+          "sysman"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/eight-overlay-matches — nonmatching",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/eight-overlay-matches/nonmatching",
         "keywords": [
@@ -55584,6 +55612,51 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/pademu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — pc/opl2iso",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/pc/opl2iso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "pc/opl2iso"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/network/httpclient",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/network/httpclient"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp@claude/mvc2-decomp-project-f25nmq — tools",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/claude/mvc2-decomp-project-f25nmq/tools",
         "keywords": [
@@ -55671,6 +55744,51 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-fpu",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — native/math-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/native/math-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "native/math-tests"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-rdynamic — src/platform/native/graphics/gs",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-rdynamic/src/platform/native/graphics/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-rdynamic",
+          "src/platform/native/graphics/gs"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@windows-32bit — src/platform/native/graphics/gs",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/windows-32bit/src/platform/native/graphics/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "windows-32bit",
+          "src/platform/native/graphics/gs"
         ]
       },
       {

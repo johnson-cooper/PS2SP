@@ -2045,6 +2045,19 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf — branch: main",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "detecti1914/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "devin-thomas/pcsx2 — branch: flatpak-ci-fix-yay",
         "url": "https://github.com/devin-thomas/pcsx2/tree/flatpak-ci-fix-yay",
         "keywords": [
@@ -39263,6 +39276,21 @@
         ]
       },
       {
+        "name": "detecti1914/decomp.wtf@main — site/tools",
+        "url": "https://github.com/detecti1914/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "detecti1914/decomp.wtf",
+          "main",
+          "site/tools"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/four-overlay-matches — src/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/four-overlay-matches/src/game",
         "keywords": [
@@ -52149,6 +52177,21 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — examples",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "examples"
+        ]
+      },
+      {
         "name": "F0bes/wLaunchELF@align_dirent — oldlibs/ps2ftpd",
         "url": "https://github.com/F0bes/wLaunchELF/tree/align_dirent/oldlibs/ps2ftpd",
         "keywords": [
@@ -56118,6 +56161,126 @@
           "FunTuna-Team/wLaunchELF_ISR",
           "patch-1",
           "loader"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — labs/smblab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — pc/genvmc",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/pc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "pc/genvmc"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — labs/genvmclab",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/ds34usb",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@v1.1.z — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/v1.1.z/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "v1.1.z",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — native/audio-tests",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/native/audio-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "native/audio-tests"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build-script — native/graphics-harness",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build-script/native/graphics-harness",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build-script",
+          "native/graphics-harness"
         ]
       },
       {

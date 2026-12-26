@@ -37803,6 +37803,21 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@test4 — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/test4/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "test4",
+          "sysman"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/debug-menu-draw — nonmatching/game",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/debug-menu-draw/nonmatching/game",
         "keywords": [
@@ -50434,6 +50449,36 @@
         ]
       },
       {
+        "name": "F0bes/ps2gl@box-elf — vu1",
+        "url": "https://github.com/F0bes/ps2gl/tree/box-elf/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "box-elf",
+          "vu1"
+        ]
+      },
+      {
+        "name": "F0bes/ps2gl@master — examples/tricked_out",
+        "url": "https://github.com/F0bes/ps2gl/tree/master/examples/tricked_out",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2gl",
+          "master",
+          "examples/tricked_out"
+        ]
+      },
+      {
         "name": "failedtodev/ps2sdk@master — ee/graph/samples",
         "url": "https://github.com/failedtodev/ps2sdk/tree/master/ee/graph/samples",
         "keywords": [
@@ -53919,6 +53964,66 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/ds34usb/iop",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/cdvdman",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/cdvdman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/patches/f2techioppatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/patches/f2techioppatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/patches/f2techioppatch"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot@master — Changed source for external projects/gsKit/ee",
         "url": "https://github.com/FVSCyber/FreeMcBoot/tree/master/Changed%20source%20for%20external%20projects/gsKit/ee",
         "keywords": [
@@ -53976,6 +54081,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-sz54",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — src/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "src/game"
         ]
       },
       {

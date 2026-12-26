@@ -1798,6 +1798,19 @@
         ]
       },
       {
+        "name": "danielt3/ps2dev — branch: feature/test-manual-workflow-run",
+        "url": "https://github.com/danielt3/ps2dev/tree/feature/test-manual-workflow-run",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "danielt3/ps2dev",
+          "feature/test-manual-workflow-run"
+        ]
+      },
+      {
         "name": "Dark98/Open-PS2-Loader-PSXMod — branch: main",
         "url": "https://github.com/Dark98/Open-PS2-Loader-PSXMod/tree/main",
         "keywords": [
@@ -3342,6 +3355,32 @@
           "repository",
           "gean26091999-design/Open-PS2-Loader-Compatibility-list",
           "create-pull-request/patch-xodlm4q"
+        ]
+      },
+      {
+        "name": "glampert/openvcl — branch: ci/vcl-native-corpus",
+        "url": "https://github.com/glampert/openvcl/tree/ci/vcl-native-corpus",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "glampert/openvcl",
+          "ci/vcl-native-corpus"
+        ]
+      },
+      {
+        "name": "glampert/openvcl — branch: main",
+        "url": "https://github.com/glampert/openvcl/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "glampert/openvcl",
+          "main"
         ]
       },
       {
@@ -38906,6 +38945,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@enhance — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/enhance/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "enhance",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@new — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/new/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "new",
+          "sysman"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/debug-menu-draw — tools",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/debug-menu-draw/tools",
         "keywords": [
@@ -53898,6 +53967,21 @@
         ]
       },
       {
+        "name": "fjtrujy/PS2Ident@master — romdrv",
+        "url": "https://github.com/fjtrujy/PS2Ident/tree/master/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fjtrujy/PS2Ident",
+          "master",
+          "romdrv"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2sdk-ports@adding_enet — romfs/regress",
         "url": "https://github.com/fjtrujy/ps2sdk-ports/tree/adding_enet/romfs/regress",
         "keywords": [
@@ -55274,6 +55358,81 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/network/nbns",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/network/smap-ingame",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/hdd/xhdd",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master_old — modules/mcemu",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master_old/modules/mcemu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master_old",
+          "modules/mcemu"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer/irx/source/secrsif",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer/irx/source/secrsif",
         "keywords": [
@@ -55301,6 +55460,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-003c",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@main — native/tools",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main/native/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main",
+          "native/tools"
         ]
       },
       {
@@ -56443,6 +56617,21 @@
           "gIzFer/okhi",
           "main",
           "stuff/espcode/managed_components/joltwallet__littlefs/example/main"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@fix/memory-alias — examples/triangle",
+        "url": "https://github.com/glampert/openvcl/tree/fix/memory-alias/examples/triangle",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "fix/memory-alias",
+          "examples/triangle"
         ]
       },
       {

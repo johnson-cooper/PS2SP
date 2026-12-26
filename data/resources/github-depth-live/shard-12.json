@@ -3254,6 +3254,19 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader — branch: gh-pages",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/gh-pages",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/Open-PS2-Loader",
+          "gh-pages"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp — branch: grok/match-0018-r1",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-0018-r1",
         "keywords": [
@@ -3303,6 +3316,19 @@
           "repository",
           "Gaarasu/pcsx2",
           "gs_preloadtargetadjust"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows — branch: main",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "main"
         ]
       },
       {
@@ -38535,6 +38561,36 @@
         ]
       },
       {
+        "name": "Deterous/PS2Ident@patch-1 — sysman",
+        "url": "https://github.com/Deterous/PS2Ident/tree/patch-1/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "patch-1",
+          "sysman"
+        ]
+      },
+      {
+        "name": "Deterous/PS2Ident@test5 — usbhdfsdfsv",
+        "url": "https://github.com/Deterous/PS2Ident/tree/test5/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Deterous/PS2Ident",
+          "test5",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "dev-gian/rac1-decomp@feat/debug-menu-draw — tools/extract",
         "url": "https://github.com/dev-gian/rac1-decomp/tree/feat/debug-menu-draw/tools/extract",
         "keywords": [
@@ -54970,6 +55026,36 @@
         ]
       },
       {
+        "name": "fuzzyghosty/Open-PS2-Loader@main — modules/isofs",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/main/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "main",
+          "modules/isofs"
+        ]
+      },
+      {
+        "name": "fuzzyghosty/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/fuzzyghosty/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer_res/1965/INSTALL/APPS",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer_res/1965/INSTALL/APPS",
         "keywords": [
@@ -55087,6 +55173,21 @@
           "g-guthrie/mvc2-ps2-decomp",
           "grok/w3-003a",
           "tools"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/Crash-Twinsanity-Windows@linux-build — src/game",
+        "url": "https://github.com/Gabriel-TwoBits/Crash-Twinsanity-Windows/tree/linux-build/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/Crash-Twinsanity-Windows",
+          "linux-build",
+          "src/game"
         ]
       },
       {
@@ -55809,6 +55910,21 @@
           "gIzFer/okhi",
           "main",
           "stuff/espcode"
+        ]
+      },
+      {
+        "name": "glampert/openvcl@main — examples",
+        "url": "https://github.com/glampert/openvcl/tree/main/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "glampert/openvcl",
+          "main",
+          "examples"
         ]
       },
       {
