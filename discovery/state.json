@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-25T23:12:52.396Z"
+        "lastScannedAt": "2026-12-26T03:23:32.969Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-25T23:12:52.396Z",
-    "finishedAt": "2026-12-25T23:14:55.245Z",
+    "startedAt": "2026-12-26T03:23:32.969Z",
+    "finishedAt": "2026-12-26T03:25:22.024Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 13,
+    "published": 11,
     "queued": 1,
-    "ignored": 128,
+    "ignored": 131,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9325,7 +9325,19 @@
       "afkarxyz/ultraport",
       "lemiur/weakest-link-europe-decomp",
       "f8kelife93/wii2-an-ps2-to-wii-recomp-fork",
-      "jak92/s2recomp"
+      "jak92/s2recomp",
+      "buberlo/burnout3-rg-rotate",
+      "shadwolf-labs/gundam-gihren-menaceofaxisv-ps2-en",
+      "shadwolf-labs/gundam-gihren-warforzeon-ps2-en",
+      "shadwolf-labs/gundamlwc-ps2-en",
+      "letramchi/kofxi-united",
+      "aerozouw/kuon-ps2-native",
+      "trineon89/tlotr_tta_recomp",
+      "moreiragabryel/urban-reign-8-players",
+      "lemiur/wreckless-usa-decomp",
+      "lemiur/xgra-prototype-decomp",
+      "lemiur/xgra-usa-decomp",
+      "yassen345/yasssx2"
     ]
   }
 }
