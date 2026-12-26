@@ -8441,6 +8441,19 @@
         ]
       },
       {
+        "name": "Serentty/ps2dev — branch: pull-from-my-modified-ee-repo",
+        "url": "https://github.com/Serentty/ps2dev/tree/pull-from-my-modified-ee-repo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Serentty/ps2dev",
+          "pull-from-my-modified-ee-repo"
+        ]
+      },
+      {
         "name": "servomekanism/libsmb2 — branch: master",
         "url": "https://github.com/servomekanism/libsmb2/tree/master",
         "keywords": [
@@ -9010,6 +9023,19 @@
           "repository",
           "SuprUsr123/Butterscotch",
           "main"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf — branch: sms/04h-codemasters",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04h-codemasters",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SynapticDreams/decomp.wtf",
+          "sms/04h-codemasters"
         ]
       },
       {
@@ -10167,6 +10193,19 @@
           "repository",
           "Yakuru-43/PS2Recomp",
           "pr/gs-window-wrap"
+        ]
+      },
+      {
+        "name": "Yivas/decompdecomp — branch: tidy-codebase",
+        "url": "https://github.com/Yivas/decompdecomp/tree/tidy-codebase",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Yivas/decompdecomp",
+          "tidy-codebase"
         ]
       },
       {
@@ -119505,6 +119544,36 @@
         ]
       },
       {
+        "name": "setiaman/PS2Recomp_for_MHG@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/setiaman/PS2Recomp_for_MHG/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "setiaman/PS2Recomp_for_MHG",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "setiaman/PS2Recomp_for_MHG@main — ps2xTest",
+        "url": "https://github.com/setiaman/PS2Recomp_for_MHG/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "setiaman/PS2Recomp_for_MHG",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "sevdestruct/pcsx2@0.9.8 — plugins/FWnull",
         "url": "https://github.com/sevdestruct/pcsx2/tree/0.9.8/plugins/FWnull",
         "keywords": [
@@ -126302,6 +126371,171 @@
           "HipHopTool",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@fix/assembly-focus-launch — examples",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/fix/assembly-focus-launch/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "fix/assembly-focus-launch",
+          "examples"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@fix/assembly-focus-launch — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/fix/assembly-focus-launch/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "fix/assembly-focus-launch",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/02-profile-selection — tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/02-profile-selection/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/02-profile-selection",
+          "tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/03-shared-mapping — projects/demo",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/03-shared-mapping/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/03-shared-mapping",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/03c-coverage-mapping — src/decompnet/rom/gbhw",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/03c-coverage-mapping/src/decompnet/rom/gbhw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/03c-coverage-mapping",
+          "src/decompnet/rom/gbhw"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/04b-path-budgets — projects/demo-fork/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04b-path-budgets/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/04b-path-budgets",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/04h-codemasters — projects/demo-fork",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04h-codemasters/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/04h-codemasters",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/04h-codemasters — tests/fixtures/ps1",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04h-codemasters/tests/fixtures/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/04h-codemasters",
+          "tests/fixtures/ps1"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/07c-symbol-workflow — site",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/07c-symbol-workflow/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/07c-symbol-workflow",
+          "site"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/08b-correction-workflow — site",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/08b-correction-workflow/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/08b-correction-workflow",
+          "site"
         ]
       },
       {
@@ -140675,6 +140909,21 @@
           "yigitselim/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "Yivas/decompdecomp@tidy-codebase — projects/demo-fork",
+        "url": "https://github.com/Yivas/decompdecomp/tree/tidy-codebase/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Yivas/decompdecomp",
+          "tidy-codebase",
+          "projects/demo-fork"
         ]
       },
       {
