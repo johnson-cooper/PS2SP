@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T09:23:20Z'
+  lastCommit: '2026-12-26T12:38:00Z'
 latestRelease:
-  tag: hucflix-test-18
-  name: Rompagnons · Version de test 18
-  publishedAt: '2026-12-17T09:23:20Z'
-  url: 'https://github.com/Noah-81/Rompagnons/releases/tag/hucflix-test-18'
+  tag: hucflix-test-19
+  name: Rompagnons · Version de test 19
+  publishedAt: '2026-12-26T12:27:01Z'
+  url: 'https://github.com/Noah-81/Rompagnons/releases/tag/hucflix-test-19'
 activity:
-  lastSynchronized: '2026-12-22T16:49:49.455Z'
+  lastSynchronized: '2026-12-26T16:29:13.051Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5da0873f020bbec58577378ce7916ef77fbf054c916581a5bc7ef0317c861e8e"
-    releasesEtag: W/"5c1190660a569179de25b98c9cc08676a334e199aa1e29a9ad92deec2baf1d7b"
+    repoEtag: W/"48ffd5ea2b4a736393f15c4e579046154a5a55239355f8a76ea58816e737b1df"
+    releasesEtag: W/"5e1be501a15855d25a58ea4e969202fd1f85d109a80e36259c5ff4c69ea4338a"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

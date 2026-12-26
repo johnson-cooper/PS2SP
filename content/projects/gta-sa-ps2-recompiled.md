@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 390
-  forks: 19
+  stars: 413
+  forks: 23
   lastCommit: '2026-12-22T10:52:54Z'
 latestRelease:
   tag: v0.1.2
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-17T22:25:53Z'
   url: 'https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.2'
 activity:
-  lastSynchronized: '2026-12-22T16:47:18.502Z'
+  lastSynchronized: '2026-12-26T16:26:31.570Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"813142562d86ad89b59739fa4b4110b0592e8b49b243235e7343619457137dec"
-    releasesEtag: W/"b6df328a35b50a8654236dca81d86cdbe589493481d5678815e12ac0ee6c7613"
+    repoEtag: W/"dfd05681f1d9542d495a106e1114155bff99ed1683c91228b7c5d8ecb39e1c4a"
+    releasesEtag: W/"a5c80fad1a60db1d6cf7755cd8b0126e7626494272b72f712ee93a1e1b1a9b5d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -41,12 +41,12 @@ latestRelease:
     https://github.com/umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port/releases/tag/1.6.21
 activity:
   lastChecked: '2026-11-17T22:40:05.664Z'
-  lastSynchronized: '2026-12-22T16:49:52.408Z'
+  lastSynchronized: '2026-12-26T16:29:16.099Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d12b4de4f14b0635b19000d006ff50cffaddb396935b4c4aac223ee18dee8d50"
-    releasesEtag: W/"f03c8626340c4dee0ef1eb4f676e0f33ce148126470736e982e4125237a22a30"
+    repoEtag: W/"73eceb79e5ddef70bbb6609835989d57ce840820bec50b8495c86ff02cfb8cf1"
+    releasesEtag: W/"e4540cb7070469caba67317143f29d2f593c9f7608adc3a6b06be2d9cb8d92a4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

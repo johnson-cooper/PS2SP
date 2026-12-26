@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-19T13:07:43Z'
   url: 'https://github.com/JulianoHOmega/OmegaPs2Store/releases/tag/v2.0.1'
 activity:
-  lastSynchronized: '2026-12-22T16:49:10.660Z'
+  lastSynchronized: '2026-12-26T16:28:33.749Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4266a61c2acccaab59d58b230b58699b42865b7e4ade7da77b3d902fde306b5f"
-    releasesEtag: W/"190fee7e4d761a324e57fb6a2a64204fdf3a5ff5c671956c75699c7d62f9fb88"
+    repoEtag: W/"de4bea7924662d7d2e4a6c721214602c28fbb80633e1c4a0fcdb054078a4537d"
+    releasesEtag: W/"e1cc659ed373511011ee153c7415e55bfe9c80aed9584ed1fad206c3887bc153"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

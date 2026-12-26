@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2022-09-04T12:32:30Z'
   url: 'https://github.com/AKuHAK/HDDChecker/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-22T16:47:20.424Z'
+  lastSynchronized: '2026-12-26T16:26:33.610Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78fb05260d0ad40663bff65da178aea88904eeff1d88b0575fa07b71e9b672e0"
-    releasesEtag: W/"364e88f6cc31796719b209984ff398596d227848544a42c429ddb029f8e3fbf2"
+    repoEtag: W/"26270a09c0488b168011df0be307a6ad20e7da20de427511d6434161a62b552a"
+    releasesEtag: W/"06153b7dfb55c607d1c8ce1ae7e2d89e5cce44dad2d4adcfcc80c3a791505fb9"
 discovery:
   method: 'fork-network:ps2homebrew/HDDChecker'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-11T00:17:32Z'
   url: 'https://github.com/Chrispsz/ps2-manager/releases/tag/v0.3.1'
 activity:
-  lastSynchronized: '2026-12-22T16:49:03.154Z'
+  lastSynchronized: '2026-12-26T16:28:26.886Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c159f5a1cd1e01a20b58576acc2d8f0138390d7a851300c31474b522e7e36363"
-    releasesEtag: W/"0239a0cf009d6d0d7af19b7399679b21bff785bd89d8ee483f8d5160bb9e6146"
+    repoEtag: W/"fcef4940f0e128574b52f64b7a549e1ea27fc4d91d9d6849cf4a3a3c3e6eeea3"
+    releasesEtag: W/"8aa028dabee79cbabe5b84684405ac2a209eac74155cab6577cf2d4a3099ff49"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

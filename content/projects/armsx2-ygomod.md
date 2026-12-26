@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/YGOmod/ARMSX2/releases/tag/come.nanodata.armsx2-nightly-1.0.7-20251126-1012
 activity:
-  lastSynchronized: '2026-12-22T16:46:38.596Z'
+  lastSynchronized: '2026-12-26T16:25:48.532Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5434c70f85cfc1ae5269d95144a6f31246f031fbf4349f4fcfc5d24a75938473"
-    releasesEtag: W/"c35c6fe5749a300686739478b9f48250a0854321dbebfb1bad2a2460ad9b028d"
+    repoEtag: W/"1c35288c66607c00de775a337b21afcfac80784063259bf2ddf85bdc869edfd3"
+    releasesEtag: W/"e6c3e237c7f25d5af1020ba21c7d3ea7bf8817f27e58ceaeca753ac3eba4240a"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

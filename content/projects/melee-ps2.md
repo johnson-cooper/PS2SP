@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
   lastCommit: '2026-12-24T20:59:50Z'
 latestRelease:
@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: '2026-12-24T20:59:50Z'
   url: 'https://github.com/danielnuld/melee-ps2/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-24T23:16:00.121Z'
+  lastSynchronized: '2026-12-26T16:27:02.918Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"99291855c64416c594ab751015b24ec9c18dfe4883319d1bc4aa1159186ec497"
+    releasesEtag: W/"5db9532a6b95e20c1da1fcd91b5bd6cb118fdc658220253613e8621738a9e2ff"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

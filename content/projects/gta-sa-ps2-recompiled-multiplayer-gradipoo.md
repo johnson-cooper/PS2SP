@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-22T14:07:32Z'
+  lastCommit: '2026-12-26T06:06:21Z'
 latestRelease:
-  tag: v0.4.2
-  name: v0.4.2
-  publishedAt: '2026-12-22T11:02:27Z'
+  tag: v0.7.0
+  name: v0.7.0
+  publishedAt: '2026-12-26T04:26:57Z'
   url: >-
-    https://github.com/Gradipoo/gta-sa-ps2-recompiled-multiplayer/releases/tag/v0.4.2
+    https://github.com/Gradipoo/gta-sa-ps2-recompiled-multiplayer/releases/tag/v0.7.0
 activity:
-  lastSynchronized: '2026-12-22T16:47:17.290Z'
+  lastSynchronized: '2026-12-26T16:26:30.214Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"79422f912ae5b3f92fb0e89b616d48ab26cdda790790cac9a02e86f2f86918cd"
-    releasesEtag: W/"217f30de570d0af51975759c448f49dd87f893dd82b0718118db9d325782be3a"
+    repoEtag: W/"c88c852ca00d4aa434a81cde2bad45c749d046460462986b2fdf69b2cb7734e5"
+    releasesEtag: W/"7fb4960bc90f341b727c0714aedfe06f8e46debe58b75722b280c9590773334f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

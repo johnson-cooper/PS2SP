@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-02T14:01:52Z'
+  lastCommit: '2026-12-23T07:33:18Z'
 latestRelease:
-  tag: v1.0.0
-  name: UDPBD PS2 Server 1.0.0 · Linux
-  publishedAt: '2026-11-02T11:59:09Z'
-  url: 'https://github.com/N3ruk/UDPBD-PS2-Server-Linux/releases/tag/v1.0.0'
+  tag: v1.0.1
+  name: UDPBD PS2 Server 1.0.1 · Linux
+  publishedAt: '2026-12-23T07:26:28Z'
+  url: 'https://github.com/N3ruk/UDPBD-PS2-Server-Linux/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-12-22T16:50:03.622Z'
+  lastSynchronized: '2026-12-26T16:29:28.005Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"08c38fe2f7079fde8a2d77731b245790f68b14f7c27b746f7f1a6668f9365455"
-    releasesEtag: W/"620d3957dbf7fd376b379d96f635e5ca0488ad2653e41dcf3cdd69fe5d5c9493"
+    repoEtag: W/"472a401e7903a15cddfcc512557350fcbe639972f6e9dfe10d79b5eb2b320bc7"
+    releasesEtag: W/"ea38bc59783a5274cacf1fd6a804847f9e62893851e551caf99cf31b8a9f5c9e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

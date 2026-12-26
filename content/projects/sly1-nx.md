@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/SlyC00per/sly1-nx/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-22T16:49:53.594Z'
+  lastSynchronized: '2026-12-26T16:29:17.418Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a05283b3799e68aab64ef35f77126d4a8dad27cabf89b220ce8440d957d74cb1"
-    releasesEtag: W/"52d1aca1877091d663a1caac82eb6222c3d534637ce1246650797f87bc47cb3a"
+    repoEtag: W/"7a7459807ebfc1da91188bd1dcd6da172f61bb56502b6131a21b39cd909615fd"
+    releasesEtag: W/"722d4c52638a05f63e1b923b7c221240f967d3df41aeacbafb30293b10b22310"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

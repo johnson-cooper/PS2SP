@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/omarmendozaaa/emuhub/releases/tag/v0.2.1'
 activity:
   lastChecked: '2026-11-18T03:52:09.394Z'
-  lastSynchronized: '2026-12-22T16:47:00.671Z'
+  lastSynchronized: '2026-12-26T16:26:11.924Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ba8a95a8c2b413075f050dbf8616d9d047fbb1595a2f14936287bdbd52206bf"
-    releasesEtag: W/"e4456b01298479f7b46327b3ae264a0a0d01834492c21d044c82e5f4912339e9"
+    repoEtag: W/"07e1cd093e00a07474f05cedb2a77de6a19b4bda2d540f2c93860fcf77073b27"
+    releasesEtag: W/"13bcd41dd43b22403daae1f974a6f154f6c1fc794fdc7dc2f943cf2fb76cbb3f"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

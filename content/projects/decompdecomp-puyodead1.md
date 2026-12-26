@@ -33,12 +33,12 @@ latestRelease:
   url: >-
     https://github.com/Puyodead1/decompdecomp/releases/tag/v1.0.11-alpha.2%2Bpuyo.1
 activity:
-  lastSynchronized: '2026-12-22T16:46:56.667Z'
+  lastSynchronized: '2026-12-26T16:26:07.121Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"039b5c14df3d897b342662d7559b4b5236aec7f590c18582d265b9b16df8e768"
-    releasesEtag: W/"96c8e60db3a71637b32f1423bb135613645573b5f62e7b1800e518462ca713f6"
+    repoEtag: W/"a80a11373a03bce60d52aa3b5b7f18f11ad6d6b4738438e5b320b320a34ecc03"
+    releasesEtag: W/"12f059c31679262fee9dc96eff2f71a3019da466eb0d5870eae811a52ab49d2e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

@@ -27,20 +27,20 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-05-17T22:48:23Z'
+  lastCommit: '2026-12-24T19:16:50Z'
 latestRelease:
   tag: latest
   name: latest
-  publishedAt: '2026-05-17T22:48:24Z'
+  publishedAt: '2026-12-24T19:16:51Z'
   url: >-
     https://github.com/gbmtechreview-eng/Projeto-Interno-GuGu-Games/releases/tag/latest
 activity:
-  lastSynchronized: '2026-12-22T16:48:54.599Z'
+  lastSynchronized: '2026-12-26T16:28:17.868Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"383c61dcd6adaf37234b9dbd5ae2cf3025bffe7b99b61f2adcb5d229bb44b8b9"
-    releasesEtag: W/"f38cc8f07a93b7087357de511353dbf36d3d920eb02cb582a29910f033a1ac28"
+    repoEtag: W/"d99377ab568e715ab40a126b3ba3c3319a6002d5f84ef27ccae1ac518722a5fe"
+    releasesEtag: W/"e5a846f09df391b7966ff5a4cafb690bb6abf22cc2d3263759617a487420fa6b"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

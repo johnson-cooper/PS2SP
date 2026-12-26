@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-07T03:29:23Z'
   url: 'https://github.com/alvesbeto/PFS-EXFAT-BatchKit-Manager/releases/tag/v1.3.0'
 activity:
-  lastSynchronized: '2026-12-22T16:48:37.342Z'
+  lastSynchronized: '2026-12-26T16:27:59.326Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fd469a6ca0ef3e4cd6803549d9ca6a823b0bfdad419043a0ab4cef37d1ca110"
-    releasesEtag: W/"98b6e27613d76c1607ae433f3bc7076cf179d6dce6438b38ec68f7d6bca0e1a4"
+    repoEtag: W/"e2491fb171303e5495390345c186ad3f047ed3182d950c00488263bca3cdc238"
+    releasesEtag: W/"6b6a3d483a7ee995def3067524a7459ec727e93dd7d5c4dd1ab93b3bcb6c6d86"
 discovery:
   method: 'fork-network:GDX-X/PFS-BatchKit-Manager'
   confidence: 95

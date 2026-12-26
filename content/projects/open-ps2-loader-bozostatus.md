@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2022-04-20T03:11:27Z'
   url: 'https://github.com/bozostatus/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-22T16:47:54.801Z'
+  lastSynchronized: '2026-12-26T16:27:13.111Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba1d3da0d8f6d60217c1ef481e9c600c0618a51d6652f098970da97db09e2063"
-    releasesEtag: W/"3b631b67d1bbb949edbf87c04e64c9ae7a5671d2f27547f68856296842841631"
+    repoEtag: W/"7bec590682d1f33172f6dcee8dcf1f40da082b94b454009adffe3a986b53c22c"
+    releasesEtag: W/"67abf9d72e71564daddce1231ab33bd80e492f3e131ab39294eca215a8785e0d"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

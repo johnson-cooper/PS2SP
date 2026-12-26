@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-03T11:41:37Z'
   url: 'https://github.com/andymcca/TempGBA-PS2/releases/tag/20261003'
 activity:
-  lastSynchronized: '2026-12-22T16:50:00.061Z'
+  lastSynchronized: '2026-12-26T16:29:24.423Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a329ca0b41654777b20a6412425c02bab24369caa97f3bb1666a6a614808860e"
-    releasesEtag: W/"3d2cecc8d5df0b9c888aa9ba572b90205b7dbe9ee38a06c46d643e7cacfbef22"
+    repoEtag: W/"396e8ace4c815d01f314fe6d16646eddc88c1eab7ef178d57bc44dbebb512e7d"
+    releasesEtag: W/"985965233a46ea967ae91ec4977eb9f51b11e8eba39f4c9dbc9327b11e195d42"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T12:34:58Z'
+  lastCommit: '2026-12-26T01:41:09Z'
 latestRelease:
-  tag: v1.0.1
-  name: Rogue Galaxy — Tradução PT-BR v1.0.1
-  publishedAt: '2026-12-17T12:34:58Z'
-  url: 'https://github.com/dhverso/rogue-galaxy-ps2-ptbr/releases/tag/v1.0.1'
+  tag: v1.0.2
+  name: Rogue Galaxy — Tradução PT-BR v1.0.2
+  publishedAt: '2026-12-24T18:18:59Z'
+  url: 'https://github.com/dhverso/rogue-galaxy-ps2-ptbr/releases/tag/v1.0.2'
 activity:
-  lastSynchronized: '2026-12-22T16:49:48.680Z'
+  lastSynchronized: '2026-12-26T16:29:12.244Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0cbe786471b216ff96a40240ddbb15323150cd6b86bcf2e5b5da9283d9fcce07"
-    releasesEtag: W/"7b902f0ebc5e9823710a9d5becec191812f25e3365c31d63be732dc88d8a079d"
+    repoEtag: W/"a32d7a710dfbaffa9fe699aba71b32a534a004ee246500aac6c4b0f4e750d394"
+    releasesEtag: W/"ab2301ec1964dee66f9bb530c05dfecc08d7e68f96650232639eae3edc8b9900"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

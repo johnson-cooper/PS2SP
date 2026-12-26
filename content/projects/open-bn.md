@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 16
-  forks: 5
-  lastCommit: '2026-12-22T16:43:13Z'
+  stars: 17
+  forks: 7
+  lastCommit: '2026-12-26T08:36:28Z'
 latestRelease:
   tag: v0.1.1
   name: 'v0.1.1: the Definitive Patch bn'
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/MatteoTurri/open-bn/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-11-14T23:23:33.165Z'
-  lastSynchronized: '2026-12-22T16:47:51.997Z'
+  lastSynchronized: '2026-12-26T16:27:09.568Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9447eb30e8de0bf6a7c1c7ddc57884c04578363a8bb1b35dd8824dca1bfb5f46"
-    releasesEtag: W/"015099fac755f0dd2eede626b19937e0ac269b2f92e4f91acbcb8d138262f754"
+    repoEtag: W/"3ea7f65b33f433888dab2e41dcc7a73c0a37d8d74c7f2bd9a10bffac7f94b402"
+    releasesEtag: W/"f72f71060542ac4cc365ed4beac76d59c85e3b66ced45e91069a97e60f597eba"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

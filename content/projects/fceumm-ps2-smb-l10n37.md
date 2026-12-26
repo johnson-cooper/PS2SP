@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/L10N37/Fceumm-PS2-SMB/releases/tag/v0.3.4-smb1'
 activity:
   lastChecked: '2026-09-29T00:30:39.763Z'
-  lastSynchronized: '2026-12-22T16:47:02.028Z'
+  lastSynchronized: '2026-12-26T16:26:13.374Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27ba633eee98ba743cd8efb1cad306f2b42fa2c25e3a25236b2547095428baed"
-    releasesEtag: W/"4908fcc6444f78fb42e199df615d61413584e0926918e8a4a3ea1cf993476bf0"
+    repoEtag: W/"8fa39a87d4d7d0c04e59dbd030df76eb9eaaf2713be48d9ab931198756ad2439"
+    releasesEtag: W/"bb0c62af8c1945bfa377b1b3bdcbd43e6c7a450fdcfd68bb7b520961a1900ac8"
 discovery:
   method: github-maintained-fork
   confidence: 100

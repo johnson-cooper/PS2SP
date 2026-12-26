@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/retro-trans/Sunrise-World-War/releases/tag/v0.8.0'
 activity:
   lastChecked: '2026-11-10T17:18:05.976Z'
-  lastSynchronized: '2026-12-22T16:49:58.045Z'
+  lastSynchronized: '2026-12-26T16:29:22.231Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d7333d972d172f31b0ee99e9f4f2f9d4a4c245f96bb82de7c4bf8632f18aa241"
-    releasesEtag: W/"17c9a7c1d029a93b8efec5af59c3dfa0980482560703205e6a9a13bfc6702d58"
+    repoEtag: W/"584aa419efeb27701701a298b5e47fe43a57378c9a70c8a32163c88aaef5e5a7"
+    releasesEtag: W/"3b35f2dd20bfa17118fb31d474c045a7c07ae33b3996cb3f02ef71d1235b2e48"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

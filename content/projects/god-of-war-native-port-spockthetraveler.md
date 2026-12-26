@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T16:47:14.179Z'
+  lastSynchronized: '2026-12-26T16:26:26.589Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8a958751407276cee9b300be8aab305598d809670d52521c349f5adde2e4f3d"
-    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
+    repoEtag: W/"359cd29431b9591555246e13344666720980360701c0f0d23311219d45bdb1d8"
+    releasesEtag: '"d577921f80b0479bba08fbdf5bba3778605909fb029eb73953eb5bc96a5854f5"'
 discovery:
   method: 'fork-network:Waffle565/God-Of-War-Native-Port'
   confidence: 100

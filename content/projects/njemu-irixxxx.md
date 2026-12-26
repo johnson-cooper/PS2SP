@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T16:47:51.433Z'
+  lastSynchronized: '2026-12-26T16:27:08.870Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b4eb546deefd3dc6202616b19dfe8f528a7fd8e2df149bf62852922b295595a0"
-    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
+    repoEtag: W/"03c8d577d2da9619c4ceb057317dc14cc39df54715718a367f1e2a752ef86ae5"
+    releasesEtag: '"d577921f80b0479bba08fbdf5bba3778605909fb029eb73953eb5bc96a5854f5"'
 discovery:
   method: 'fork-network:fjtrujy/NJEMU'
   confidence: 95

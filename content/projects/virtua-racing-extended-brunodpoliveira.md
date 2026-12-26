@@ -24,19 +24,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-21T16:00:20Z'
+  lastCommit: '2026-12-24T02:07:54Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T16:50:04.853Z'
+  lastSynchronized: '2026-12-26T16:29:29.306Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c20b8f6a8f00e48e1c68a3e82b8eade68373de8c5ec131935e8de466452eb8f"
-    releasesEtag: '"23bde071f0a567b1f65aeb342511131565be4ac04f09cbaf77676daceebb7437"'
+    repoEtag: W/"242f8436356db69c3f5f333223ddb113ae3d3952f031bc4519e9599fdff125e0"
+    releasesEtag: '"d577921f80b0479bba08fbdf5bba3778605909fb029eb73953eb5bc96a5854f5"'
 discovery:
   method: 'fork-network:ppeltriaux/virtua-racing-extended'
   confidence: 95

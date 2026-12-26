@@ -25,7 +25,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-22T03:38:35Z'
+  lastCommit: '2026-12-23T03:27:44Z'
 latestRelease:
   tag: v1.1
   name: Meritous ports 1.1
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Cralex/meritous-ports/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-07T08:57:59.144Z'
-  lastSynchronized: '2026-12-22T16:47:46.665Z'
+  lastSynchronized: '2026-12-26T16:27:03.578Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd614f5fa68632dd4f860a224fb8eed48af9e2a05720b66c23816ebfaf1bcf8f"
-    releasesEtag: W/"38a201ef70210e14a7ebd15feaecad6a25fda825d6c1806e1ef70a66c71a06ab"
+    repoEtag: W/"9bf54f38d65a16fa35bb9e314286429e24c88839c8e177350bc1a0f759e0d2e9"
+    releasesEtag: W/"f1fe9cd3943020b0b76cb40797b149fa688ec7e01b5dd69216e736d8928aa350"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80
