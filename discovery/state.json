@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-26T10:38:21.377Z"
+        "lastScannedAt": "2026-12-26T16:40:27.115Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-26T10:38:21.377Z",
-    "finishedAt": "2026-12-26T10:40:23.136Z",
+    "startedAt": "2026-12-26T16:40:27.115Z",
+    "finishedAt": "2026-12-26T16:42:20.758Z",
     "requests": 350,
     "searchRequests": 16,
     "published": 9,
-    "queued": 2,
-    "ignored": 135,
+    "queued": 4,
+    "ignored": 133,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9348,7 +9348,17 @@
       "j3rr7/ps2-web-recomp",
       "virtualonno/turismo2000",
       "lemiur/xgiii-europe-decomp",
-      "lemiur/xgiii-usa-decomp"
+      "lemiur/xgiii-usa-decomp",
+      "chunmargin/aeroee-android",
+      "tzeentchnet/killzone-decomp",
+      "brunausenpai/ouroboros-loader",
+      "brunausenpai/ouroboros-manager",
+      "headless-emu/pcsx2",
+      "ironsniper1/riptopl",
+      "luhaouyu/silenthillcollection-private",
+      "luhaouyu/silenthillcollection",
+      "retrom-project/tabstationtoo",
+      "kevin8082/tutorial-ps2-windows-nbd-wsl2-iscsi"
     ]
   }
 }
