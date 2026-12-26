@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 3157
+  stars: 3159
   forks: 511
   lastCommit: '2026-10-13T04:06:58Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/Open-PS2-Loader/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-09-29T00:27:06.529Z'
-  lastSynchronized: '2026-12-25T03:08:43.639Z'
+  lastSynchronized: '2026-12-26T03:01:47.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7dbf40e63044882502b9bd763be5d9bef058f1874cddffdf1a51adbdcc2415f2"
-    releasesEtag: W/"ae264a1d7221d7db6007c78ae298fc48e7e425f63ce3a60f8638d921c796f580"
+    repoEtag: W/"592a29414f4d6972def9b703c2a586f4c719f3b148761973690816f3be32055f"
+    releasesEtag: W/"4199055fc377ad4cade314885d906e5bec4742da32aaa27ed404390ba287bd9d"
 discovery:
   method: curated
   confidence: 100

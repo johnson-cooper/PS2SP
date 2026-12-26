@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-22T19:35:57Z'
   url: 'https://github.com/croissantpigbear/retro-shelf/releases/tag/v1.10'
 activity:
-  lastSynchronized: '2026-12-25T03:10:14.160Z'
+  lastSynchronized: '2026-12-26T03:03:05.263Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"06e41446a8de603df83407129aa9e42ab9eeb498f0cd7e3ec8d88fece315fcb7"
-    releasesEtag: W/"ebfbf957b287aaae2e0558bba43d7ee40bfd3db62d21744df4e503bedf5e398d"
+    repoEtag: W/"03d8ea5d9e1f3cb4d2bed9794799e09cf69c2bdc1949edc8e64bf98ac020380a"
+    releasesEtag: W/"0a6eec4418cd355a133d79066c710b41c8e98320a7ad868ce41bc9ccd11710fd"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

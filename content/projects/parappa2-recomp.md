@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-23T17:45:15Z'
   url: 'https://github.com/Skysverse/parappa2-recomp/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-25T03:08:48.696Z'
+  lastSynchronized: '2026-12-26T03:01:51.615Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a40f97b7882af35b8e55efa08281df1708c07a33218f6b74587c59af374b90f"
-    releasesEtag: W/"359b5770232e847e54528be08c433b4ab1a29fc2423b8599c726af70f45ce0e7"
+    repoEtag: W/"bc2d55cf4f3ad8631f29488beaf4f196a833d360b69f74979cc6d958c1849682"
+    releasesEtag: W/"4859630dd48c41d1d0b2197f98608ed77981cadd64114b8fa3c116266bc0c0c7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

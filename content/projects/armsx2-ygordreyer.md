@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-21T18:55:54Z'
   url: 'https://github.com/ygordreyer/ARMSX2/releases/tag/pr802-gsdumps-20261021'
 activity:
-  lastSynchronized: '2026-12-25T03:07:26.995Z'
+  lastSynchronized: '2026-12-26T03:00:41.360Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98c9cd8bdb7f7c0806f2c456018e42b1397d921b6bebff907dbc677b49738898"
-    releasesEtag: W/"9d1ab092272f46236675fed4cda5a7ffb4f17fabc726d9ebb6fee7e84fbe1ba7"
+    repoEtag: W/"36abe5b4efd8ad884e3ad1356af2955308a99ea848ab3ed389e0cc18476f324f"
+    releasesEtag: W/"0573bbbcdb55ce99d96c4cbc0be6daa587ba6c1681a4f88fc15673b4fb65030e"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2024-12-19T03:36:33Z'
   url: 'https://github.com/KrahJohlito/ps2dev/releases/tag/2023-test'
 activity:
-  lastSynchronized: '2026-12-25T03:09:34.389Z'
+  lastSynchronized: '2026-12-26T03:02:31.056Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b916c9b0186f3a23c4e12322bd2438b6f0381048610d3e70fb1f75cfe1023526"
-    releasesEtag: W/"7df53e2bbe3bea1f101ec7be97b1aef99f6a1f9147a8832178f857f3a2612834"
+    repoEtag: W/"67b3091bc4705786352a8609c4e1488d6d38dbf8498c65d9773c786e65373568"
+    releasesEtag: W/"f93468ff8cf2357e2c658a739621231950faa5b9556af43f44d63390114aa361"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

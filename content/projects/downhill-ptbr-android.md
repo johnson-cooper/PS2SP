@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/keduzbyte/downhill-ptbr-android/releases/tag/v0.9.0-summit
 activity:
   lastChecked: '2026-12-22T17:15:33.305Z'
-  lastSynchronized: '2026-12-25T03:07:40.684Z'
+  lastSynchronized: '2026-12-26T03:00:53.122Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6834b5b49ddde64d8b94903c1dd11351758f3ef88181b4cc50132a46142d656e"
-    releasesEtag: W/"8142a4d7d3bf226d93110e20b57c8e8f2f903e22439ed754d7c00b8138d49ee3"
+    repoEtag: W/"0fead9ba350a956b5f28c43d82f848730d89b39c5928309638821e1cd749918a"
+    releasesEtag: W/"dde7a27dddd965bc3853440b1666594c66a7c0746aa2c6a81e04a9814dc13e66"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

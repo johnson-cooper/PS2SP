@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-06T06:08:19Z'
   url: 'https://github.com/danielnuld/nuld-jellyfin/releases/tag/v0.16'
 activity:
-  lastSynchronized: '2026-12-25T03:08:47.093Z'
+  lastSynchronized: '2026-12-26T03:01:50.221Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e16931f6373036aa331ff4c8b47e4ba2cf89d9511015e8feb1fa3ddcf70789bd"
-    releasesEtag: W/"3d4c34a198d47c2066ced0f7025cb6118e2469c872580adca4204349bb0a827f"
+    repoEtag: W/"cd2dc8510986382b9c1a0461701886e2b1bbdd5599361181a6a786b21b445608"
+    releasesEtag: W/"95c30dcc1246dff2965846c92708c397b8bf2d6d07d3bab42a77635d9b3601dd"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

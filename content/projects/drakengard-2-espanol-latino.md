@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/nekochochas-creator/Drakengard-2-Espanol-Latino/releases/tag/v1.1
 activity:
   lastChecked: '2026-12-23T10:56:09.470Z'
-  lastSynchronized: '2026-12-25T03:07:41.638Z'
+  lastSynchronized: '2026-12-26T03:00:54.040Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"940132e958f5b96c3ee2c2f54d7b27885840f2d9ac9f58b19d611b4c130450de"
-    releasesEtag: W/"17b8df7c1ca18007649bb9fb5c3401db5a6c60305d0a6aaea643000c508f67f4"
+    repoEtag: W/"c1a3282cf7ccf04f5463ca9e23b47a5002e38c4a792329a4933f5eb77235ac48"
+    releasesEtag: W/"92598df392832a85c0ae6ebd627086df575c117617f45ec3982a7e1dfbebcdf1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

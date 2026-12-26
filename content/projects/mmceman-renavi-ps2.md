@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-07T21:49:19Z'
   url: 'https://github.com/ReNavi-ps2/mmceman/releases/tag/v0.1.0-preview'
 activity:
-  lastSynchronized: '2026-12-25T03:08:20.678Z'
+  lastSynchronized: '2026-12-26T03:01:27.739Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe221735f6dc56c65465c83bce25969d836f48c52e152893750eb61b6ef22181"
-    releasesEtag: W/"b2e6dcf09db2f4bff308582d3719ddf2401a47f6998374e500b436e9780d3bfd"
+    repoEtag: W/"84627a7e7d1b9c53ca26bf600a98b2dfbfe03adf55548f6643a50cee93e5eb06"
+    releasesEtag: W/"2f7dcd3ffa2a961f191b6b869ada0793578a5e0448b03508422de3879c55fda3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

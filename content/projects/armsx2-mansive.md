@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Mansive/ARMSX2/releases/tag/come.nanodata.armsx2-nightly-1.0.8-20260530-0037
 activity:
-  lastSynchronized: '2026-12-25T03:07:22.176Z'
+  lastSynchronized: '2026-12-26T03:00:37.162Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"650cc569ae5145c83168b2ad8c8f1ab452dd15c20a0520a2bc192b08f900ee8f"
-    releasesEtag: W/"2e9fe60842a2c13e4a507cf7b41a37c94032dfd4728f4e2597dda2bf9bb63af8"
+    repoEtag: W/"da3cff692e9204d5034f312afe749eb18d5df259aae8f6ab642b6bb0e82e70df"
+    releasesEtag: W/"f64a2094dbf3c502e9049eb91022300c3dc60c40ad6a8d148a5ff2b8dbc109e8"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/cleberleonheart-maker/meu-opl/releases/tag/v1.2.0-Beta-meuopl
 activity:
-  lastSynchronized: '2026-12-25T03:08:16.985Z'
+  lastSynchronized: '2026-12-26T03:01:24.769Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dbfa6a4c0bfec8dff491131ae647b93a5ba073f2dfecf11781085ecb3953f8d3"
-    releasesEtag: W/"bd8da89b90f36b26119a1b110fa724503f6c484e02e7ce0c9e1abf2721c3e5b1"
+    repoEtag: W/"db34f471e4bc323530b17282f48a14b66e50c7b0a80e32e140b75efe3d4c596f"
+    releasesEtag: W/"cd359c618367c4e5f6e6200f565e0f193eafe97315aa2ae6478e233e259e0e7b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/horizonends/controllertester/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-29T03:17:31.498Z'
-  lastSynchronized: '2026-12-25T03:07:35.730Z'
+  lastSynchronized: '2026-12-26T03:00:48.547Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"838fb2d5a2bc0f1a6de2638a8ead9b24b81d497eb553a68c03bb597e6a3b705a"
-    releasesEtag: W/"9cdc9cb7a3625b794034d54be527715e559d912f13d85fc50e1f314e3fcb3947"
+    repoEtag: W/"1ca190f90f647c4a6e2b7cd7836377ed64411973201cc3cdfbf9376e5f408b83"
+    releasesEtag: W/"dc817d039d11124bb38087ec99ffce84f717cfb3d6a996fd0d3f77686863c993"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

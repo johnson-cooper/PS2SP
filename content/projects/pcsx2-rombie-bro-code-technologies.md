@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Bro-Code-Technologies/pcsx2-rombie/releases/tag/rombie-ps2-engine-2026.2.1
 activity:
-  lastSynchronized: '2026-12-25T03:08:59.409Z'
+  lastSynchronized: '2026-12-26T03:02:01.152Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"44f39cea9ecae9316b1289173132f3b7986f29e1eacf62ce99798acf7f0325fb"
-    releasesEtag: W/"69c86e330de39937b5dd38239ab6759c4575e61dc00fc7dc6cc428814b443ada"
+    repoEtag: W/"fbab9e72f02790df4d55be69d8ccbd422681ab93a82598a32c45d2d7ff4c703e"
+    releasesEtag: W/"e1088896fa4eb1fb5ce36f1efaaa8ed7cd1bb6183d1d4d6a6e5cbedcd4661db2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

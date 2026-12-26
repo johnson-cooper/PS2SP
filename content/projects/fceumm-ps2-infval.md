@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2018-04-26T16:09:25Z'
   url: 'https://github.com/infval/Fceumm-PS2/releases/tag/v0.3.3'
 activity:
-  lastSynchronized: '2026-12-25T03:07:45.571Z'
+  lastSynchronized: '2026-12-26T03:00:57.457Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4bf6fd3e04f5a35b881b136389d52860eebc78bfe06d3a748578c1b4c088ef6"
-    releasesEtag: W/"e50a167318053db3b07c062aaf399ede2a84f627a139d41d6904ceb8c863db36"
+    repoEtag: W/"95badd5b633ad9ccd926cf13c13c9615bc1fa8cab217b0df8081fc26e0eef5c3"
+    releasesEtag: W/"ec7dd6445fed6407e0a7c56da447a066468845dc4d9cd20ece0790fc5207825c"
 discovery:
   method: 'fork-network:ps2homebrew/Fceumm-PS2'
   confidence: 100

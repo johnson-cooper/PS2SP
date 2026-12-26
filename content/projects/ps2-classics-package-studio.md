@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/Laudadio93/ps2-classics-package-studio/releases/tag/ps3-studio-2026.11
 activity:
-  lastSynchronized: '2026-12-25T03:09:14.708Z'
+  lastSynchronized: '2026-12-26T03:02:14.445Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"99c2f00bd8260e89dd7a61d3e726e4b40f059f8e1aaf50aa69816b3be097b3cf"
-    releasesEtag: W/"e4028788e3198eeea760fb460edc09e4a9e35ccf904fa5b26875b3f1434de944"
+    repoEtag: W/"a71b6c3ea1479ec8628b80295b507433d9e14d6029ae551fedb1e942ddd232ee"
+    releasesEtag: W/"237f555247701387f6b2dbf5afa37ce71b7bc2821bce7b79ab559749cddcad44"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

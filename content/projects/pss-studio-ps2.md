@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-14T06:22:58Z'
   url: 'https://github.com/nekochochas-creator/PSS-Studio-PS2/releases/tag/v1.4'
 activity:
-  lastSynchronized: '2026-12-25T03:10:06.987Z'
+  lastSynchronized: '2026-12-26T03:02:59.470Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bb9a0462546d13c8c1ee9d0dc81ef83299e00054f871f8b4fc41f8f89778b40f"
-    releasesEtag: W/"007c6a3481c11d5cdbd8e8b7da3716ab406430c69b4c358b8afe46a67d51800e"
+    repoEtag: W/"444c8ac160ad26bf0ff53dc0284768356efb42220af79547bc2fcb724dd773e5"
+    releasesEtag: W/"bd7c951aba92b323244db8ac5dffe35e3e5844389584767527be06895382691f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

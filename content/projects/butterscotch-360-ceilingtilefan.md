@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-04-03T15:36:00Z'
   url: 'https://github.com/ceilingtilefan/Butterscotch-360/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-25T03:07:30.983Z'
+  lastSynchronized: '2026-12-26T03:00:44.739Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0e4cdeac8c2c2ef84ead92da418943186b57ec74f82491099e0cbb716f732207"
-    releasesEtag: W/"ca1ddede3a295771eb8e10557e669e843e775e8dc94fb75f9c48da44f2f08bb0"
+    repoEtag: W/"7f03b8a67f782109471d90dc83fca19e53bd75614e7c816ed94d683b0039fd78"
+    releasesEtag: W/"d8645c8c26a8dff770c5343608f6344d0e6130d1b384f7597b45bb695bfbfdf0"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 100

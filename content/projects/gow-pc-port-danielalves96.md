@@ -37,12 +37,12 @@ latestRelease:
   url: 'https://github.com/danielalves96/gow-pc-port/releases/tag/launcher-v0.4.0'
 activity:
   lastChecked: '2026-11-18T03:52:09.394Z'
-  lastSynchronized: '2026-12-25T03:07:52.677Z'
+  lastSynchronized: '2026-12-26T03:01:03.510Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"129a0289c7a6f9ed6817217e2c3d08acf09bbd111e3fdb6419ef31e36fc1a6b4"
-    releasesEtag: W/"9e10dd9213b5adf4dbcb3e38171fa682a524aee521da680db0c48f5a4262efba"
+    repoEtag: W/"7c0b9df71c680c3cda1f72f2bf3ca8d98aad293c68c9686be0603fba1c56ec64"
+    releasesEtag: W/"103b6a58af32b72c31e553961d885995f8a81fbedf325e9a611f7af06e1a3248"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

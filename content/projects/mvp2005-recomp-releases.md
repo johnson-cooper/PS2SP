@@ -21,25 +21,25 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 25
+  stars: 28
   forks: 0
-  lastCommit: '2026-12-24T22:04:17Z'
+  lastCommit: '2026-12-25T16:01:56Z'
 latestRelease:
-  tag: v1.7.0
+  tag: v2.0
   name: >-
-    MVP Baseball 2005 Recomp v1.7.0 — Quick settings, press-to-bind, settings
-    search, a new Android touch pad and a Vulkan shader cache
-  publishedAt: '2026-12-12T20:59:24Z'
+    MVP Baseball 2005 Recomp v2.0 — Much faster, smoother, and gameplay above 60
+    fps (beta)
+  publishedAt: '2026-12-25T16:01:50Z'
   url: >-
-    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v1.7.0
+    https://github.com/alexsharkey32-cyber/mvp2005-recomp-releases/releases/tag/v2.0
 activity:
   lastChecked: '2026-11-21T08:46:04.198Z'
-  lastSynchronized: '2026-12-25T03:08:21.894Z'
+  lastSynchronized: '2026-12-26T03:01:28.670Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9f32e0d65156e58f42103c16bbf0cb936e8991aa7190ec5338b51553909ad1b5"
-    releasesEtag: W/"264b487990aeed8298ecfa6ba14695ddb2ab4a19564c65569487f0f7a25ad6f2"
+    repoEtag: W/"f0b5152587751297c60c328624738cc5d234894825313b545b8da5bdb44794b6"
+    releasesEtag: W/"7c35f9237dc87bd5a5f98e7f2852dbad8c1fbe47074e65f7ceace72633d83e9c"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

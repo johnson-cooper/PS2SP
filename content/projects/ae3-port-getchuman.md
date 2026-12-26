@@ -33,9 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T03:23:36.924Z'
+  lastSynchronized: '2026-12-26T03:00:33.363Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a46f6a91e9f61155b0c8cf4a91a193a9ffbddfc0728214c6115413263d6df10a"
+    releasesEtag: '"1a8782be63202fdd212a1db524d496ff0d6f6ac55a5d88b53ed6cf21b965b4a3"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: Open-Ape/ae3-port
   source: Open-Ape/ae3-port
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 719
-  forks: 57
+  forks: 56
   lastCommit: '2026-10-19T13:34:04Z'
 latestRelease:
   tag: v2.7.3
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/h4570/tyra/releases/tag/v2.7.3'
 activity:
   lastChecked: '2026-09-29T00:27:15.340Z'
-  lastSynchronized: '2026-12-25T03:10:21.593Z'
+  lastSynchronized: '2026-12-26T03:03:11.406Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7f33942485741e88a1ff7f867291fc5ae1d11b06a187e30c91d75cb400853baa"
-    releasesEtag: W/"8c9f1b3f556e6f22daae58b21cc1eabc9bd0aef9f2ed034b9e6ee67dd64cd148"
+    repoEtag: W/"345f0db085381e96202f91d2646be409ae45907c5a7dbf08d247bf659d8249f9"
+    releasesEtag: W/"0aa48b97ab322ff3e26446c760e20a45fb4e03bd3e020053499ef939f1a08f68"
 discovery:
   method: curated
   confidence: 100

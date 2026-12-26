@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 0
-  lastCommit: '2026-12-23T10:38:09Z'
+  lastCommit: '2026-12-25T16:27:08Z'
 latestRelease:
-  tag: v0.1.0
-  name: v0.1.0 - First test version (alpha)
-  publishedAt: '2026-12-23T10:38:10Z'
-  url: 'https://github.com/MrBrentSke/MetalSlug3D-Recomp/releases/tag/v0.1.0'
+  tag: v0.1.1
+  name: v0.1.1 - Co-op fixes and ultrawide (alpha)
+  publishedAt: '2026-12-25T16:27:08Z'
+  url: 'https://github.com/MrBrentSke/MetalSlug3D-Recomp/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-23T10:56:09.470Z'
-  lastSynchronized: '2026-12-25T03:08:16.435Z'
+  lastSynchronized: '2026-12-26T03:01:24.285Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"23affc12c7fbd7026b0dd6c4befc074abd24d228c7740f8f7f12b2ba4df0e108"
-    releasesEtag: W/"f9d8fbc4e3176b08210aec0233b03d1f384df7218180cc490cc7fad493294601"
+    repoEtag: W/"6eedad5b82287d2a869022d33c43382de730f10a74ce91a65c9c4ebc6ecc6ce6"
+    releasesEtag: W/"4b54a215c19c28c5c49dda24fe4b031d6b319fa14b4bc3ec389c698552e66702"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

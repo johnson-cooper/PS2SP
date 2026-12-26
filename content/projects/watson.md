@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/JeanxPereira/Watson/releases/tag/watson-0.1.0-pcsx2-v2.9.97
 activity:
   lastChecked: '2026-10-04T08:48:40.209Z'
-  lastSynchronized: '2026-12-25T03:10:25.830Z'
+  lastSynchronized: '2026-12-26T03:03:15.106Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2de14e6b74fc21c0a357bf943985fb4066b68335b7dbc98fe3884ca3fd2cd8d"
-    releasesEtag: W/"96b772a7ee52ad54a609511180ed9d4e17416cd8b5eb0936ec262558e14c5084"
+    repoEtag: W/"7fca313ea8eb6ac1d205032d104d5eb29cd1709b73d7ed936430c39983a739f5"
+    releasesEtag: W/"ca185ff405d44c7b33b1e02b81e0dec8c070afe11306bdf7ccfa5ecf889cad8f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

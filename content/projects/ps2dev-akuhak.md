@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2021-04-27T09:42:38Z'
   url: 'https://github.com/AKuHAK/ps2dev/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T03:09:33.685Z'
+  lastSynchronized: '2026-12-26T03:02:30.477Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6e8f0e9cec0d67bd96e126056bafdae2c7c8e7b1c95750a56da1ef0ed00693ba"
-    releasesEtag: W/"ec8d97021a54ffd6caa14f85320e35fada3a44cbffdca71e8849ac9cb192c6c7"
+    repoEtag: W/"aa6c4770f4dc341c8ab324f31d53c9e7933bb7a85bbac97d2c6209c7f329b9b2"
+    releasesEtag: W/"49a32587e4b2f7511b70ace86d8c4a9c3f0604ab5bb760fc464a90141702dc3d"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

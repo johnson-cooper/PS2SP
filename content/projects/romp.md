@@ -22,7 +22,7 @@ repository:
   defaultBranch: main
   stars: 68
   forks: 13
-  lastCommit: '2026-12-22T11:58:55Z'
+  lastCommit: '2026-12-25T11:30:32Z'
 latestRelease:
   tag: v0.25.0
   name: RomP 0.25.0
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/RompEmu/RomP/releases/tag/v0.25.0'
 activity:
   lastChecked: '2026-10-03T14:55:33.658Z'
-  lastSynchronized: '2026-12-25T03:10:17.565Z'
+  lastSynchronized: '2026-12-26T03:03:08.093Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eb3f8f59849bd77e21c21e31115680eacf85308257229a29dfaff12c3712ee79"
-    releasesEtag: W/"d2e9ec1f55627a75ab62f5e33bb78d8466871b440397ba3c25ecb8075d53be48"
+    repoEtag: W/"580c7ebee105c722ef81e0c3981d5823980f9da43507272c7e34d9930985b733"
+    releasesEtag: W/"6c7c0a4bfe63c1b3681d66f73eb69b900e41feda796ee1dbf50337eb1d256d2e"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 90
