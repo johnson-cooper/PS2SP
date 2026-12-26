@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/nivobi/buzz-party/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-09T00:05:01.022Z'
-  lastSynchronized: '2026-12-11T20:54:02.727Z'
+  lastSynchronized: '2026-12-26T20:54:38.552Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a83c6dd5e76a1385057a8b3e0c112926b870e1af8ad5d62ad367ebc57a8d7e67"
-    releasesEtag: W/"34590be1576dc98a2dfb8d974e5cda96adea42d90c29621f6de0d892269ddcf5"
+    repoEtag: W/"e43efcbf292d8206e5048d1040690737948200be9e86747a19086581cf3411b8"
+    releasesEtag: W/"e6dcf5860d23d7b89f6516192f5c052427dcb35426a6fc980227b5a88ab82db2"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

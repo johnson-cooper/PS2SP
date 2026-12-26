@@ -28,19 +28,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-11T19:11:43Z'
+  lastCommit: '2026-12-15T16:30:29Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: latest
+  name: Development build
+  publishedAt: '2026-12-15T10:16:08Z'
+  url: 'https://github.com/Biwakosea/AthenaEnv/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-11T20:53:53.597Z'
+  lastSynchronized: '2026-12-26T20:54:30.574Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5bda3ad0e1a72b7440960b2ff2483dee875463b41206893b785a0fc1c6915878"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"172c7dc970436c4853aa3860dc76cea9114c0e8de5503df0bd4d244506b4e193"
+    releasesEtag: W/"2f9a81b4dce139856b6d848d698d2d1d39cfce1711a95517d4f9663d04c3ab12"
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

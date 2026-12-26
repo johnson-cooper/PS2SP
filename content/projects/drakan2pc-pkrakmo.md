@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-18T23:05:48.862Z'
+  lastSynchronized: '2026-12-26T20:54:47.614Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"32a72c8eaf419e92df1112de0744be42ab1c1b5f65c7e682c0a0c5af1ee7d901"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:chrisvjrooyen/Drakan2PC'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: chrisvjrooyen/Drakan2PC
   source: chrisvjrooyen/Drakan2PC
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

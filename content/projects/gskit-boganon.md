@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T20:54:23.105Z'
+  lastSynchronized: '2026-12-26T20:54:58.034Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4ad08453d58d069147d7c18e32aca7a65ad295d9102e43d81683d1b422657019"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"2e2bb37656e9916442e525f924e984420ad7d345924641f8fed6baf2033b7a0e"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:ps2dev/gsKit'
   confidence: 95

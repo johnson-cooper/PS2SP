@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-11-28T13:49:06Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-28T13:40:55Z'
   url: 'https://github.com/TheRealNextria/PS2RD-CHT-Manager/releases/tag/v3'
 activity:
-  lastSynchronized: '2026-12-11T20:56:00.761Z'
+  lastSynchronized: '2026-12-26T20:56:30.779Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"29642c33f63532d9dfa3e20267982881f538a0188151ea9e66e4f0506a4f5d2c"
-    releasesEtag: W/"bbfe25a9a6120323387482955b94bb9d5b09b7f6f2af3ecf4e60b8095653cafb"
+    repoEtag: W/"3170a05ae227a3c8036f2e4b10e7de901a6296651981e0f83468b17c8948f163"
+    releasesEtag: W/"e0af268d1a6ce02e0b7b684c0190d21b33b865ae77f7544c14f3340c0772128b"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

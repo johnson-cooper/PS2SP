@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T20:56:23.802Z'
+  lastSynchronized: '2026-12-26T20:56:51.923Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d5bd540cdcaf4e890556ae2c3830c1e8a47a61242f20c845b6ef8311526d12b1"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"01a12cb8074dfc88208acbd91e48d1eb6b5d11e75940268821d46265eafe204e"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:Spaghetticode-Boon-Tobias/RETROLauncher'
   confidence: 100

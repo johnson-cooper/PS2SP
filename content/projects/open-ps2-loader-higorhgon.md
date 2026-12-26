@@ -38,12 +38,12 @@ latestRelease:
   publishedAt: '2026-10-06T03:43:11Z'
   url: 'https://github.com/higorhgon/Open-PS2-Loader/releases/tag/rolling'
 activity:
-  lastSynchronized: '2026-12-11T20:54:58.458Z'
+  lastSynchronized: '2026-12-26T20:55:30.624Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"112fec2fa3f03aaabc7787813d720aa5bacc4b5ea408e6fa3e46ba4159a1a6f1"
-    releasesEtag: W/"f27a19f0862e0ee25f6a0d705e029f9efb07bb9f70ac2ddf87f0cf2b4a902d57"
+    repoEtag: W/"0bad5f6388018426395672dfb9b4c577aecd49fe3fe6a34dfdd9719e63902892"
+    releasesEtag: W/"4a62a26cf14f09a56f18567ffa56abcbe58c2c2c280e78d9b76acd1f0252910a"
 discovery:
   method: 'fork-network:NathanNeurotic/Open-PS2-Loader'
   confidence: 100

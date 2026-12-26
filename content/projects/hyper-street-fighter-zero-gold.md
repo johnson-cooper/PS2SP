@@ -15,26 +15,27 @@ license: MIT
 homepage: null
 source:
   provider: github
-  repository: BrendleFly/Hyper-Street-Fighter-Zero-Gold
+  repository: BrendleFly/Hyper-Street-Fighter-Alpha-Recomp
   repositoryId: '1434603569'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-10T03:48:40Z'
+  lastCommit: '2026-12-23T10:16:20Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.0.3
+  name: Hyper Street Fighter Alpha Recomp (U) 0.03
+  publishedAt: '2026-12-23T10:16:18Z'
+  url: >-
+    https://github.com/BrendleFly/Hyper-Street-Fighter-Alpha-Recomp/releases/tag/v0.0.3
 activity:
-  lastSynchronized: '2026-11-20T20:20:08.384Z'
+  lastSynchronized: '2026-12-26T20:55:00.763Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b9be42c546712efb78544f7e54bea4f7a8f0dcdf3b768658478e0ba2cc89776"
-    releasesEtag: '"f2bc2d03e7a08ccfa28f077e7aa68a03aa4d9440a837b8c34d76f4505f5cf9e8"'
+    repoEtag: W/"7ffd52dfe082fae3e1b5db6c1683e241280a35d18ac4550a7480f9a9430c1e7b"
+    releasesEtag: W/"49f6ca40507bfc87db90a68413152f67c3675f86dbb53b015c12dab819a57745"
 discovery:
   method: pending-recheck
   confidence: 100

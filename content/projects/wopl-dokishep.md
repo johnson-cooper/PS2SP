@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/dokishep/wOPL/releases/tag/v1.1-387-invert-tt-20260919-135848-83-e3b9d16
 activity:
-  lastSynchronized: '2026-12-11T20:56:35.634Z'
+  lastSynchronized: '2026-12-26T20:57:04.900Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a1750a9737071f6ca2680c0c57231dbcfa254dbe1d39a158c936c1ceea88a7fc"
-    releasesEtag: W/"cd3b39402a4fb14e03ca52657149eb7a3ee4dcfa1b9fe412904418a2eb1b821f"
+    repoEtag: W/"3d697de1f78a2aa2f3d21378f0d74debf5b442e0739cea91c13683471e7df8a0"
+    releasesEtag: W/"e2c4f20b9f25409134023810b5e0bed10473cd4a89799d3d274b02884990d9e2"
 discovery:
   method: 'fork-network:ps2homebrew/wOPL'
   confidence: 100

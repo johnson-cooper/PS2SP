@@ -18,26 +18,26 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: cscd98/ps2
+  repository: cscd98/parallel-ps2
   repositoryId: '1254564538'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T12:49:40Z'
+  lastCommit: '2026-12-25T11:35:40Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T20:55:49.673Z'
+  lastSynchronized: '2026-12-26T20:56:19.154Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"89aa44d410a7cd50ed242dbdcef3a7223b8482db1f5621b82fa84c750e026927"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"20cd842982fee0bf39c39bb19cc7202e7704acadc92c6a0c5e66b182ab19c326"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 100

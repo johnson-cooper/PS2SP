@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/byizmysh/IZPS2-emulator/releases/tag/v0.5.0'
 activity:
   lastChecked: '2026-11-24T01:20:59.707Z'
-  lastSynchronized: '2026-12-11T20:54:29.141Z'
+  lastSynchronized: '2026-12-26T20:55:04.075Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0bd39da80e755c4b95f241529c0c8368ba0920269a1df04c06462d37d60f62cf"
-    releasesEtag: W/"3aab5e53e8c4a432a7fbdeb6c606ef549342a65dadb08f3ac8faf5346d7aa73e"
+    repoEtag: W/"e0ba1f1dff28440996acb49967103cd6d90a76f189fd1982a18b7c7b4324c4ed"
+    releasesEtag: W/"afbac1ba46f9b4ed1b41107457a45c821668bb924f279cb300541581ef4c2c45"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T20:55:55.944Z'
+  lastSynchronized: '2026-12-26T20:56:25.901Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"59edbcc307188aa3c673c1e9304885d22956665643df155f260f27300cb2d2b7"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"d190a0477984cf40be80bcba04465808417e036becd6d2f5e3761330468cb98e"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:islandcontroller/ps2ded-vscode'
   confidence: 95

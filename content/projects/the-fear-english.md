@@ -11,7 +11,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -20,19 +20,23 @@ source:
   url: 'https://github.com/jadekitten/the-fear-english'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-24T23:43:29Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.1
+  name: 'v1.1 - English translation, all four discs'
+  publishedAt: '2026-12-24T23:43:29Z'
+  url: 'https://github.com/jadekitten/the-fear-english/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-25T03:23:36.924Z'
+  lastSynchronized: '2026-12-26T20:56:59.793Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ca8bef7495802eaf294472004d4fd55e6ff42b4dce425d71672928a9ff64c3b7"
+    releasesEtag: W/"79ab1fb3a991d4b7a5f84e044c82593f6e22c4aba0b2336e60883fda9e215cf4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -45,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

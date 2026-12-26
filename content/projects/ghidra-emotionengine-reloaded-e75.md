@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-09T12:25:04Z'
   url: 'https://github.com/E75/ghidra-emotionengine-reloaded/releases/tag/v2.1.38'
 activity:
-  lastSynchronized: '2026-12-11T20:54:19.111Z'
+  lastSynchronized: '2026-12-26T20:54:54.520Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5e569fae6617a5a64cb1c57412540edcdc5f41f72711d10a664f6dfa210af5d1"
-    releasesEtag: W/"c684359ea9dad6cab914d2607b4f1a2502d238408d826136c8c3ee0b03af7d5b"
+    repoEtag: W/"031f7272715db156a8100ba1db22868099553027acf6d037e4b23d0c2faa5b4c"
+    releasesEtag: W/"07f1c3bf7218d35f4c110986e4a79ab73e837aaacb20f4e9f95d22f8892db71c"
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

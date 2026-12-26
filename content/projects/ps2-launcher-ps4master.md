@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-11T20:55:51.394Z'
+  lastSynchronized: '2026-12-26T20:56:20.692Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7a09bd28270b038042fbe5c81a5afbe9b82c938955dd238561246afaa03aadd8"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"a00529a480fcbe90d47d43d9958dbbf6a56e800a324fafed9cd3e76483e2e59a"
+    releasesEtag: '"5b35138a4086c3a0c1957786bcee689b2960fd5983c458ed81ac4964f4ecd895"'
 discovery:
   method: 'fork-network:Irfanlesnar/PS2-Launcher'
   confidence: 100

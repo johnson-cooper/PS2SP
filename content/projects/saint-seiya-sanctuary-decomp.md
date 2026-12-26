@@ -16,25 +16,26 @@ homepage: null
 source:
   provider: github
   repository: Nicolasalucin/saint-seiya-sanctuary-decomp
-  repositoryId: '1489035197'
+  repositoryId: '1482313342'
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-08T23:17:35Z'
+  lastCommit: '2026-12-25T05:39:48Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.9.1
+  name: v0.9.1
+  publishedAt: '2026-12-25T05:40:08Z'
+  url: >-
+    https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp/releases/tag/v0.9.1
 activity:
-  lastSynchronized: '2026-12-11T20:56:26.535Z'
+  lastSynchronized: '2026-12-26T20:56:54.462Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"245df5a42d5355385768891056dc42e2126249de6f25e697b60dceabe4ac4b12"
-    releasesEtag: '"963eca3d3ccf91cc1392c9d1e5fc140207718fc467aa377a73d244d2e6c33d58"'
+    repoEtag: W/"3c66e171f310e1211bd6ba421d866332d05f62498f054a57401159f47cd4234c"
+    releasesEtag: W/"34479b5d5a6888e275b8d9aa6d802431dd37a4eee4260702f06d9b95f3906075"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

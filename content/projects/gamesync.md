@@ -21,9 +21,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2
+  stars: 3
   forks: 1
-  lastCommit: '2026-12-11T17:30:46Z'
+  lastCommit: '2026-12-25T13:32:05Z'
 latestRelease:
   tag: 0.5.5
   name: PS5 client and a new look on every client
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/pepasjc/GameSync/releases/tag/0.5.5'
 activity:
   lastChecked: '2026-09-29T11:01:59.784Z'
-  lastSynchronized: '2026-12-11T20:54:17.915Z'
+  lastSynchronized: '2026-12-26T20:54:53.768Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c0f0ae203d8bad8ec59ea4945d4939aeb7164e931dad17b76bbb3a67baa3b1ab"
-    releasesEtag: W/"7fa4d8b48973a6df1affa341f7d37eda9f03aeb03b32efb020862fb191aaa854"
+    repoEtag: W/"e65e67df51dfcdc8709b2322f199a23d953a4cf9a22fc16d5f014ed661776434"
+    releasesEtag: W/"978cfcefa6a66f8baaefd84b067960c7c3a8dff14f9fa5f348b0acd053a1edea"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 90

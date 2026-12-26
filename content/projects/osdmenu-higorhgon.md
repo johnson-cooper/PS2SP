@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-08T03:35:46Z'
   url: 'https://github.com/higorhgon/OSDMenu/releases/tag/osdhub-2026.10.08'
 activity:
-  lastSynchronized: '2026-12-11T20:55:09.586Z'
+  lastSynchronized: '2026-12-26T20:55:41.067Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c8223f51c24e124b310018e48c7dd7c725c54d1530a4d73d4a34ca2a5612b787"
-    releasesEtag: W/"85e5a5c57c359ee524c5646a836b8e012d80e305189029db26707ee9475add8b"
+    repoEtag: W/"60efa59e83df3658f2c5e3617e11c2a8695594b6e51094221e36f721b1b810b2"
+    releasesEtag: W/"207b0a7da60259a8a768c584084c4b47ac47feb2e1bdeea66626207bb6b945df"
 discovery:
   method: 'fork-network:pcm720/OSDMenu'
   confidence: 95
