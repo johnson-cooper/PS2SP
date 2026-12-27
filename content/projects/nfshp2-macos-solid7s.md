@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-14T13:12:18Z'
   url: 'https://github.com/Solid7s/nfshp2-macos/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-22T19:41:24.620Z'
+  lastSynchronized: '2026-12-27T19:49:18.087Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc052d1715388a174f215cb506d26bdc0fa23fd563f9b14f14b811f64b4f448a"
-    releasesEtag: W/"66abb429fc05c1702c21f62e809a39246e4db1cff05d66d925e70b2aa817983d"
+    repoEtag: W/"be420adf3ce5ba02e853e7aac0d5335383574b96de6ef8d57f0577615adb92d8"
+    releasesEtag: W/"5ef987d25fa15824b38b90f5278e121776e008131d2f39f18a1e7bbde4a718f5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

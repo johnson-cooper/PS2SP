@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-15T18:50:25Z'
   url: 'https://github.com/LucianoDoS/slendytubbies-ps2/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-11-22T19:42:50.892Z'
+  lastSynchronized: '2026-12-27T19:51:27.442Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c89d55014ff940c8e8ee7d62c9867a8f252ba851c667b029e43540651c2bbf7f"
-    releasesEtag: W/"3fda93ec36b5e880e7c50c1e29508a6ca8d6814a84fb33ca38ba697c4e955058"
+    repoEtag: W/"2f63555853d681f3957d1d1a885e55511e7f9f65dcff97e9b81c8a7fe064d79c"
+    releasesEtag: W/"67f559f17bce0775d29b3690904e90fc17f7c9c1d7aa71e42658abaadde6d264"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

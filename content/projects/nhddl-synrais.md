@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-05-23T22:24:10Z'
   url: 'https://github.com/synrais/nhddl/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-11-22T19:41:26.559Z'
+  lastSynchronized: '2026-12-27T19:49:20.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"66e6707040693e8f6fb6232e66ef094d7b9a97e02511032155bd248143783afc"
-    releasesEtag: W/"1f1bcda0ac8b56890cb8dba203a4bf3da9cd3587daf558a3b56d72c5897a2b56"
+    repoEtag: W/"7df90bf70376580d5ce1c11b59e911e2ae285ece26267c7a9ba70483526218c9"
+    releasesEtag: W/"d95a4568a1c5d32a8c214d465226e304ced73971d66c25aa6c033af8d151551a"
 discovery:
   method: 'fork-network:pcm720/nhddl'
   confidence: 95

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-13T02:38:27Z'
   url: 'https://github.com/VooDooUdo2/pcsx2x6outputs/releases/tag/v0.02'
 activity:
-  lastSynchronized: '2026-11-22T19:41:57.128Z'
+  lastSynchronized: '2026-12-27T19:50:06.114Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0fa10e7250954076679e72c7d04e9694118f2a0cdf102bc9a6c4834572ee9f7b"
-    releasesEtag: W/"8634f7bf2d92e1d2301e963cff6584442efd54149cdebb192549b9d1fe167893"
+    repoEtag: W/"6a0fafbb3928d20f2e2a45c97824bf2ea9b21c21e79d9c4e5c7f2466c90e56ab"
+    releasesEtag: W/"e268f2b7d627e86b29ad389b182e1fb16cc563fca0bca753422273bd8c778801"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-10-19T12:49:52Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/HenriqZimer/pcsx2-helm-chart/releases/tag/v1.5.6'
 activity:
   lastChecked: '2026-10-19T14:59:02.710Z'
-  lastSynchronized: '2026-11-22T19:41:45.289Z'
+  lastSynchronized: '2026-12-27T19:49:49.674Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0d3d8e6e42bb14e5a7a5e48d2fbf09ed577651fc94f4e7871228abc85d958738"
-    releasesEtag: W/"254399f8080282e680edbb65499fa60d165259b6e634be0cef1e3b132192f6ca"
+    repoEtag: W/"7d8a8fcedb6a81990b848a4125517dfbe28c8ded96ecda5831da292a325dbc57"
+    releasesEtag: W/"5b609e0456954ec725d529eb4200296ce70b826dc5afaa45d98df4b70195a267"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

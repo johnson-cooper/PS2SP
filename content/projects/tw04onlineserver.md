@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/jeddyhhh/TW04OnlineServer/releases/tag/release'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-11-22T19:42:55.922Z'
+  lastSynchronized: '2026-12-27T19:51:37.812Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e60091d03811b232b9dded05e39442e9b0bbe919cf919b6f834351ad4112863a"
-    releasesEtag: W/"3c622159fbab6e96e13b522bb104afe084ce10b473c4f85d6857b8f3eca45148"
+    repoEtag: W/"9c67198e86b374203f9d9fe819ba042250db898cee5c00874d5efbcdcf872c85"
+    releasesEtag: W/"101cdaea0c36ae385d3168a4d833298d9d4e6f14abaca91ec43ab549c32bdba0"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

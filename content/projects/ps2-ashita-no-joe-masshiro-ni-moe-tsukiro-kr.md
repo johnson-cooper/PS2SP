@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/OldManCraveGuitars-bit/PS2-Ashita-no-Joe-Masshiro-ni-Moe-Tsukiro-Kr/releases/tag/v1.1
 activity:
-  lastSynchronized: '2026-11-22T19:42:04.743Z'
+  lastSynchronized: '2026-12-27T19:50:20.393Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e2372439c17fc106e31dbb69518bf821c78ae3fd1af3c38c409d16d768cd926"
-    releasesEtag: W/"c7161b4ba4c54b0b6c200c33f0b05b1fc6b24c0fcf35562daa119ef65bd421cb"
+    repoEtag: W/"552ad66429b8ee83da19a244f772e4fd6f76132c6f88298e50ee9f817876bf95"
+    releasesEtag: W/"6a217e4155bb11c3b498fabf9c5af2c4e0b69d143e6f25c955fab9863ff08090"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

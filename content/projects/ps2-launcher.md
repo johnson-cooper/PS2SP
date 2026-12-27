@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 279
-  forks: 16
+  stars: 282
+  forks: 17
   lastCommit: '2026-10-07T11:11:58Z'
 latestRelease:
   tag: v5.0.0
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Irfanlesnar/PS2-Launcher/releases/tag/v5.0.0'
 activity:
   lastChecked: '2026-09-29T00:29:07.917Z'
-  lastSynchronized: '2026-11-22T19:42:13.844Z'
+  lastSynchronized: '2026-12-27T19:50:33.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d98e8cfa07c4f9c3c7a9182d2a9ffc9fada9bfbc5a1eb24970543c41439e88a9"
-    releasesEtag: W/"31ee26d3bd523eaf5e05d3ba29ba398ab14c22ff42ade043e5f5f1c68dd002b2"
+    repoEtag: W/"aecba0badf2b858c8867349dc967ed24fbdba09efe0b4dd11bb26c0c91d98346"
+    releasesEtag: W/"850f045aeaa325baeed43d282490616fa58b7e5651f085c66d7fa816e85e8efe"
 discovery:
   method: github-search
   confidence: 100

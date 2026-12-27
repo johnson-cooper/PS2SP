@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-14T21:41:41Z'
   url: 'https://github.com/MatteoTurri/ps2-smpte-bars/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-22T19:42:18.199Z'
+  lastSynchronized: '2026-12-27T19:50:41.405Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"249a63709a3ba276c41091605b3791ae37d6167a374625f8ea5a72c537ec482c"
-    releasesEtag: W/"9de257655cef13e0d528197657867f6016eb47dd2c789894734e947899a4c167"
+    repoEtag: W/"a0e83acfd0c99651365516a544bb320607628d564b133febfa436a4d8f9f9af9"
+    releasesEtag: W/"d199ce02d668487bd47133a45488db4f45da622b695d3763fcc71ad277d6775f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-16T14:17:30Z'
   url: 'https://github.com/smiluredev/PS2-vMac/releases/tag/v1'
 activity:
-  lastSynchronized: '2026-11-22T19:42:19.438Z'
+  lastSynchronized: '2026-12-27T19:50:43.191Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e12f13eba75812cf1d34f894928b2212afe90e1078062324b844054c66eb44c8"
-    releasesEtag: W/"af3081926e8c97f44d3f69b73f5adbaafc5b14c99ecdac91f769c9741b9a5fd7"
+    repoEtag: W/"abb69dadc73e9332c0eb7bbe0ed08062511555719cc2dd087ce2cd16c7f53f9e"
+    releasesEtag: W/"3e9a1bfd6409f1e037da1ecc88fd1fbed8c11a5980c310ddac4926d5c96aa70c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

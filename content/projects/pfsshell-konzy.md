@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:41:58.110Z'
+  lastSynchronized: '2026-12-27T19:50:08.091Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a58dcd9d1fdcd61319f9a78526e7e5fe20c277ad0b407a34972edf9b1d7de3a5"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"e9059b564bd7db02e13a744f94480c33148ba8efa65da22e9c33878d8cda5ed5"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:makefu/pfsshell'
   confidence: 95

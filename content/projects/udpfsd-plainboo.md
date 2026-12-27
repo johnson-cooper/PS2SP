@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-13T22:35:26Z'
   url: 'https://github.com/PlainBoo/udpfsd/releases/tag/test2'
 activity:
-  lastSynchronized: '2026-11-22T19:42:59.988Z'
+  lastSynchronized: '2026-12-27T19:51:44.427Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c22491541625cd1e134c54ba74b94bde9b17afa10ee9930e2cbc5ef0946538af"
-    releasesEtag: W/"2c5067df8e3de1b1b3f6f0b5d5972878cf44dac204b6e7e8837c2f97549e0751"
+    repoEtag: W/"7c57de967a9cca92cc09d327882179c2d4aaa1901209462a652db64d354d78db"
+    releasesEtag: W/"17ce1bd1b65eeaf8e68cb6390b4aff552f270ba9a331fc3a36076a2dac24cf0a"
 discovery:
   method: 'fork-network:pcm720/udpfsd'
   confidence: 95

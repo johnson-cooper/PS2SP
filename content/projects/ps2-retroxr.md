@@ -25,19 +25,19 @@ repository:
   defaultBranch: retroxr
   stars: 0
   forks: 0
-  lastCommit: '2026-11-19T10:09:01Z'
+  lastCommit: '2026-12-18T12:37:31Z'
 latestRelease:
-  tag: retroxr-pcsx2-libretro-v7
-  name: retroXR LRPS2 (libretro) retroxr-pcsx2-libretro-v7
-  publishedAt: '2026-11-19T07:28:50Z'
-  url: 'https://github.com/RetroXR/ps2/releases/tag/retroxr-pcsx2-libretro-v7'
+  tag: retroxr-pcsx2-libretro-v9
+  name: retroxr-pcsx2-libretro-v9
+  publishedAt: '2026-12-15T19:02:15Z'
+  url: 'https://github.com/RetroXR/ps2/releases/tag/retroxr-pcsx2-libretro-v9'
 activity:
-  lastSynchronized: '2026-11-22T19:42:17.773Z'
+  lastSynchronized: '2026-12-27T19:50:39.416Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0ab830af55ea0fa690d8a64d5796a15f01c7efdd53e1bf1eac6c9c401199565"
-    releasesEtag: W/"a545e6613cd47087ea28253584d7606214a79a1bf28b18d31a36a24f52984b95"
+    repoEtag: W/"88ece482021849b0129a0363d44dbcc65e72dbe84831e134455d07d187374c69"
+    releasesEtag: W/"625d0b6055d037423c721f889f9a9ffaff675fd67586d223a1a36eb67843ee99"
 discovery:
   method: 'fork-network:libretro/ps2'
   confidence: 100

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-06-03T21:41:08Z'
   url: 'https://github.com/MinZe25/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T19:41:32.029Z'
+  lastSynchronized: '2026-12-27T19:49:28.990Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5db9c15085e85089aa37909b68157d303e178028785f66676b75e7e50e966a6f"
-    releasesEtag: W/"8c9c82319e6896a30edfe09f424f70067da5102df2eae0a6f015350798308467"
+    repoEtag: W/"a76986edc241fdda361da41bbe5f165683b4d321f22b0c37481f7d89d1028101"
+    releasesEtag: W/"276d82f5e60651edb3f6e66a9a2fff3bce133c476927da338bfa507899ce30e4"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

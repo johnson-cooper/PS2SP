@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: android
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-10-24T04:23:33Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:41:00.741Z'
+  lastSynchronized: '2026-12-27T19:48:41.297Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ea7280599b41edc44745326a0700348964ae718d87eab56e741a0e8b68a74cf8"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"968fa19d6c1c4c365234a7a057a8da928b4c4e29b8d93c63376daf920875e46f"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

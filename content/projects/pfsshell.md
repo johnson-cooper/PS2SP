@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 129
-  forks: 32
-  lastCommit: '2026-06-03T23:49:53Z'
+  stars: 131
+  forks: 34
+  lastCommit: '2026-12-23T05:14:10Z'
 latestRelease:
   tag: v1.1.1
   name: PFS Shell v1.1.1
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/pfsshell/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-09-29T00:27:07.638Z'
-  lastSynchronized: '2026-11-22T19:41:59.082Z'
+  lastSynchronized: '2026-12-27T19:50:09.426Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0ef43708a428f33577663346d1d63f8a6e4e103269d0db888f53bb1cb30cc43"
-    releasesEtag: W/"9efdd0634e9a1ea1ffa791a96eaad11b199a4157c980bdbef35c982748fbde8f"
+    repoEtag: W/"78775a95abfdaa4200e95b772f49292f884afa943306e1b217a268d146dcbdce"
+    releasesEtag: W/"1ef3e91bca0d71f229689196afd03cdf967c6699eb8c2842a1c69395e05e284c"
 discovery:
   method: curated
   confidence: 100

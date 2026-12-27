@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 42
   forks: 2
-  lastCommit: '2026-07-05T16:49:00Z'
+  lastCommit: '2026-12-23T23:09:19Z'
 latestRelease:
-  tag: 2.11.1.1
-  name: 2.11.1.1
-  publishedAt: '2026-07-05T16:49:00Z'
-  url: 'https://github.com/MegaBitmap/UDPBD-for-XEBP/releases/tag/2.11.1.1'
+  tag: 2.11.1.2
+  name: 2.11.1.2
+  publishedAt: '2026-12-23T23:09:19Z'
+  url: 'https://github.com/MegaBitmap/UDPBD-for-XEBP/releases/tag/2.11.1.2'
 activity:
-  lastSynchronized: '2026-11-22T19:42:58.974Z'
+  lastSynchronized: '2026-12-27T19:51:43.126Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"010cf5b3977c6166541d110817ad6c1f766cefa826fdea8d733a5a0b5dffaad1"
-    releasesEtag: W/"03b11150673f877bec32e75d3df031e89748831f5421ff4ce02d95d4621c7dbf"
+    repoEtag: W/"e94d13777a8a3c8a3485fcbfd5fd7b25d9be6dc87b458067d4cdd364a68d8776"
+    releasesEtag: W/"6f689a85c5fbcf4165446e03cbbb154f71dc658a11443d5e4b64fb02b999681d"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

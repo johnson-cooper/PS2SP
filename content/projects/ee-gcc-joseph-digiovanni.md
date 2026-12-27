@@ -16,23 +16,26 @@ license: GPL-2.0
 homepage: 'https://gcc.gnu.org/'
 source:
   provider: github
-  repository: Joseph-DiGiovanni/ee-gcc
+  repository: Joseph-DiGiovanni/ps2-gcc
   repositoryId: '1498431240'
 repository:
   archived: false
   defaultBranch: readme
   stars: 0
   forks: 0
-  lastCommit: '2026-12-16T02:50:49Z'
+  lastCommit: '2026-12-25T22:23:27Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-16T12:53:56.132Z'
+  lastSynchronized: '2026-12-27T19:48:27.075Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5ed6aaffb1459ed676a50497778210400bd0e0aa24ebd2cce125a5580b240897"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: gnutools/gcc
   source: gnutools/gcc
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

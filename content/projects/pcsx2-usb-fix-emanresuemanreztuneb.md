@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-07T00:42:06Z'
   url: 'https://github.com/EmanresuEmanreztuneb/pcsx2_usb_fix/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-22T19:41:55.535Z'
+  lastSynchronized: '2026-12-27T19:50:04.169Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0fb26cd61b53d3b875b978b0e2a35689b08c9fecfb4da181553d151a3d66a84b"
-    releasesEtag: W/"7f56f7e69118ad6b21a8e8d7c3ccb934f1cc5e007dbca4f4d272d44b9ef16ae7"
+    repoEtag: W/"2652b4b48f2867a62dbee687c6827008f032b294ede9f3aaccada9f673c48846"
+    releasesEtag: W/"822a0d2c994aed9b941ae4449755eb5a451ba4b0e4cb938e2921b88338d36d6e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

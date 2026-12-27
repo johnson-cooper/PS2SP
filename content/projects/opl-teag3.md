@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-26T03:08:35Z'
+  lastCommit: '2026-12-09T08:48:56Z'
 latestRelease:
-  tag: v1.2.0-arabic-embedded
-  name: OPL 1.2.0 - Arabic Embedded Edition
-  publishedAt: '2026-11-26T03:08:36Z'
-  url: 'https://github.com/TEaG3/OPL/releases/tag/v1.2.0-arabic-embedded'
+  tag: v1.2.10-arabic-nuld-ui
+  name: OPL 1.2.10 - Arabic NULD UI Edition
+  publishedAt: '2026-12-03T13:49:20Z'
+  url: 'https://github.com/TEaG3/OPL/releases/tag/v1.2.10-arabic-nuld-ui'
 activity:
-  lastSynchronized: '2026-11-26T03:07:38.081Z'
+  lastSynchronized: '2026-12-27T19:49:39.017Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"04707fae61d2ceeed054de6b9eb23dfb09a1c135fba4723042052f4205dcce25"
+    releasesEtag: W/"e2160ccc7b7961412ef5f59dc1ff0fe60810c6cf631aebe36d03d2e8d9897b3d"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: Irfanlesnar/PS2-Launcher
   source: Irfanlesnar/PS2-Launcher
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

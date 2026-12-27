@@ -14,7 +14,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://suicideboyy.github.io/DiscForge-CHD/'
 source:
   provider: github
   repository: Suicideboyy/DiscForge-CHD
@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
+  stars: 3
   forks: 0
-  lastCommit: '2026-10-05T17:16:43Z'
+  lastCommit: '2026-12-21T16:41:19Z'
 latestRelease:
-  tag: v2.7.0
-  name: DiscForge CHD 2.7.0
-  publishedAt: '2026-10-05T17:17:07Z'
-  url: 'https://github.com/Suicideboyy/DiscForge-CHD/releases/tag/v2.7.0'
+  tag: v2.8.0
+  name: DiscForge CHD 2.8.0
+  publishedAt: '2026-12-21T15:43:11Z'
+  url: 'https://github.com/Suicideboyy/DiscForge-CHD/releases/tag/v2.8.0'
 activity:
   lastChecked: '2026-09-29T16:39:19.086Z'
-  lastSynchronized: '2026-11-22T19:40:49.276Z'
+  lastSynchronized: '2026-12-27T19:48:23.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ef54996c8caf758d228fd80b53cc3b44d22dffdc648b9f6258889285e05df11d"
-    releasesEtag: W/"c136aa954a0ee036d2b04b64c674fa3f1291c6ab4c5bd5ca50a3b91dbb1669ba"
+    repoEtag: W/"f2b907d3b63ccae0b422cfc1ee656a61b9d497ad88a3966f9f0f136149408bda"
+    releasesEtag: W/"d6d60628aab6c3c21ff1ca2e65f5376589f120682970ae372e15353a5f1e54d4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

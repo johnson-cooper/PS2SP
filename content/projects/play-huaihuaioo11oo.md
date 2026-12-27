@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T18:16:32.202Z'
+  lastSynchronized: '2026-12-27T19:50:12.192Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"39011e96bd6d1ceaa3d79b308456234ee070df2539aadedbe39ed4d977e0abc3"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:bigianb/Play-'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: bigianb/Play-
   source: jpd002/Play-
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

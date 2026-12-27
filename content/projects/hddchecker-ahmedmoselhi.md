@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2022-10-08T18:48:38Z'
   url: 'https://github.com/ahmedmoselhi/HDDChecker/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T19:41:05.517Z'
+  lastSynchronized: '2026-12-27T19:48:49.120Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"55b3728bf036e977bddb1b0c0d3f870275fb7324de4b3d834c328b85bc910be9"
-    releasesEtag: W/"a27e2691236e4560caabfc72b056ef565c44b41185f6d1b46c015c0f86fa5878"
+    repoEtag: W/"df90a42c48ede81a5ba748e36297a88e24027f08a0eef9414ffe11431530eb93"
+    releasesEtag: W/"793cbeeb47de7f94cac964bf2c52f3ae8ef68bc59099584c766b065bc51c1e8e"
 discovery:
   method: 'fork-network:ps2homebrew/HDDChecker'
   confidence: 100

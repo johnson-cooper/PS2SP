@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 8
   forks: 0
-  lastCommit: '2026-11-18T09:07:49Z'
+  lastCommit: '2026-12-24T03:27:50Z'
 latestRelease:
-  tag: v1.0
-  name: 'v1.0 Nintendo Switch and Nintendo Switch 2 '
-  publishedAt: '2026-11-18T08:00:40Z'
-  url: 'https://github.com/HDErick/NFSHP2_Switch_Port/releases/tag/v1.0'
+  tag: v2.0
+  name: 'v2.0 Nintendo Switch and Nintendo Switch 2 '
+  publishedAt: '2026-12-24T03:03:29Z'
+  url: 'https://github.com/HDErick/NFSHP2_Switch_Port/releases/tag/v2.0'
 activity:
-  lastSynchronized: '2026-11-22T19:41:25.130Z'
+  lastSynchronized: '2026-12-27T19:49:18.773Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b8379219937847e923d7957437c112c06fc8e769fb502d222be6c75832bcbbf9"
-    releasesEtag: W/"64669f5efe9c88d4d8e95ee561bca8319688a270f3110ce4e0e5c120c3910c75"
+    repoEtag: W/"607acfa8483ee652c6b701b7ada030f11e58702a0528ce2e59962cfd37829c3a"
+    releasesEtag: W/"939c040bc906331279f17541025bb61dd940fc38e4c06cdb02b54a162bdd13ff"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

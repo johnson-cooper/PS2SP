@@ -28,7 +28,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 2
-  forks: 1
+  forks: 2
   lastCommit: '2026-11-01T09:05:30Z'
 latestRelease:
   tag: latest
@@ -36,12 +36,12 @@ latestRelease:
   publishedAt: '2026-11-01T09:27:11Z'
   url: 'https://github.com/yaopl/yaopl/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-22T19:43:02.063Z'
+  lastSynchronized: '2026-12-27T19:51:47.137Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"18b715254fd306de65f8604be53732129e45cc7208f91066b722f323cdb78d36"
-    releasesEtag: W/"ec1bf2f795113ac622903453876bc97b788547e0ac550063249c86dd8f210c6d"
+    repoEtag: W/"9d9e56c90b169b70e332da489dc4a1396bddd5c0d9229792a5eeeb51e33f8bb4"
+    releasesEtag: W/"f7d09d826cf9d361339e4aca73fc96dc30d4e43fa45fbb72fd73ae7febe0d17d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

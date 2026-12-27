@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-05-05T04:15:25Z'
+  lastCommit: '2026-12-11T02:33:42Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: nightly-dba7a54
+  name: nightly-dba7a54
+  publishedAt: '2026-12-04T16:01:42Z'
+  url: 'https://github.com/israpps/firmware/releases/tag/nightly-dba7a54'
 activity:
-  lastSynchronized: '2026-11-22T19:40:55.060Z'
+  lastSynchronized: '2026-12-27T19:48:32.229Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f56dcdeac936f9f067a43e0be8a2f9ac2baf60917d96aa5dcf28ee9c03334f84"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"524643835b3fffed77ae4193dfb116d8872e6316947d87360a7e0a0e5b0b8cec"
+    releasesEtag: W/"33e184f31cbbfe85e1615efa57ecc92c6c990f4f28449c814ef7728be2acde50"
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

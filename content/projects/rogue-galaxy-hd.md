@@ -19,8 +19,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
+  stars: 2
+  forks: 1
   lastCommit: '2026-11-06T01:24:43Z'
 latestRelease:
   tag: v0.1.0
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-05T21:58:35Z'
   url: 'https://github.com/mathisto/rogue-galaxy-hd/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-11-22T19:42:48.728Z'
+  lastSynchronized: '2026-12-27T19:51:22.425Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"50a3691eb760dbce9202c7d3977aedebf8a042e57d5b21191787ceb9ba060f71"
-    releasesEtag: W/"0aa1c32a1031258c4e6529bc1fc0c45c08f9a7e924a28605bc67c01dfe534964"
+    repoEtag: W/"e465e86d96e12d69c1fa00d24046c0f080eb81eb2ddc74c7886423c0e507e0b5"
+    releasesEtag: W/"e91a67cccfa051d08426bc7f188af8f3a1322350f255127264f3f15b7a18cba6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-10-22T11:38:13Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/akyelufukhan/PS3SX2/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-11-22T19:42:41.363Z'
+  lastSynchronized: '2026-12-27T19:51:13.063Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4c909dda9b49c1bf31c5bbc43dd1631d2a8d11987f74527335b195511813b5ba"
-    releasesEtag: W/"be4cdc19779a38cbf2639cf26fecafe6791e0cf11fa0abfbb1f8ced69eeaad40"
+    repoEtag: W/"799b5ff845aefd0b33b9d975a052bec17f1ffa186f26bc7ccf9d04cd493f2640"
+    releasesEtag: W/"7922ef23e822bd2c90a4bec76ae8f2b1faa43e6398192df0f404ee4108e31070"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80

@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/antoniovazquezblanco/ghidra-emotionengine-reloaded/releases/tag/unstable
 activity:
-  lastSynchronized: '2026-11-22T19:40:59.854Z'
+  lastSynchronized: '2026-12-27T19:48:38.894Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c405c962a28af6515cda176d7b6ce4cd3199a80682c0908bbe30f34e69dc9d4c"
-    releasesEtag: W/"b3cf2f009eddede020bc66b1fc1875c4ae73d56afcd441680e167e1cb1d6d077"
+    repoEtag: W/"712df2eb4cd834e7e28aeeb7716a60a2b04dd486c2a57b9999852bd590c70afd"
+    releasesEtag: W/"f18b05c1047bc836ade72a97f8f6fe4ab74613e5ca92cd5953908317cf82cac2"
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
   lastCommit: '2025-09-17T12:06:41Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-08-06T00:05:14Z'
   url: 'https://github.com/AlSiSan/udpbd-server/releases/tag/Linux32bitsARM7_2'
 activity:
-  lastSynchronized: '2026-11-22T19:42:59.447Z'
+  lastSynchronized: '2026-12-27T19:51:43.735Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"889a8dbf6179846fceafe0748a2c7b066fd0c6b6a954bec4ba0144d2faad1a54"
-    releasesEtag: W/"d8276b0bea34e940648b504c97d6e168250a44d1103061c659ec21521c611278"
+    repoEtag: W/"30c2c3f81c15a2e57a9ffc59cb28d204b89babd9f07a679177e97fa629bc3238"
+    releasesEtag: W/"e1b689d7ecb63803079d6d01df960265c25c17a72deff42bb4bd99f08d8136df"
 discovery:
   method: 'fork-network:israpps/udpbd-server'
   confidence: 95

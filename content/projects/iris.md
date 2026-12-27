@@ -17,9 +17,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 492
-  forks: 26
-  lastCommit: '2026-11-18T23:23:36Z'
+  stars: 507
+  forks: 27
+  lastCommit: '2026-12-27T19:47:33Z'
 latestRelease:
   tag: 0.20-alpha
   name: Iris 0.20-alpha
@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/allkern/iris/releases/tag/0.20-alpha'
 activity:
   lastChecked: '2026-09-29T00:28:54.794Z'
-  lastSynchronized: '2026-11-22T19:41:09.208Z'
+  lastSynchronized: '2026-12-27T19:48:55.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f7fec37a504806038d8d2f4a59c6fc9a9a5d061427fdb8fe93912dccfaab5d8b"
-    releasesEtag: W/"40bf90bd2498d735f7a131386f93d0423cb4f3029724913a3576d9067c25f844"
+    repoEtag: W/"6f7440269ee00b5f3ca0b4a52b3e301d45d2b82ddf2c9058756e9de44f46fc38"
+    releasesEtag: W/"570364338bd6606de130e33f0ef91080b3950a352bfc449d5582215ef8195dee"
 discovery:
   method: github-search
   confidence: 100

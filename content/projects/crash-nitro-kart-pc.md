@@ -13,7 +13,7 @@ tags:
 features: []
 authors: []
 license: null
-homepage: null
+homepage: 'https://github.com/paralhama/crash-nitro-kart-pc/releases'
 source:
   provider: github
   repository: paralhama/crash-nitro-kart-pc
@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
-  lastCommit: '2026-12-05T19:21:45Z'
+  stars: 3
+  forks: 1
+  lastCommit: '2026-12-19T01:17:51Z'
 latestRelease:
-  tag: v1.0
-  name: Crash Nitro Kart PC v1.0
-  publishedAt: '2026-12-05T19:21:45Z'
-  url: 'https://github.com/paralhama/crash-nitro-kart-pc/releases/tag/v1.0'
+  tag: v1.6
+  name: v1.6 - Four players and a faster split screen
+  publishedAt: '2026-12-09T03:19:25Z'
+  url: 'https://github.com/paralhama/crash-nitro-kart-pc/releases/tag/v1.6'
 activity:
-  lastSynchronized: '2026-12-05T19:30:23.867Z'
+  lastSynchronized: '2026-12-27T19:48:15.553Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"586797feabae73f65db46d86b2c204b994da03a82f12bdb5a1fea4c3e5bdd627"
+    releasesEtag: W/"9ab9993148973b9ded87466aa3ca501463996a25fd402e9de889889a00757f79"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

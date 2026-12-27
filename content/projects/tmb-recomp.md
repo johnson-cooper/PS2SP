@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 48
-  forks: 0
-  lastCommit: '2026-11-18T18:59:36Z'
+  stars: 60
+  forks: 1
+  lastCommit: '2026-12-27T16:40:56Z'
 latestRelease:
-  tag: v0.6.0
-  name: TMB_Recomp 0.6.0
-  publishedAt: '2026-11-11T12:20:47Z'
-  url: 'https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.6.0'
+  tag: v0.12.4
+  name: TMB_Recomp 0.12.4
+  publishedAt: '2026-12-24T14:48:29Z'
+  url: 'https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.12.4'
 activity:
   lastChecked: '2026-11-02T15:20:22.952Z'
-  lastSynchronized: '2026-11-22T19:42:55.015Z'
+  lastSynchronized: '2026-12-27T19:51:36.058Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"50eb36aa80d2b7f941a09b46895e44b97ddf19fe96f419cefe720d5c44e106de"
-    releasesEtag: W/"aa17044c299b70a35d39eaa171cd4b8e4600bdaa3bbe09592191158e371d9584"
+    repoEtag: W/"446408670d038e64fae2d3eccf0e5fc172abafbcf9b0762ea55696f3576f5472"
+    releasesEtag: W/"13eabadcd496755a8a1fecda601d17386690e7ad2fe5564504a028b5f2fcd06f"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 85

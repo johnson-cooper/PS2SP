@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-09-22T08:03:38Z'
+  lastCommit: '2026-12-01T15:42:59Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: 0.1.0
+  name: 0.1.0
+  publishedAt: '2026-12-01T15:43:15Z'
+  url: 'https://github.com/yuias/PS2BiosRebuild/releases/tag/0.1.0'
 activity:
-  lastSynchronized: '2026-11-22T19:42:21.962Z'
+  lastSynchronized: '2026-12-27T19:50:46.689Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6193d17ff610a6e59c6f3aa71fbcf9c9ae96646aaad1071ed39f57742d1d6f49"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"b6eb161cbb173ea62972f3628558bd777d8a41f02be896a3911a127c9aebaa10"
+    releasesEtag: W/"cedf343182105aaad8fcd887c125cd57f647abc535eaf0d3d02f55a1f50cdff9"
 discovery:
   method: pending-recheck
   confidence: 100

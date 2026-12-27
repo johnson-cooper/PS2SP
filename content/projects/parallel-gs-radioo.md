@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:41:40.998Z'
+  lastSynchronized: '2026-12-27T19:49:43.540Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"21f992c705e7e30307af6136f0632169f67801042843eb3dee3cb803d492a11b"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"84038ab7502e7857ece6711b4b4f343bdc1b80c906b69067f2f185f9ed12feb8"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:DiscoStarslayer/parallel-gs'
   confidence: 100

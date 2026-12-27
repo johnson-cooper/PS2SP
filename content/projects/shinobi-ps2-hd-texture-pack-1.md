@@ -17,7 +17,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 5
   forks: 0
   lastCommit: '2026-11-22T14:25:42Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/TheRealAfsan/Shinobi-PS2-HD-Texture-Pack-1/releases/tag/v2
 activity:
-  lastSynchronized: '2026-11-22T19:42:50.470Z'
+  lastSynchronized: '2026-12-27T19:51:25.788Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3e2d2d50a8473bc8a6fe423bd7f79e4ec9ed6e6ad3c24fa1a2b8f74889f0c918"
-    releasesEtag: W/"fa97deb09cd3cf67272b41d69b44bf14d7284bfde7436ab43c0624e007576d5e"
+    repoEtag: W/"dce6c5e69a6576277555eab6685e149a0353f549722780217f0fc7f77ee0ec14"
+    releasesEtag: W/"f447f8c79ab9b7139d9893fa803f9d0d19115db0e410f8f0b15d02c227795aaf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

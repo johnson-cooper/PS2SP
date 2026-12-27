@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:42:44.258Z'
+  lastSynchronized: '2026-12-27T19:51:15.596Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd0f3acca625dc5613969c1c353907b08ade0f11c5528ccdd5c5a18a2b223f19"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"bfc9bb480f4a994c01b25f78b484cbae52806593cd33a2a1d0c187ff29263638"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:alex-free/psx80mp'
   confidence: 95

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Stellarznith/ACE3-Chinese-Patch/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-10-28T19:07:21.883Z'
-  lastSynchronized: '2026-11-22T19:40:31.539Z'
+  lastSynchronized: '2026-12-27T19:47:49.563Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a5e15b64a3d7c4ad824d278e5fb5e2746fe63da6f4a8c5ead5ea1e77fe3bbfea"
-    releasesEtag: W/"a09c00f20aaf7cae1c0fa73b07cce976a35526e411c886b9c78f7f91cc46f5f2"
+    repoEtag: W/"1822732287edebf116d984c0b94893c2d188fa38a50b0f145df999f07633a147"
+    releasesEtag: W/"8bc2a158626fcf3e2e45c50d6ff8665f61ce98b3574ebc95bb3c66b3e9014dd0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
   lastCommit: '2026-12-13T00:28:26Z'
 latestRelease:
@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: '2026-12-12T23:10:17Z'
   url: 'https://github.com/Burrrrr1s/Roadkill-recomp/releases/tag/Release-1.2'
 activity:
-  lastSynchronized: '2026-12-13T03:18:38.091Z'
+  lastSynchronized: '2026-12-27T19:51:21.769Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"faa42911d29d90708e7076d418ab5b5559782f5d2c7e0666121e53d2170b137b"
+    releasesEtag: W/"bd8eac288ab034bc6e9c6236c1c1f4dc1815d797d6dee20d5c848c53b253ff06"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

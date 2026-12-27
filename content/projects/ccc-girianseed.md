@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2024-07-24T08:14:38Z'
   url: 'https://github.com/GirianSeed/ccc/releases/tag/unstable'
 activity:
-  lastSynchronized: '2026-11-22T19:40:43.132Z'
+  lastSynchronized: '2026-12-27T19:48:10.970Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"631f12307ea02699470d9e0f36752bb32327d7bcc3d161d6706fb2b45feeb666"
-    releasesEtag: W/"49c4208f1d2797ea62ee1c532897b07503c4d303c18a6b237c6260a562962de3"
+    repoEtag: W/"85e5869824b3464ff4f66a0d19ae26293ac53de1ada35cf0eeb36f73417c68b5"
+    releasesEtag: W/"0e31e6e59790a59e4761cb4b448a8acd19c389a630ccc77704974db3ff2f9399"
 discovery:
   method: 'fork-network:chaoticgd/ccc'
   confidence: 95

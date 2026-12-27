@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 1
   lastCommit: '2026-10-17T04:39:15Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-10-15T23:18:28.396Z'
-  lastSynchronized: '2026-11-22T19:40:47.364Z'
+  lastSynchronized: '2026-12-27T19:48:20.493Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ec0812f14d32d1117417d0bfb1ae7d5fd906cd96b28dcd3da27c32c925e837b6"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"6b6b470da03d36726ce0d8f52ee22bf0bf4eb2df15c316582cabf80cc922daca"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

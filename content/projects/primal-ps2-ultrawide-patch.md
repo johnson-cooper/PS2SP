@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/Sevastopol2269/primal-ps2-ultrawide-patch/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-11-22T19:42:04.326Z'
+  lastSynchronized: '2026-12-27T19:50:19.746Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dd579ecb2861d6fde97224915eb98aa61a81fbec71906921869316912b1daa64"
-    releasesEtag: W/"88e7f78a3d95cad537a33784bc5ec5de85744b18326fe09fc4be7350047714b4"
+    repoEtag: W/"34a05a771c56390fd3966ae3e8ffbd99aec15cbd22b77bb6b72b802d266de4eb"
+    releasesEtag: W/"d484eed3d81675f0780cf4f9ce7b582a14fac18fd62a3c981ef5e9e856f180f9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

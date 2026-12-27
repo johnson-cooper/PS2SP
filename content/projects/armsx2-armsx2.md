@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2558
-  forks: 255
-  lastCommit: '2026-11-22T18:41:22Z'
+  stars: 2953
+  forks: 334
+  lastCommit: '2026-12-27T05:39:08Z'
 latestRelease:
-  tag: 2.9.5
-  name: 'ARMSX2 2.9.5 '
-  publishedAt: '2026-11-16T21:49:02Z'
-  url: 'https://github.com/ARMSX2/ARMSX2/releases/tag/2.9.5'
+  tag: '3.1'
+  name: 'ARMSX2 3.1 '
+  publishedAt: '2026-12-27T05:39:09Z'
+  url: 'https://github.com/ARMSX2/ARMSX2/releases/tag/3.1'
 activity:
-  lastSynchronized: '2026-11-22T19:40:32.678Z'
+  lastSynchronized: '2026-12-27T19:47:52.269Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cd6abd74a9b2c38ac5c49224a7c3d2f25393dc667467e0572771608ac81eb1c7"
-    releasesEtag: W/"10f6f54eee2a6b3149aa832aa584acfa0c6cb732182dafcd6327a8527f37b184"
+    repoEtag: W/"9c3ab95a44bf80fccd4a3122641e08d5a0ad43f85f7eba9a698fc7626dc96302"
+    releasesEtag: W/"035aa48938684b6e6bd18b2af875d793641756a842969a77e9155794b220360a"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

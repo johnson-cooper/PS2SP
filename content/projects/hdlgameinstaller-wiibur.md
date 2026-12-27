@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2025-11-06T06:45:40Z'
   url: 'https://github.com/wiibur/HDLGameInstaller/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-11-22T19:41:06.943Z'
+  lastSynchronized: '2026-12-27T19:48:51.002Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9c8a2513fcbb55b6fa024c1e6db45ac5840da2063d2e5a586c8c61a08a057dff"
-    releasesEtag: W/"0e056856354c7009592a725577d151e54b78699bc464746fa9855313fea80524"
+    repoEtag: W/"b6bd0995ed7eb170e07b11c9cc317c5248d9081e4e6cd68fd0a24679790d6119"
+    releasesEtag: W/"928353083c1fa3a5705fee57edd855c15609883929ba110e1cadb767222abc02"
 discovery:
   method: 'fork-network:ps2homebrew/HDLGameInstaller'
   confidence: 100

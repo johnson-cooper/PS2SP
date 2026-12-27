@@ -15,7 +15,7 @@ tags:
 features: []
 authors: []
 license: AGPL-3.0
-homepage: null
+homepage: 'https://project-sunshine-native.github.io/website/'
 source:
   provider: github
   repository: Project-Sunshine-Native/cinnamon-runner
@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 37
-  forks: 5
-  lastCommit: '2026-11-22T17:59:41Z'
+  stars: 69
+  forks: 12
+  lastCommit: '2026-12-24T06:35:31Z'
 latestRelease:
-  tag: v1.04
-  name: Cinnamon Launcher v1.04
-  publishedAt: '2026-11-22T04:15:01Z'
+  tag: v1.08
+  name: Cinnamon Launcher v1.08
+  publishedAt: '2026-12-07T00:45:00Z'
   url: >-
-    https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/tag/v1.04
+    https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/tag/v1.08
 activity:
-  lastSynchronized: '2026-11-22T19:40:44.040Z'
+  lastSynchronized: '2026-12-27T19:48:13.062Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c060cc0be91af19edce54dfdd37873f46347630bad4d208662073d152c8fb7c5"
-    releasesEtag: W/"9f181acf392ebd507f6ed0fe457b5c428188a994274f422a696dc99e99cff2ae"
+    repoEtag: W/"ee1923db7325b4f7c5c6a561846a512f143bdb1b1bf7b7a3c9c6973da9acd578"
+    releasesEtag: W/"12611adaa3630f02d3aaf9f8285d30c04549d6b223f0e4f109e5bb6e456d7f10"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

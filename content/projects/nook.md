@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-07T02:58:05Z'
+  lastCommit: '2026-12-23T16:00:04Z'
 latestRelease:
-  tag: v0.2.0
-  name: Nook 0.2.0
-  publishedAt: '2026-11-07T02:57:37Z'
-  url: 'https://github.com/WilliamJohnDavisIII/nook/releases/tag/v0.2.0'
+  tag: v1.0.0
+  name: Nook 1.0.0
+  publishedAt: '2026-12-23T16:00:05Z'
+  url: 'https://github.com/WilliamJohnDavisIII/nook/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-22T19:41:27.018Z'
+  lastSynchronized: '2026-12-27T19:49:21.920Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b166ebef36f39afc4fc5492de7ccbb2faec5547871b555ccf634dc596b2c4732"
-    releasesEtag: W/"d9f23c19e45ffffc6957d0f8432672f2c3f63e90db171fb4918492bb4841b5e9"
+    repoEtag: W/"c012b94ae054d12080e121880ebfa6c1ff4c75ae7cb0dc5d72d36f755fc971f1"
+    releasesEtag: W/"65cf101c358afd461e0960349f81c2aee53c388399826eb0e2aad23c63e62d0a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

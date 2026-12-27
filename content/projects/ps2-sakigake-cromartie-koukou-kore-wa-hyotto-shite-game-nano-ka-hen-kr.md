@@ -28,9 +28,12 @@ latestRelease:
   url: >-
     https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/tag/v1.1
 activity:
-  lastSynchronized: '2026-12-26T20:28:54.017Z'
+  lastSynchronized: '2026-12-27T19:50:40.720Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4f47461de22ea732a6392cc5c43b76bbee1f551dce3c7bcb757edbf9f6a764b8"
+    releasesEtag: W/"7c17eecc447bb1860643f93a98aa16eb34000871891e8296fa51ac2a746896c9"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

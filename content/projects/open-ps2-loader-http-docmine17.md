@@ -18,7 +18,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 6
-  forks: 1
+  forks: 0
   lastCommit: '2026-09-05T21:08:01Z'
 latestRelease:
   tag: '123'
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-09-04T22:05:23Z'
   url: 'https://github.com/Docmine17/Open-PS2-Loader-HTTP/releases/tag/123'
 activity:
-  lastSynchronized: '2026-11-22T19:41:30.693Z'
+  lastSynchronized: '2026-12-27T19:49:26.972Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7792f19b1617aa25d90723f892788f36c31ab241ad410ee7c116539a20806a04"
-    releasesEtag: W/"451b0b7499ae5368e4c1f3d3a11dc69587f9e10baeac6e32d577f355cdae7edc"
+    repoEtag: W/"246ac3373446c14805a398550af3da267c28b257717fd2feeb2b01bdd5812f98"
+    releasesEtag: W/"56d8103007bc4040f3341dc73bea6dc3bd91ebc7a8e3c71c8323baad653a1097"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

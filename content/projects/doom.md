@@ -21,22 +21,22 @@ source:
 repository:
   archived: false
   defaultBranch: ps2
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-11-22T13:50:25Z'
+  lastCommit: '2026-12-26T19:01:30Z'
 latestRelease:
-  tag: v1.0.0
-  name: v1.0.0
-  publishedAt: '2026-11-22T13:51:49Z'
-  url: 'https://github.com/ps2max32/doom/releases/tag/v1.0.0'
+  tag: v1.1.1
+  name: v1.1.1
+  publishedAt: '2026-12-26T19:03:22Z'
+  url: 'https://github.com/ps2max32/doom/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-11-22T19:40:49.820Z'
+  lastSynchronized: '2026-12-27T19:48:23.697Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"84588c067f8c71bcfbb9746a118b40ee68c72bc83fcd51026d4e61f493fa9896"
-    releasesEtag: W/"c526fc2020170164bcdf173bcb369d30e1d4dc371adf48f95e21e7a19b156de3"
+    repoEtag: W/"c69d0756abb0f9ce82a735c1488351fda03bcdb9bda466dfc03e98a6bbf382ed"
+    releasesEtag: W/"8c487e58ad4f7023e9622b228e7a64c22ac671853b54a12aeb861638929205d0"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

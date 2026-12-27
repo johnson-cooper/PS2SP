@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2024-03-08T19:49:59Z'
   url: 'https://github.com/MegaBitmap/ps2vmc-tool/releases/tag/v1.1.2EasyParsing'
 activity:
-  lastSynchronized: '2026-11-22T19:42:40.528Z'
+  lastSynchronized: '2026-12-27T19:51:11.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7d9c2b767f21f51e9e064510b77d9eafbd01203cd14952e535762fbeb4f962b9"
-    releasesEtag: W/"6bc4c141edc9c92ec6c0329b901bbb0be6601ae1355a3918bb5669c7c6398b2e"
+    repoEtag: W/"10bf8648075d39d7823d4e0032b04047808c114989525a0fc6c1d94d47ff45b0"
+    releasesEtag: W/"1c759fc362d83ef376d79c66cee6b36be0b1c043508cb45ce835cbb74be26b61"
 discovery:
   method: 'fork-network:bucanero/ps2vmc-tool'
   confidence: 95

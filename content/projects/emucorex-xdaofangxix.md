@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-14T03:15:42Z'
   url: 'https://github.com/XDaoFangxiX/EmuCoreX/releases/tag/v20260814-5'
 activity:
-  lastSynchronized: '2026-11-22T19:40:52.765Z'
+  lastSynchronized: '2026-12-27T19:48:29.066Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4bd47e3a743a4c0532923db3d9bcb56a9304a317ed9ebea97a5e1a49c136325"
-    releasesEtag: W/"dafb929021c01b543d46ab0aa45a4c57903e8fc991974fe7f394d092caab5e06"
+    repoEtag: W/"1d7f09f1130bb9354661e2514b432059ef5019fc2ae1c9bab6da05d4ded16234"
+    releasesEtag: W/"a12db3ff38e6495ca37d6da6cfed78ab3d6648f0e5fee7026002d5cba80a9e1a"
 discovery:
   method: 'fork-network:sashkinbro/EmuCoreX'
   confidence: 100

@@ -26,22 +26,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 75
-  forks: 8
-  lastCommit: '2026-11-20T04:47:32Z'
+  stars: 82
+  forks: 9
+  lastCommit: '2026-12-27T06:14:58Z'
 latestRelease:
-  tag: 1.4.4
-  name: POPSLoader 1.4.4
-  publishedAt: '2026-11-13T00:10:02Z'
-  url: 'https://github.com/NathanNeurotic/POPSLoader/releases/tag/1.4.4'
+  tag: 1.4.8
+  name: POPSLoader 1.4.8
+  publishedAt: '2026-11-26T08:22:28Z'
+  url: 'https://github.com/NathanNeurotic/POPSLoader/releases/tag/1.4.8'
 activity:
   lastChecked: '2026-09-29T00:27:08.198Z'
-  lastSynchronized: '2026-11-22T19:42:03.430Z'
+  lastSynchronized: '2026-12-27T19:50:19.113Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a687b60273755a200cb614cf259e0be7a520295edb29d658a910f544c25f7d27"
-    releasesEtag: W/"43c8d962ee9002594a20ee87d788c8686cc7b5fbdc7698480d4d4620f8d9ee06"
+    repoEtag: W/"b2a4f2da686c52246b135348ba0259df407bae33470c4c0715aa781bfeff0169"
+    releasesEtag: W/"887f376cfbee73aa16683884684c6e27f48485f8cf5da7f142eff7fea544bb20"
 discovery:
   method: curated
   confidence: 100

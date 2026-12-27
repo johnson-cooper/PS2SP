@@ -26,22 +26,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 189
-  forks: 4
-  lastCommit: '2026-11-22T16:14:30Z'
+  stars: 324
+  forks: 13
+  lastCommit: '2026-12-27T17:19:49Z'
 latestRelease:
-  tag: v0.6.9.4
-  name: 'GHR [v0.6.9.4 - Beta]'
-  publishedAt: '2026-11-22T16:11:29Z'
-  url: 'https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/tag/v0.6.9.4'
+  tag: v0.6.9.6
+  name: 'GHR [v0.6.9.6 - Steamy Beta]'
+  publishedAt: '2026-11-24T19:58:54Z'
+  url: 'https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/tag/v0.6.9.6'
 activity:
   lastChecked: '2026-10-25T10:09:09.591Z'
-  lastSynchronized: '2026-11-22T19:41:13.530Z'
+  lastSynchronized: '2026-12-27T19:49:01.370Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c76df8365bf9965920557f3bdc809422f5501afd6fe11e7abe46c9b791db9479"
-    releasesEtag: W/"69d68ee223b0bd49abf1e7caf677a3cfe02231aa49fd3da7d8cc3ea868894856"
+    repoEtag: W/"d59fc83ce4b42f53150eedfefb8701c65150dda71f6a5cd6309019aa9ab9bd1c"
+    releasesEtag: W/"ed0df6c2ac9e7cd193e5b19d9ef3d51af79a9f5f1461f2f960ca3c64725c092f"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

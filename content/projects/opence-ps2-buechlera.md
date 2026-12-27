@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-10-14T17:57:58Z'
   url: 'https://github.com/BuechlerA/OpenCE-PS2/releases/tag/build-14'
 activity:
-  lastSynchronized: '2026-11-22T19:41:36.745Z'
+  lastSynchronized: '2026-12-27T19:49:35.183Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6faef3b11d8cea8a6630374133de6ef57723fbc60b7e7954a06dd433519b492"
-    releasesEtag: W/"c9249781bc230f05591d212b6a43fedfa97df0aaa9ca46aabe51e67ba4cb1449"
+    repoEtag: W/"ab89053469ff55a98bd6aa0e1a57a7bf2ff22d84a4cdb352e87d497c5278f15b"
+    releasesEtag: W/"d6cebc06b67b99ec058225799036155e8a3dae85097d976ae70cead9fe1f0658"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

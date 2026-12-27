@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-10-20T09:19:54Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:40:45.821Z'
+  lastSynchronized: '2026-12-27T19:48:18.149Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3f44a78949df4da1a8a9f62752984ead3b1b4a57e402a00386a31582e4b6707d"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"6af1d5c291e3a02f6d0645bef23a8007034e3db8f00e682a87a65c2cdc5abfb4"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:LinuxJessi/decomp-compat-kit'
   confidence: 100

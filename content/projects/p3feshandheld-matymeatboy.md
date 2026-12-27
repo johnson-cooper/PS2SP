@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-01T04:53:31Z'
+  lastCommit: '2026-12-03T13:31:30Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-01T05:07:38.710Z'
+  lastSynchronized: '2026-12-27T19:49:42.858Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"aa7ded2430bce713cd66346a995bb73bcf3854fbea3636a5c2965da5df7e53b5"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: Megami-Decomps/p3fes-decomp
   source: Megami-Decomps/p3fes-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:42:24.712Z'
+  lastSynchronized: '2026-12-27T19:50:50.379Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"01ee0b99f3189c615a35314c5279cff0c82a5eff31e21f75e8a351c3c202a7d1"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"f5d6bc471ca30a7408bca5c2cce136844b5dc484376ed04a67c6b418a98eab0e"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:caol64/ps2mc-browser'
   confidence: 100

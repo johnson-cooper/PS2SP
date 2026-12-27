@@ -21,22 +21,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 134
-  forks: 3
-  lastCommit: '2026-11-07T16:37:59Z'
+  stars: 163
+  forks: 7
+  lastCommit: '2026-12-07T06:21:46Z'
 latestRelease:
-  tag: f6dfd96
-  name: DQ8Recomp f6dfd96
-  publishedAt: '2026-10-23T21:42:08Z'
-  url: 'https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/tag/f6dfd96'
+  tag: 9042b5c
+  name: DQ8Recomp 9042b5c
+  publishedAt: '2026-12-07T06:21:46Z'
+  url: 'https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/tag/9042b5c'
 activity:
   lastChecked: '2026-10-08T16:57:35.240Z'
-  lastSynchronized: '2026-11-22T19:40:51.205Z'
+  lastSynchronized: '2026-12-27T19:48:25.497Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b3d85cf8f5da8e8b726bcc4ab68aed1b8fe7c66283f19312a03799710ae0e96"
-    releasesEtag: W/"f4ee19e3e1a2e8613180e911f92ac13cd7f83c317f1acc8d4e0164fc3b138202"
+    repoEtag: W/"67406a694c0c6aaa5bd79aab309f4d84e7f6e20140a66ad3e8f7014398f388a3"
+    releasesEtag: W/"9445bddaf9b00c5d7e5810abe23786f071195b5222a8cd24881ecb087d6ad0fa"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

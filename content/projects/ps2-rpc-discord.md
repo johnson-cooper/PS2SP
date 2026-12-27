@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T16:37:44Z'
+  lastCommit: '2026-12-26T12:33:59Z'
 latestRelease:
-  tag: v1.0.0
-  name: PS2 RPC Discord v1.0.0
-  publishedAt: '2026-12-19T15:57:38Z'
-  url: 'https://github.com/m2h22/ps2-rpc-discord/releases/tag/v1.0.0'
+  tag: v1.3.3
+  name: PS2 RPC Discord v1.3.3
+  publishedAt: '2026-12-26T12:34:38Z'
+  url: 'https://github.com/m2h22/ps2-rpc-discord/releases/tag/v1.3.3'
 activity:
-  lastSynchronized: '2026-12-19T18:51:25.760Z'
+  lastSynchronized: '2026-12-27T19:50:40.107Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"91708f8d0c2b288988dc4891b1606e01c0a8de42f7591032415996a6aec3413d"
+    releasesEtag: W/"89414fccd4910b6ae6d68a24b02b77ac778e45e231116821cbb180752fae3609"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

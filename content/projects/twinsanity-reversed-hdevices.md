@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:42:56.340Z'
+  lastSynchronized: '2026-12-27T19:51:38.405Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3c4b67e27f872934a23467a21b3bfc824e3177d871674abb38dc259e2300b9f8"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"1b2b5ecac2001173d2247bf85481cc27a11aae00231e8bf0881335407abb77d7"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:Smartkin/twinsanity-reversed'
   confidence: 95

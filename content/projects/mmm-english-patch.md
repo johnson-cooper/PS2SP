@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/pwnkyderedere/mmm-english-patch/releases/tag/v1.0'
 activity:
   lastChecked: '2026-10-04T01:00:16.356Z'
-  lastSynchronized: '2026-11-22T19:41:20.369Z'
+  lastSynchronized: '2026-12-27T19:49:11.848Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"61cbcac16f84c6163c8ec43dccfbddad4fe9d351e84702b8696e6a0f699b9666"
-    releasesEtag: W/"486395b088789ebfa50f31b79bd6c43a8fe9e3ac3dc1af996b53f13ff450b680"
+    repoEtag: W/"2a62364da01165b3eb66666ff6fa4f090d6ab62be76779da3b7d1f5add919b2a"
+    releasesEtag: W/"338e3c08ddb7b7d16ec9a36e5f7945d4db9cca56c4353fda1400648bf4b491cc"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

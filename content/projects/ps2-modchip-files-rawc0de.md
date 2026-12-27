@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-22T19:42:14.305Z'
+  lastSynchronized: '2026-12-27T19:50:33.673Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7331fb72a07ebcb485ed4164d4456bce1f15826d03f5fca3e0b5e7bb39ff3b72"
-    releasesEtag: '"be8fef597ef8ce9597d3a28fb7d1db390e9074e959ad675a9c1e6fdb15755086"'
+    repoEtag: W/"faf44128ce2ddf96c502dd14864cfd2fa9273f1bbb4a7d954e2ec37708edfe6b"
+    releasesEtag: '"0f4f915aa1fd05c8d00c08fb88f05a0077ecce84915a732c7934a4e899101f07"'
 discovery:
   method: 'fork-network:m4x10187/ps2-modchip-files'
   confidence: 100
