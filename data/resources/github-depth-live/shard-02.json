@@ -238,6 +238,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/guest-entry-function-start",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/guest-entry-function-start",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/guest-entry-function-start"
+        ]
+      },
+      {
         "name": "acidburn0zzz/FreeDVDBoot — branch: gh-pages",
         "url": "https://github.com/acidburn0zzz/FreeDVDBoot/tree/gh-pages",
         "keywords": [
@@ -7687,6 +7700,45 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1710.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1710.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1710.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.238.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.238.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.238.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.38.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.38.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.38.4"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.5.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.5.2",
         "keywords": [
@@ -7697,6 +7749,32 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.5.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.74.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.74.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.74.4"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: feature/signed-formats",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feature/signed-formats",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "feature/signed-formats"
         ]
       },
       {
@@ -7788,6 +7866,97 @@
           "repository",
           "rafalekkB/jak-project",
           "v/persist-sound"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-effect-table-signatures",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-effect-table-signatures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-effect-table-signatures"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-abi-proof-3",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-abi-proof-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-abi-proof-3"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-filer-enemy-cmbball-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-filer-enemy-cmbball-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-filer-enemy-cmbball-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-map-window-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-map-window-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-map-window-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-4",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-4"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-audio-start-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-audio-start-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-audio-start-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-cdvd-release-and-review",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-cdvd-release-and-review",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-cdvd-release-and-review"
         ]
       },
       {
@@ -110150,6 +110319,36 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — winsup",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup/cygserver",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup/cygserver"
         ]
       },
       {

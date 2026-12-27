@@ -8272,6 +8272,84 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.172.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.172.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.172.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.231.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.231.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.231.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.24.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.24.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.24.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.31.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.31.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.31.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.44.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.44.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.44.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.86.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.86.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.86.2"
+        ]
+      },
+      {
         "name": "PuccamiteTech/ps2dev — branch: dnf-fix-202610",
         "url": "https://github.com/PuccamiteTech/ps2dev/tree/dnf-fix-202610",
         "keywords": [
@@ -8386,6 +8464,84 @@
           "repository",
           "rafalekkB/jak-project",
           "w/gfx-blurry-fixes"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-loader-payload-source-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-loader-payload-source-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-loader-payload-source-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-scene-payload-copies",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-scene-payload-copies",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-scene-payload-copies"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/movie-draw-gate-names",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/movie-draw-gate-names",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/movie-draw-gate-names"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-target-contracts-2",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-target-contracts-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-target-contracts-2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-enum-compatibility",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-enum-compatibility",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-enum-compatibility"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-task-destroy-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-task-destroy-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-task-destroy-contracts"
         ]
       },
       {
@@ -112215,6 +112371,66 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "libgloss"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — libgloss/pa",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "libgloss/pa"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — newlib/libc/xdr",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — libgloss/m68k",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — winsup/testsuite",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "winsup/testsuite"
         ]
       },
       {

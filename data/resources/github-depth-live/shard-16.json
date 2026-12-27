@@ -277,6 +277,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vif1-packet-terminate",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vif1-packet-terminate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vif1-packet-terminate"
+        ]
+      },
+      {
         "name": "abyebyebye/ps2sdk — branch: master",
         "url": "https://github.com/abyebyebye/ps2sdk/tree/master",
         "keywords": [
@@ -8129,6 +8142,45 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1370.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1370.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1370.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.54.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.54.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.54.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.69.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.69.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.69.4"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: dev/0.4.0-michishirube",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/dev/0.4.0-michishirube",
         "keywords": [
@@ -8230,6 +8282,110 @@
           "repository",
           "rafalekkB/jak-project",
           "v/log-gpu-info"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-cutin-minimap-render-owners",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-cutin-minimap-render-owners",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-cutin-minimap-render-owners"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-field-map-draw-positions",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-field-map-draw-positions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-field-map-draw-positions"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-fishing-diagnostic-db84",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-fishing-diagnostic-db84",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-fishing-diagnostic-db84"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-fishing-stack-isolated-diagnostic",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-fishing-stack-isolated-diagnostic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-fishing-stack-isolated-diagnostic"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-scene-path-fade-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-scene-path-fade-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-scene-path-fade-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-2",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/source-plausibility",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/source-plausibility",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/source-plausibility"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-triangle-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-triangle-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-triangle-api"
         ]
       },
       {
@@ -110852,6 +111008,36 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "libgloss"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — newlib/libm/mathfp",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "newlib/libm/mathfp"
         ]
       },
       {

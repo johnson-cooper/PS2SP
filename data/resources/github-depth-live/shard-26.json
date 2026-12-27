@@ -290,6 +290,45 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/gs-interlaced-presentation",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/gs-interlaced-presentation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/gs-interlaced-presentation"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vu0-vf0-hardwired",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vu0-vf0-hardwired",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vu0-vf0-hardwired"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: main",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "abod77/ratatouille-arabic — branch: main",
         "url": "https://github.com/abod77/ratatouille-arabic/tree/main",
         "keywords": [
@@ -8077,6 +8116,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.106.8",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.106.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.106.8"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.1563.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1563.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1563.2"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.18.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.18.2",
         "keywords": [
@@ -8087,6 +8152,32 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.18.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.30.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.30.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.30.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.50.6",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.50.6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.50.6"
         ]
       },
       {
@@ -8178,6 +8269,123 @@
           "repository",
           "raid273/pcsx2",
           "master"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-type19-position-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-type19-position-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-type19-position-fields"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-12",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-12"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-pragma-scope-widening",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-pragma-scope-widening",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-pragma-scope-widening"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-script-task-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-script-task-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-script-task-fields"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-packet-boss-camera-voice",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-packet-boss-camera-voice",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-packet-boss-camera-voice"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-packet-callers",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-packet-callers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-packet-callers"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-packet-unit-target",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-packet-unit-target",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-packet-unit-target"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-matrix-update",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-matrix-update",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-matrix-update"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-raycast-lines",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-raycast-lines",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-raycast-lines"
         ]
       },
       {
@@ -111297,6 +111505,21 @@
           "psxdev/newlib",
           "cygwin-1-3-6-2",
           "winsup/w32api"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — libgloss",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/libgloss",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "libgloss"
         ]
       },
       {

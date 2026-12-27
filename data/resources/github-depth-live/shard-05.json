@@ -30,6 +30,19 @@
         ]
       },
       {
+        "name": "0xjjjjjj/PS2Recomp — branch: halogen-upstream-2026-12-20",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/halogen-upstream-2026-12-20",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "halogen-upstream-2026-12-20"
+        ]
+      },
+      {
         "name": "1247847495/Open-PS2-Loader-lang — branch: main",
         "url": "https://github.com/1247847495/Open-PS2-Loader-lang/tree/main",
         "keywords": [
@@ -8064,6 +8077,45 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1042.2.1.4.2.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1042.2.1.4.2.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1042.2.1.4.2.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.1042.2.1.4.2.4.2.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1042.2.1.4.2.4.2.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1042.2.1.4.2.4.2.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.143.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.143.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.143.4"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.15.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.15.2",
         "keywords": [
@@ -8077,6 +8129,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.23.16",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.23.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.23.16"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: docs/pcsx2-video-validation",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/docs/pcsx2-video-validation",
         "keywords": [
@@ -8087,6 +8152,19 @@
           "repository",
           "PunishedSnake/fhdb-bootstrap-manager",
           "docs/pcsx2-video-validation"
+        ]
+      },
+      {
+        "name": "PunishedSnake/fhdb-bootstrap-manager — branch: feature/apa-jail-and-sibling-integration",
+        "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/feature/apa-jail-and-sibling-integration",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/fhdb-bootstrap-manager",
+          "feature/apa-jail-and-sibling-integration"
         ]
       },
       {
@@ -8191,6 +8269,84 @@
           "repository",
           "rafalekkB/jak-project",
           "w/j3-engine-pt14-debug"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-kind34-payload-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-kind34-payload-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-kind34-payload-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/function-name-audit",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/function-name-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/function-name-audit"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-battle-task-destroy-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-battle-task-destroy-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-battle-task-destroy-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-2",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-list-memory-tmx-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-list-memory-tmx-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-list-memory-tmx-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-shop-sell-list-name",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-shop-sell-list-name",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-shop-sell-list-name"
         ]
       },
       {
@@ -110700,6 +110856,51 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "libgloss/pa"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — winsup/testsuite",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — winsup/cygserver",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — winsup/doc",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "winsup/doc"
         ]
       },
       {

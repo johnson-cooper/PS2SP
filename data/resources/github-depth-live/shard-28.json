@@ -173,6 +173,45 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: feat/ipu-core",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/feat/ipu-core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "feat/ipu-core"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/ee-iop-sif-set-sreg",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/ee-iop-sif-set-sreg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/ee-iop-sif-set-sreg"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/jump-dispatches",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/jump-dispatches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/jump-dispatches"
+        ]
+      },
+      {
         "name": "acts-1631/pcsx2 — branch: 1.6.x",
         "url": "https://github.com/acts-1631/pcsx2/tree/1.6.x",
         "keywords": [
@@ -7882,6 +7921,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.106.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.106.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.106.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.65.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.65.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.65.4"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: Z-emcb-cygwin_daemon",
         "url": "https://github.com/psxdev/newlib/tree/Z-emcb-cygwin_daemon",
         "keywords": [
@@ -8022,6 +8087,45 @@
           "repository",
           "rafalekkB/jak-project",
           "w/collide-j2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-abi-proof-1",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-abi-proof-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-abi-proof-1"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-fishing-stack-diagnostic",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-fishing-stack-diagnostic",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-fishing-stack-diagnostic"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-6",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-6"
         ]
       },
       {
@@ -110514,6 +110618,21 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "winsup"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — newlib",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "newlib"
         ]
       },
       {

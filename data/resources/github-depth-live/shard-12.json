@@ -4,6 +4,19 @@
     "description": "Continuously refreshed branch index across every published GitHub PS2 project, including forks and forks-of-forks.",
     "links": [
       {
+        "name": "0xjjjjjj/PS2Recomp — branch: main",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "123randomuser321/ps2dev — branch: master",
         "url": "https://github.com/123randomuser321/ps2dev/tree/master",
         "keywords": [
@@ -157,6 +170,45 @@
           "repository",
           "7dog123/ps2sdk",
           "master"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/iop-rpc-server-thread",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/iop-rpc-server-thread",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/iop-rpc-server-thread"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/quadword-address-mask",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/quadword-address-mask",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/quadword-address-mask"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: perf/batched-subsystem-cycles",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/perf/batched-subsystem-cycles",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "perf/batched-subsystem-cycles"
         ]
       },
       {
@@ -7752,6 +7804,58 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.107.12",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.107.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.107.12"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.135.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.135.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.135.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.142.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.142.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.142.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.35.12",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.35.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.35.12"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-ui",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-ui",
         "keywords": [
@@ -7853,6 +7957,97 @@
           "repository",
           "rafalekkB/jak-project",
           "j2/enemy"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-cut-in-slot-index",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-cut-in-slot-index",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-cut-in-slot-index"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/fishing-native-storage-probe",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/fishing-native-storage-probe",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/fishing-native-storage-probe"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-afterimage-listbox-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-afterimage-listbox-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-afterimage-listbox-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-1",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-1"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-continuation",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-continuation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-continuation"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-position-tile-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-position-tile-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-position-tile-api"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-unit-flags-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-unit-flags-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-unit-flags-api"
         ]
       },
       {

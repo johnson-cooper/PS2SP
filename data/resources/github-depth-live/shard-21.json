@@ -160,6 +160,19 @@
         ]
       },
       {
+        "name": "3sx-testing/PS2Recomp — branch: main",
+        "url": "https://github.com/3sx-testing/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "3sx-testing/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "77clearlove/libsmb2 — branch: ps2",
         "url": "https://github.com/77clearlove/libsmb2/tree/ps2",
         "keywords": [
@@ -248,6 +261,45 @@
           "repository",
           "Abiddddddddd/ps2-covers",
           "main"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: feat/iop-ioman-file-imports",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/feat/iop-ioman-file-imports",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "feat/iop-ioman-file-imports"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/drain-dmac-after-every-store-width",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/drain-dmac-after-every-store-width",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/drain-dmac-after-every-store-width"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/gs-put-draw-env-giftag",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/gs-put-draw-env-giftag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/gs-put-draw-env-giftag"
         ]
       },
       {
@@ -7531,6 +7583,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.27.12",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.27.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.27.12"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: perf/phase1-format-audit-work2",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/perf/phase1-format-audit-work2",
         "keywords": [
@@ -7658,6 +7723,84 @@
           "repository",
           "rafalekkB/jak-project",
           "w/dumb"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-loader-call-sites",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-loader-call-sites",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-loader-call-sites"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-abi-proof-2",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-abi-proof-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-abi-proof-2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-gdata-task-pointer-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-gdata-task-pointer-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-gdata-task-pointer-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-5",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-5"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-packet-prototypes",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-packet-prototypes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-packet-prototypes"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-height-verified-candidate",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-height-verified-candidate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-height-verified-candidate"
         ]
       },
       {
@@ -109290,6 +109433,21 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "winsup"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup/testsuite/winsup.api/samples"
         ]
       },
       {

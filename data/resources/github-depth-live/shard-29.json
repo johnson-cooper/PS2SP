@@ -212,6 +212,32 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/iop-thfpool-allocate-blocks",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/iop-thfpool-allocate-blocks",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/iop-thfpool-allocate-blocks"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vblank-pacing-debt-cap",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vblank-pacing-debt-cap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vblank-pacing-debt-cap"
+        ]
+      },
+      {
         "name": "absassist/dothack-infection-fr — branch: main",
         "url": "https://github.com/absassist/dothack-infection-fr/tree/main",
         "keywords": [
@@ -8363,6 +8389,58 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1856.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1856.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1856.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.188.2.1.8",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.188.2.1.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.188.2.1.8"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.188.2.1.8.2.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.188.2.1.8.2.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.188.2.1.8.2.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.64.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.64.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.64.2"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.8.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.8.2",
         "keywords": [
@@ -8490,6 +8568,84 @@
           "repository",
           "RagingLoony/pcsx2_patches",
           "main"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-audio-transition-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-audio-transition-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-audio-transition-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-audio-transition-isolated",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-audio-transition-isolated",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-audio-transition-isolated"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-field-conflicts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-field-conflicts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-field-conflicts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-name-provenance-delta",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-name-provenance-delta",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-name-provenance-delta"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-shadow-light-names",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-shadow-light-names",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-shadow-light-names"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-frame-matrix-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-frame-matrix-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-frame-matrix-api"
         ]
       },
       {
@@ -111449,6 +111605,66 @@
           "psxdev/newlib",
           "cr-0x9b",
           "winsup/bz2lib"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — libgloss",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/libgloss",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "libgloss"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup/cygwin/tzcode",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup/cygwin/tzcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup/cygwin/tzcode"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — libgloss/hp74x",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — newlib/libm/mathfp",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "newlib/libm/mathfp"
         ]
       },
       {

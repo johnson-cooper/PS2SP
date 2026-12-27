@@ -7323,6 +7323,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.45.8",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.45.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.45.8"
+        ]
+      },
+      {
         "name": "psxdev/ps2toolchain — branch: master",
         "url": "https://github.com/psxdev/ps2toolchain/tree/master",
         "keywords": [
@@ -7424,6 +7437,71 @@
           "repository",
           "rafalekkB/jak-project",
           "w/fake-target"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-field-render-directory-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-field-render-directory-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-field-render-directory-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-target-contracts-3",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-target-contracts-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-target-contracts-3"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-named-list-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-named-list-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-named-list-layout"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-texture-stream-names",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-texture-stream-names",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-texture-stream-names"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-camera",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-camera",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-camera"
         ]
       },
       {
@@ -112454,6 +112532,21 @@
           "psxdev/newlib",
           "cygwin-1_7_29-release-branchpoint",
           "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "newlib/libc/sys/linux/include/rpc"
         ]
       },
       {

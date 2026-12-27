@@ -7804,6 +7804,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.22.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.22.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.22.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.253.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.253.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.253.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: fix/native-rebootstrap-dev5",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/fix/native-rebootstrap-dev5",
         "keywords": [
@@ -7879,6 +7905,97 @@
           "repository",
           "rafalekkB/jak-project",
           "v/format-jak1"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-5-repaired",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-5-repaired",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-5-repaired"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-quality-gates",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-quality-gates",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-quality-gates"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-shared-task-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-shared-task-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-shared-task-layout"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-task-query-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-task-query-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-task-query-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-texture-hero-sequence",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-texture-hero-sequence",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-texture-hero-sequence"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-verified-source-continuation",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-verified-source-continuation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-verified-source-continuation"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/typed-work-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/typed-work-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/typed-work-fields"
         ]
       },
       {
@@ -111966,6 +112083,36 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — libgloss/or1k",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup"
         ]
       },
       {

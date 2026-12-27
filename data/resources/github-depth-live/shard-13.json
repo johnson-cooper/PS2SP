@@ -225,6 +225,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: feat/iop-thfpool",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/feat/iop-thfpool",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "feat/iop-thfpool"
+        ]
+      },
+      {
         "name": "achristensen4/FreeDVDBoot — branch: master",
         "url": "https://github.com/achristensen4/FreeDVDBoot/tree/master",
         "keywords": [
@@ -235,6 +248,19 @@
           "repository",
           "achristensen4/FreeDVDBoot",
           "master"
+        ]
+      },
+      {
+        "name": "ADAS2024/PS2Recomp — branch: main",
+        "url": "https://github.com/ADAS2024/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ADAS2024/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -7999,6 +8025,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.90.2.1.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.90.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.90.2.1.4"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-dev4-save-transfer-picker-impl4",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-dev4-save-transfer-picker-impl4",
         "keywords": [
@@ -8126,6 +8165,97 @@
           "repository",
           "rafalekkB/jak-project",
           "w/jak3-boot2"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-event-depth-continuation",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-event-depth-continuation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-event-depth-continuation"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-field-flag-predicates",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-field-flag-predicates",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-field-flag-predicates"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-13",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-13",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-13"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-near-depth-members",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-near-depth-members",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-near-depth-members"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-task-membership-gdata-isolated",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-task-membership-gdata-isolated",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-task-membership-gdata-isolated"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-audio-path-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-audio-path-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-audio-path-layout"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-packet-formation",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-packet-formation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-packet-formation"
         ]
       },
       {
@@ -111222,6 +111352,36 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — newlib/libm/mathfp",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — newlib",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib"
         ]
       },
       {

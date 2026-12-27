@@ -160,6 +160,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/mmi-hilo-dual-pipeline",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/mmi-hilo-dual-pipeline",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/mmi-hilo-dual-pipeline"
+        ]
+      },
+      {
         "name": "achristensen4/PS2-Yabasic-Exploit — branch: master",
         "url": "https://github.com/achristensen4/PS2-Yabasic-Exploit/tree/master",
         "keywords": [
@@ -7466,6 +7479,58 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1042.2.1.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1042.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1042.2.1.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.226.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.226.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.226.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.46.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.46.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.46.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.53.6",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.53.6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.53.6"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/fmcb-cross-region-binding",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/fmcb-cross-region-binding",
         "keywords": [
@@ -7476,6 +7541,19 @@
           "repository",
           "PunishedSnake/ps2-magicgate-inspector",
           "feat/fmcb-cross-region-binding"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: feature/signed-formats-opentuna",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feature/signed-formats-opentuna",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "feature/signed-formats-opentuna"
         ]
       },
       {
@@ -7554,6 +7632,45 @@
           "repository",
           "rafalekkB/jak-project",
           "v/update-fmt"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-cdvd-handle-contract-ii",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-cdvd-handle-contract-ii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-cdvd-handle-contract-ii"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-4",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-4"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-sprite-calendar-pad-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-sprite-calendar-pad-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-sprite-calendar-pad-layouts"
         ]
       },
       {
@@ -110535,6 +110652,51 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/mingw",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/mingw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — winsup/cygserver",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — newlib",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "newlib"
         ]
       },
       {

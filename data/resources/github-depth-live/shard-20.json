@@ -30,6 +30,19 @@
         ]
       },
       {
+        "name": "0xjjjjjj/PS2Recomp — branch: halogen-vu1-session-2026-07-21",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/halogen-vu1-session-2026-07-21",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "halogen-vu1-session-2026-07-21"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive — branch: SNESticleAurora-main-cn",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/SNESticleAurora-main-cn",
         "keywords": [
@@ -274,6 +287,19 @@
           "repository",
           "abauer186/psx-pi-smbshare",
           "master"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/gs-stub-trailing-args-abi",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/gs-stub-trailing-args-abi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/gs-stub-trailing-args-abi"
         ]
       },
       {
@@ -7999,6 +8025,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.120.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.120.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.120.2"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.15.10",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.15.10",
         "keywords": [
@@ -8009,6 +8048,32 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.15.10"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.21.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.21.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.21.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.83.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.83.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.83.4"
         ]
       },
       {
@@ -8087,6 +8152,84 @@
           "repository",
           "rafalekkB/jak-project",
           "v/translations"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/card-angle-named-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/card-angle-named-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/card-angle-named-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-message-window-offset",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-message-window-offset",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-message-window-offset"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-battle-status-pointer",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-battle-status-pointer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-battle-status-pointer"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-10",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-10",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-10"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-pragma-scope-advisory",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-pragma-scope-advisory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-pragma-scope-advisory"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-text-texture-slot-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-text-texture-slot-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-text-texture-slot-layout"
         ]
       },
       {
@@ -109349,6 +109492,21 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — libgloss/m68k",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "libgloss/m68k"
         ]
       },
       {

@@ -160,6 +160,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vu0-fdiv-unit",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vu0-fdiv-unit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vu0-fdiv-unit"
+        ]
+      },
+      {
         "name": "Aced14/pcsx2_patches — branch: patches-tmho-widescreen-v4",
         "url": "https://github.com/Aced14/pcsx2_patches/tree/patches-tmho-widescreen-v4",
         "keywords": [
@@ -7622,6 +7635,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.105.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.105.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.105.2"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.11.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.11.2",
         "keywords": [
@@ -7632,6 +7658,32 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.11.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.22.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.22.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.22.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.234.16",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.234.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.234.16"
         ]
       },
       {
@@ -7749,6 +7801,32 @@
           "repository",
           "rafalekkB/jak-project",
           "w/fix-silly-merc-typo"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-6",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-6"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-parity-checkpoint",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-parity-checkpoint",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-parity-checkpoint"
         ]
       },
       {
@@ -112078,6 +112156,36 @@
           "psxdev/newlib",
           "cv-branch-2",
           "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/testsuite",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — libgloss/or1k/boards",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "libgloss/or1k/boards"
         ]
       },
       {

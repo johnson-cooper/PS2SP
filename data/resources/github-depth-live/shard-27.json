@@ -290,6 +290,45 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: feature/performance-patch-1",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/feature/performance-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "feature/performance-patch-1"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/rpc-iop-server-handles",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/rpc-iop-server-handles",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/rpc-iop-server-handles"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vu0-ftoi-saturate",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vu0-ftoi-saturate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vu0-ftoi-saturate"
+        ]
+      },
+      {
         "name": "acklavidian/decomp_wots2 — branch: master",
         "url": "https://github.com/acklavidian/decomp_wots2/tree/master",
         "keywords": [
@@ -7505,6 +7544,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.134.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.134.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.134.4"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.5.16",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.5.16",
         "keywords": [
@@ -7515,6 +7567,19 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.5.16"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.93.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.93.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.93.2"
         ]
       },
       {
@@ -7645,6 +7710,123 @@
           "repository",
           "rafalekkB/jak-project",
           "w/jak2-goal-kernel"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-handler-message-window",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-handler-message-window",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-handler-message-window"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-scene-header-word",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-scene-header-word",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-scene-header-word"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-slot-state-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-slot-state-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-slot-state-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-task-slot-operation-field",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-task-slot-operation-field",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-task-slot-operation-field"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-15",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-15",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-15"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-packet-owner",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-packet-owner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-packet-owner"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-layout-cast-advisory",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-layout-cast-advisory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-layout-cast-advisory"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-10",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-10",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-10"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-camera-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-camera-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-camera-api"
         ]
       },
       {

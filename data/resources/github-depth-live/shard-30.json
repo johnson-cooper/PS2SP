@@ -212,6 +212,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/honour-rewritten-direct-branches",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/honour-rewritten-direct-branches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/honour-rewritten-direct-branches"
+        ]
+      },
+      {
         "name": "Aced14/pcsx2_patches — branch: main",
         "url": "https://github.com/Aced14/pcsx2_patches/tree/main",
         "keywords": [
@@ -7960,6 +7973,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.100.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.100.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.100.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.32.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.32.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.32.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.3.0",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.3.0",
         "keywords": [
@@ -8009,6 +8048,110 @@
           "repository",
           "purabshah8/Lombyte",
           "codex/sky-particle-module-cleanup"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-area-audio-followup",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-area-audio-followup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-area-audio-followup"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-battle-cutin-task-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-battle-cutin-task-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-battle-cutin-task-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-diagnostic-repro-rejected-render-packet",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-diagnostic-repro-rejected-render-packet",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-diagnostic-repro-rejected-render-packet"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-message-model-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-message-model-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-message-model-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-movie-card-camera-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-movie-card-camera-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-movie-card-camera-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-pak-reader-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-pak-reader-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-pak-reader-layout"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-quad-far-depth",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-quad-far-depth",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-quad-far-depth"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-weather-afterimage-commands",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-weather-afterimage-commands",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-weather-afterimage-commands"
         ]
       },
       {
@@ -112270,6 +112413,51 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup/doc",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "winsup/testsuite/winsup.api/samples"
         ]
       },
       {

@@ -303,6 +303,32 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/fpu-cvt-w-s",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/fpu-cvt-w-s",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/fpu-cvt-w-s"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/pad-request-state-progression",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/pad-request-state-progression",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/pad-request-state-progression"
+        ]
+      },
+      {
         "name": "ackmangogo/OPL-Widescreen-Cheats — branch: main",
         "url": "https://github.com/ackmangogo/OPL-Widescreen-Cheats/tree/main",
         "keywords": [
@@ -8246,6 +8272,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.24.16",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.24.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.24.16"
+        ]
+      },
+      {
         "name": "purabshah8/Lombyte — branch: codex/vu1-structure-20261026",
         "url": "https://github.com/purabshah8/Lombyte/tree/codex/vu1-structure-20261026",
         "keywords": [
@@ -8321,6 +8360,58 @@
           "repository",
           "rafalekkB/jak-project",
           "v/jak1-progress-cleanup"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-archive-entry-header",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-archive-entry-header",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-archive-entry-header"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-3",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-3"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-script-map-layout-consolidated",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-script-map-layout-consolidated",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-script-map-layout-consolidated"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/shared-p3-docs",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/shared-p3-docs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/shared-p3-docs"
         ]
       },
       {

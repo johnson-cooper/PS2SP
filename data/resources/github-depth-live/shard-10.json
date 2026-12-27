@@ -8038,6 +8038,45 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.23.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.23.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.23.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.27.8",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.27.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.27.8"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.90.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.90.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.90.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: fix/video-mode-transactions",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/fix/video-mode-transactions",
         "keywords": [
@@ -8191,6 +8230,32 @@
           "repository",
           "rafalekkB/jak-project",
           "w/fcs-debug-vis"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/battle-camera-debug-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/battle-camera-debug-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/battle-camera-debug-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-model-quad-depth",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-model-quad-depth",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-model-quad-depth"
         ]
       },
       {
@@ -112930,6 +112995,96 @@
           "psxdev/newlib",
           "cygwin-3_0-branch",
           "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — libgloss/or1k",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — libgloss/or1k/boards",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — libgloss/m68k",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ezannoni_pie-20040323-branch — include/mpw",
+        "url": "https://github.com/psxdev/newlib/tree/ezannoni_pie-20040323-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ezannoni_pie-20040323-branch",
+          "include/mpw"
         ]
       },
       {

@@ -186,6 +186,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/ipu-stub-title-constants",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/ipu-stub-title-constants",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/ipu-stub-title-constants"
+        ]
+      },
+      {
         "name": "acostadanilo23/xerabora-fix-lang — branch: main",
         "url": "https://github.com/acostadanilo23/xerabora-fix-lang/tree/main",
         "keywords": [
@@ -7674,6 +7687,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.116.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.116.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.116.4"
+        ]
+      },
+      {
         "name": "psxdev/newlib — branch: unlabeled-1.13.2",
         "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.13.2",
         "keywords": [
@@ -7697,6 +7723,45 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.20.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.235.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.235.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.235.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.65.12",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.65.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.65.12"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: vendor",
+        "url": "https://github.com/psxdev/newlib/tree/vendor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "vendor"
         ]
       },
       {
@@ -7827,6 +7892,97 @@
           "repository",
           "Raikaru/mwccps2-debugger",
           "main"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-slot-named-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-slot-named-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-slot-named-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-abi-proof-4",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-abi-proof-4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-abi-proof-4"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-diagnostic-repro-gdata",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-diagnostic-repro-gdata",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-diagnostic-repro-gdata"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-fishing-diagnostic-control",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-fishing-diagnostic-control",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-fishing-diagnostic-control"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-parity-review",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-parity-review",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-parity-review"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-primitive-storage-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-primitive-storage-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-primitive-storage-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-3",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-3"
         ]
       },
       {
@@ -111323,6 +111479,36 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — winsup/doc",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ezannoni_pie-20030916-branch — include/mpw",
+        "url": "https://github.com/psxdev/newlib/tree/ezannoni_pie-20030916-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ezannoni_pie-20030916-branch",
+          "include/mpw"
         ]
       },
       {

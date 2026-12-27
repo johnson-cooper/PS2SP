@@ -251,6 +251,32 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/iop-memory-allocate-overflow",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/iop-memory-allocate-overflow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/iop-memory-allocate-overflow"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/vif1-dma-to-memory",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/vif1-dma-to-memory",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/vif1-dma-to-memory"
+        ]
+      },
+      {
         "name": "achristensen4/PS2Ident — branch: master",
         "url": "https://github.com/achristensen4/PS2Ident/tree/master",
         "keywords": [
@@ -7739,6 +7765,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.153.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.153.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.153.2"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: feature/save-formats-ps1",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feature/save-formats-ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "feature/save-formats-ps1"
+        ]
+      },
+      {
         "name": "purabshah8/Lombyte — branch: codex/audio-voice-pilot-20261020",
         "url": "https://github.com/purabshah8/Lombyte/tree/codex/audio-voice-pilot-20261020",
         "keywords": [
@@ -7827,6 +7879,136 @@
           "repository",
           "rafalekkB/jak-project",
           "v/testing-steamdeck-regression"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-battle-unit-moving-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-battle-unit-moving-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-battle-unit-moving-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-cdvd-handle-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-cdvd-handle-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-cdvd-handle-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-combine-camp-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-combine-camp-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-combine-camp-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-7",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-7",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-7"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-fishing-diagnostic-29fa",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-fishing-diagnostic-29fa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-fishing-diagnostic-29fa"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-resource-manager-owner-contract",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-resource-manager-owner-contract",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-resource-manager-owner-contract"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-review-integration",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-review-integration",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-review-integration"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-distortion-depth",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-distortion-depth",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-distortion-depth"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-primitive-slots",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-primitive-slots",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-primitive-slots"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-camp-party-panel-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-camp-party-panel-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-camp-party-panel-layout"
         ]
       },
       {
@@ -110250,6 +110432,36 @@
           "psxdev/newlib",
           "cygwin-1-3-6-6",
           "winsup/w32api"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@drow-cplus-branch — include/mpw",
+        "url": "https://github.com/psxdev/newlib/tree/drow-cplus-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "drow-cplus-branch",
+          "include/mpw"
         ]
       },
       {

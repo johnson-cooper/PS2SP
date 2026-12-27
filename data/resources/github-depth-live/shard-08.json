@@ -4,6 +4,32 @@
     "description": "Continuously refreshed branch index across every published GitHub PS2 project, including forks and forks-of-forks.",
     "links": [
       {
+        "name": "0xjjjjjj/PS2Recomp — branch: halogen-heap-fix-2026-07-24",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/halogen-heap-fix-2026-07-24",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "halogen-heap-fix-2026-07-24"
+        ]
+      },
+      {
+        "name": "0xjjjjjj/PS2Recomp — branch: halogen-upstream-2026-12",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/halogen-upstream-2026-12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "halogen-upstream-2026-12"
+        ]
+      },
+      {
         "name": "1nick9/ps2-modchip-files — branch: main",
         "url": "https://github.com/1nick9/ps2-modchip-files/tree/main",
         "keywords": [
@@ -261,6 +287,32 @@
           "repository",
           "aaei924/pcsx2",
           "flathub-manualdispatch"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: fix/kernel-records-out-of-title-ram",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/kernel-records-out-of-title-ram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/kernel-records-out-of-title-ram"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: perf/vif1-stall-resume-in-place",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/perf/vif1-stall-resume-in-place",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "perf/vif1-stall-resume-in-place"
         ]
       },
       {
@@ -8285,6 +8337,45 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1019.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1019.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1019.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.1042.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1042.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1042.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.45.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.45.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.45.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: release/0.4.0-bundle",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/release/0.4.0-bundle",
         "keywords": [
@@ -8386,6 +8477,110 @@
           "repository",
           "rafalekkB/jak-project",
           "v/offline-test-fix"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/cmm-script-position",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/cmm-script-position",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/cmm-script-position"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-loader-window-offset",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-loader-window-offset",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-loader-window-offset"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-scene-verified-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-scene-verified-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-scene-verified-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-animation-event-record-layouts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-animation-event-record-layouts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-animation-event-record-layouts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-control-environment-result",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-control-environment-result",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-control-environment-result"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-14",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-14",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-14"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-axis-state",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-axis-state",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-axis-state"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-shadow-matrix-api",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-shadow-matrix-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-shadow-matrix-api"
         ]
       },
       {
@@ -112039,6 +112234,21 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — winsup/testsuite",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "winsup/testsuite"
         ]
       },
       {

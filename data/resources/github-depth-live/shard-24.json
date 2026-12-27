@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "0xjjjjjj/PS2Recomp — branch: codex/audio-wip",
+        "url": "https://github.com/0xjjjjjj/PS2Recomp/tree/codex/audio-wip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "0xjjjjjj/PS2Recomp",
+          "codex/audio-wip"
+        ]
+      },
+      {
         "name": "0xksny/ps2 — branch: feat-wire-up-software-renderer-threads-core-option",
         "url": "https://github.com/0xksny/ps2/tree/feat-wire-up-software-renderer-threads-core-option",
         "keywords": [
@@ -222,6 +235,19 @@
           "repository",
           "abdo4154016-sketch/Open-PS2-Loader",
           "v1.1.z"
+        ]
+      },
+      {
+        "name": "abilliontokens/PS2Recomp — branch: feature/iop-emulator",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/feature/iop-emulator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "feature/iop-emulator"
         ]
       },
       {
@@ -7765,6 +7791,58 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.23.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.23.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.23.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.48.16",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.48.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.48.16"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.52.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.52.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.52.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.81.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.81.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.81.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: release/0.5.0-kakehashi",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/release/0.5.0-kakehashi",
         "keywords": [
@@ -7905,6 +7983,45 @@
           "repository",
           "rafalekkB/jak-project",
           "v/arm-instructions"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-loader-payload-copy",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-loader-payload-copy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-loader-payload-copy"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-camp-render-boundaries",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-camp-render-boundaries",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-camp-render-boundaries"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-clump-optimizer-prototype",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-clump-optimizer-prototype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-clump-optimizer-prototype"
         ]
       },
       {
@@ -112269,6 +112386,36 @@
           "psxdev/newlib",
           "cygwin_daemon",
           "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-acl — winsup",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-acl/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-acl",
+          "winsup"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — winsup/cygwin/tzcode",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/winsup/cygwin/tzcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "winsup/cygwin/tzcode"
         ]
       },
       {

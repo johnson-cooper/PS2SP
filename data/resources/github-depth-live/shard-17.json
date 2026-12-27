@@ -8090,6 +8090,19 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.75.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.75.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.75.4"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-dev",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-dev",
         "keywords": [
@@ -8100,6 +8113,19 @@
           "repository",
           "PunishedSnake/ps2-magicgate-inspector",
           "feat/0.4.0-dev"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: feature/raw-save-tools",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feature/raw-save-tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "feature/raw-save-tools"
         ]
       },
       {
@@ -8191,6 +8217,45 @@
           "repository",
           "R41nb0wPASTA/VCS_LR5",
           "rocket_league"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-event-persona-dispatch-cue-font",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-event-persona-dispatch-cue-font",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-event-persona-dispatch-cue-font"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/type4-event-record-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/type4-event-record-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/type4-event-record-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-field-quad-corner-layout",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-field-quad-corner-layout",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-field-quad-corner-layout"
         ]
       },
       {
@@ -111873,6 +111938,36 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "winsup/doc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — newlib",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "newlib"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — libgloss/or1k",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "libgloss/or1k"
         ]
       },
       {

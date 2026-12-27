@@ -225,6 +225,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/fpu-ordering",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/fpu-ordering",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/fpu-ordering"
+        ]
+      },
+      {
         "name": "afedchin/libsmb2 — branch: rename-fix",
         "url": "https://github.com/afedchin/libsmb2/tree/rename-fix",
         "keywords": [
@@ -7973,6 +7986,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1010.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1010.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1010.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.39.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.39.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.39.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-dev4-save-transfer-picker3",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-dev4-save-transfer-picker3",
         "keywords": [
@@ -7983,6 +8022,19 @@
           "repository",
           "PunishedSnake/ps2-magicgate-inspector",
           "feat/0.4.0-dev4-save-transfer-picker3"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: release/0.4.2-rc1",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/release/0.4.2-rc1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "release/0.4.2-rc1"
         ]
       },
       {
@@ -8035,6 +8087,136 @@
           "repository",
           "R41nb0wPASTA/VCS_LR5",
           "feature/font-support"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-type5-cue-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-type5-cue-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-type5-cue-fields"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/menu-graph-smooth-target-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/menu-graph-smooth-target-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/menu-graph-smooth-target-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-8",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-8"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-link-floor-diagnostics",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-link-floor-diagnostics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-link-floor-diagnostics"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-linked-address-audit",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-linked-address-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-linked-address-audit"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-line-state",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-line-state",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-line-state"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-slot-census",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-slot-census",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-slot-census"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-review",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-review",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-review"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/persona-close-named-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/persona-close-named-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/persona-close-named-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-effect-projection",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-effect-projection",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-effect-projection"
         ]
       },
       {
@@ -110367,6 +110549,66 @@
           "repository internals",
           "psxdev/newlib",
           "cr-0x5f1",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — newlib/libc/xdr",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/cygserver",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/mingw/samples",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — winsup/doc",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
           "winsup/doc"
         ]
       },

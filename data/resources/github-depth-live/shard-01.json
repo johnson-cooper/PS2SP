@@ -7609,6 +7609,19 @@
         ]
       },
       {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: cleanup/0.4.2-foundation",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/cleanup/0.4.2-foundation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "cleanup/0.4.2-foundation"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: perf/p0-image-fs-fat-cache",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/perf/p0-image-fs-fat-cache",
         "keywords": [
@@ -7658,6 +7671,45 @@
           "repository",
           "rafalekkB/jak-project",
           "v/fix-portable"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-board-formation-owner-contracts",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-board-formation-owner-contracts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-board-formation-owner-contracts"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-contract-consolidated-9",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-contract-consolidated-9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-contract-consolidated-9"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-battle-message-window-types",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-battle-message-window-types",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-battle-message-window-types"
         ]
       },
       {
@@ -111289,6 +111341,66 @@
           "psxdev/newlib",
           "cygwin-2.0",
           "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/mingw/mingwex/gdtoa",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/mingw/mingwex/gdtoa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw/mingwex/gdtoa"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-premerge-branch — newlib/libm/mathfp",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-premerge-branch/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.0.0 — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.0.0/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.0.0",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — newlib",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
+          "newlib"
         ]
       },
       {

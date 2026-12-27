@@ -251,6 +251,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/gs-set-def-dbuff-libgraph",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/gs-set-def-dbuff-libgraph",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/gs-set-def-dbuff-libgraph"
+        ]
+      },
+      {
         "name": "afedchin/libsmb2 — branch: ntlmssp_signing",
         "url": "https://github.com/afedchin/libsmb2/tree/ntlmssp_signing",
         "keywords": [
@@ -7713,6 +7726,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1527.4",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1527.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1527.4"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.1806.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1806.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1806.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: main",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/main",
         "keywords": [
@@ -7749,6 +7788,71 @@
           "repository",
           "rafalekkB/jak-project",
           "v/macos-apple-silicon"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/battle-anchor-dead-store",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/battle-anchor-dead-store",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/battle-anchor-dead-store"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-5",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-5"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-target-contracts-2-repaired",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-target-contracts-2-repaired",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-target-contracts-2-repaired"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-polyline-slot",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-polyline-slot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-polyline-slot"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/persona-slide-out-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/persona-slide-out-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/persona-slide-out-fields"
         ]
       },
       {
