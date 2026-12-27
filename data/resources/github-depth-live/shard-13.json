@@ -2279,6 +2279,19 @@
         ]
       },
       {
+        "name": "Dheerajchalasani0051/PS2Recomp — branch: feature/iop-emulator",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator"
+        ]
+      },
+      {
         "name": "diibrox79-sudo/Open-PS2-Loader — branch: gh-pages",
         "url": "https://github.com/diibrox79-sudo/Open-PS2-Loader/tree/gh-pages",
         "keywords": [
@@ -20659,6 +20672,21 @@
         ]
       },
       {
+        "name": "anxiousintrovert/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "ap-automator/Simple-Media-System@master — iop/USBD",
         "url": "https://github.com/ap-automator/Simple-Media-System/tree/master/iop/USBD",
         "keywords": [
@@ -23065,6 +23093,66 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@feat/iop-audio-pad-and-logger — ps2xRuntime",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/feat/iop-audio-pad-and-logger/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "feat/iop-audio-pad-and-logger",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@gaunt-sandbox — ps2xRuntime",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/gaunt-sandbox/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "gaunt-sandbox",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@quiz-sandbox — ps2xRuntime",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/quiz-sandbox/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "quiz-sandbox",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@s2000-sandbox — ps2xTest",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/s2000-sandbox/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "s2000-sandbox",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "asmblur/ps2-packer@fixed-crt0 — stub",
         "url": "https://github.com/asmblur/ps2-packer/tree/fixed-crt0/stub",
         "keywords": [
@@ -23829,6 +23917,21 @@
           "Atreus171/Open-PS2-Loader",
           "master",
           "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "Auglyn/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/Auglyn/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Auglyn/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
         ]
       },
       {
@@ -24924,6 +25027,66 @@
           "BenV/tyra",
           "remove-image-size-restrictions",
           "docs/install"
+        ]
+      },
+      {
+        "name": "bhza/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/bhza/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bhza/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@feature/iop-emulator — ps2xIOP/src/modules",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@feature/performance-patch-1 — ps2xIOP",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@feature/performance-patch-1 — ps2xStudio",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/feature/performance-patch-1/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xStudio"
         ]
       },
       {
@@ -27283,6 +27446,36 @@
           "bralynnb/pcsx2",
           "master",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "brickhousestudios/PS2Recomp@feature/performance-patch-1 — ps2xTest",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/performance-patch-1/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "brickhousestudios/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_cache",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_cache"
         ]
       },
       {
@@ -33321,6 +33514,21 @@
         ]
       },
       {
+        "name": "cualquiercosa327/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/cualquiercosa327/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "CutieKoboldSkylarie/jak-project@bot/update-controller-db — test",
         "url": "https://github.com/CutieKoboldSkylarie/jak-project/tree/bot/update-controller-db/test",
         "keywords": [
@@ -37236,6 +37444,36 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "DaniSBR1/PS2Recomp@godofwar2-ioman — ps2xRuntime/vita/module",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2-ioman/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2-ioman",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "danm-gh/snuri00-ps2-web-recomp@main — runtime/src/iop",
         "url": "https://github.com/danm-gh/snuri00-ps2-web-recomp/tree/main/runtime/src/iop",
         "keywords": [
@@ -39669,6 +39907,21 @@
           "dfmuniz74/uLaunchELF",
           "master",
           "ps2host"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
         ]
       },
       {
@@ -45974,6 +46227,36 @@
           "duggan/ps2sdk",
           "revert-790-upgrade_lwip",
           "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/gameplay-runtime-metrics — ps2xAnalyzer",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/gameplay-runtime-metrics/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/gameplay-runtime-metrics",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {

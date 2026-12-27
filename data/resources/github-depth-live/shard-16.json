@@ -19906,6 +19906,51 @@
         ]
       },
       {
+        "name": "anxiousintrovert/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/PS2Recomp@pr/vu1-interpreter-performance — ps2xIOP",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/pr/vu1-interpreter-performance/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "pr/vu1-interpreter-performance",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "anxiousintrovert/PS2Recomp@pr/vu1-interpreter-performance — ps2xRuntime",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/pr/vu1-interpreter-performance/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "pr/vu1-interpreter-performance",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "Anywhere-Music-Player/libsmb2@master — examples",
         "url": "https://github.com/Anywhere-Music-Player/libsmb2/tree/master/examples",
         "keywords": [
@@ -21976,6 +22021,36 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@endonesia-sandbox — ps2xRecomp",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/endonesia-sandbox/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "endonesia-sandbox",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@feat/iop-audio-pad-and-logger-test — ps2xTest",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/feat/iop-audio-pad-and-logger-test/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "feat/iop-audio-pad-and-logger-test",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "asrafaha1-spec/ARMSX2ios@master — platforms/android/app/src/main/cpp",
         "url": "https://github.com/asrafaha1-spec/ARMSX2ios/tree/master/platforms/android/app/src/main/cpp",
         "keywords": [
@@ -22438,6 +22513,21 @@
           "Audirvana/libsmb2",
           "master",
           "libdcerpc/dcerpcd/example"
+        ]
+      },
+      {
+        "name": "Auglyn/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/Auglyn/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Auglyn/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -23415,6 +23505,21 @@
           "Bernard2806/Simple-Media-System",
           "imgbot",
           "patches"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@feature/iop-emulator — ps2xRecomp",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/feature/iop-emulator/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRecomp"
         ]
       },
       {
@@ -26130,6 +26235,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "iop_modules/freeram"
+        ]
+      },
+      {
+        "name": "brickhousestudios/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {
@@ -36287,6 +36407,36 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "DaniSBR1/PS2Recomp@godofwar — ps2xAnalyzer",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "godofwar",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "DarkHexSage/PS2-Launcher-Fixes@main — labs/opltestiso",
         "url": "https://github.com/DarkHexSage/PS2-Launcher-Fixes/tree/main/labs/opltestiso",
         "keywords": [
@@ -42991,6 +43141,21 @@
         ]
       },
       {
+        "name": "DohmBoy64Bit/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/DohmBoy64Bit/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DohmBoy64Bit/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "dokishep/wOPL@badges — labs/opltestiso/ee",
         "url": "https://github.com/dokishep/wOPL/tree/badges/labs/opltestiso/ee",
         "keywords": [
@@ -44280,6 +44445,51 @@
           "duggan/ps2sdk",
           "revert-790-upgrade_lwip",
           "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/duel-route-checkpoint-20261027 — android",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/duel-route-checkpoint-20261027/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/duel-route-checkpoint-20261027",
+          "android"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/duel-route-checkpoint-20261027 — ps2xRecomp/tools",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/duel-route-checkpoint-20261027/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/duel-route-checkpoint-20261027",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/memory-card-create-only — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/memory-card-create-only/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/memory-card-create-only",
+          "ps2xIOP/include/ps2x/iop"
         ]
       },
       {

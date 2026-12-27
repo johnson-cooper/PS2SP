@@ -2162,6 +2162,19 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp — branch: perf/fps-overlay",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/perf/fps-overlay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DaniSBR1/PS2Recomp",
+          "perf/fps-overlay"
+        ]
+      },
+      {
         "name": "daodaoliang/libsmb2 — branch: chaining",
         "url": "https://github.com/daodaoliang/libsmb2/tree/chaining",
         "keywords": [
@@ -22292,6 +22305,51 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@fix/mult-and-multu-operations — ps2xRecomp",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/fix/mult-and-multu-operations/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "fix/mult-and-multu-operations",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@quiz-sandbox-clean-gs — ps2xRuntime_creator",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/quiz-sandbox-clean-gs/ps2xRuntime_creator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "quiz-sandbox-clean-gs",
+          "ps2xRuntime_creator"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@sandbox — ps2xRecomp",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/sandbox/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "sandbox",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "asommer70/pfsshell@master — iomanX",
         "url": "https://github.com/asommer70/pfsshell/tree/master/iomanX",
         "keywords": [
@@ -35001,6 +35059,21 @@
         ]
       },
       {
+        "name": "daniele-pecora/PS2Recomp@main — android/app",
+        "url": "https://github.com/daniele-pecora/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daniele-pecora/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "danielnuld/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — labs/opltestiso/iop/freeram",
         "url": "https://github.com/danielnuld/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -37341,6 +37414,21 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp@godofwar2-ioman — ps2xStudio",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2-ioman/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2-ioman",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "DarkHexSage/PS2-Launcher-Fixes@main — labs/genvmclab",
         "url": "https://github.com/DarkHexSage/PS2-Launcher-Fixes/tree/main/labs/genvmclab",
         "keywords": [
@@ -39532,6 +39620,81 @@
           "dfmuniz74/uLaunchELF",
           "master",
           "patches/ps2sdk/iop"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/iop-emulator — android",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator",
+          "android"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/iop-emulator — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_parallel",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_parallel",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_parallel"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {
@@ -45456,6 +45619,51 @@
           "duggan/ps2sdk",
           "mx4sio-write-restore",
           "iop/dev9/aifdev9"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/gameplay-runtime-metrics — ps2xRuntime",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/gameplay-runtime-metrics/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/gameplay-runtime-metrics",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/padman-live-input — ps2xIOP",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/padman-live-input/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/padman-live-input",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/padman-live-input — ps2xRecomp",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/padman-live-input/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/padman-live-input",
+          "ps2xRecomp"
         ]
       },
       {

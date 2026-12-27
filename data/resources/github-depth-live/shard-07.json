@@ -19880,6 +19880,21 @@
         ]
       },
       {
+        "name": "anxiousintrovert/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "AppCakeLtd/Open-PS2-Loader@gameid-with-gem — modules/ds34bt/ee",
         "url": "https://github.com/AppCakeLtd/Open-PS2-Loader/tree/gameid-with-gem/modules/ds34bt/ee",
         "keywords": [
@@ -22035,6 +22050,21 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@lemans-sandbox-clean-gs — ps2xRecomp/tools",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/lemans-sandbox-clean-gs/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "lemans-sandbox-clean-gs",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "asmblur/ps2cdvd@main — cdvddrvr",
         "url": "https://github.com/asmblur/ps2cdvd/tree/main/cdvddrvr",
         "keywords": [
@@ -22632,6 +22662,21 @@
           "Audirvana/libsmb2",
           "master",
           "libdcerpc"
+        ]
+      },
+      {
+        "name": "Auglyn/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/Auglyn/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Auglyn/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -23819,6 +23864,21 @@
           "Bernard2806/Simple-Media-System",
           "imgbot",
           "iop/SMSUMS"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_cache",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_cache"
         ]
       },
       {
@@ -26659,6 +26719,21 @@
         ]
       },
       {
+        "name": "brickhousestudios/PS2Recomp@feature/iop-emulator — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "bringlive/pcsx2@master — 3rdparty/xz",
         "url": "https://github.com/bringlive/pcsx2/tree/master/3rdparty/xz",
         "keywords": [
@@ -27466,6 +27541,21 @@
           "byteshiftlabs/pcsx2",
           "rc_0.9.6",
           "fps2bios/kernel/iopload/sio2man"
+        ]
+      },
+      {
+        "name": "Caibird2060/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/Caibird2060/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Caibird2060/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -34775,6 +34865,21 @@
         ]
       },
       {
+        "name": "daniele-pecora/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/daniele-pecora/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "daniele-pecora/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "danielgomesvieira2000/ps2-port-engine@outbreak-0.5.3 — templates/game",
         "url": "https://github.com/danielgomesvieira2000/ps2-port-engine/tree/outbreak-0.5.3/templates/game",
         "keywords": [
@@ -36977,6 +37082,21 @@
           "danielt3/binutils-gdb",
           "users/ppalka/readline-6.3-update",
           "zlib/contrib/infback9"
+        ]
+      },
+      {
+        "name": "DaniSBR1/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -39276,6 +39396,21 @@
           "dfmuniz74/uLaunchELF",
           "gcc5",
           "oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/iop-emulator — ps2xRuntime",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime"
         ]
       },
       {
@@ -44932,6 +45067,21 @@
           "duggan/ps2sdk",
           "revert-790-upgrade_lwip",
           "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/padman-live-input — android/app",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/padman-live-input/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/padman-live-input",
+          "android/app"
         ]
       },
       {

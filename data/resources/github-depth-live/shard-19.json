@@ -1772,6 +1772,19 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp — branch: godofwar2-ioman",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2-ioman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2-ioman"
+        ]
+      },
+      {
         "name": "darkozma/opl-Title.cfg-maker — branch: 1.0.0-C++]",
         "url": "https://github.com/darkozma/opl-Title.cfg-maker/tree/1.0.0-C%2B%2B%5D",
         "keywords": [
@@ -2132,6 +2145,19 @@
           "branch",
           "repository",
           "dexlex3/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp — branch: main",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dheerajchalasani0051/PS2Recomp",
           "main"
         ]
       },
@@ -19651,6 +19677,21 @@
         ]
       },
       {
+        "name": "anxiousintrovert/PS2Recomp@pr/vu1-interpreter-performance — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/pr/vu1-interpreter-performance/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "pr/vu1-interpreter-performance",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "apolyaker92/libsmb2@master — examples/picow",
         "url": "https://github.com/apolyaker92/libsmb2/tree/master/examples/picow",
         "keywords": [
@@ -22085,6 +22126,51 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@lemans-sandbox-clean-gs — ps2xRecomp",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/lemans-sandbox-clean-gs/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "lemans-sandbox-clean-gs",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@main — ps2xRecomp/tools",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@s2000-sandbox — ps2xRuntime",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/s2000-sandbox/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "s2000-sandbox",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "asrafaha1-spec/ARMSX2ios@ios16-compat — 3rdparty/zydis",
         "url": "https://github.com/asrafaha1-spec/ARMSX2ios/tree/ios16-compat/3rdparty/zydis",
         "keywords": [
@@ -23702,6 +23788,21 @@
           "Bernard2806/Simple-Media-System",
           "master",
           "iop/USBD"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -26104,6 +26205,21 @@
           "bralynnb/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "brickhousestudios/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
         ]
       },
       {
@@ -32071,6 +32187,21 @@
         ]
       },
       {
+        "name": "cualquiercosa327/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/cualquiercosa327/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "cualquiercosa327/sfiii-decomp@main — src/anniversary/port",
         "url": "https://github.com/cualquiercosa327/sfiii-decomp/tree/main/src/anniversary/port",
         "keywords": [
@@ -36470,6 +36601,21 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp@godofwar2 — ps2xIOP/src/modules",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "DataKnifeAI/pcsx2@1.6.x — 3rdparty/pthreads4w/tests",
         "url": "https://github.com/DataKnifeAI/pcsx2/tree/1.6.x/3rdparty/pthreads4w/tests",
         "keywords": [
@@ -38659,6 +38805,21 @@
           "dfmuniz74/uLaunchELF",
           "master",
           "oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/iop-emulator — ps2xRuntime/vita/module",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/vita/module"
         ]
       },
       {
@@ -43275,6 +43436,36 @@
         ]
       },
       {
+        "name": "DohmBoy64Bit/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/DohmBoy64Bit/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DohmBoy64Bit/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "DohmBoy64Bit/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/DohmBoy64Bit/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DohmBoy64Bit/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "dokishep/wOPL@badges — modules/ds34bt/ee",
         "url": "https://github.com/dokishep/wOPL/tree/badges/modules/ds34bt/ee",
         "keywords": [
@@ -44502,6 +44693,36 @@
           "duggan/ps2sdk",
           "mx4sio-upstream",
           "iop/hdd/apa-osd"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/gameplay-runtime-metrics — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/gameplay-runtime-metrics/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/gameplay-runtime-metrics",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/padman-live-input — android",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/padman-live-input/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/padman-live-input",
+          "android"
         ]
       },
       {
