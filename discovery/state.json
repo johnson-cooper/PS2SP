@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T00:05:40.260Z"
+        "lastScannedAt": "2026-12-27T06:36:28.118Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T00:05:40.260Z",
-    "finishedAt": "2026-12-27T00:07:37.376Z",
+    "startedAt": "2026-12-27T06:36:28.118Z",
+    "finishedAt": "2026-12-27T06:38:13.322Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 8,
+    "published": 9,
     "queued": 1,
-    "ignored": 135,
+    "ignored": 139,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9384,7 +9384,16 @@
       "polarrrris/relcs",
       "masoodskio/riptopl",
       "psangali/slycooperdefinitive",
-      "hypnomalice/vitags"
+      "hypnomalice/vitags",
+      "hypnomalice/drakengard-vita",
+      "lemiur/ghost-master-usa-decomp",
+      "shadwolf-labs/gundam-gihren-warforzeon-guide-ps2-en",
+      "dafex301/hctp-ps2recomp",
+      "cosmicscale/hdd-osd-icon-generator",
+      "rrmmllnn/malisx2",
+      "eventanilha82/ps2-reloaded",
+      "mewheninamemyself/ratchetandclank-quest-vr",
+      "lemiur/xmen-next-dimension-europe-decomp"
     ]
   }
 }
