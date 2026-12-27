@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T06:36:28.118Z"
+        "lastScannedAt": "2026-12-27T14:00:09.342Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T06:36:28.118Z",
-    "finishedAt": "2026-12-27T06:38:13.322Z",
+    "startedAt": "2026-12-27T14:00:09.342Z",
+    "finishedAt": "2026-12-27T14:02:06.564Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 1,
-    "ignored": 139,
+    "published": 15,
+    "queued": 2,
+    "ignored": 119,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9393,7 +9393,28 @@
       "rrmmllnn/malisx2",
       "eventanilha82/ps2-reloaded",
       "mewheninamemyself/ratchetandclank-quest-vr",
-      "lemiur/xmen-next-dimension-europe-decomp"
+      "lemiur/xmen-next-dimension-europe-decomp",
+      "decompteam/decompdecomp",
+      "mogami19984-beep/densha-de-go-ps2-patches",
+      "d4rksp4rt4n/mushi113",
+      "icarocarvalho15/ps2-aio-tools",
+      "benstracner/ps2-engine",
+      "fatbalddad/ps2sp",
+      "akivonakira/romp",
+      "virtualonno/turismo3",
+      "joyrider3774/worm_embedded",
+      "vswanagan/xenosaga-trilogy-port",
+      "mikeftv/decompdecomp",
+      "antv311/decompdecomp",
+      "igiteam/decompdecomp",
+      "aybe/decompdecomp",
+      "dimasik1502/decompdecomp",
+      "tolihub/decompdecomp",
+      "lemiur/decompdecomp",
+      "tonosamart/decompdecomp",
+      "retrogamedeveloper/decompdecomp",
+      "nawnie/decompdecomp_sw2",
+      "abilliontokens/decompdecomp"
     ]
   }
 }
