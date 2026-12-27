@@ -6920,6 +6920,19 @@
         ]
       },
       {
+        "name": "Paddychief92/PS2Recomp — branch: main",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Paddychief92/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "Panos-Jr/FreeDVDBoot — branch: master",
         "url": "https://github.com/Panos-Jr/FreeDVDBoot/tree/master",
         "keywords": [
@@ -83578,6 +83591,36 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — android",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [
@@ -85653,6 +85696,36 @@
           "Maxbreaker7/Open-PS2-Loader",
           "master",
           "modules/iopcore/cdvdfsv"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@archive/final-runtime-20261124 — ps2xIOP/src/modules",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/archive/final-runtime-20261124/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "archive/final-runtime-20261124",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@main — ps2xIOP/src/modules",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -88375,6 +88448,21 @@
         ]
       },
       {
+        "name": "moriHex/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/moriHex/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "moriHex/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "moth1995/AthenaEnv@codex/generate-complete-markdown-documentation-set — iop_modules/ds34bt/iop",
         "url": "https://github.com/moth1995/AthenaEnv/tree/codex/generate-complete-markdown-documentation-set/iop_modules/ds34bt/iop",
         "keywords": [
@@ -88612,6 +88700,36 @@
           "Mrlinkwii/pcsx2",
           "teeessst",
           "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {
@@ -105414,6 +105532,66 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@feature/local-files-ignore — android/app",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/feature/local-files-ignore/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "feature/local-files-ignore",
+          "android/app"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/cd-completion-callback — ps2xIOP/src/modules",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-completion-callback/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-completion-callback",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/cd-runtime-callback-and-image — ps2xIOP/src/modules",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-runtime-callback-and-image/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-runtime-callback-and-image",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — android/app",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — common",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/common",
         "keywords": [
@@ -106058,6 +106236,21 @@
           "pipe93h/wLaunchELF_ISR",
           "patch-1",
           "oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
         ]
       },
       {

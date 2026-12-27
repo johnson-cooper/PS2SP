@@ -83275,6 +83275,21 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "MarcPique/PCSX2-with-Neural-Rendering@master — pcsx2/GS",
         "url": "https://github.com/MarcPique/PCSX2-with-Neural-Rendering/tree/master/pcsx2/GS",
         "keywords": [
@@ -85385,6 +85400,126 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@archive/final-runtime-20261124 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/archive/final-runtime-20261124/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "archive/final-runtime-20261124",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xAnalyzer",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xRecomp/tools",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xRuntime",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xAnalyzer",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xRecomp/tools",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xRuntime",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "MaxPepsi375/Open-PS2-Loader@master — labs/opltestiso/iop",
         "url": "https://github.com/MaxPepsi375/Open-PS2-Loader/tree/master/labs/opltestiso/iop",
         "keywords": [
@@ -86876,6 +87011,51 @@
         ]
       },
       {
+        "name": "Mimi8298/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/Mimi8298/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mimi8298/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "Mimi8298/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/Mimi8298/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mimi8298/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Mimi8298/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/Mimi8298/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mimi8298/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "mingcc5240/pcsx2@master — 3rdparty/d3d12memalloc",
         "url": "https://github.com/mingcc5240/pcsx2/tree/master/3rdparty/d3d12memalloc",
         "keywords": [
@@ -88225,6 +88405,51 @@
           "moth1995/AthenaEnv",
           "main",
           "native_module_template"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {
@@ -98573,6 +98798,21 @@
         ]
       },
       {
+        "name": "nifhanif/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/nifhanif/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nifhanif/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "nikoparia/pcsx2@master — 3rdparty/glad",
         "url": "https://github.com/nikoparia/pcsx2/tree/master/3rdparty/glad",
         "keywords": [
@@ -106132,6 +106372,66 @@
           "phikill/ps2gl",
           "master",
           "examples/tricked_out"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@develop-2 — ps2xTest",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-2/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-2",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/cd-completion-callback — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-completion-callback/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-completion-callback",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/cd-runtime-callback-and-image — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-runtime-callback-and-image/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-runtime-callback-and-image",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
         ]
       },
       {

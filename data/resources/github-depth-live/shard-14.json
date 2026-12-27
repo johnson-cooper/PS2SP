@@ -7167,6 +7167,19 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp — branch: fix/ee-timer-interrupts",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts"
+        ]
+      },
+      {
         "name": "Phoenixx1202/gsKit — branch: master",
         "url": "https://github.com/Phoenixx1202/gsKit/tree/master",
         "keywords": [
@@ -86855,6 +86868,21 @@
         ]
       },
       {
+        "name": "MichelHoffmann/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/MichelHoffmann/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MichelHoffmann/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "MicroChipTecnology/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
         "url": "https://github.com/MicroChipTecnology/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -102109,6 +102137,36 @@
         ]
       },
       {
+        "name": "Paddychief92/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Paddychief92/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Paddychief92/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Paddychief92/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "Pandinhafofo/Open-PS2-Loader@master — ee_core",
         "url": "https://github.com/Pandinhafofo/Open-PS2-Loader/tree/master/ee_core",
         "keywords": [
@@ -104828,6 +104886,96 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@feature/local-files-ignore — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/feature/local-files-ignore/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "feature/local-files-ignore",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@feature/local-files-ignore — ps2xRuntime/vita/module",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/feature/local-files-ignore/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "feature/local-files-ignore",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xAnalyzer",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xRecomp/tools",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — pcsx2-gsrunner",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/pcsx2-gsrunner",
         "keywords": [
@@ -105335,6 +105483,21 @@
           "pipe93h/wLaunchELF_ISR",
           "patch-1",
           "ds34bt/ee"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/iop-emulator — ps2xIOP/src/modules",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -113612,6 +113775,21 @@
           "RazviAlex/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__esp_modem/examples/linux_modem/main"
+        ]
+      },
+      {
+        "name": "Red-tv141/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/Red-tv141/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Red-tv141/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {

@@ -89814,6 +89814,51 @@
         ]
       },
       {
+        "name": "mrOt4/PS2Recomp@main — android",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — android/app",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "mrpippy/jak-project@arm_mac — goal_src/jak1/engine/game",
         "url": "https://github.com/mrpippy/jak-project/tree/arm_mac/goal_src/jak1/engine/game",
         "keywords": [
@@ -91341,6 +91386,21 @@
           "nakijun/AthenaEnv",
           "main",
           "ee_modules/ode/OPCODE/Ice"
+        ]
+      },
+      {
+        "name": "nands93/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/nands93/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nands93/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -106826,6 +106886,66 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop — ps2xAnalyzer",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@develop-20260812 — ps2xTest",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-20260812/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-20260812",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xStudio",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/guest-heap-limit — ps2xAnalyzer",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/guest-heap-limit/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/guest-heap-limit",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — 3rdparty/cubeb",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/3rdparty/cubeb",
         "keywords": [
@@ -107543,6 +107663,21 @@
           "Plarpoon/ps2sdk",
           "master",
           "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "PlasteredCrab/PS2Recomp_Additions@main — ps2xTest",
+        "url": "https://github.com/PlasteredCrab/PS2Recomp_Additions/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PlasteredCrab/PS2Recomp_Additions",
+          "main",
+          "ps2xTest"
         ]
       },
       {
@@ -116197,6 +116332,21 @@
           "rdmrocha/TonyHawksProStrcpy",
           "main",
           "Playstation 2/Tony Hawk's Pro Skater 4"
+        ]
+      },
+      {
+        "name": "Red-tv141/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/Red-tv141/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Red-tv141/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
         ]
       },
       {

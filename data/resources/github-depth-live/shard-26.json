@@ -8454,6 +8454,19 @@
         ]
       },
       {
+        "name": "Red-tv141/PS2Recomp — branch: main",
+        "url": "https://github.com/Red-tv141/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Red-tv141/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "redthing1/dds-decomp — branch: ariadne-publication-07-sdf-thread",
         "url": "https://github.com/redthing1/dds-decomp/tree/ariadne-publication-07-sdf-thread",
         "keywords": [
@@ -83499,6 +83512,21 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — tests/ctest/core",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/tests/ctest/core",
         "keywords": [
@@ -88180,6 +88208,21 @@
         ]
       },
       {
+        "name": "moriHex/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/moriHex/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "moriHex/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "moth1995/AthenaEnv@main — ee_modules/ode/ode",
         "url": "https://github.com/moth1995/AthenaEnv/tree/main/ee_modules/ode/ode",
         "keywords": [
@@ -88507,6 +88550,21 @@
           "MrMC/libsmb2",
           "mrmc-1.0.0-4",
           "lib"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {
@@ -105424,6 +105482,51 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — android",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "android"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — android/app",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "android/app"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — pcsx2/ps2/Iop",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/pcsx2/ps2/Iop",
         "keywords": [
@@ -106098,6 +106201,21 @@
           "pipe93h/wLaunchELF_ISR",
           "patch-1",
           "oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_cache",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_cache"
         ]
       },
       {

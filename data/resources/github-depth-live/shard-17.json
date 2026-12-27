@@ -5750,6 +5750,32 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS — branch: archive/final-runtime-20261124",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/archive/final-runtime-20261124",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "maxigasparini/ReInPS",
+          "archive/final-runtime-20261124"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS — branch: main",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "maxigasparini/ReInPS",
+          "main"
+        ]
+      },
+      {
         "name": "maximojosemartinez451-spec/NetherSX2-patch — branch: main",
         "url": "https://github.com/maximojosemartinez451-spec/NetherSX2-patch/tree/main",
         "keywords": [
@@ -7476,6 +7502,45 @@
           "repository",
           "pezzadev/Lombyte",
           "decompilerizer-batch-40"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp — branch: fix/cd-completion-callback",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-completion-callback",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-completion-callback"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp — branch: fix/cd-runtime-callback-and-image",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/cd-runtime-callback-and-image",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "phmdacosta/PS2Recomp",
+          "fix/cd-runtime-callback-and-image"
+        ]
+      },
+      {
+        "name": "PlasteredCrab/PS2Recomp_Additions — branch: feature/ps2entryrunner-multithreading",
+        "url": "https://github.com/PlasteredCrab/PS2Recomp_Additions/tree/feature/ps2entryrunner-multithreading",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PlasteredCrab/PS2Recomp_Additions",
+          "feature/ps2entryrunner-multithreading"
         ]
       },
       {
@@ -87562,6 +87627,21 @@
         ]
       },
       {
+        "name": "Mikeythecooldude/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/Mikeythecooldude/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mikeythecooldude/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "milouk/wLaunchELF_ISR@backup1 — oldlibs/libcdvd",
         "url": "https://github.com/milouk/wLaunchELF_ISR/tree/backup1/oldlibs/libcdvd",
         "keywords": [
@@ -98565,6 +98645,21 @@
         ]
       },
       {
+        "name": "nifhanif/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/nifhanif/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nifhanif/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "NimrodPSI/hdl-dump@0.8.x — svr/ee",
         "url": "https://github.com/NimrodPSI/hdl-dump/tree/0.8.x/svr/ee",
         "keywords": [
@@ -106308,6 +106403,21 @@
           "pipe93h/wLaunchELF_ISR",
           "stable",
           "oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/pips3/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
         ]
       },
       {
@@ -114911,6 +115021,21 @@
           "RazviAlex/okhi",
           "main",
           "firmware/ps2/rp"
+        ]
+      },
+      {
+        "name": "RecompFan/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/RecompFan/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RecompFan/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
         ]
       },
       {

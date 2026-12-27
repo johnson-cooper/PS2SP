@@ -5802,6 +5802,19 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp — branch: main",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "marcoscsouza/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "mariobob/pcsx2 — branch: counter_startregion",
         "url": "https://github.com/mariobob/pcsx2/tree/counter_startregion",
         "keywords": [
@@ -81430,6 +81443,21 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — android/app",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — tests/ctest",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/tests/ctest",
         "keywords": [
@@ -99661,6 +99689,21 @@
         ]
       },
       {
+        "name": "Paddychief92/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Paddychief92/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "Pandinhafofo/Open-PS2-Loader@master — modules/ds34bt",
         "url": "https://github.com/Pandinhafofo/Open-PS2-Loader/tree/master/modules/ds34bt",
         "keywords": [
@@ -102858,6 +102901,81 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop — ps2xRuntime/vita/module",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@develop-20260812 — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-20260812/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-20260812",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@feature/local-files-ignore — android",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/feature/local-files-ignore/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "feature/local-files-ignore",
+          "android"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/guest-heap-limit — ps2xRuntime/vita/module",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/guest-heap-limit/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/guest-heap-limit",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — android",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — 3rdparty/fmt",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/3rdparty/fmt",
         "keywords": [
@@ -103562,6 +103680,21 @@
           "Plarpoon/ps2sdk",
           "master",
           "iop/hdd/apa-iomanx"
+        ]
+      },
+      {
+        "name": "PlasteredCrab/PS2Recomp_Additions@main — ps2xRecomp",
+        "url": "https://github.com/PlasteredCrab/PS2Recomp_Additions/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PlasteredCrab/PS2Recomp_Additions",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -112353,6 +112486,21 @@
           "RAZIELGOD777/pcsx2",
           "pcsx2_0.9.1",
           "Linux"
+        ]
+      },
+      {
+        "name": "Red-tv141/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/Red-tv141/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Red-tv141/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {

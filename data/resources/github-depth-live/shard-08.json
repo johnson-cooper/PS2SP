@@ -85185,6 +85185,36 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "marcosvictor060812-ops/pcsx2@master — common",
         "url": "https://github.com/marcosvictor060812-ops/pcsx2/tree/master/common",
         "keywords": [
@@ -89954,6 +89984,21 @@
         ]
       },
       {
+        "name": "moriHex/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/moriHex/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "moriHex/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "moth1995/AthenaEnv@codex/generate-complete-markdown-documentation-set — ee_modules/ode/OPCODE/Ice",
         "url": "https://github.com/moth1995/AthenaEnv/tree/codex/generate-complete-markdown-documentation-set/ee_modules/ode/OPCODE/Ice",
         "keywords": [
@@ -90208,6 +90253,21 @@
           "MrMC/libsmb2",
           "mrmc-1.0.0-4",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xIOP"
         ]
       },
       {
@@ -99150,6 +99210,21 @@
         ]
       },
       {
+        "name": "nifhanif/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/nifhanif/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nifhanif/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "nikoparia/pcsx2@master — tests/ctest/core",
         "url": "https://github.com/nikoparia/pcsx2/tree/master/tests/ctest/core",
         "keywords": [
@@ -106099,6 +106174,81 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop-20260812 — ps2xAnalyzer",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-20260812/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-20260812",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@feature/local-files-ignore — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/feature/local-files-ignore/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "feature/local-files-ignore",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xRuntime",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [
@@ -106816,6 +106966,21 @@
           "Plarpoon/ChronicleTwo",
           "ci-prebuilt-deps",
           "port/src/tests"
+        ]
+      },
+      {
+        "name": "PlasteredCrab/PS2Recomp_Additions@main — ps2xAnalyzer",
+        "url": "https://github.com/PlasteredCrab/PS2Recomp_Additions/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PlasteredCrab/PS2Recomp_Additions",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {

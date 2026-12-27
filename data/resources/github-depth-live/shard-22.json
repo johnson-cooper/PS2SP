@@ -85966,6 +85966,36 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xIOP/src/modules",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xIOP/src/modules",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "MaxwellBo/PS2IODB@bugfix/mymc++-icon-fixes — website",
         "url": "https://github.com/MaxwellBo/PS2IODB/tree/bugfix/mymc%2B%2B-icon-fixes/website",
         "keywords": [
@@ -88718,6 +88748,21 @@
           "mrcodechef/libsmb2",
           "small",
           "lib"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -106393,6 +106438,51 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop — android",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop",
+          "android"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@develop-20260812 — ps2xIOP",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-20260812/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-20260812",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/guest-heap-limit — android",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/guest-heap-limit/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/guest-heap-limit",
+          "android"
+        ]
+      },
+      {
         "name": "Phoenixx1202/apollo-ps2@main — docs",
         "url": "https://github.com/Phoenixx1202/apollo-ps2/tree/main/docs",
         "keywords": [
@@ -107050,6 +107140,36 @@
           "pipe93h/wLaunchELF_ISR",
           "stable",
           "oldlibs/libcdvd"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/performance-patch-1 — ps2xAnalyzer",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/performance-patch-1/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/performance-patch-1 — ps2xRecomp/tools",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/performance-patch-1/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRecomp/tools"
         ]
       },
       {

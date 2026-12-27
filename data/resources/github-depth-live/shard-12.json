@@ -5971,6 +5971,19 @@
         ]
       },
       {
+        "name": "moriHex/PS2Recomp — branch: main",
+        "url": "https://github.com/moriHex/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "moriHex/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "mtenekeci/libsmb2 — branch: fix-utf8-leading-byte-shift",
         "url": "https://github.com/mtenekeci/libsmb2/tree/fix-utf8-leading-byte-shift",
         "keywords": [
@@ -85362,6 +85375,21 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@feature/vif1-audit — ps2xIOP/src/modules",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vif1-audit/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vif1-audit",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "MaxPepsi375/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
         "url": "https://github.com/MaxPepsi375/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
         "keywords": [
@@ -87939,6 +87967,21 @@
         ]
       },
       {
+        "name": "moriHex/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/moriHex/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "moriHex/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "moth1995/AthenaEnv@main — src/readini/example",
         "url": "https://github.com/moth1995/AthenaEnv/tree/main/src/readini/example",
         "keywords": [
@@ -88161,6 +88204,21 @@
           "Mrlinkwii/pcsx2",
           "teeessst",
           "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "mrOt4/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/mrOt4/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mrOt4/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {
@@ -89663,6 +89721,21 @@
           "naelqoe02/FreeMcBoot-Installer",
           "latest-sdk",
           "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
+        "name": "nands93/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/nands93/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nands93/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {
@@ -102526,6 +102599,36 @@
         ]
       },
       {
+        "name": "Paddychief92/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Paddychief92/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "Paddychief92/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/Paddychief92/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Paddychief92/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "Pandinhafofo/Open-PS2-Loader@main — labs/opltestiso/iop/freeram",
         "url": "https://github.com/Pandinhafofo/Open-PS2-Loader/tree/main/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -105256,6 +105359,36 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop — ps2xRuntime",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/guest-heap-limit — ps2xRuntime",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/guest-heap-limit/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/guest-heap-limit",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "pingumen96/pcsx2@0.9.8 — plugins/zeropad",
         "url": "https://github.com/pingumen96/pcsx2/tree/0.9.8/plugins/zeropad",
         "keywords": [
@@ -105857,6 +105990,21 @@
           "pipe93h/wLaunchELF_ISR",
           "patch-1",
           "oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/pips3/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -114577,6 +114725,21 @@
           "RazviAlex/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__mdns/examples/query_advertise/main"
+        ]
+      },
+      {
+        "name": "RecompFan/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/RecompFan/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RecompFan/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {

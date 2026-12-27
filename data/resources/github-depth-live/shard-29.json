@@ -7557,6 +7557,19 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp — branch: develop-2",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "phmdacosta/PS2Recomp",
+          "develop-2"
+        ]
+      },
+      {
         "name": "pietermessely/libsmb2 — branch: rpm",
         "url": "https://github.com/pietermessely/libsmb2/tree/rpm",
         "keywords": [
@@ -85139,6 +85152,36 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xRecomp",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xRecomp",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "MaxPepsi375/Open-PS2-Loader@master — modules/ds34bt",
         "url": "https://github.com/MaxPepsi375/Open-PS2-Loader/tree/master/modules/ds34bt",
         "keywords": [
@@ -86765,6 +86808,21 @@
         ]
       },
       {
+        "name": "Mimi8298/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/Mimi8298/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mimi8298/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "mingcc5240/iris@master — src/gs",
         "url": "https://github.com/mingcc5240/iris/tree/master/src/gs",
         "keywords": [
@@ -88069,6 +88127,21 @@
           "mrcodechef/libsmb2",
           "test",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -97689,6 +97762,21 @@
           "nickquerques/FreeMcBoot-Installer",
           "gh-pages",
           "Files_structure/FreeMcBoot/BEEXEC-SYSTEM"
+        ]
+      },
+      {
+        "name": "nifhanif/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/nifhanif/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nifhanif/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {

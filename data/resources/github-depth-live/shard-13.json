@@ -5646,6 +5646,19 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS — branch: feature/vif1-audit",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vif1-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "maxigasparini/ReInPS",
+          "feature/vif1-audit"
+        ]
+      },
+      {
         "name": "MaxwellBo/PS2IODB — branch: feature/python-tool-rename",
         "url": "https://github.com/MaxwellBo/PS2IODB/tree/feature/python-tool-rename",
         "keywords": [
@@ -7206,6 +7219,19 @@
         ]
       },
       {
+        "name": "pips3/PS2Recomp — branch: main",
+        "url": "https://github.com/pips3/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "pips3/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "PixeliGer/OrbitOPL-Toolbox — branch: feat/enhance-artwork-download",
         "url": "https://github.com/PixeliGer/OrbitOPL-Toolbox/tree/feat/enhance-artwork-download",
         "keywords": [
@@ -8346,6 +8372,19 @@
           "branch",
           "repository",
           "ravenDS/singstar-toolbox",
+          "main"
+        ]
+      },
+      {
+        "name": "RecompFan/PS2Recomp — branch: main",
+        "url": "https://github.com/RecompFan/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "RecompFan/PS2Recomp",
           "main"
         ]
       },
@@ -85879,6 +85918,66 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xIOP",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xStudio",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xIOP",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xStudio",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "MaxPepsi375/Open-PS2-Loader@master — labs/smblab",
         "url": "https://github.com/MaxPepsi375/Open-PS2-Loader/tree/master/labs/smblab",
         "keywords": [
@@ -87123,6 +87222,21 @@
           "MetalGooseSolid/pcsx2",
           "qt_rovbarriers_vk",
           "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "MichelHoffmann/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/MichelHoffmann/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MichelHoffmann/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
         ]
       },
       {
@@ -88505,6 +88619,36 @@
           "mrcodechef/libsmb2",
           "master",
           "examples"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {
@@ -105353,6 +105497,21 @@
           "pipe93h/wLaunchELF_ISR",
           "stable",
           "ps2host"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/iop-emulator — ps2xRuntime/vita/module",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/vita/module"
         ]
       },
       {

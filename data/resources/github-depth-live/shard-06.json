@@ -7089,6 +7089,19 @@
         ]
       },
       {
+        "name": "pips3/PS2Recomp — branch: feature/performance-patch-1",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/performance-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "pips3/PS2Recomp",
+          "feature/performance-patch-1"
+        ]
+      },
+      {
         "name": "Plarpoon/Chronicle — branch: master",
         "url": "https://github.com/Plarpoon/Chronicle/tree/master",
         "keywords": [
@@ -81494,6 +81507,36 @@
         ]
       },
       {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "marcoscsouza/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/marcoscsouza/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "marcoscsouza/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "MarcosFentanyl/wLaunchELF@master — vmc_fs",
         "url": "https://github.com/MarcosFentanyl/wLaunchELF/tree/master/vmc_fs",
         "keywords": [
@@ -88565,6 +88608,21 @@
           "nakijun/AthenaEnv",
           "main",
           "ee_modules/ode/ode"
+        ]
+      },
+      {
+        "name": "nands93/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/nands93/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nands93/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -103584,6 +103642,36 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/guest-heap-limit — ps2xRecomp",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/guest-heap-limit/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/guest-heap-limit",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — 3rdparty/googletest/googlemock",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/3rdparty/googletest/googlemock",
         "keywords": [
@@ -113293,6 +113381,21 @@
           "RazviAlex/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__esp_modem/test/target_ota/main"
+        ]
+      },
+      {
+        "name": "Red-tv141/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/Red-tv141/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Red-tv141/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {

@@ -85967,6 +85967,51 @@
         ]
       },
       {
+        "name": "maxigasparini/ReInPS@feature/address-taken-code — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/address-taken-code/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/address-taken-code",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vif1-audit — ps2xAnalyzer",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vif1-audit/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vif1-audit",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "maxigasparini/ReInPS@feature/vu1-audit — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/maxigasparini/ReInPS/tree/feature/vu1-audit/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "maxigasparini/ReInPS",
+          "feature/vu1-audit",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "MaxPepsi375/Open-PS2-Loader@master — modules/network/smap-ingame",
         "url": "https://github.com/MaxPepsi375/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
         "keywords": [
@@ -87292,6 +87337,21 @@
           "MetalGooseSolid/pcsx2",
           "rc_0.9.6",
           "fps2bios/kernel/iopload/sysmem"
+        ]
+      },
+      {
+        "name": "MichelHoffmann/PS2Recomp@main — android/app",
+        "url": "https://github.com/MichelHoffmann/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MichelHoffmann/PS2Recomp",
+          "main",
+          "android/app"
         ]
       },
       {
@@ -88869,6 +88929,36 @@
           "mrcodechef/libsmb2",
           "test",
           "examples"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "MrCoolTheCucumber/PS2Recomp@main — ps2xTest/tools",
+        "url": "https://github.com/MrCoolTheCucumber/PS2Recomp/tree/main/ps2xTest/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrCoolTheCucumber/PS2Recomp",
+          "main",
+          "ps2xTest/tools"
         ]
       },
       {
@@ -104989,6 +105079,36 @@
         ]
       },
       {
+        "name": "phmdacosta/PS2Recomp@develop-2 — ps2xRuntime",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/develop-2/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "develop-2",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "phmdacosta/PS2Recomp@fix/ee-timer-interrupts — ps2xIOP/src/modules",
+        "url": "https://github.com/phmdacosta/PS2Recomp/tree/fix/ee-timer-interrupts/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "phmdacosta/PS2Recomp",
+          "fix/ee-timer-interrupts",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "Phoenixx1202/pcsx2@master — 3rdparty/libzip",
         "url": "https://github.com/Phoenixx1202/pcsx2/tree/master/3rdparty/libzip",
         "keywords": [
@@ -105526,6 +105646,36 @@
           "pingumen96/pcsx2",
           "rc_0.9.6",
           "fps2bios/kernel/iopload/ssbusc"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@feature/iop-emulator — android/app",
+        "url": "https://github.com/pips3/PS2Recomp/tree/feature/iop-emulator/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "feature/iop-emulator",
+          "android/app"
+        ]
+      },
+      {
+        "name": "pips3/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/pips3/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "pips3/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -113589,6 +113739,21 @@
           "RazviAlex/okhi",
           "main",
           "stuff/espcode/managed_components/espressif__esp_modem/examples/pppos_client"
+        ]
+      },
+      {
+        "name": "RecompFan/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/RecompFan/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RecompFan/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {
