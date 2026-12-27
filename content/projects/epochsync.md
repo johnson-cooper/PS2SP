@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/SahilThete/EpochSync/releases/tag/v0.1.0-phase1'
 activity:
   lastChecked: '2026-11-30T14:28:52.717Z'
-  lastSynchronized: '2026-12-20T00:58:52.463Z'
+  lastSynchronized: '2026-12-27T00:49:50.337Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f6d81e63fb9ecebba70dda0c6c2acea772419fc3ea5007ea24b7d49a9ed20bb6"
-    releasesEtag: W/"4f759aa078f760db2d0613f15aab9e25370ed8e2f5f2b4fef403b2361976f7cd"
+    repoEtag: W/"93eeebcd773000f15a81db60c8ddfc176429dfe69fecb4d8e673435b6a84bba7"
+    releasesEtag: W/"4dfd686106092b9f57e90a2a066ceece162502383c90d91405997cc330c422f9"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 90

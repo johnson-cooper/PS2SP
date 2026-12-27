@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-22T09:18:00Z'
+  lastCommit: '2026-12-22T09:49:17Z'
 latestRelease:
-  tag: v0.4.0
-  name: 'v0.4.0: every part in the 3D viewer, not test-printed yet'
-  publishedAt: '2026-12-22T09:18:01Z'
-  url: 'https://github.com/osirisnasbre/ps2-slim-90000-case/releases/tag/v0.4.0'
+  tag: v0.5.0
+  name: 'v0.5.0: measurements cross-checked'
+  publishedAt: '2026-12-22T09:49:17Z'
+  url: 'https://github.com/osirisnasbre/ps2-slim-90000-case/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-12-22T09:34:40.422Z'
+  lastSynchronized: '2026-12-27T00:51:28.879Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6568ad19a436643bb8ef8b9f38461f19290bbd1425cc90fd75d90441c4bdf187"
+    releasesEtag: W/"e59f34659d54c6fa597cf56c45d12c71b31a16413c924979ff2e0b432b5b825a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

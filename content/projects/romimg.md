@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-04-20T01:59:04Z'
   url: 'https://github.com/israpps/ROMIMG/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-20T01:01:36.292Z'
+  lastSynchronized: '2026-12-27T00:52:10.145Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3361a234e663cc17ea7e22d83bf27927645af612c3904a0f9ee57103d45cc225"
-    releasesEtag: W/"10196bdc44485b12f8a0172f00cbaaad5cf43e595b11ae6940184fe63097b55b"
+    repoEtag: W/"cd5f63ac964375c3a6c9090c9da39a7889d948fed61ad0b9e910cc87cda91779"
+    releasesEtag: W/"9e86c7d308968aad755876fc554a5f5e446afc1d2b0c097d5f3f77667aac3dff"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

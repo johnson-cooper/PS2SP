@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-23T23:32:11.071Z'
+  lastSynchronized: '2026-12-27T00:50:24.881Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9a53a08d123d7192501e46c5a4ba50b00b7ce0daa490a44faf610d3e918c07f7"
+    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
 discovery:
   method: 'fork-network:Mango77x/MHForever'
   confidence: 95
@@ -48,5 +51,4 @@ relationships:
   forkOf: Mango77x/MHForever
   source: Mango77x/MHForever
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -16,7 +16,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -25,19 +25,23 @@ source:
   url: 'https://github.com/Trejomonster/SHSMRe'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 34
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-22T03:52:15Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: SHSMRe v0.1.0 — Launcher
+  publishedAt: '2026-12-21T16:59:54Z'
+  url: 'https://github.com/Trejomonster/SHSMRe/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-12-21T02:41:33.582Z'
+  lastSynchronized: '2026-12-27T00:52:12.502Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"172998f71a068e1cc0bd2a23bd24e664c64ac6f55290a0daa3461afbe63a0f1a"
+    releasesEtag: W/"19d71e95e6905bf867ed748acc58a3f8d0c2acd125aec8d4adcceb3e978b67c1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -50,5 +54,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

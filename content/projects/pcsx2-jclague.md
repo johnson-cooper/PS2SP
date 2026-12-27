@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T01:00:02.471Z'
+  lastSynchronized: '2026-12-27T00:50:51.630Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"17d416fbb733c5ffb3d003aaf979f4f9cc050eaa52ef60b6c97df09fab51f21b"
-    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
+    repoEtag: W/"644495067590ce988cf856abfa93558bfe7f9cd5440eeebfbf1ce3a49b092b28"
+    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
 discovery:
   method: 'fork-network:JackerGamer/PCSX2'
   confidence: 100

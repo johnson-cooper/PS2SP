@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2026-01-05T21:21:49Z'
   url: 'https://github.com/ps2devnoob/AthenaEnv/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T00:58:34.192Z'
+  lastSynchronized: '2026-12-27T00:49:36.130Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3613cb4c92a4023063f03bab521e65202ad8da5f42cc039ef8d79878426c66c"
-    releasesEtag: W/"2ebdb085b3b2cff96ed91c2d03f4da3234871feb80b508d598f59eaddc011d3b"
+    repoEtag: W/"3a0d8839fbef5680fb95f8e929878a0d8a158421faf9cda4b4b4f4cf292f483b"
+    releasesEtag: W/"25ce7a49e837754a704a3b7b078806c572f31f54e3609d956bc10ff9a2a48861"
 discovery:
   method: 'fork-network:DanielSant0s/AthenaEnv'
   confidence: 100

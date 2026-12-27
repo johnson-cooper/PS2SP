@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T01:01:24.872Z'
+  lastSynchronized: '2026-12-27T00:51:59.257Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f06aa74f12108c0b7cce5507ac4b7f0797b0a73a17a0c859a431b60ffab9ce68"
-    releasesEtag: '"806c5431dbe1068eb174a21d2750c6a5617d6923679910f660c60115786d8398"'
+    repoEtag: W/"cafc4dd7364529e26c33e34817736f89c8bcb7b886098aae500e0849a4b8d3f9"
+    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
 discovery:
   method: 'fork-network:ps2homebrew/quake1_ps2'
   confidence: 100

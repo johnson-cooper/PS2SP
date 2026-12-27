@@ -21,19 +21,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-12T10:56:31Z'
+  lastCommit: '2026-12-22T10:38:53Z'
 latestRelease:
   tag: v1.1
   name: Puztrix Embedded v1.1
   publishedAt: '2026-12-11T17:45:27Z'
   url: 'https://github.com/joyrider3774/puztrix_embedded/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-20T01:01:24.240Z'
+  lastSynchronized: '2026-12-27T00:51:58.773Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7886ca86481b0f7c014b8c1710794f4dfb2e9f608be09a70eaa02894a30029ca"
-    releasesEtag: W/"1056df3dfef838895f6d84d006cf134c2414ff1a30b0b19ea71b6c1598a97eed"
+    repoEtag: W/"1d6858051d834db3369dd1ce45d4fe3ca3ec73e0f00afcba074a959b72beddea"
+    releasesEtag: W/"abb09f3f35561cdf3854263a60d8383a0a941e5ba371df50b7aeb18f0b9a32ca"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 95

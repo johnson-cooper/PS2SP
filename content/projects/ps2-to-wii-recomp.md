@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
-  forks: 0
+  stars: 16
+  forks: 1
   lastCommit: '2026-12-19T18:35:30Z'
 latestRelease:
   tag: v0.1.0-alpha.1
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-19T12:45:49Z'
   url: 'https://github.com/Haisom/PS2-to-Wii-Recomp/releases/tag/v0.1.0-alpha.1'
 activity:
-  lastSynchronized: '2026-12-20T01:00:49.890Z'
+  lastSynchronized: '2026-12-27T00:51:29.823Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"942571ef9d4a0e9c26763a205d0ba6b04ab2c63759a86f74b963da61a77dd895"
-    releasesEtag: W/"90dc03871344de8bf0e02f5d10f21220ac9a69690e32280cc4589f87de491114"
+    repoEtag: W/"6e961cfee3f657c1d094417016cdfd689377ec7674e2af869a3d56b29e1c4aeb"
+    releasesEtag: W/"8f8a28709944390a6b418e7e12468c19ead3ae10b6bf94247105d01d1bbb55db"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

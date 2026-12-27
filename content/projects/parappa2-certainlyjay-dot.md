@@ -23,10 +23,10 @@ source:
   url: 'https://github.com/certainlyjay-dot/parappa2'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: retail-ntscj
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-24T21:43:26Z'
 latestRelease:
   tag: null
   name: null
@@ -34,8 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-24T23:16:00.121Z'
+  lastSynchronized: '2026-12-27T00:50:47.011Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"99d410f7913dc5837402fca9113c8f1326a6bc129a0e20c949ca6255ddd10ee7"
+    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -51,5 +55,4 @@ relationships:
   forkOf: parappadev/parappa2
   source: parappadev/parappa2
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

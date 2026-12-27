@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/duartedarlon14-png/-PS2-MOVIE-PLAYER/releases/tag/test-media
 activity:
-  lastSynchronized: '2026-12-20T01:00:43.824Z'
+  lastSynchronized: '2026-12-27T00:51:24.218Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"36dd4c440f526ae90fad5bd4274846e3301b72ebba4ad44a84c0b1aba5c9a3fa"
-    releasesEtag: W/"181d374a29a6e07be7445fef0a0d027c5f2c4905bba1f08f320c4fab55fce055"
+    repoEtag: W/"0175ee12480e324b35fdabdf693b479df8546008c652393a273bed77f3039f37"
+    releasesEtag: W/"25d978a87cc99685c44b6d2a128f0f2c62d0ac24032a24b65271b3c8c69f8ec7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

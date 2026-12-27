@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T23:15:06Z'
+  lastCommit: '2026-12-26T20:35:17Z'
 latestRelease:
   tag: v1.0.11-alpha.3.post316
   name: v1.0.11-alpha.3.post316
   publishedAt: '2026-12-10T23:06:21Z'
   url: 'https://github.com/risner/decompdecomp/releases/tag/v1.0.11-alpha.3.post316'
 activity:
-  lastSynchronized: '2026-12-20T00:58:49.937Z'
+  lastSynchronized: '2026-12-27T00:49:48.672Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d0ccf7d2b79c0b259a30f98d324ecbc2333fa1f481575359854f6b80acbb60ad"
-    releasesEtag: W/"2fd00e50b4d767be8bc38ab515209957de8de6ca12182670a89340df3fdcfb63"
+    repoEtag: W/"d2988b5476ec4b680ef42079d64c6e288bb793557863f45238624ea2120513f7"
+    releasesEtag: W/"fa8b50f2febd2e4661cac5bda57dc43759d1c7498dd42490863810791081e9d5"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

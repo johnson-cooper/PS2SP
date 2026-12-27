@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-13T04:34:33Z'
   url: 'https://github.com/mynameistc/TStation/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T01:01:44.928Z'
+  lastSynchronized: '2026-12-27T00:52:18.262Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"733e27f8cc99f58856a249845909d63828531004d0edad95eccb47eb2acea263"
-    releasesEtag: W/"a2346288c46e726b50b974c3d918645114fa39b7c9713c3f7792fadd682c68f3"
+    repoEtag: W/"34d08d510e5d9ff2475fed49ac94db35575c2c4587bceb7203435eeb503faec6"
+    releasesEtag: W/"6634aff0b210e6005230b5c9d0b33025d095cfc552412d2313412ef01f15c4ce"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

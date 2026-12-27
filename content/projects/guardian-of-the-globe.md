@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
-  forks: 0
-  lastCommit: '2026-12-17T13:21:52Z'
+  stars: 2
+  forks: 2
+  lastCommit: '2026-12-27T00:04:46Z'
 latestRelease:
   tag: v1.1.0
   name: 'v1.1.0 - Smaller download, fewer false flags'
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/EliasM108/guardian-of-the-globe/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-11-24T01:20:59.707Z'
-  lastSynchronized: '2026-12-20T00:59:04.977Z'
+  lastSynchronized: '2026-12-27T00:50:02.403Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3f8dddef60a1f32678049af415a3f1204ddeec926536fcf3990b36c5b9b9d6d1"
-    releasesEtag: W/"388bac6270a6a1276bf4127211e2a525f4a13a64bdacd81f2d5188f77be02365"
+    repoEtag: W/"7734c710e5391aa936a524deff91122977717923a48b328902a544cc38398a14"
+    releasesEtag: W/"454112c55ae433877f8d1449ea492bfcb36034a6dae018cc1133617cceae9945"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
