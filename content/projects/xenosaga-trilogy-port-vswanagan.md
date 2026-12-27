@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T06:36:28.118Z'
+  lastSynchronized: '2026-12-27T07:18:06.573Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"7139bc1d9b22146123c1dc0d2bb1697305fe9db74e1c5393e4d610e536027303"
+    releasesEtag: '"84b6f34aee79ed4fdda98846b3983e362bab3177422b1cae45242ae1fd629f0c"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: xenosagaport/xenosaga-trilogy-port
   source: xenosagaport/xenosaga-trilogy-port
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

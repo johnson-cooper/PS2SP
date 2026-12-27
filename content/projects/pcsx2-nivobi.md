@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-07T02:42:43Z'
   url: 'https://github.com/nivobi/pcsx2/releases/tag/buzzparty-2.8.2-1'
 activity:
-  lastSynchronized: '2026-12-19T07:56:54.160Z'
+  lastSynchronized: '2026-12-27T07:16:53.558Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"77b7c93dbf78c89ef032eed3a7397bc8e5baa306bee77fcdaf74932f0c2ceb75"
-    releasesEtag: W/"3275e938e7b7b111f93468104e32277af328fe500fbf14d51b11c8fdbd009f50"
+    repoEtag: W/"34eaf4944342ee60e50725e8f135f8143ae99114549836718a8959822eb127c0"
+    releasesEtag: W/"fd71ba15a406d4e3f24e5811fec3e5daa358123bd9bd07ba54050b52dd2fc656"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 12
+  stars: 13
   forks: 0
-  lastCommit: '2026-12-14T02:11:24Z'
+  lastCommit: '2026-12-21T21:35:07Z'
 latestRelease:
-  tag: v0.2.3
-  name: Ape Escape 3 PC v0.2.3
-  publishedAt: '2026-12-14T02:11:27Z'
-  url: 'https://github.com/datibrr/ae3-pc/releases/tag/v0.2.3'
+  tag: v0.2.4
+  name: Ape Escape 3 PC v0.2.4
+  publishedAt: '2026-12-21T21:37:22Z'
+  url: 'https://github.com/datibrr/ae3-pc/releases/tag/v0.2.4'
 activity:
-  lastSynchronized: '2026-12-19T07:55:21.957Z'
+  lastSynchronized: '2026-12-27T07:15:29.330Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc553840fa224d981b0f141e1570cebe07c597fee32ec2740a89f850ea6c4f70"
-    releasesEtag: W/"e91fb54f47497cfae4d6546f1845b917cf7779abae6fb0e896709b02dd6b3a1b"
+    repoEtag: W/"db71e9b5419dca4a6ab5b8e3765979a90b7053b37253a8279c0e2041160f2738"
+    releasesEtag: W/"a6b6e3c571c9471e88eedff927f7354c45bca8e4f4c6d2150ce8b66a43df9d95"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -19,19 +19,23 @@ source:
   url: 'https://github.com/kaito-el-dev/ToA3ds'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-21T23:41:54Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.0-beta.1
+  name: ToA3ds v1.0.0-beta.1 — Beta pública 1
+  publishedAt: '2026-12-21T21:48:46Z'
+  url: 'https://github.com/kaito-el-dev/ToA3ds/releases/tag/v1.0.0-beta.1'
 activity:
   lastChecked: '2026-12-22T01:52:56.822Z'
+  lastSynchronized: '2026-12-27T07:18:02.485Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"45f73da004fc606fa8165662e5fd3e614c30dd190aaa2922a9a5efa174e4bb27"
+    releasesEtag: W/"a0d03354334dc9bb3cf02c91e8d4a42bee4bbd46a3868ac9507d52f22c4417ad"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -44,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

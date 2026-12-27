@@ -18,28 +18,28 @@ license: MIT
 homepage: 'https://decomp.ndelic.com'
 source:
   provider: github
-  repository: n-delic/decompdecomp
+  repository: decompteam/decompdecomp
   repositoryId: '1421401719'
   url: 'https://github.com/n-delic/decomp.wtf'
 repository:
   archived: false
   defaultBranch: main
-  stars: 295
-  forks: 58
-  lastCommit: '2026-12-18T12:13:10Z'
+  stars: 300
+  forks: 61
+  lastCommit: '2026-12-26T22:24:30Z'
 latestRelease:
-  tag: v1.0.11-alpha.3
-  name: v1.0.11-alpha.3
-  publishedAt: '2026-12-10T22:34:02Z'
-  url: 'https://github.com/n-delic/decompdecomp/releases/tag/v1.0.11-alpha.3'
+  tag: v1.0.12-alpha.1
+  name: v1.0.12-alpha.1
+  publishedAt: '2026-12-26T15:22:08Z'
+  url: 'https://github.com/decompteam/decompdecomp/releases/tag/v1.0.12-alpha.1'
 activity:
   lastChecked: '2026-10-15T23:18:28.396Z'
-  lastSynchronized: '2026-12-19T07:55:38.511Z'
+  lastSynchronized: '2026-12-27T07:15:45.512Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"307425b76af8733cb503ba8e0c1c9a04438062aa72fd43d66aa40d9809e37884"
-    releasesEtag: W/"86dcfe7412397893db00e669927fb0d8264dace10c409c745d2ae77643ed2b4c"
+    repoEtag: W/"de88c9731cf57220276958a92cf6972fc06ca06ed2eba76700f2aa9ec962dfd7"
+    releasesEtag: W/"bffedbe87ca8f1bb147374569d85f209f8a7ba02eab31dc6a65d71c6c3ed70d4"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

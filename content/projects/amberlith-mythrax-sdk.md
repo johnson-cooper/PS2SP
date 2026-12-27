@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T07:55:23.774Z'
+  lastSynchronized: '2026-12-27T07:15:30.901Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"018268d4ea5f0435815ab0880c4a78c286add69f5769f77baff0eb9e37e37e65"
-    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
+    repoEtag: W/"5b3b3c928ffff3c4b764494671ce657c49b69ac00b04c952e195c264246f9b7a"
+    releasesEtag: '"84b6f34aee79ed4fdda98846b3983e362bab3177422b1cae45242ae1fd629f0c"'
 discovery:
   method: 'fork-network:scarletnx/amberlith'
   confidence: 100

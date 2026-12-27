@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-17T03:46:24Z'
   url: 'https://github.com/SpecMyDec/rdr-modding-studio-source/releases/tag/v2.5.0'
 activity:
-  lastSynchronized: '2026-12-19T07:57:59.564Z'
+  lastSynchronized: '2026-12-27T07:17:51.704Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc7a8798f9b989a225899bb0f0739b8dcb632136e96bf1b6d6b967115dc06117"
-    releasesEtag: W/"e696d743fb2056f0674bbcf62bdec1344fcf2e61629d315662424d818d8fecde"
+    repoEtag: W/"54f665c772e02ceaf363ca77d6e31d431604417cb0e6a757dd332a0a0a2f2da0"
+    releasesEtag: W/"cc78ffe2f78c15fd9e54a6a9773785d890ff51fd10aa7341accc24e31d7e1dbf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

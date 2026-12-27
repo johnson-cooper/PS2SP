@@ -20,19 +20,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-11T01:31:01Z'
+  lastCommit: '2026-12-27T04:09:54Z'
 latestRelease:
-  tag: v1.0.55
-  name: ArnaSX v1.0.55
-  publishedAt: '2026-12-11T01:30:42Z'
-  url: 'https://github.com/ARNA-Tech20/ArnaSX/releases/tag/v1.0.55'
+  tag: v1.0.57
+  name: ArnaSX v1.0.57
+  publishedAt: '2026-12-27T04:09:29Z'
+  url: 'https://github.com/ARNA-Tech20/ArnaSX/releases/tag/v1.0.57'
 activity:
-  lastSynchronized: '2026-12-19T07:55:26.924Z'
+  lastSynchronized: '2026-12-27T07:15:33.854Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cbe12faa10aff2c0e12da83f11aafc901d55186a483729eb637c3290ac1372f3"
-    releasesEtag: W/"c1fee3f968241000b63645d365c4f97a819c12bcb5f26a536dd2a3be6ab75c3f"
+    repoEtag: W/"c743afebc56797a13165194d6d5beead9fc212fc5389c590f3de04cfd3d9e48a"
+    releasesEtag: W/"6ef5fe79000aea02cdc174f4589ef3ed01841d0335025453bb9eaf6a7ce6aa29"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

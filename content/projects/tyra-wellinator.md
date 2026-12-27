@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 3
+  stars: 2
   forks: 0
   lastCommit: '2025-11-14T21:14:42Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T07:58:12.081Z'
+  lastSynchronized: '2026-12-27T07:18:03.435Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad2817564791a3f16fa7588cf9946b733b22c11cd9deb91083ab851b7e9d8159"
-    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
+    repoEtag: W/"84e2e464a5186d3730ff4935dc723ccd0ec57aa7ddf1a6ff91bc8ba8452d6173"
+    releasesEtag: '"84b6f34aee79ed4fdda98846b3983e362bab3177422b1cae45242ae1fd629f0c"'
 discovery:
   method: 'fork-network:h4570/tyra'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T07:57:35.073Z'
+  lastSynchronized: '2026-12-27T07:17:29.072Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd3f4c81f44417ee46bebab0da75b0185cd5cb78a64a3caae4bb5551d28e24ba"
-    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
+    repoEtag: W/"c11ad353cd0c1d8858b61523e909ac417f0a00d1f932371366c0a5cdce75a176"
+    releasesEtag: '"84b6f34aee79ed4fdda98846b3983e362bab3177422b1cae45242ae1fd629f0c"'
 discovery:
   method: 'fork-network:ninjadynamics/PS2Docs'
   confidence: 95

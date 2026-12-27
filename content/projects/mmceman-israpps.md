@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-01T00:41:52Z'
   url: 'https://github.com/israpps/mmceman/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T07:56:19.311Z'
+  lastSynchronized: '2026-12-27T07:16:22.563Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e792cf1bcbd50dde9587815aa0da9465fe81a9152659001663078c5401ad4472"
-    releasesEtag: W/"1433916aa871af9564ecd29659981ef9f392b0392061c80ee0a13c66497a5f59"
+    repoEtag: W/"d15df660bb6c35ab44701e47d617a6cbd7c5cf900244464a1537aefc944b090f"
+    releasesEtag: W/"2bdeb04a93d607c1ad499dc7464656fa3b96d8ff7ef8c0e5377cba4db3f476bf"
 discovery:
   method: 'fork-network:ps2-mmce/mmceman'
   confidence: 100

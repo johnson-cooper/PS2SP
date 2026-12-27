@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T07:55:34.340Z'
+  lastSynchronized: '2026-12-27T07:15:41.287Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7386683c9f3c6bcc77b47b701043c9d2854382bdca76a81edcd21420e78d6489"
-    releasesEtag: '"101608f8bb6e6d91c65b61eeb681207a7fcb684b7e61a3f70820def64ec7fa61"'
+    repoEtag: W/"b4fd027c1a0d92b54a870baa26cc2c10a077e59f9f98717ff72021100f120fca"
+    releasesEtag: '"84b6f34aee79ed4fdda98846b3983e362bab3177422b1cae45242ae1fd629f0c"'
 discovery:
   method: 'fork-network:YacaloX-Studios/cnk-decomp'
   confidence: 95

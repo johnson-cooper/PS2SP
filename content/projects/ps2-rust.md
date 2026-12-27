@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-12-06T07:13:50Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-12-06T06:30:24Z'
   url: 'https://github.com/danielnuld/ps2-rust/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-12-19T07:57:25.784Z'
+  lastSynchronized: '2026-12-27T07:17:20.613Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fec843b061e7567d9c144930c3bcf508758de8c0eec8fc1cab046b9fece6f3d"
-    releasesEtag: W/"47915bb37a8c35b85a273e490a181f0760719953a1bdc2507c854fe16161c54a"
+    repoEtag: W/"92a5c2b1bb01ad0f571d6229aaef537f7f30429adec64e5a28a26f4d16ae0811"
+    releasesEtag: W/"8ba1dc23178d4b1c572ac054892b3297ea47490bbe876eea9ced91dc5d975383"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2020-12-29T12:34:35Z'
   url: 'https://github.com/fjtrujy/ps2client/releases/tag/%22refs/tags/v1.2%22'
 activity:
-  lastSynchronized: '2026-12-19T07:57:31.011Z'
+  lastSynchronized: '2026-12-27T07:17:25.304Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b33055581382c7073c564d7525ff74d33d7aea2ca64d7b2eb798a1118a6b6749"
-    releasesEtag: W/"5337f5ef99388946cdfa7ce7dfeb7ac87bc02e5d7bfb04ebeaad5f8b632fa088"
+    repoEtag: W/"d8c925e1664e4071f61e73ed8dcd27eafe45177eab59bd15a82955736f5fe159"
+    releasesEtag: W/"a4fd4994ad0295694645b98ff43162ef53de92db5ac3d5abc72940027e5befd2"
 discovery:
   method: 'fork-network:ps2dev/ps2client'
   confidence: 95

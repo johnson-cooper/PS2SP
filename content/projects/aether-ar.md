@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 13
+  stars: 17
   forks: 1
   lastCommit: '2026-11-15T18:47:43Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-15T18:47:46Z'
   url: 'https://github.com/AETHER-AR/aether-ar/releases/tag/v1.0.17'
 activity:
-  lastSynchronized: '2026-12-19T07:55:22.619Z'
+  lastSynchronized: '2026-12-27T07:15:29.846Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cb8eb05e575bd8f581c3b65d83b660b154decbcd3b27e2f6ddb4b41d2f395279"
-    releasesEtag: W/"578b2c89ef8f810274a877da6cbeca188dc5c280dcddb9acb04985eacecdc622"
+    repoEtag: W/"071bc0994c6ac73f8d22de460a81f8a158d096a4bc884317d5052e8d21215c96"
+    releasesEtag: W/"42849de85c691489554ca8d5e6e9ae04ee027b48d011996f65e66cbbd8780f1e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

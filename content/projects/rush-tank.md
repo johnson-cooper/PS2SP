@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/coregiu/rush-tank/releases/tag/v3.0-finish-all-integrate'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-12-19T07:58:04.923Z'
+  lastSynchronized: '2026-12-27T07:17:57.098Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f07aec8c7bf6bd2c3a69c794968ab8796a92a73a9674663f332b8d2ab2e0649f"
-    releasesEtag: W/"521c874699ff983d06ab67f68b82814649c723c0da5929459f685f11ba40eb9e"
+    repoEtag: W/"0f04692b94d9548e655c6345509e57d63d3aafbbfb63cf723c57f115a2f93c34"
+    releasesEtag: W/"bedb75debdd9aad3714f83e7009f2af9b2a73c036b2b316bccc7a40f3c92f523"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80
