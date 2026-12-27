@@ -24,8 +24,8 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 79
-  forks: 10
+  stars: 84
+  forks: 12
   lastCommit: '2026-11-06T07:08:55Z'
 latestRelease:
   tag: '4.80'
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/saildot4k/wLaunchELF_R3Z/releases/tag/4.80'
 activity:
   lastChecked: '2026-09-29T00:27:15.652Z'
-  lastSynchronized: '2026-12-06T23:25:45.515Z'
+  lastSynchronized: '2026-12-27T23:57:09.494Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"75b6e84175041631b30fe790db5c77e9a1e4b195235cb9e27087b3809f7ca743"
-    releasesEtag: W/"fdb1d21d49646d911a8439585aa52d3a75058595744de4c131c3bb807043d4ed"
+    repoEtag: W/"326302d7aac08a6fa4e1dbae8ccd3ec192d039ab06a699bec30b569ba5773b91"
+    releasesEtag: W/"f7abb8e9ed8ca45aa87cfb5e52c75252cb13188fed4434df15856ad5cb4ec079"
 discovery:
   method: curated
   confidence: 100

@@ -20,19 +20,19 @@ repository:
   defaultBranch: claude/vita-ps2-emulator
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T15:42:45Z'
+  lastCommit: '2026-12-08T07:30:11Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:24:42.021Z'
+  lastSynchronized: '2026-12-27T23:56:01.682Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3adbd19dac6f06679fa67dd00258407e58aa480ce586947ba3291aaf404c7e5"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"1874afd9b4304dd41f0dc376adf92715e1021c3b7096ec665ac2e4cd96af4120"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

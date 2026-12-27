@@ -23,19 +23,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2025-06-03T23:53:49Z'
+  lastCommit: '2026-12-11T19:47:22Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:23:42.511Z'
+  lastSynchronized: '2026-12-27T23:54:56.843Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c0881ff0b737fded61a025437f720b4b4bd759440c8908a4bf1888de54866bee"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"4922a1198be8745840469ebd9f9d386afc8cfa8ee31198d66d8fe03c488350b7"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'fork-network:cy33hc/libsmb2'
   confidence: 95

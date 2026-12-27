@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/khant735/PS3-PSU-Manager/releases/tag/stage6v-phase2-run-61
 activity:
-  lastSynchronized: '2026-12-06T23:25:18.823Z'
+  lastSynchronized: '2026-12-27T23:56:39.623Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b8507c0f85269eff6d855e70de50e157be329c75649f0b75cf6130b8d33d211d"
-    releasesEtag: W/"53fc10232e9a0f3a7d2ca8414c9b3161c7c3db95514d2afa9c6f52a45b25f0ee"
+    repoEtag: W/"5fcefeb849b8ebf753f191b0b71826dfb8f413ab174cc5cad5000b50063c0fc8"
+    releasesEtag: W/"42f9b060ddd52d81f5e66a014b69167f2e5ad132b68caf328fda81f3264aa544"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

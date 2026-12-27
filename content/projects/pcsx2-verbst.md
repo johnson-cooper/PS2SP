@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-11T06:50:21Z'
   url: 'https://github.com/verbst/pcsx2/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-06T23:24:25.837Z'
+  lastSynchronized: '2026-12-27T23:55:44.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0b4760bf09937788b429c93d05a5c88960024c4e53e99f80733a9c9cc8efef5c"
-    releasesEtag: W/"dcdbe961b5d1fdd9a3cf2fdce6cd255bbb8b70a546d18a79ccf719a2554cbec4"
+    repoEtag: W/"09f289b317dbf7fa00a7416c0887c8df84cf02c55da9f16780c7dff4c9b72e88"
+    releasesEtag: W/"faa91d6d0e89619e2542154dd1ca04770f85bad8f50a4e4003af8cab3ba543d3"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

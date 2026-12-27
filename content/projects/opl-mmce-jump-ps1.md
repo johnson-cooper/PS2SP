@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-11T23:52:47Z'
   url: 'https://github.com/juankyt505/OPL-MMCE-JUMP-PS1/releases/tag/v1.0.0-beta1'
 activity:
-  lastSynchronized: '2026-12-06T23:24:09.892Z'
+  lastSynchronized: '2026-12-27T23:55:27.465Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fa1c351b5915708169e8293869e606ae167e7371ec7a96ef647e34a9ee448d97"
-    releasesEtag: W/"110424d54fb29a9a59508666fb55ff95c462dec7f4379847a55269f5d92d02c1"
+    repoEtag: W/"ae79f566d8954d51987b54ee8eb557667ae861045ca9abd4196b2c7ec7613cbb"
+    releasesEtag: W/"fef30d0643de2633d16ef96dab615cccb18907f9f9226104ddbf64fb1045ab6d"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

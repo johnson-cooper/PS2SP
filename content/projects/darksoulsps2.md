@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 109
+  stars: 115
   forks: 3
-  lastCommit: '2026-12-06T22:47:38Z'
+  lastCommit: '2026-12-27T22:03:14Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:23:04.438Z'
+  lastSynchronized: '2026-12-27T23:54:16.328Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ac7b0f971df6a0fcdc267a5fd683380987c9011dde19b44234240857f44f637d"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"86a02b209f642dc540677af98014fd6657973c091f646abc2afd8f6becf26bac"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

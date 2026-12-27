@@ -14,7 +14,7 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: nahshongraham97/god-of-war-recomp
+  repository: arcosianIzeHakai/god-of-war-recomp
   repositoryId: '1431663866'
 repository:
   archived: false
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:23:25.007Z'
+  lastSynchronized: '2026-12-27T23:54:37.813Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e8668063663e4d578936f2ea064c4865e375a8e1282a3754184542a4e32f50ac"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"d4ba1ae55cbd6c7bbf88476d593a6b4198f1eabaa5beba62a3b35163c22c7add"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -21,25 +21,25 @@ homepage: 'https://nathanneurotic.github.io/PS2-Servers/'
 source:
   provider: github
   repository: treyturner/PS2-Servers
-  repositoryId: '1477321241'
+  repositoryId: '1514396959'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-30T21:19:27Z'
+  lastCommit: '2026-12-27T23:26:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:24:50.708Z'
+  lastSynchronized: '2026-12-27T23:56:10.528Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5cf8dc53ddccd2f5618e790f2fe2bb074932e17df6a84d3cb5ee9d1c326234e0"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"d0413d82c6cefa39193c3baed6e183363cc6f9dc5e4d1c741b89fd36d3956295"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

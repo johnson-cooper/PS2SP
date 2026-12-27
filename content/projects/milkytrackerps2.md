@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2024-05-19T20:03:07Z'
   url: 'https://github.com/TheMorc/MilkyTrackerPS2/releases/tag/1.04'
 activity:
-  lastSynchronized: '2026-12-06T23:23:48.248Z'
+  lastSynchronized: '2026-12-27T23:55:03.180Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d55e18b5c3887283c71bfd576df8220b285ec757608cd0ab4d27278f9b7236c2"
-    releasesEtag: W/"5b8dc7269c4ddb27bf65419f8d6f9349344a5302293fb741430fc6330b759016"
+    repoEtag: W/"ae31955919aa3e2ef277a57c2e6cae54ccc648ada7a7e1923c01af49f7bc57ff"
+    releasesEtag: W/"e785acab452da0e668c0470c88a817dafbecc329c95a4ccf65ed3f51419fcabf"
 discovery:
   method: pending-recheck
   confidence: 100

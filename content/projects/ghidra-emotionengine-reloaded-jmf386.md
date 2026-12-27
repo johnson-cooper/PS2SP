@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/JMF386/ghidra-emotionengine-reloaded/releases/tag/unstable
 activity:
-  lastSynchronized: '2026-12-06T23:23:23.526Z'
+  lastSynchronized: '2026-12-27T23:54:35.908Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"270f9c553081ffdc6cf1fee4215eac8d783b7636193159558cf5347e65ff6653"
-    releasesEtag: W/"0564ec6de5d68870823205d3aa82a54648daa5fc7abd9c937dbba38f14b0354c"
+    repoEtag: W/"6f3e98a80ea49ac1f48d0f07d280842639354e5e5d8688bd50bd4db5de2c8aad"
+    releasesEtag: W/"16301e86e6af9f5e82bac6603d99f4547a0a500a4b95e24712c2b011208798d0"
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

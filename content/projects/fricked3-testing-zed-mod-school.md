@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Zed-Mod-School/fricked3-testing/releases/tag/v0.0.1-cluade.0
 activity:
-  lastSynchronized: '2026-12-06T23:23:21.720Z'
+  lastSynchronized: '2026-12-27T23:54:33.743Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2a8993c97b9007af6fab8b1d8394c1cf3980aec35d017600b0330c4cee2b5ba0"
-    releasesEtag: W/"a6324a69f7d7299ae01d71c45aac48277914de37b3e7bb054ea35d776ceb352d"
+    repoEtag: W/"086813ba81d88ce3c0d41eb92a433ca3b047425c6214f0855012a662d2d2efcd"
+    releasesEtag: W/"33e415dfb090cb390e6bd50d5f082f774d2310df2e556616aabe44a31ba3e424"
 discovery:
   method: 'fork-network:Zed-Mod-School/mod-base-test-1'
   confidence: 95

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-02T10:19:56Z'
   url: 'https://github.com/lim2222/ARMSX2_taiko/releases/tag/TaikoV1.1'
 activity:
-  lastSynchronized: '2026-12-06T23:22:52.218Z'
+  lastSynchronized: '2026-12-27T23:54:02.755Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"604029e8ba690f8794a984bdcf9ee2479b9a9752ebd8047b66d7944cbc90badb"
-    releasesEtag: W/"01853b3c9fbda3462a63de01110f10b30f6bf3a59d7d969d2c9da2034338669b"
+    repoEtag: W/"098223c38cf51219a85454dfb9a90fdb6f5da980592f40bc58a7a94b54584a94"
+    releasesEtag: W/"df93c57f9f2e5c606823bce958851708bdb7a2059635d186b6e2449a1031a0c7"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

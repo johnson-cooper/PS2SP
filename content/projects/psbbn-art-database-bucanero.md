@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-06T23:25:19.309Z'
+  lastSynchronized: '2026-12-27T23:56:40.189Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c240a3aeead3ef83ae6f459f7822fabd6aae1da8853a65a1a40a861da99ea40c"
-    releasesEtag: '"cb1c21bdda03536f625c5b0960c7074f67149a84aba7bb505e3dd87f83a99f91"'
+    repoEtag: W/"2a46825f6e2bba7cbeaae44a1a4fc3af84e6da9dd33d911f36edf737fc2b1b2a"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'fork-network:CosmicScale/psbbn-art-database'
   confidence: 95

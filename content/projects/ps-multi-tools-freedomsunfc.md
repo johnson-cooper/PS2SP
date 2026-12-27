@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:17:00.255Z'
+  lastSynchronized: '2026-12-27T23:56:00.707Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0173d4a4847aa53440c379e53c71976b618e5e9670425f0544defa54a007b4d5"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'fork-network:SvenGDK/PS-Multi-Tools'
   confidence: 95
@@ -50,5 +53,4 @@ relationships:
   forkOf: SvenGDK/PS-Multi-Tools
   source: SvenGDK/PS-Multi-Tools
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

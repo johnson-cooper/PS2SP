@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 270
-  forks: 42
-  lastCommit: '2026-11-25T00:36:37Z'
+  stars: 358
+  forks: 49
+  lastCommit: '2026-12-22T00:59:19Z'
 latestRelease:
-  tag: v0.8.13
-  name: Downhill Revived 0.8.13
-  publishedAt: '2026-11-25T00:36:53Z'
-  url: 'https://github.com/skuza-oss/downhill-revived/releases/tag/v0.8.13'
+  tag: v0.9.0
+  name: Downhill Revived 0.9.0
+  publishedAt: '2026-12-22T00:59:49Z'
+  url: 'https://github.com/skuza-oss/downhill-revived/releases/tag/v0.9.0'
 activity:
-  lastSynchronized: '2026-12-06T23:23:09.963Z'
+  lastSynchronized: '2026-12-27T23:54:21.691Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d300f6479abe4cf43adcb4172e30eaaf690d7b94a9bb667f75de7bbf073ffacf"
-    releasesEtag: W/"f69b4ea1507f6c6a3700ac991bd5c4a5efa22477ba6bda392fa06da4570e1cfb"
+    repoEtag: W/"121735a5dc54678387a4da41fef0059ee844d40bad5dc9de1a649592e0bbb486"
+    releasesEtag: W/"62385eefd638c7fac99686cc2cd3770b3144c2eaec8dda6f255b59de7c5b3d10"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

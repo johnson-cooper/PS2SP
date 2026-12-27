@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-03T00:07:10Z'
   url: 'https://github.com/christianmateus/RE4_PS2_MOD_WORKSPACE/releases/tag/v0.9.0'
 activity:
-  lastSynchronized: '2026-12-06T23:25:27.192Z'
+  lastSynchronized: '2026-12-27T23:56:48.282Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"32f44a205beb3d08c0022632b2d227ba94b27e74426cd1da26e8eb9fcbb868f3"
-    releasesEtag: W/"b3f3206d9021b3f4f67751079e9e855a69a1e32b65035837adcecdcd282d6737"
+    repoEtag: W/"c1cc4354f71f9b63a2939ecacfe4c2928cad9822620f0c68889857328ca4617a"
+    releasesEtag: W/"d85edef9c052f04eaae82e412b25e10f18e95fb234c6442de702550df0be0cdd"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

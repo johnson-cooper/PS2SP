@@ -21,22 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 0
   forks: 0
-  lastCommit: '2026-11-30T11:28:13Z'
+  lastCommit: '2026-12-26T19:32:32Z'
 latestRelease:
-  tag: V0.1
-  name: 'BT3_web_modding 0.1 '
-  publishedAt: '2026-11-11T19:58:39Z'
-  url: >-
-    https://github.com/CommunistGoku5317/PSRET-turbowarp-tenkaichi-3-modding-tool/releases/tag/V0.1
+  tag: null
+  name: null
+  publishedAt: null
+  url: null
 activity:
-  lastSynchronized: '2026-12-06T23:25:21.944Z'
+  lastSynchronized: '2026-12-27T23:56:42.907Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"88a7b5040df17d64c4baf25d3dd6671a1db6887d82831d3fe870fee317939323"
-    releasesEtag: W/"54fff8928cc20b62e8a1d3902d1faf14b16bc3a2ec22cd408b7bcbcdd36abe73"
+    repoEtag: W/"edf629141788341d3699c0744144b1ce83a4cb030a629fce51e8eecb8b57593b"
+    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

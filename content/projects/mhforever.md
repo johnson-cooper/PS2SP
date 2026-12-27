@@ -23,20 +23,23 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 134
-  forks: 19
-  lastCommit: '2026-12-23T17:30:19Z'
+  stars: 141
+  forks: 20
+  lastCommit: '2026-12-27T23:02:11Z'
 latestRelease:
-  tag: v0.20.0
+  tag: v0.24.2
   name: >-
-    MHForever 0.20.0: Dos, the first PS2 game, and damage numbers in Freedom
-    Unite
-  publishedAt: '2026-12-23T11:16:43Z'
-  url: 'https://github.com/Mango77x/MHForever/releases/tag/v0.20.0'
+    MHForever 0.24.2: mods and HD textures in Dos, damage numbers in Portable
+    3rd
+  publishedAt: '2026-12-27T23:02:12Z'
+  url: 'https://github.com/Mango77x/MHForever/releases/tag/v0.24.2'
 activity:
-  lastSynchronized: '2026-12-23T18:13:38.289Z'
+  lastSynchronized: '2026-12-27T23:55:02.644Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"24f6122e0fbed3bf60b3654ce4ed59732d01aa98cf13561f41b1b8ca134afa76"
+    releasesEtag: W/"4101bfe6e211971ee0d83ac5488e459d34805de834939df561d880ae413159e6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

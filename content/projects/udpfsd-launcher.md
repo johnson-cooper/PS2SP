@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-14T23:10:40Z'
   url: 'https://github.com/pairomaniac/udpfsd-launcher/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-15T05:41:11.389Z'
+  lastSynchronized: '2026-12-27T23:57:06.386Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ff7df9336082f250622577db2cdc5af6be24cb0d0e42d1548554b151d62315bf"
+    releasesEtag: W/"0fd5594c8eb7222a7ed949999c4ff6d9a0fbe222b440afd5a640e7f768532dd8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

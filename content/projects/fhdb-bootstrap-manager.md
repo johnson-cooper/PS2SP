@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 0
   forks: 1
   lastCommit: '2026-11-09T05:38:25Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PunishedSnake/fhdb-bootstrap-manager/releases/tag/v0.5.0'
 activity:
   lastChecked: '2026-09-29T00:27:01.624Z'
-  lastSynchronized: '2026-12-06T23:23:13.377Z'
+  lastSynchronized: '2026-12-27T23:54:25.052Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7be20760d46f9fc192bf24678065310af662a960af471aa3fa374aea70501171"
-    releasesEtag: W/"4d8eaffefc45fb60a5554541a8f4f84e768d7a5439a3efde50c963765685ce2a"
+    repoEtag: W/"08730c0e9301dbea0fd13cb27e36b2d62878d81a720f0405fabf6de48ad5c4fc"
+    releasesEtag: W/"317429aa7b37071ffda44055c1b59774b2906b323edfba900601f47d8824e7f8"
 discovery:
   method: github-search
   confidence: 100

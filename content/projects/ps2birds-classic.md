@@ -20,9 +20,9 @@ source:
 repository:
   archived: false
   defaultBranch: ccr-303d8184-j5njju
-  stars: 2
-  forks: 0
-  lastCommit: '2026-12-04T01:46:52Z'
+  stars: 4
+  forks: 1
+  lastCommit: '2026-12-24T22:25:13Z'
 latestRelease:
   tag: 0.94.7
   name: 0.94.7
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/thieffran88/PS2Birds_Classic/releases/tag/0.94.7'
 activity:
   lastChecked: '2026-11-17T13:53:37.544Z'
-  lastSynchronized: '2026-12-06T23:24:54.564Z'
+  lastSynchronized: '2026-12-27T23:56:14.509Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c55bf97b3c1726a48fcf7cdd0cb8217d5daff3bfe3a1f058e4cebcb443454857"
-    releasesEtag: W/"e833538915e47a1ec268aa527f5c97ebe9c2ace95f2a41a96f2ecf64ffa62214"
+    repoEtag: W/"8ca7c8168cc9aa5b1fbc2c704c264ab3e85e036bfd4e971d35cf6aded95b3180"
+    releasesEtag: W/"66026173e441420eea9fe28c852f4360897360046ed18f749ed4a2b323788b26"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75
