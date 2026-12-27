@@ -21,8 +21,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2878
-  forks: 109
+  stars: 2900
+  forks: 112
   lastCommit: '2026-09-22T04:21:34Z'
 latestRelease:
   tag: 2.2n
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Trixarian/NetherSX2-patch/releases/tag/2.2n'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-12-19T14:12:03.079Z'
+  lastSynchronized: '2026-12-27T14:39:26.823Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6549b813bfd494365ca1a2b0e8e03a532f04c7ec4579f5f8a94802e45cf0906d"
-    releasesEtag: W/"1e9edc3f4552b6e279179ac7351335e07ad2967edf38359262d2118bb4841625"
+    repoEtag: W/"6e2badc42a4eeb7a40abca1e2fd8c9cdafa3cacebedc514a7c605e5d21fd0313"
+    releasesEtag: W/"245f1999ba13a01f7e20609f2de8aefdda4e746be473d28b351bca12938a9a31"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 85

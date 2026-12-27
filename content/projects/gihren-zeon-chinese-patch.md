@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/AmuroRX-93/Gihren-Zeon-Chinese-Patch/releases/tag/v2026.10.24-dualdisc
 activity:
   lastChecked: '2026-11-29T12:36:44.217Z'
-  lastSynchronized: '2026-12-19T14:11:29.441Z'
+  lastSynchronized: '2026-12-27T14:38:53.283Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5358df86226b32c49afdd6402ccadd4990e3e4a62647be37af44c60b266529e3"
-    releasesEtag: W/"c3d2d568c6d0ef466ec23378f291a391f2e39f368330b8e9a022163c64d5ce34"
+    repoEtag: W/"6dba38120af3410b5ba1573c6c2f5ecf925ca29f43a6d7ac0bebbdfcd19aa1f9"
+    releasesEtag: W/"026de6cd8ae0f754b0327d908d84d6b600b4d5128224062cce0617321d290252"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

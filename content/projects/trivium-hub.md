@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/snowinglikee/trivium-hub/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-11-01T01:28:31.587Z'
-  lastSynchronized: '2026-12-19T14:13:57.163Z'
+  lastSynchronized: '2026-12-27T14:41:24.596Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d3dcf345efeaac1871de1c023ab2a5e5b5fa46fc7965e4bb5bb3e12205e96bf4"
-    releasesEtag: W/"659420a72a3b2af85fa5a46bd9abe7b77d5111972b64523e68ad122e086d1a17"
+    repoEtag: W/"ca26abdb1eededf17d733d09d2226851450689cddce54c582c89fb8b7ed63fb3"
+    releasesEtag: W/"cb1705a5927766d71d7948d6c3dcfe9b832ceb14bced20d80f71df6d6a0fd95d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

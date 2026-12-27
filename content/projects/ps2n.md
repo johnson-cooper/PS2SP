@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-12-19T13:27:29Z'
+  lastCommit: '2026-12-26T15:01:35Z'
 latestRelease:
-  tag: v0.12
-  name: PS2Native 0.12
-  publishedAt: '2026-12-18T14:25:10Z'
-  url: 'https://github.com/luisbraganca/ps2n/releases/tag/v0.12'
+  tag: v0.15
+  name: PS2Native 0.15
+  publishedAt: '2026-12-24T00:35:47Z'
+  url: 'https://github.com/luisbraganca/ps2n/releases/tag/v0.15'
 activity:
-  lastSynchronized: '2026-12-19T14:13:20.160Z'
+  lastSynchronized: '2026-12-27T14:40:45.393Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a33d368e0dd42253b5dbaa036dd50462c5e020a2e9de2b322ea30360b8dea3c1"
-    releasesEtag: W/"1a98e107c8391818e921265568caa0abd9648da34899752bbb294939a9325bbc"
+    repoEtag: W/"24cc3b54408349b1e166847570dba84e64e6a786c9c2f8d3649271ab9438e013"
+    releasesEtag: W/"de55927c07d8548b7b98a22477d598129875fae03baedbb4c5828edb43c1c578"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

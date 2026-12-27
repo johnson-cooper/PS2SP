@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2019-01-21T01:23:47Z'
   url: 'https://github.com/Zero1UP/PS2-Memory-Card-Formatter/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-19T14:13:03.105Z'
+  lastSynchronized: '2026-12-27T14:40:27.607Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fde90ce5ba9c1fd91ce6d83449f415dfa1c61c3408cd087a6066ec32c778424f"
-    releasesEtag: W/"c1f73c7f329790070ee0e8f34068cbf6575b74cfa4e9d59c1ed18521d61f9b0f"
+    repoEtag: W/"83a7564686a9cd4f6b96640862eb0f2b7cc10f16ece6f9715967e5e8bb568f36"
+    releasesEtag: W/"4219ee9149eb4d3f7ebac1c8ab57389e3e83f9dfb75a6ff130a2b34649378eec"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

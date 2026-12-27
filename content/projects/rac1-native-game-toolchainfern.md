@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:13:45.910Z'
+  lastSynchronized: '2026-12-27T14:41:12.027Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d023fa5a0cf180c9918722b56d28ca93694632e0e1c3a654279dcfed249f5842"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"5acb712db284ec33997a9f84bccbf74b75ea533b77bef2d795132d68c8201ea7"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:daino-selvatico/rac1-native-game'
   confidence: 100

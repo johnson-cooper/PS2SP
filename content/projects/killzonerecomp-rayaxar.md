@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:11:45.348Z'
+  lastSynchronized: '2026-12-27T14:39:09.039Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6838d86dcc68f3e485b657a258f90f1a8546f648c56080bc638d403e03366369"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"e2965d3a93fdf5f920a7887a97aa3446f82a5b3a13caf7011b715e9647a28a78"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:drakolordx7/KillzoneRecomp'
   confidence: 100

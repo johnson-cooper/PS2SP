@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-16T08:31:02Z'
   url: 'https://github.com/immaculatevibes2025/PCSX2-TSS/releases/tag/tss-v2'
 activity:
-  lastSynchronized: '2026-12-19T14:12:34.192Z'
+  lastSynchronized: '2026-12-27T14:39:56.894Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f523b071c4df3e161add7cbf203833e5c8132668b4674380bf5984ee6c4785d7"
-    releasesEtag: W/"c1b66d34289aabd3ebf8e4875eff2c9e3b1f1f7ddeeae28cc15e718d762a1c7b"
+    repoEtag: W/"ad92db0f34d92509e9dbca85a957554df6760d4fe98f1d0dca9ed8c46a7f8b6f"
+    releasesEtag: W/"2dea11ca16ef19f094946923dd56e85e7b25ab485a44e2c7ef12a067047dba30"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

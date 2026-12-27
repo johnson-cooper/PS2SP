@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 256
-  forks: 33
+  forks: 35
   lastCommit: '2026-10-27T15:25:57Z'
 latestRelease:
   tag: 1.3.2
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/izzy2lost/PSX2/releases/tag/1.3.2'
 activity:
   lastChecked: '2026-10-07T22:16:51.969Z'
-  lastSynchronized: '2026-12-19T14:13:43.289Z'
+  lastSynchronized: '2026-12-27T14:41:08.661Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"07c9cf3dede0f43200387565a92efce5fdd2cec001a14d5b53a28f609e5a5b43"
-    releasesEtag: W/"40604abc023ccaa95cd6e17a9495ba7b0d0a8b10a3d9760f521ca98c60af8b44"
+    repoEtag: W/"36b5d36514c3ebcee2460e48f1b1d4bc727fbcf4d3296af5915447462b48ec08"
+    releasesEtag: W/"26107fad2e22af5b231fa9f98218ea7de5c4a56edb47e290d88be19e03f4d14a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

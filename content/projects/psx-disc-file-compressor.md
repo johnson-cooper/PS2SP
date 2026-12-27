@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/AC9892/PSX-Disc-File-Compressor/releases/tag/v0.1.0-beta.4
 activity:
   lastChecked: '2026-11-26T22:35:59.439Z'
-  lastSynchronized: '2026-12-19T14:13:40.917Z'
+  lastSynchronized: '2026-12-27T14:41:06.071Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"48c879d73b786f39e3dd965d94f5fb6418f4428916fec70894661eef0fbd60b9"
-    releasesEtag: W/"b728336d621a6e19c2b3292e33b7fe994121cd1cd22e3376e03bd57eb954abad"
+    repoEtag: W/"f1e1b63496fc76e471b94c2404aec6ba66f457642a4b900b4bb55427779c9d95"
+    releasesEtag: W/"b88903f6d8d460f4de1fc63a34dbbf73c072d4cdd023bfde19faf271b29dd792"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90

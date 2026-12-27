@@ -24,23 +24,23 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 81
+  stars: 82
   forks: 5
-  lastCommit: '2026-12-18T08:39:46Z'
+  lastCommit: '2026-12-23T17:50:07Z'
 latestRelease:
-  tag: setup-v1.0.8
-  name: Setup v1.0.8
-  publishedAt: '2026-12-18T08:39:46Z'
+  tag: setup-v1.0.9
+  name: Setup v1.0.9
+  publishedAt: '2026-12-23T17:50:08Z'
   url: >-
-    https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.8
+    https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.9
 activity:
   lastChecked: '2026-11-08T16:20:16.333Z'
-  lastSynchronized: '2026-12-19T14:13:56.628Z'
+  lastSynchronized: '2026-12-27T14:41:24.077Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0ff5c06ed643954ef29584eba4d60cef4435be39ef4dde0739f89f4b23a37f4a"
-    releasesEtag: W/"3446133c95c3a5bfb0e0d6a19e2061fe1004dcf838c9397ff37a11f9ba2df61a"
+    repoEtag: W/"7a6a8e10b358cb6469d6d15ebcc0dd132f2a9329426bff5254519476500de6b8"
+    releasesEtag: W/"e3a88b357fec73e022601edf6def11ca13a8bfd7052b4318cc5ad825cd45afee"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

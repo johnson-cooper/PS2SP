@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/Kasszs/ephemeral-fantasia-ps2-Ptbr/releases/tag/v0.9.1-beta
 activity:
-  lastSynchronized: '2026-12-19T14:11:18.286Z'
+  lastSynchronized: '2026-12-27T14:38:42.114Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5bceef50336c47f015bd30fee46648582f290c7dbc9495b7937e0452cfda99ab"
-    releasesEtag: W/"5158bc4f89520b285f554577971b3e92a340dbf788ffc7b5ea985a2007459d18"
+    repoEtag: W/"e1f1142c0f5e8456f368fe30869e31849e104799684050fe1262ae6fc74701a2"
+    releasesEtag: W/"d611eaf26ae4406526cc95be611c9715858f58b5f1f60d7e7b0e9b7edf3b1962"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

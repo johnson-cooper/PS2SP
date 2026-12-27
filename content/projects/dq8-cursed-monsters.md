@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PauloAxcel/dq8-cursed-monsters/releases/tag/v1.0'
 activity:
   lastChecked: '2026-10-20T19:35:24.428Z'
-  lastSynchronized: '2026-12-19T14:11:17.171Z'
+  lastSynchronized: '2026-12-27T14:38:40.989Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ba99463110fe66ba2932367d0d611741e5e7363f586d58a81e62e1e4b9f7d9d5"
-    releasesEtag: W/"d0565b95240b6fe125f3d07521b4626b44bbc5f7a90bd075cd00313da53bec66"
+    repoEtag: W/"62715d160b56b0eff48eb04bba61d3a0c0203ccc71bc33c26a1d5c49ede090bb"
+    releasesEtag: W/"596ad9a39350eaeef584784524357bf1a85a0a1ac8d1f0d242d6f835a4754709"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

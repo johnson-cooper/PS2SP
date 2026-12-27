@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 17
+  stars: 19
   forks: 0
-  lastCommit: '2026-12-18T00:00:06Z'
+  lastCommit: '2026-12-27T05:23:54Z'
 latestRelease:
   tag: xbox-v1.3
   name: OptiCraft Heritage Edition — Xbox original v1.3
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/xeodeo/OptiCraft-Heritage-XBOX-CLASSIC-Edition/releases/tag/xbox-v1.3
 activity:
   lastChecked: '2026-09-29T11:01:59.784Z'
-  lastSynchronized: '2026-12-19T14:12:26.415Z'
+  lastSynchronized: '2026-12-27T14:39:49.701Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2067cf6e0747f68418dab38db76ec396fcaa7e43fe36177688d2b2de2985587a"
-    releasesEtag: W/"588a8150bc0a413991e81889ca1c790bcfb0eb7e596defb5cfb2801603ff9d69"
+    repoEtag: W/"30a42ada11039257f01e46e1032f39bdbfd17e8532d0ca6a077cfd2639836254"
+    releasesEtag: W/"415934f533fa6e6115884bbf1f035b481c2ae5777e93c45bbed56056465b89e4"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 75

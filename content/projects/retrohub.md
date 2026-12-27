@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/fatty8me2/retrohub/releases/tag/v1.49.0'
 activity:
   lastChecked: '2026-10-25T05:19:15.478Z'
-  lastSynchronized: '2026-12-19T14:13:48.150Z'
+  lastSynchronized: '2026-12-27T14:41:14.536Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e23b78fe1ef95b5af25ce68164f2f5c9dfe07558d818a8389751ee100cade77"
-    releasesEtag: W/"f21ff21938f773d1f0b8835f5e776bdfeed3d49b53fa8025b4faf895dee047cb"
+    repoEtag: W/"8e863eca5fa3a76ad44fa3e8acc2f67fa5631d9455fe7e476e4a99d9a8119092"
+    releasesEtag: W/"269fd1d263220a06c151b9c3faf4af292290fa38f3d3830e240af121be6eface"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

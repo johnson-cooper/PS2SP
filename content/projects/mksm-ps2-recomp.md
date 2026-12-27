@@ -20,19 +20,19 @@ repository:
   defaultBranch: vu1-native
   stars: 1
   forks: 0
-  lastCommit: '2026-12-19T00:52:33Z'
+  lastCommit: '2026-12-21T19:45:06Z'
 latestRelease:
-  tag: v0.1.1
-  name: Wu Shi Recomp v0.1.1
-  publishedAt: '2026-12-11T18:15:59Z'
-  url: 'https://github.com/joaodvalexandre/wushi-recomp/releases/tag/v0.1.1'
+  tag: v0.2.0
+  name: v0.2.0
+  publishedAt: '2026-12-19T20:06:11Z'
+  url: 'https://github.com/joaodvalexandre/wushi-recomp/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-12-19T14:11:57.806Z'
+  lastSynchronized: '2026-12-27T14:39:21.236Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2eb671d32f3adf8892494531512b2c9d6458ab3aeaf7bf3545a44e853c7cf5c5"
-    releasesEtag: W/"7feb0aa01b138c325fe96cee29bd8384a93eb7e148125c0410faf416e82978aa"
+    repoEtag: W/"656d1464fb09fd67faefb1e27bf066d3acbee21d00f142143531e33e9b1e13c6"
+    releasesEtag: W/"575442d0f83413c54cbc71e9c62476d4d7513343367ef6873826503a31549791"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 138
+  stars: 136
   forks: 17
   lastCommit: '2026-11-25T13:34:04Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2023-07-23T14:12:53Z'
   url: 'https://github.com/ps2homebrew/PMAP/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-19T14:12:56.002Z'
+  lastSynchronized: '2026-12-27T14:40:19.972Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ae96240cf0b38cb2e3be34f77171555027ea3724864b30a658c26fe3671498bd"
-    releasesEtag: W/"47ae16f3b35c0dcb64a991394444ce96c39448b0057655f56f9ed55d5d926a07"
+    repoEtag: W/"8777954b2b2ac929415b6417fc8396580a7afd1de1986a25cf0d4fde069444c3"
+    releasesEtag: W/"160c6521df03b7d7263a2016fa3a24af0fe71928fd2f04523c913b5ee1c7c479"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

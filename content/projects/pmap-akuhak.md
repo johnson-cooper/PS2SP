@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2024-07-08T09:40:08Z'
   url: 'https://github.com/AKuHAK/PMAP/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T14:12:55.456Z'
+  lastSynchronized: '2026-12-27T14:40:19.399Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"70a9c3c7cd93b4ff67ce8e3a0502f967002bf6205a23af449048f1de7cc7f19a"
-    releasesEtag: W/"ecb3efac8d25871c4b687ff761c477fcb87407d23a1b88f37ed401fd9a1546ca"
+    repoEtag: W/"b0a5af4cd42ef0371882c96ea189809c495aa26fed659b6a4c367f7b95bd6325"
+    releasesEtag: W/"4cfdc04020caf66f7dc75bee705cf586a476fac098b345a3dd90c160bb8ccd81"
 discovery:
   method: 'fork-network:ps2homebrew/PMAP'
   confidence: 95

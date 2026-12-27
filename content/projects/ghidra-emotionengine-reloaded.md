@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 272
+  stars: 273
   forks: 25
   lastCommit: '2026-10-29T18:59:16Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/chaoticgd/ghidra-emotionengine-reloaded/releases/tag/v2.1.39
 activity:
-  lastSynchronized: '2026-12-19T14:11:28.411Z'
+  lastSynchronized: '2026-12-27T14:38:52.134Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e0f59fe4981de427a4e3828eb89f8b9a7e3473a696adf88d28ed72914d330e40"
-    releasesEtag: W/"b2bd7e802d092bc1097e0b890e0da431c5ae3bd798ae1617dc59c2ce553ffdc3"
+    repoEtag: W/"2b3a0279c95d7ef986d4598a21759fc5b0376dd54d8d8a3369c235c0444d1673"
+    releasesEtag: W/"2b6e2cf1295f65da331793455e1a89c917d10240e977f88a0512ac14478607b7"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

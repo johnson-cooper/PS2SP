@@ -19,20 +19,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T08:08:40Z'
+  lastCommit: '2026-12-25T05:55:17Z'
 latestRelease:
-  tag: nexus2-build-50462133010
-  name: Nexus2 — build 50462133010
-  publishedAt: '2026-12-19T08:08:41Z'
+  tag: nexus2-build-51732378066
+  name: Nexus2 — build 51732378066
+  publishedAt: '2026-12-25T05:52:30Z'
   url: >-
-    https://github.com/thiagopacheco667-gif/Ps2/releases/tag/nexus2-build-50462133010
+    https://github.com/thiagopacheco667-gif/Ps2/releases/tag/nexus2-build-51732378066
 activity:
-  lastSynchronized: '2026-12-19T14:13:06.767Z'
+  lastSynchronized: '2026-12-27T14:40:31.502Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1fa8b1bb4e9bae933bf81e836fb58706ddca5b24b539ff2ad90a88b24ec77fe8"
-    releasesEtag: W/"5ec1975c1381ff35bdd477962368f89733512961891b2122490b74663e9fc173"
+    repoEtag: W/"f235c2a62de96821397e79b26e23c74c179a4df2535ae23d76b4a853ed5d4920"
+    releasesEtag: W/"4da2cfbe1a3a96f1762ccb4b1baada64eacfc57d14e7478da72a32bd942000ec"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

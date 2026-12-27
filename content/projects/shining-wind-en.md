@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-23T17:27:03Z'
   url: 'https://github.com/Nrlemo/shining-wind-en/releases/tag/rc02'
 activity:
-  lastSynchronized: '2026-12-19T14:13:51.633Z'
+  lastSynchronized: '2026-12-27T14:41:18.977Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a44165a9c67d4cf122171bc150440f381f86f5868f8622e0e2dd1e252b6e15a8"
-    releasesEtag: W/"a212aac2aa3e8641501e02982aa6e8da59a7a8ecd851882a859bcfa9f1c70f18"
+    repoEtag: W/"50227b83dd3f3d28af67699cb1679f34a83bb8229dbdfd47077783f86da6d91f"
+    releasesEtag: W/"5354f0b21fc234626fe10804284eedc1f566110602375b4c3f10167e13d0c396"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

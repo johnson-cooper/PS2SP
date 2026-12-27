@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/v1.0.0
 activity:
-  lastSynchronized: '2026-12-19T14:11:27.302Z'
+  lastSynchronized: '2026-12-27T14:38:51.094Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b9a02a1d48fd39f1eb2e74a70c2d8e1086f043b40c825ea9d90234ffeedd2e4b"
-    releasesEtag: W/"fa07cf12e56bc5c95794fc402ee6f84e8e35e1dc6bf502f5667e692ec284e19b"
+    repoEtag: W/"9dd17b58889ef55cb003ed01de97144493242f3d8e4c63d56ab5488a71a8a486"
+    releasesEtag: W/"5ec98ed1b5f521711a471f3e2b26c03a0569fc504fa32e79438bdd47ce904072"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

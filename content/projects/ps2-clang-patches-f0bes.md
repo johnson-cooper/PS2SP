@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:12:56.947Z'
+  lastSynchronized: '2026-12-27T14:40:20.959Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"709385d36338ef34aa09f14409ea7d2edf9e443e83a9953b9a78ec8d0c45b190"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"99d8e6a41f82a464ec1127d20f243de40c26389ff5087f08691bad0ee6da5439"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:Ravenslofty/ps2-clang-patches'
   confidence: 100

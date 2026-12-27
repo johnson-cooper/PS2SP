@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:11:56.992Z'
+  lastSynchronized: '2026-12-27T14:39:20.725Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"129aecedf164826a2aec05fdec0e68f273cdc9a5c4df752bf4ce99f84280b541"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"977a22686e5791b1a01f06fda6d17bfdce70fc356fbe18b26aae52375189f9ec"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:ecklf/mkps4'
   confidence: 95

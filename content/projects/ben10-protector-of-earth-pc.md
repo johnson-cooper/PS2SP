@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/guilhermeperecim-jpg/ben10-protector-of-earth-pc/releases/tag/v0.1.1
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-19T14:10:57.920Z'
+  lastSynchronized: '2026-12-27T14:38:23.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8f4679bfdf796829a7264d4c3356f5026535d9f22b3779d5bdec0ee630fd9f45"
-    releasesEtag: W/"fa2a474879c60d75f32cb5ad51190f3a0853cf41d58155eb29103dff08532fed"
+    repoEtag: W/"921f199fcdc4c0b9f237c105cb1961bc80824747d58443525732b43508d2038b"
+    releasesEtag: W/"0edd5a7ff2b416b003ae90ebd67be817b12448f7e6a42200ce90fa81b7a84012"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

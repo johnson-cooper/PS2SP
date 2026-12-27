@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-19T03:36:56Z'
   url: 'https://github.com/PS2OldGamer/PS2-VMC-Viewer/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-19T14:13:07.792Z'
+  lastSynchronized: '2026-12-27T14:40:32.527Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"31f09d77dbadc736cab6b25173d3200668875901f35810809dcd9a8fad97e8f8"
-    releasesEtag: W/"29fe75eb286e4faa60db40eb0fd2c788d87f69f864051adc955e2dbb88567d2c"
+    repoEtag: W/"c7b1036bdf65adc5ea684b71ee6a71caf67a03ce7304997cd83fd57a89f83ccd"
+    releasesEtag: W/"ade2f8e869fd0d6024fb9bb2408af14e5612983ebb64359c66cc7eb93c201a65"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-29T22:02:29Z'
   url: 'https://github.com/drbeast131999/playstation-2-ag1l/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T14:12:53.867Z'
+  lastSynchronized: '2026-12-27T14:40:17.856Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc2f5bab3d8ca2557c95e90b0a1a269680e6950d3c611b83685137f3bc32b750"
-    releasesEtag: W/"58ada06cc110bb5e75b6a1e1df51218b1966e45068aa5046107bb22f3bef3167"
+    repoEtag: W/"519d079bbe6371d0911069fa29188f3b9e89162fba1089bac32320e917d02a48"
+    releasesEtag: W/"b48f24e32575b4947a1ce8dd6c48107a8e186b1c5c6c88c6f448326f43cca25c"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

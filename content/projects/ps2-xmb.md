@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-19T13:59:51Z'
+  lastCommit: '2026-12-19T14:23:25Z'
 latestRelease:
-  tag: v2026.12.11-19
-  name: ARMSX2 XMB v2026.12.11-19
-  publishedAt: '2026-12-11T21:33:31Z'
-  url: 'https://github.com/WINDROID-EMU/PS2-XMB/releases/tag/v2026.12.11-19'
+  tag: v2026.12.19-20
+  name: ARMSX2 XMB v2026.12.19-20
+  publishedAt: '2026-12-19T14:23:25Z'
+  url: 'https://github.com/WINDROID-EMU/PS2-XMB/releases/tag/v2026.12.19-20'
 activity:
-  lastSynchronized: '2026-12-19T14:13:10.932Z'
+  lastSynchronized: '2026-12-27T14:40:36.017Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6b7390891f6ba279e0939f461c4aa574efb38f50761f016bed8b05db651b9f1d"
-    releasesEtag: W/"72f224888ff12e8efee737d8b7ddcb51e03302c331a48c54537a81dd85c13359"
+    repoEtag: W/"72d764716de15c96452c23c606dc3386e75debb034c70e46d739ef88b565d8e4"
+    releasesEtag: W/"abdf8b8b90bafd4aa390edb129d302cf18a2de05b0106e9a15db6b2a23654cc7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

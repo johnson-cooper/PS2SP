@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:12:01.452Z'
+  lastSynchronized: '2026-12-27T14:39:25.325Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"403c11efa973e8cb67074f7aa2881bb32ebca65ba968dee8b64fa38a8d277837"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"c34b2a653553aebf1305dd3a985ab856af11cfc12c479cdff3ae71ad8dca3b7d"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:Trixarian/NetherSX2-patch'
   confidence: 95

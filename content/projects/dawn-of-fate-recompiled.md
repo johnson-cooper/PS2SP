@@ -25,21 +25,21 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-12-14T02:07:44Z'
+  lastCommit: '2026-12-24T22:33:59Z'
 latestRelease:
-  tag: v0.0.1-test.7
-  name: Test Build 7 – Basic Combat Training HUD Diagnosis
-  publishedAt: '2026-12-14T02:07:45Z'
+  tag: v0.0.1-test.10
+  name: Test Build 10 – Native Movement and Runtime Entry Recovery (Windows x64 PAL)
+  publishedAt: '2026-12-24T01:28:32Z'
   url: >-
-    https://github.com/VenomSnakeTwitch/dawn-of-fate-recompiled/releases/tag/v0.0.1-test.7
+    https://github.com/VenomSnakeTwitch/dawn-of-fate-recompiled/releases/tag/v0.0.1-test.10
 activity:
   lastChecked: '2026-12-11T21:26:41.532Z'
-  lastSynchronized: '2026-12-19T14:11:10.894Z'
+  lastSynchronized: '2026-12-27T14:38:35.366Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"652fff6dee86b5588a0c150c77bcc349cc841ccdd7c710839917bdc859415aac"
-    releasesEtag: W/"b497a70796fa63213b3761d6e2c77f912831e68f5765999893dc6377394b8773"
+    repoEtag: W/"4e398cbd7f4ad966bb83e152a36e8711bb45544e56c325595ddb809042628ca5"
+    releasesEtag: W/"7d2408e24a20cd20e28fea7245f821904e07b6b5c39d1fb3bc124eec37bf5dc1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -20,7 +20,7 @@ source:
 repository:
   archived: true
   defaultBranch: master
-  stars: 189
+  stars: 187
   forks: 6
   lastCommit: '2026-11-16T13:42:23Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-04T18:57:26Z'
   url: 'https://github.com/drakolordx7/KillzoneRecomp/releases/tag/v0.1.7-alpha'
 activity:
-  lastSynchronized: '2026-12-19T14:11:45.816Z'
+  lastSynchronized: '2026-12-27T14:39:09.473Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3842f4aa189efcb5468ea8c6500695cfe6c8c867cd305eb0599a54a23f3b9d1f"
-    releasesEtag: W/"2077885baa5150ef8e5a057afd0e690caf91c806e2c8ff98559e825b7f58f5ac"
+    repoEtag: W/"86cb330ed02ce72dfc13c77b89ecce833a2decac2ab975665868c5d8086f73bf"
+    releasesEtag: W/"cf206e791a9ea85a99df8c85cc6caa129dff313e9023831bd3d97047726f69d1"
 discovery:
   method: pending-recheck
   confidence: 100

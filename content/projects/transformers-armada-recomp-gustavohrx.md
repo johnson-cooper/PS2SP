@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:13:56.162Z'
+  lastSynchronized: '2026-12-27T14:41:23.560Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e8c6b65aee691d9fe6a71519fc32ba583821d9963dcdfbb9c4aa95bfd664742"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"bd20786d590b518352d56c4e5fcfd97dfa8decef3c03c6af7b51cff40dbd5051"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:kayliox/transformers-armada-recomp'
   confidence: 100

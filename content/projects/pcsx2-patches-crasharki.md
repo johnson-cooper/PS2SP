@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T13:46:28Z'
+  lastCommit: '2026-12-23T13:07:13Z'
 latestRelease:
   tag: latest
   name: Latest Build
-  publishedAt: '2026-12-19T13:40:40Z'
+  publishedAt: '2026-12-23T12:52:32Z'
   url: 'https://github.com/CRASHARKI/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T14:12:39.778Z'
+  lastSynchronized: '2026-12-27T14:40:02.715Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3f041a575651ac45feab3b8551f2f62c93f6f99ad9cc689728aef7eab84d45b8"
-    releasesEtag: W/"fb1c059a0d24be17060166946bc9bc200c765db1b56a53c71fdfe11cc02380eb"
+    repoEtag: W/"c4e7ff91deba0b9725c306c009b55603f60b9241ae715344581d2e7da102af02"
+    releasesEtag: W/"58e00a327d853562ce686c596a217fca1c9ddb7af0cdfdffae9fcba07f8c4582"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

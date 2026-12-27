@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:11:31.142Z'
+  lastSynchronized: '2026-12-27T14:38:55.015Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"689a76a2718ecf519e4eff2b99bdb0112c7b6a1750fa4d3c2f7326ff4899ff18"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"302cc78219f327ce916aedf20a3578513434a6a6a5fce75746f89d3bf7b00746"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:anthoo582/golden-eye-007-ps2'
   confidence: 100

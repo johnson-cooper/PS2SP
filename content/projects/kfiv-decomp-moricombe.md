@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Moricombe/kfiv-decomp/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-11-28T04:58:13.966Z'
-  lastSynchronized: '2026-12-19T14:11:44.291Z'
+  lastSynchronized: '2026-12-27T14:39:08.121Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74a808f2f6726d1c089f711414f8bc22e5bb12cb246a0c37aa68f0eec93baf76"
-    releasesEtag: W/"0e36ace165f78ba55fd3774e231c4965ac077c6d84312790648fb0faa8e00460"
+    repoEtag: W/"490475306a8fe1a7281f89d0e5f9cc3650b8d801d5d64f4a031658b476a8b8ef"
+    releasesEtag: W/"ec13330c50541ffd2b4d02d60b14aa5252ebbc14956668a431aeb86b6aba0669"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

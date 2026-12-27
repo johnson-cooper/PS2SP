@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2025-06-14T14:51:05Z'
   url: 'https://github.com/AKuHAK/OSDMenu/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-19T14:12:28.403Z'
+  lastSynchronized: '2026-12-27T14:39:51.452Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7c8a6ef89db51682602fa5e863c4bc958a0ca15cb8867f5fac45ab938322aef6"
-    releasesEtag: W/"ee16e86bd6ca44f7907b17154a6b4e88d090678cce00014022a1b7886a8d6afa"
+    repoEtag: W/"0a818de433d510edaabe47c4ab48d94f8dd578d10ff7af8cc9e2c78d7908b1d1"
+    releasesEtag: W/"c2ce9737f43cf6d098d030a09b42bec4c4912b9f4b3f772e372296cf88ee66e6"
 discovery:
   method: 'fork-network:pcm720/OSDMenu'
   confidence: 100

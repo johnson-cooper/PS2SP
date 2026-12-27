@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 27
+  stars: 29
   forks: 0
-  lastCommit: '2026-12-19T13:55:03Z'
+  lastCommit: '2026-12-27T11:41:30Z'
 latestRelease:
-  tag: v0.8.5
-  name: DC_Recomp 0.8.5
-  publishedAt: '2026-12-14T01:12:34Z'
-  url: 'https://github.com/TheBozos/DC_Recomp/releases/tag/v0.8.5'
+  tag: v0.10.0
+  name: DC_Recomp 0.10.0
+  publishedAt: '2026-12-27T12:10:20Z'
+  url: 'https://github.com/TheBozos/DC_Recomp/releases/tag/v0.10.0'
 activity:
-  lastSynchronized: '2026-12-19T14:11:11.378Z'
+  lastSynchronized: '2026-12-27T14:38:35.827Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d2c10c268c464a69465116c5a9900f3a097977c1d6b348e9a0dddbcfb59eb0e7"
-    releasesEtag: W/"1d2cf3f4a4c8733352f7a5043e089a31f9de3041252755f676a2380cb1d32b5b"
+    repoEtag: W/"fd288efe4455b61c6d3d1547b2f9d8a9c8a5154167e4e7e026b664855dfa3320"
+    releasesEtag: W/"6dfc9c73f26d9d3701c094f865a7a45e9efc2538b9f1dd5f6099e70f7f0998d0"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

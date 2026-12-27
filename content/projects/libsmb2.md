@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 440
-  forks: 222
-  lastCommit: '2026-12-17T22:31:18Z'
+  stars: 439
+  forks: 227
+  lastCommit: '2026-12-26T20:31:06Z'
 latestRelease:
   tag: libsmb2-7.0.0
   name: libsmb2-7.0.0
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0'
 activity:
   lastChecked: '2026-09-29T00:27:41.566Z'
-  lastSynchronized: '2026-12-19T14:11:53.937Z'
+  lastSynchronized: '2026-12-27T14:39:17.503Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d228ba03093dcba52d454fe5f0f63ddec1b52123fc6cb2926572ff3d1201bda8"
-    releasesEtag: W/"c155f47f45243100f70f38feeb9e49c8396fdf08abde2bc975c61ef2cee6b854"
+    repoEtag: W/"af69fcd5dfc7854100b8b316993952755933a57be267c6c2fdd5f269c43b8c74"
+    releasesEtag: W/"1229ab7cdb712bafc1ce987cbce3271d98b67cf5e18d10c671ff068882844a9e"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 100

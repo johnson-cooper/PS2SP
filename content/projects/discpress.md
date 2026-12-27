@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 1
-  lastCommit: '2026-12-18T21:32:16Z'
+  lastCommit: '2026-12-27T03:30:40Z'
 latestRelease:
-  tag: v2.1.1
-  name: Discpress v2.1.1
-  publishedAt: '2026-12-18T21:32:17Z'
-  url: 'https://github.com/PowerBeef/discpress/releases/tag/v2.1.1'
+  tag: v2.3.1
+  name: Discpress v2.3.1
+  publishedAt: '2026-12-27T02:01:03Z'
+  url: 'https://github.com/PowerBeef/discpress/releases/tag/v2.3.1'
 activity:
   lastChecked: '2026-09-29T00:27:59.402Z'
-  lastSynchronized: '2026-12-19T14:11:14.585Z'
+  lastSynchronized: '2026-12-27T14:38:39.005Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5223b6891ed357182bb58fc647eaa61af2f6be4291a91b2885ae341415aa1ee8"
-    releasesEtag: W/"c5662daadf009daf193baccbfd4fc7d0c2476cb0b3a7a14dbfab3210a3a9cbd8"
+    repoEtag: W/"7453628ab1e8e4d6b2edd714e6eb8d0282a56b4f3666720530654d478c580198"
+    releasesEtag: W/"a8468efef0faf9a964a47b0f2004599cda2be1de35ba1fbf2ae07ccaaf847d60"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 85

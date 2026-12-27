@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 2
+  stars: 3
   forks: 1
   lastCommit: '2022-01-10T22:04:08Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/israpps/opl-Title.cfg-maker/releases/tag/2.2.5-%7C-1.0.12.0
 activity:
-  lastSynchronized: '2026-12-19T14:12:25.315Z'
+  lastSynchronized: '2026-12-27T14:39:48.607Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52c9ac5af0a42b208e5f9cfc27c526cdf453b170aaa0a75f2da9c22c0e274c23"
-    releasesEtag: W/"38a9d90dccdc1d0a13445ef74e60e3f714bb09ae4383acc83c8cd4e188b56942"
+    repoEtag: W/"7fc416e23872b2128e60c81ae3274d795df83f078aff23b5d1fcc4802ef9c02e"
+    releasesEtag: W/"d7b72031db3a87fe3ae27a5bdb58f4209f3c944fddcfd64d932a045414a8d2b2"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

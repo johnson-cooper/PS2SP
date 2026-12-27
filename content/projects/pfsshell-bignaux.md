@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2021-03-24T18:29:37Z'
   url: 'https://github.com/bignaux/pfsshell/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-19T14:12:42.791Z'
+  lastSynchronized: '2026-12-27T14:40:05.849Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74d4c561f32fbb87d15f7147670bca349159b9071bcc9909fad722fcd04fc65c"
-    releasesEtag: W/"85fc947dc488e09e8c1ecab23930767370ebb8a24f17957c19397bb51ff421d1"
+    repoEtag: W/"31c26b9fe6ad5d4829fea63d0131cb1b9a85cb63dfbe00f5ac6b74270d63f2b2"
+    releasesEtag: W/"a4639ba84f915223633429f3ae55cf499f041d588bbcc9c89d77a1819b2f9442"
 discovery:
   method: 'fork-network:ps2homebrew/pfsshell'
   confidence: 95

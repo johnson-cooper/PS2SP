@@ -14,7 +14,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -24,9 +24,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 12
+  stars: 13
   forks: 0
-  lastCommit: '2026-12-18T02:18:42Z'
+  lastCommit: '2026-12-27T06:17:49Z'
 latestRelease:
   tag: v0.10.29
   name: v0.10.29
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.29'
 activity:
   lastChecked: '2026-11-25T20:12:12.988Z'
-  lastSynchronized: '2026-12-19T14:13:47.023Z'
+  lastSynchronized: '2026-12-27T14:41:12.981Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f42cbf8e0462530ecfce103e9ec87a5915ad51548cb23a3f0b1da70b657c2b02"
-    releasesEtag: W/"9435e13ee05a85b15316f39c37017fe00b2d79c64810a14cfd8de20a6940faf4"
+    repoEtag: W/"0773631ee2771a84720c7ba3b18e7f938e0dd8f1f2ea91fa4ab61e652127e895"
+    releasesEtag: W/"4db8c54a968bf4418c84c4dc5f80983f7ce093ae27c6413bc5b1ab341778d562"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

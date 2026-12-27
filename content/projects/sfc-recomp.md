@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-12-17T18:39:10Z'
   url: 'https://github.com/freeze-man-1/SFC-Recomp/releases/tag/v0.8.0'
 activity:
-  lastSynchronized: '2026-12-19T14:13:51.068Z'
+  lastSynchronized: '2026-12-27T14:41:18.467Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8adad57f71c9aef3f940bfbf1b10c0ff7c185c9621679dd52660e4186e0535c1"
-    releasesEtag: W/"d328a3c8b885ad33a50aa2eeaa8aab99dc8cc0e33dedb5d66ccd82717525fe6c"
+    repoEtag: W/"d5f965400fe4709f9d83155ee37d9db61b1e6d492c5c369d734b05999c989da3"
+    releasesEtag: W/"bbc662f44d429fb6019497a4363d4f67634cc296f1407890612d12f1c060bb23"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

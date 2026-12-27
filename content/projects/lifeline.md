@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
   lastCommit: '2026-11-28T01:45:27Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-28T01:45:55Z'
   url: 'https://github.com/S95Sedan/lifeline/releases/tag/v1.0.2'
 activity:
-  lastSynchronized: '2026-12-19T14:11:54.549Z'
+  lastSynchronized: '2026-12-27T14:39:18.046Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5721c209efc46c0ba86518a54467bcc6eeada27fd51dbe8fc2cff03ae9de75e8"
-    releasesEtag: W/"d6060b4e132f72e126a97239438b259368af413276183e91f895da50760ff61d"
+    repoEtag: W/"c82d909c20b9825e3455b4ebbaa118c1c1fb52ac614ad7a406266fb4eabe42ef"
+    releasesEtag: W/"aa2be0bb50b78b9f733f44d942d13988512b30be1d073d65d3583baa46ed7259"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

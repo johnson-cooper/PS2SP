@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Noneawe/SingPlayer/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
-  lastSynchronized: '2026-12-19T14:13:52.190Z'
+  lastSynchronized: '2026-12-27T14:41:19.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c5518e81596bacb780f6554a7094573d97b7f28a333bc59018b67daab2743b30"
-    releasesEtag: W/"62a2fdea2a5273a83aff176c8d75d3f98781962216d0bdf56eec6b454feec8b8"
+    repoEtag: W/"3be520b993d4b6f514d4d02c5422d42104754f21c235848282f46f07423ea295"
+    releasesEtag: W/"1180f6a6ee0a7e091b35315bff75b76a6b5ad004fe6d21f060cb723511c911a3"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

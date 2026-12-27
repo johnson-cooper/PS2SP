@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-19T03:48:38Z'
+  lastCommit: '2026-12-26T11:26:28Z'
 latestRelease:
-  tag: v1.4.0
-  name: mymcXTRA v1.4.0
-  publishedAt: '2026-12-19T03:20:55Z'
-  url: 'https://github.com/PS2OldGamer/mymcXTRA/releases/tag/v1.4.0'
+  tag: v1.4.1_Installer
+  name: mymcXTRA v1.4.1 Install
+  publishedAt: '2026-12-24T17:01:00Z'
+  url: 'https://github.com/PS2OldGamer/mymcXTRA/releases/tag/v1.4.1_Installer'
 activity:
-  lastSynchronized: '2026-12-19T14:12:00.879Z'
+  lastSynchronized: '2026-12-27T14:39:24.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"49b8ff5684219c1ce18f68a4015090407f342d11b50b6b7acafb435a0cd1d7a6"
-    releasesEtag: W/"20cc4dc3fbed400ebc1babe88f75296d6e869edbe6f1d5b6347f2fd3419b69ee"
+    repoEtag: W/"5726deec93c9b00cf5b2fdf69395f8f8df16fe4ca638a0143cb933d27374cfbd"
+    releasesEtag: W/"35c4b94f71daddf01554d644dd935b903625eb5d1afa09f6f0960e06ec38b04a"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

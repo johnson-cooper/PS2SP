@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-11-23T21:38:43Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/damon-daemon/taiko-risshiden-5-english/releases/tag/v0.12.2
 activity:
   lastChecked: '2026-10-18T23:40:09.758Z'
-  lastSynchronized: '2026-12-19T14:13:55.388Z'
+  lastSynchronized: '2026-12-27T14:41:22.806Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a4ec9b7d0f9919d8a047e87c8dc4a200a64317ddda31f8b4f4c9f3c4c56e9bb3"
-    releasesEtag: W/"b1cfbe077aab6790db5d8c3aab38dbcdf80e9ea5f88839a217dab126608d5b78"
+    repoEtag: W/"c9119e1a90c03da51062a83ece808fc77859b2c6d62c82f72a6caeb1d526dfd8"
+    releasesEtag: W/"e0689a42e3a747d93a5535031d4402b7ed9e9083ec4aee904a7ccad5ee309e59"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

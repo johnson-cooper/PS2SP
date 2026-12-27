@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Schickacka/OpenWirelessMC/releases/tag/v1.6.0'
 activity:
   lastChecked: '2026-10-15T06:27:26.444Z'
-  lastSynchronized: '2026-12-19T14:12:23.286Z'
+  lastSynchronized: '2026-12-27T14:39:46.551Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b8ca41ac6f2eb07fe0300e528c4b36e7e6d5a8f220e2e3b2bbc7b8668c772752"
-    releasesEtag: W/"230e2aa333a517a9ce72354270cce894bb47322c6cbea2d44a49527065039ba5"
+    repoEtag: W/"b75dee17093c7416ba2bb906e6cb913b971a37edc5f5accba034a38770b61c19"
+    releasesEtag: W/"a978fe4f395179a5bec4d0fe0394dbe22ee21fba327d5632246d13455fbc279c"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

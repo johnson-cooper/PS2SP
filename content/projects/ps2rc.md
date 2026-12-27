@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 134
-  forks: 15
-  lastCommit: '2026-10-27T23:00:39Z'
+  stars: 154
+  forks: 17
+  lastCommit: '2026-12-26T09:12:17Z'
 latestRelease:
-  tag: v0.2.1
-  name: PS2RC Converter 0.2.1
-  publishedAt: '2026-10-27T23:00:39Z'
-  url: 'https://github.com/SandstoneDev/PS2RC/releases/tag/v0.2.1'
+  tag: v0.3.1
+  name: PS2RC Converter 0.3.1
+  publishedAt: '2026-12-26T09:12:17Z'
+  url: 'https://github.com/SandstoneDev/PS2RC/releases/tag/v0.3.1'
 activity:
   lastChecked: '2026-10-20T05:18:56.651Z'
-  lastSynchronized: '2026-12-19T14:13:21.221Z'
+  lastSynchronized: '2026-12-27T14:40:46.471Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"484551d55fbde43c0be4a265b947b4dc01f992aa70c996432f29b1193e048df1"
-    releasesEtag: W/"0e3a68d7489bfd554c1c296e2419a0a0963107d2f80d38865af3b6176268ba83"
+    repoEtag: W/"c94bd6ee5620b3f54dc1a526b1f23986892dee170fb50987f1c2f673c9a7fee4"
+    releasesEtag: W/"1d8d061abe08d0fe86fb22848a32fa8a0bbcbf5d1ec6c4696cf87b685cd3fbc5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75

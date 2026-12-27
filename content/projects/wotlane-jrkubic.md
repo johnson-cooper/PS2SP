@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T14:14:00.771Z'
+  lastSynchronized: '2026-12-27T14:41:28.629Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1057f6cb1d338411d163ab0a69e4724cd0211115767c8f2a08fd4063101c27ed"
-    releasesEtag: '"5d14ddd29cbcae463272b85e4aa06e4d0de188e04f2b6b6936490ca3e1402f59"'
+    repoEtag: W/"e1d3c29bf39251d637aeb8a1c1fa57e2f4954b6083d5c85c5e237c16f85e5ad4"
+    releasesEtag: '"aa9e9e2511fa2044fe7621245844360a41393fa0d7de6702d8dd0f0e53820266"'
 discovery:
   method: 'fork-network:sightama/wotlane'
   confidence: 95
