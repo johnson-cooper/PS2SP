@@ -1,0 +1,16 @@
+{
+  "repository": "giulianolagni/ps2-opl-hub",
+  "repositoryId": "1513923241",
+  "url": "https://github.com/giulianolagni/ps2-opl-hub",
+  "description": null,
+  "score": 85,
+  "evidence": [
+    "repository name explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-27T19:10:13.808Z",
+  "checkedAt": "2026-12-27T19:10:13.808Z"
+}

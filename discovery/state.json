@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T14:00:09.342Z"
+        "lastScannedAt": "2026-12-27T19:10:13.808Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T14:00:09.342Z",
-    "finishedAt": "2026-12-27T14:02:06.564Z",
+    "startedAt": "2026-12-27T19:10:13.808Z",
+    "finishedAt": "2026-12-27T19:12:06.395Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 15,
-    "queued": 2,
-    "ignored": 119,
+    "published": 9,
+    "queued": 9,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9414,7 +9414,12 @@
       "tonosamart/decompdecomp",
       "retrogamedeveloper/decompdecomp",
       "nawnie/decompdecomp_sw2",
-      "abilliontokens/decompdecomp"
+      "abilliontokens/decompdecomp",
+      "nathan-js458/cue2vcd-ps2",
+      "mkookvfh/hospital-ps2",
+      "mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en",
+      "donaldbuck-stuck/naruto-uzumaki-chronicles-2-pc-port",
+      "sylphiawindy/vp2s_recomp"
     ]
   }
 }
