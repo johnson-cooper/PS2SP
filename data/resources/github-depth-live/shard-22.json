@@ -3995,6 +3995,19 @@
         ]
       },
       {
+        "name": "jeff-shulkin/PS2Recomp — branch: inst_testing",
+        "url": "https://github.com/jeff-shulkin/PS2Recomp/tree/inst_testing",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jeff-shulkin/PS2Recomp",
+          "inst_testing"
+        ]
+      },
+      {
         "name": "jeffbrl/PSBBN-Definitive-English-Patch — branch: add-unzip",
         "url": "https://github.com/jeffbrl/PSBBN-Definitive-English-Patch/tree/add-unzip",
         "keywords": [
@@ -4642,6 +4655,19 @@
           "repository",
           "laurence-trippen/tyra",
           "tyrav1-rocket_league"
+        ]
+      },
+      {
+        "name": "lbraganca/PS2Recomp — branch: feature/performance-patch-1",
+        "url": "https://github.com/lbraganca/PS2Recomp/tree/feature/performance-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "lbraganca/PS2Recomp",
+          "feature/performance-patch-1"
         ]
       },
       {
@@ -74083,6 +74109,36 @@
         ]
       },
       {
+        "name": "Johnzx07/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/Johnzx07/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Johnzx07/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "Johnzx07/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/Johnzx07/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Johnzx07/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "jokersoftjo-lab/pcsx2@master — 3rdparty/googletest",
         "url": "https://github.com/jokersoftjo-lab/pcsx2/tree/master/3rdparty/googletest",
         "keywords": [
@@ -75325,6 +75381,21 @@
           "jusefn/opl-mmce",
           "mmce_support",
           "modules/pademu"
+        ]
+      },
+      {
+        "name": "JustArmandoTV/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/JustArmandoTV/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustArmandoTV/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {
@@ -82525,6 +82596,36 @@
           "LuanAlcolea/AthenaEnv",
           "v4",
           "iop_modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "lucasmrthomaz/PS2Recomp@main — android/app",
+        "url": "https://github.com/lucasmrthomaz/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucasmrthomaz/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
+        "name": "lucasmrthomaz/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/lucasmrthomaz/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucasmrthomaz/PS2Recomp",
+          "main",
+          "ps2xStudio"
         ]
       },
       {

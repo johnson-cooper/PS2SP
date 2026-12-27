@@ -72749,6 +72749,21 @@
         ]
       },
       {
+        "name": "jeff-shulkin/PS2Recomp@fpu_acc_separation — ps2xRecomp",
+        "url": "https://github.com/jeff-shulkin/PS2Recomp/tree/fpu_acc_separation/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jeff-shulkin/PS2Recomp",
+          "fpu_acc_separation",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Jeffiest/Chronicle@codex-hires-skyfix — docs/port",
         "url": "https://github.com/Jeffiest/Chronicle/tree/codex-hires-skyfix/docs/port",
         "keywords": [
@@ -73298,6 +73313,21 @@
           "stuff/espfirstpocweb/.pio/libdeps/esp32-c2-devkitm-1/WebSockets",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "jlsandri/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/jlsandri/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jlsandri/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -74449,6 +74479,36 @@
         ]
       },
       {
+        "name": "JRickey/PS2Recomp@feat/sdl3-host — ps2xRuntime/host-rs",
+        "url": "https://github.com/JRickey/PS2Recomp/tree/feat/sdl3-host/ps2xRuntime/host-rs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JRickey/PS2Recomp",
+          "feat/sdl3-host",
+          "ps2xRuntime/host-rs"
+        ]
+      },
+      {
+        "name": "JRickey/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/JRickey/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JRickey/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "jrupinski/Open-PS2-Loader@master — modules/ds34bt/iop",
         "url": "https://github.com/jrupinski/Open-PS2-Loader/tree/master/modules/ds34bt/iop",
         "keywords": [
@@ -74626,6 +74686,21 @@
           "jusefn/opl-mmce",
           "mmce_support",
           "modules/iopcore/patches/apemodpatch"
+        ]
+      },
+      {
+        "name": "JustBeanie/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
         ]
       },
       {
@@ -79506,6 +79581,21 @@
         ]
       },
       {
+        "name": "litterboks/PS2Recomp@feature/iop-emulator — android/app",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/feature/iop-emulator/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "feature/iop-emulator",
+          "android/app"
+        ]
+      },
+      {
         "name": "liziyang168/jak-project@ci/flag-asm-diff — custom_assets",
         "url": "https://github.com/liziyang168/jak-project/tree/ci/flag-asm-diff/custom_assets",
         "keywords": [
@@ -82233,6 +82323,51 @@
           "lucasalberto01/AthenaEnv",
           "main",
           "src/quickjs"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@darkwatch — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/darkwatch/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "darkwatch",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@darkwatch — ps2xTest",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/darkwatch/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "darkwatch",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {

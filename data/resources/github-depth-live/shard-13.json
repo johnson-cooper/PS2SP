@@ -4476,6 +4476,19 @@
         ]
       },
       {
+        "name": "jeff-shulkin/PS2Recomp — branch: fpu_acc_separation",
+        "url": "https://github.com/jeff-shulkin/PS2Recomp/tree/fpu_acc_separation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jeff-shulkin/PS2Recomp",
+          "fpu_acc_separation"
+        ]
+      },
+      {
         "name": "Jeffiest/Chronicle — branch: fix-iss089",
         "url": "https://github.com/Jeffiest/Chronicle/tree/fix-iss089",
         "keywords": [
@@ -4551,6 +4564,19 @@
           "repository",
           "jendo42/ps2link",
           "master"
+        ]
+      },
+      {
+        "name": "jlsandri/PS2Recomp — branch: main",
+        "url": "https://github.com/jlsandri/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jlsandri/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -4707,6 +4733,19 @@
           "repository",
           "jpolo1224/pcsx2",
           "flatpak-ci-fix-yay"
+        ]
+      },
+      {
+        "name": "JRickey/PS2Recomp — branch: main",
+        "url": "https://github.com/JRickey/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "JRickey/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -74708,6 +74747,36 @@
         ]
       },
       {
+        "name": "JustArmandoTV/PS2Recomp@refactor/refactor-codegen-control-flow — ps2xStudio",
+        "url": "https://github.com/JustArmandoTV/PS2Recomp/tree/refactor/refactor-codegen-control-flow/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustArmandoTV/PS2Recomp",
+          "refactor/refactor-codegen-control-flow",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "JustBeanie/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "k0lo86/PSBBN-Definitive-Project@translation-polish — games/APPS",
         "url": "https://github.com/k0lo86/PSBBN-Definitive-Project/tree/translation-polish/games/APPS",
         "keywords": [
@@ -79422,6 +79491,36 @@
         ]
       },
       {
+        "name": "litterboks/PS2Recomp@dark-chronicle — ps2xRuntime/include/runtime/ee",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/dark-chronicle/ps2xRuntime/include/runtime/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "dark-chronicle",
+          "ps2xRuntime/include/runtime/ee"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "liziyang168/jak-project@bot/update-controller-db — goal_src/jak2/tools",
         "url": "https://github.com/liziyang168/jak-project/tree/bot/update-controller-db/goal_src/jak2/tools",
         "keywords": [
@@ -82439,6 +82538,21 @@
         ]
       },
       {
+        "name": "lucascvalle/PS2Recomp@darkwatch — ps2xRuntime/vita/module",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/darkwatch/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "darkwatch",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "lucasoliveirateles/ps2sdk@master — iop/hdd/fssk",
         "url": "https://github.com/lucasoliveirateles/ps2sdk/tree/master/iop/hdd/fssk",
         "keywords": [
@@ -82571,6 +82685,66 @@
           "luis-fava/ps2sdk",
           "revert-558-libcglue_get_drive_improvement",
           "iop/hdd/apa-iomanx"
+        ]
+      },
+      {
+        "name": "LuisFellp/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/LuisFellp/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LuisFellp/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "LuisFellp/PS2Recomp@upstream-pr — android",
+        "url": "https://github.com/LuisFellp/PS2Recomp/tree/upstream-pr/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LuisFellp/PS2Recomp",
+          "upstream-pr",
+          "android"
+        ]
+      },
+      {
+        "name": "LuisFellp/PS2Recomp@upstream-pr — android/app",
+        "url": "https://github.com/LuisFellp/PS2Recomp/tree/upstream-pr/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LuisFellp/PS2Recomp",
+          "upstream-pr",
+          "android/app"
+        ]
+      },
+      {
+        "name": "LuisFellp/PS2Recomp@upstream-pr — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/LuisFellp/PS2Recomp/tree/upstream-pr/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LuisFellp/PS2Recomp",
+          "upstream-pr",
+          "ps2xIOP/include/ps2x/iop"
         ]
       },
       {

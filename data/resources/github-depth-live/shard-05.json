@@ -73809,6 +73809,51 @@
         ]
       },
       {
+        "name": "justanotherrob/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/justanotherrob/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "justanotherrob/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "JustBeanie/PS2Recomp@headless-ghidra-export — ps2xTest",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/headless-ghidra-export/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "headless-ghidra-export",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "JustBeanie/PS2Recomp@headless-ghidra-export — ps2xTest/gs_cache",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/headless-ghidra-export/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "headless-ghidra-export",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "kabaweb/TonyHawksProStrcpy@main — Playstation 2/Tony Hawk's Pro Skater 4",
         "url": "https://github.com/kabaweb/TonyHawksProStrcpy/tree/main/Playstation%202/Tony%20Hawk's%20Pro%20Skater%204",
         "keywords": [
@@ -78024,6 +78069,51 @@
         ]
       },
       {
+        "name": "lbraganca/PS2Recomp@feature/iop-emulator — ps2xIOP",
+        "url": "https://github.com/lbraganca/PS2Recomp/tree/feature/iop-emulator/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lbraganca/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "lbraganca/PS2Recomp@feature/iop-emulator — ps2xRecomp",
+        "url": "https://github.com/lbraganca/PS2Recomp/tree/feature/iop-emulator/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lbraganca/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "lbraganca/PS2Recomp@main — android/app",
+        "url": "https://github.com/lbraganca/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lbraganca/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "lean8086/hdl-dump@0.8.x — svr",
         "url": "https://github.com/lean8086/hdl-dump/tree/0.8.x/svr",
         "keywords": [
@@ -78414,6 +78504,21 @@
         ]
       },
       {
+        "name": "liorv63-afk/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/liorv63-afk/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "liorv63-afk/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "literalynn/BurnoutDominatorReversed@main — android/app",
         "url": "https://github.com/literalynn/BurnoutDominatorReversed/tree/main/android/app",
         "keywords": [
@@ -78441,6 +78546,51 @@
           "literalynn/BurnoutDominatorReversed",
           "next",
           "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@dark-chronicle — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/dark-chronicle/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "dark-chronicle",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@feature/iop-emulator — ps2xRuntime",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {
@@ -81638,6 +81788,36 @@
           "LuanAlcolea/ps2sdk",
           "master",
           "iop/sio/mx4sio_bd_mini"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@darkwatch — ps2xStudio",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/darkwatch/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "darkwatch",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {
