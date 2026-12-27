@@ -1,0 +1,16 @@
+{
+  "repository": "kekgirl/re-siren-forbidden",
+  "repositoryId": "1514211795",
+  "url": "https://github.com/kekgirl/re-siren-forbidden",
+  "description": "Native PC version of Forbidden Siren (PS2, Europe), rebuilt from your own disc. HD, 16:9, any controller. Windows, with experimental Linux and macOS support. No game files included.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-27T23:17:00.255Z",
+  "checkedAt": "2026-12-27T23:17:00.255Z"
+}

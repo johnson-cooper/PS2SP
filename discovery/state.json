@@ -561,24 +561,44 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T19:10:13.808Z"
+        "lastScannedAt": "2026-12-27T23:17:00.255Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T19:10:13.808Z",
-    "finishedAt": "2026-12-27T19:12:06.395Z",
+    "startedAt": "2026-12-27T23:17:00.255Z",
+    "finishedAt": "2026-12-27T23:18:52.749Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 9,
-    "ignored": 129,
+    "published": 35,
+    "queued": 3,
+    "ignored": 88,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
   },
   "forks": {
-    "queue": [],
+    "queue": [
+      "landome/PS-Multi-Tools",
+      "ayasns/PS-Multi-Tools",
+      "Guiimartinho/PS-Multi-Tools",
+      "adlt3ch/PS-Multi-Tools",
+      "Hengle/PS-Multi-Tools",
+      "HahnRobin/PS-Multi-Tools",
+      "MBA97/PS-Multi-Tools",
+      "DoBYaH/PS-Multi-Tools",
+      "lunaaarrr/PS-Multi-Tools",
+      "Sariohara/PS-Multi-Tools-fork--098",
+      "chengood5000/PS-Multi-Tools",
+      "zamil2200/PS-Multi-Tools",
+      "il-ponz/PS-Multi-Tools",
+      "llbranco/PS-Multi-Tools",
+      "techbliss/PS-Multi-Tools",
+      "omarkhali/PS-Multi-Tools",
+      "nightcarnage/PS-Multi-Tools",
+      "devcrono/PS-Multi-Tools",
+      "alefer1987/PS-Multi-Tools"
+    ],
     "scannedRepositories": [
       "johnson-cooper/2004sp-ps2port",
       "crowded-street/3s-decomp",
@@ -9419,7 +9439,37 @@
       "mkookvfh/hospital-ps2",
       "mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en",
       "donaldbuck-stuck/naruto-uzumaki-chronicles-2-pc-port",
-      "sylphiawindy/vp2s_recomp"
+      "sylphiawindy/vp2s_recomp",
+      "bingqueen/armsx2",
+      "data-storage-cloud-dev/ben-10-protector-of-earth-native-pc-port",
+      "senoka/dw2-asset-viewer",
+      "senoka/dw3-asset-viewer",
+      "joseph-digiovanni/ps2-gcc",
+      "pedrocabritasilva/mario-kart-64-ps2",
+      "onyx-renzs/oldgencraft",
+      "jjjwelch/openrac2-ogx",
+      "jjjwelch/openrac3-ogx",
+      "matthewtrains/opentoon",
+      "jadekitten/pachi-para-14-en",
+      "mik0liix/potatox2",
+      "svengdk/ps-multi-tools",
+      "crcsdev/ps2-smb-opl",
+      "arcosianizehakai/ps2recomp",
+      "brandon-sudo/slate-ps2",
+      "sol-vin/solo_oasis_ps2",
+      "tobic-99/splashdown",
+      "johnyerhot/star-shadow-tower-abyss-nx",
+      "fett-ohart/omni-engine",
+      "freedomsunfc/ps-multi-tools",
+      "phononenom/ps-multi-tools",
+      "bernardo7crf/ps-multi-tools",
+      "kauanpg6-blip/ps-multi-tools",
+      "hejiahuan/ps-multi-tools",
+      "pkgtech/ps-multi-tools",
+      "hakamiq/ps-multi-tools",
+      "leecloudvictor/ps-multi-tools",
+      "xperiable/ps-multi-tools",
+      "schrubbi8202/ps-multi-tools-evolved"
     ]
   }
 }

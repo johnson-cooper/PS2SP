@@ -1,0 +1,16 @@
+{
+  "repository": "Bizzerowasnotavailable/Ecstasy-NX",
+  "repositoryId": "1514304471",
+  "url": "https://github.com/Bizzerowasnotavailable/Ecstasy-NX",
+  "description": "Static recompilation of GTA Tropical Edition (PS2 port), a total conversion mod of Vice City, for the Nintendo Switch. No game files.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"ps2 port\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-27T23:17:00.255Z",
+  "checkedAt": "2026-12-27T23:17:00.255Z"
+}
