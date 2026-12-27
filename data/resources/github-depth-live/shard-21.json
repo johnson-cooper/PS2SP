@@ -3748,6 +3748,19 @@
         ]
       },
       {
+        "name": "hedgeg0d/PS2Recomp — branch: fix/raw-sif-init-handshake",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/raw-sif-init-handshake",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hedgeg0d/PS2Recomp",
+          "fix/raw-sif-init-handshake"
+        ]
+      },
+      {
         "name": "hjkit/retronas — branch: main",
         "url": "https://github.com/hjkit/retronas/tree/main",
         "keywords": [
@@ -48507,6 +48520,21 @@
         ]
       },
       {
+        "name": "emartinez-dev/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/emartinez-dev/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "emartinez-dev/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "emelinteles-png/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — labs/opltestiso/iop",
         "url": "https://github.com/emelinteles-png/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/labs/opltestiso/iop",
         "keywords": [
@@ -51164,6 +51192,21 @@
         ]
       },
       {
+        "name": "fernandoalves25/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/fernandoalves25/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fernandoalves25/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "fernandosousagomes0-star/pcsx2-f@master — 3rdparty/demangler",
         "url": "https://github.com/fernandosousagomes0-star/pcsx2-f/tree/master/3rdparty/demangler",
         "keywords": [
@@ -52724,6 +52767,66 @@
         ]
       },
       {
+        "name": "Fiztba/PS2Recomp@feature/performance-patch-1 — ps2xStudio",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/feature/performance-patch-1/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/gs-disabled-depth-test — ps2xRuntime/vita/module",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/gs-disabled-depth-test/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/gs-disabled-depth-test",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/resume-alias-ownership — ps2xTest",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/resume-alias-ownership/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/resume-alias-ownership",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/resume-alias-ownership — ps2xTest/gs_cache",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/resume-alias-ownership/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/resume-alias-ownership",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "fjtrujy/AthenaEnv@v2.0-ps2_drivers — modules/ds34usb",
         "url": "https://github.com/fjtrujy/AthenaEnv/tree/v2.0-ps2_drivers/modules/ds34usb",
         "keywords": [
@@ -53530,6 +53633,21 @@
           "tools/mwccgap",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "Fotkurz/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/Fotkurz/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fotkurz/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -55349,6 +55467,21 @@
           "glitchfox/libsmb2",
           "ps2tmp",
           "include/picow"
+        ]
+      },
+      {
+        "name": "GMailiote/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/GMailiote/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GMailiote/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
         ]
       },
       {
@@ -57769,6 +57902,21 @@
         ]
       },
       {
+        "name": "Gustavo3211/PS2Recomp@patch-1 — ps2xAnalyzer",
+        "url": "https://github.com/Gustavo3211/PS2Recomp/tree/patch-1/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gustavo3211/PS2Recomp",
+          "patch-1",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "GustavoCastro1/AthenaEnv@devin/1785031749-fix-sound-stream — src/BearSSL",
         "url": "https://github.com/GustavoCastro1/AthenaEnv/tree/devin/1785031749-fix-sound-stream/src/BearSSL",
         "keywords": [
@@ -57826,6 +57974,21 @@
           "GustavoFurtad2/tyra",
           "feat/mdl",
           "docs/install"
+        ]
+      },
+      {
+        "name": "GustavoHSCruz/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {
@@ -59121,6 +59284,36 @@
         ]
       },
       {
+        "name": "hedgeg0d/PS2Recomp@fix/route-sif-setreg-getreg — ps2xTest",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/route-sif-setreg-getreg/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/route-sif-setreg-getreg",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@katamari-progress — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/katamari-progress/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "katamari-progress",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "helworks/helengine-demo-disc@software-path-tracer-core — assets/images/instructions/controls/generated",
         "url": "https://github.com/helworks/helengine-demo-disc/tree/software-path-tracer-core/assets/images/instructions/controls/generated",
         "keywords": [
@@ -59553,6 +59746,21 @@
           "hmateran/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/P"
+        ]
+      },
+      {
+        "name": "hogenwang/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/hogenwang/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hogenwang/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
         ]
       },
       {
@@ -66426,6 +66634,21 @@
           "J013k/neutrino",
           "v1.6.z",
           "iop/hdlfs"
+        ]
+      },
+      {
+        "name": "j5252/PS2Recomp@rpi2-armhf — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/j5252/PS2Recomp/tree/rpi2-armhf/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "rpi2-armhf",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {

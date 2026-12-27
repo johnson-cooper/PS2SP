@@ -3618,6 +3618,19 @@
         ]
       },
       {
+        "name": "GustavoHSCruz/PS2Recomp — branch: feature/iop-emulator",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/feature/iop-emulator",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GustavoHSCruz/PS2Recomp",
+          "feature/iop-emulator"
+        ]
+      },
+      {
         "name": "h4570/tyracraft — branch: feature/camera-manager",
         "url": "https://github.com/h4570/tyracraft/tree/feature/camera-manager",
         "keywords": [
@@ -54500,6 +54513,36 @@
         ]
       },
       {
+        "name": "Fiztba/PS2Recomp@fix/gs-sprite-coordinate-alignment — ps2xTest/gs_cache",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/gs-sprite-coordinate-alignment/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/gs-sprite-coordinate-alignment",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "fjtrujy/dreamgl@master — samples/demo2",
         "url": "https://github.com/fjtrujy/dreamgl/tree/master/samples/demo2",
         "keywords": [
@@ -60185,6 +60228,36 @@
         ]
       },
       {
+        "name": "GustavoHSCruz/PS2Recomp@fix/dma-scratchpad-addresses — ps2xStudio",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/fix/dma-scratchpad-addresses/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "fix/dma-scratchpad-addresses",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "GustavoHSCruz/PS2Recomp@perf/vif-unpack-fast-path — ps2xRecomp/tools",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/perf/vif-unpack-fast-path/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "perf/vif-unpack-fast-path",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "h4570/tyra@187-docker-image-ps2sdk-update — engine/src/loaders",
         "url": "https://github.com/h4570/tyra/tree/187-docker-image-ps2sdk-update/engine/src/loaders",
         "keywords": [
@@ -61712,6 +61785,96 @@
           "HDevices/ps2sdk",
           "master",
           "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/ee-executor-lazy-bind — ps2xStudio",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/ee-executor-lazy-bind/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/ee-executor-lazy-bind",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/ghidra-map-boundaries — ps2xIOP",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/ghidra-map-boundaries/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/ghidra-map-boundaries",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/ghidra-map-boundaries — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/ghidra-map-boundaries/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/ghidra-map-boundaries",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/runtime-path-containment — ps2xAnalyzer",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/runtime-path-containment/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/runtime-path-containment",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/translated-path-containment — ps2xAnalyzer",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/translated-path-containment/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/translated-path-containment",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -68942,6 +69105,66 @@
         ]
       },
       {
+        "name": "j5252/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/j5252/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "j5252/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_parallel",
+        "url": "https://github.com/j5252/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_parallel",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_parallel"
+        ]
+      },
+      {
+        "name": "j5252/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/j5252/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "j5252/PS2Recomp@main — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/j5252/PS2Recomp/tree/main/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "main",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "JackerGamer/PCSX2@main — 3rdparty/d3d12memalloc",
         "url": "https://github.com/JackerGamer/PCSX2/tree/main/3rdparty/d3d12memalloc",
         "keywords": [
@@ -69419,6 +69642,21 @@
           "jasaaved/pcsx2",
           "wayland-test",
           "updater"
+        ]
+      },
+      {
+        "name": "JasonAdamHD/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/JasonAdamHD/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JasonAdamHD/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
         ]
       },
       {

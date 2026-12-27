@@ -3124,6 +3124,19 @@
         ]
       },
       {
+        "name": "fuzzyghosty/ps2-covers — branch: main",
+        "url": "https://github.com/fuzzyghosty/ps2-covers/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fuzzyghosty/ps2-covers",
+          "main"
+        ]
+      },
+      {
         "name": "g-guthrie/mvc2-ps2-decomp — branch: grok/match-0038-r2",
         "url": "https://github.com/g-guthrie/mvc2-ps2-decomp/tree/grok/match-0038-r2",
         "keywords": [
@@ -3394,6 +3407,19 @@
           "repository",
           "guixbatista12-jpg/Open-PS2-Loader-Compatibility-list",
           "create-pull-request/patch-wdb5han"
+        ]
+      },
+      {
+        "name": "Gustavo3211/PS2Recomp — branch: patch-1",
+        "url": "https://github.com/Gustavo3211/PS2Recomp/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Gustavo3211/PS2Recomp",
+          "patch-1"
         ]
       },
       {
@@ -53348,6 +53374,51 @@
         ]
       },
       {
+        "name": "Fiztba/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@feature/performance-patch-1 — ps2xTest/gs_cache",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/feature/performance-patch-1/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@hle-initthread — ps2xTest",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/hle-initthread/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "hle-initthread",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "fjtrujy/AthenaEnv@v2.0-ps2_drivers — modules/ds34bt",
         "url": "https://github.com/fjtrujy/AthenaEnv/tree/v2.0-ps2_drivers/modules/ds34bt",
         "keywords": [
@@ -53585,6 +53656,21 @@
           "fjtrujy/wLaunchELF",
           "travis_test",
           "oldlibs/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "flifloa/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/flifloa/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "flifloa/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {
@@ -58879,6 +58965,21 @@
         ]
       },
       {
+        "name": "GustavoHSCruz/PS2Recomp@feature/iop-emulator — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "gw2/Open-PS2-Loader-SMB2-Test@master — labs/smblab",
         "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/labs/smblab",
         "keywords": [
@@ -60094,6 +60195,21 @@
         ]
       },
       {
+        "name": "hedgeg0d/PS2Recomp@fix/raw-sif-init-handshake — ps2xAnalyzer",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/raw-sif-init-handshake/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/raw-sif-init-handshake",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "helworks/helengine-demo-disc@codex/helenui-demodisc-navigation — assets/models/games",
         "url": "https://github.com/helworks/helengine-demo-disc/tree/codex/helenui-demodisc-navigation/assets/models/games",
         "keywords": [
@@ -60556,6 +60672,21 @@
           "hmateran/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/R"
+        ]
+      },
+      {
+        "name": "hogenwang/PS2Recomp@kofxi-Recomp — ps2xRecomp",
+        "url": "https://github.com/hogenwang/PS2Recomp/tree/kofxi-Recomp/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hogenwang/PS2Recomp",
+          "kofxi-Recomp",
+          "ps2xRecomp"
         ]
       },
       {
@@ -67794,6 +67925,21 @@
           "jasaaved/pcsx2",
           "wayland-test",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "JasonAdamHD/PS2Recomp@billy-mandy-boot — ps2xIOP/src/modules",
+        "url": "https://github.com/JasonAdamHD/PS2Recomp/tree/billy-mandy-boot/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JasonAdamHD/PS2Recomp",
+          "billy-mandy-boot",
+          "ps2xIOP/src/modules"
         ]
       },
       {
