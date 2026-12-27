@@ -1,0 +1,16 @@
+{
+  "repository": "tealalchemist/TealBios",
+  "repositoryId": "1513084495",
+  "url": "https://github.com/tealalchemist/TealBios",
+  "description": "A free and open source PlayStation 2 bios https://tealbios.com/ (Github Mirror)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-27T00:05:40.260Z",
+  "checkedAt": "2026-12-27T00:05:40.260Z"
+}
