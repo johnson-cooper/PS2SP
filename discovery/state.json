@@ -561,44 +561,24 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T23:17:00.255Z"
+        "lastScannedAt": "2026-12-28T03:19:57.460Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T23:17:00.255Z",
-    "finishedAt": "2026-12-27T23:18:52.749Z",
+    "startedAt": "2026-12-28T03:19:57.460Z",
+    "finishedAt": "2026-12-28T03:21:42.841Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 35,
-    "queued": 3,
-    "ignored": 88,
+    "published": 9,
+    "queued": 6,
+    "ignored": 124,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
   },
   "forks": {
-    "queue": [
-      "landome/PS-Multi-Tools",
-      "ayasns/PS-Multi-Tools",
-      "Guiimartinho/PS-Multi-Tools",
-      "adlt3ch/PS-Multi-Tools",
-      "Hengle/PS-Multi-Tools",
-      "HahnRobin/PS-Multi-Tools",
-      "MBA97/PS-Multi-Tools",
-      "DoBYaH/PS-Multi-Tools",
-      "lunaaarrr/PS-Multi-Tools",
-      "Sariohara/PS-Multi-Tools-fork--098",
-      "chengood5000/PS-Multi-Tools",
-      "zamil2200/PS-Multi-Tools",
-      "il-ponz/PS-Multi-Tools",
-      "llbranco/PS-Multi-Tools",
-      "techbliss/PS-Multi-Tools",
-      "omarkhali/PS-Multi-Tools",
-      "nightcarnage/PS-Multi-Tools",
-      "devcrono/PS-Multi-Tools",
-      "alefer1987/PS-Multi-Tools"
-    ],
+    "queue": [],
     "scannedRepositories": [
       "johnson-cooper/2004sp-ps2port",
       "crowded-street/3s-decomp",
@@ -9469,7 +9449,33 @@
       "hakamiq/ps-multi-tools",
       "leecloudvictor/ps-multi-tools",
       "xperiable/ps-multi-tools",
-      "schrubbi8202/ps-multi-tools-evolved"
+      "schrubbi8202/ps-multi-tools-evolved",
+      "landome/ps-multi-tools",
+      "ayasns/ps-multi-tools",
+      "guiimartinho/ps-multi-tools",
+      "adlt3ch/ps-multi-tools",
+      "hengle/ps-multi-tools",
+      "hahnrobin/ps-multi-tools",
+      "mba97/ps-multi-tools",
+      "dobyah/ps-multi-tools",
+      "lunaaarrr/ps-multi-tools",
+      "sariohara/ps-multi-tools-fork--098",
+      "chengood5000/ps-multi-tools",
+      "zamil2200/ps-multi-tools",
+      "il-ponz/ps-multi-tools",
+      "llbranco/ps-multi-tools",
+      "techbliss/ps-multi-tools",
+      "omarkhali/ps-multi-tools",
+      "nightcarnage/ps-multi-tools",
+      "devcrono/ps-multi-tools",
+      "alefer1987/ps-multi-tools",
+      "flyingpengz/ben10-alien-force-recomp",
+      "trevor792221/caesarps2",
+      "arcosianizehakai/god-of-war-recomp",
+      "itzfor/living-lethal-skies",
+      "haveniiii/pes-6-ps2-android",
+      "projectlibertyps2/projectliberty-ps2-builder",
+      "thebozos/the_lord_of_the_rings_the_return_of_the_king_recomp"
     ]
   }
 }

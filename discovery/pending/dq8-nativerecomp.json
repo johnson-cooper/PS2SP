@@ -1,0 +1,17 @@
+{
+  "repository": "Isaaki87/DQ8-NativeRecomp",
+  "repositoryId": "1514546264",
+  "url": "https://github.com/Isaaki87/DQ8-NativeRecomp",
+  "description": "Unofficial experimental Windows port of Dragon Quest VIII (PAL), recompiled on your own PC from your own disc. Game not included.",
+  "score": 75,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "prerelease-only",
+  "fork": null,
+  "discoveredAt": "2026-12-28T03:19:57.460Z",
+  "checkedAt": "2026-12-28T03:19:57.460Z"
+}
