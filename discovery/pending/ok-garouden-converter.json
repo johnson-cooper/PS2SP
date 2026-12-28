@@ -1,0 +1,16 @@
+{
+  "repository": "openkumite/ok_garouden_converter",
+  "repositoryId": "1514792395",
+  "url": "https://github.com/openkumite/ok_garouden_converter",
+  "description": "Converts your own Garouden Breakblow: Fist or Twist disc (PlayStation 2, Japan, SLPS-25747) into glTF fighters and arenas, music, voices, effects, pictures and movies, with a browser viewer, for OpenKumite. Contains no game data.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-28T12:28:59.531Z",
+  "checkedAt": "2026-12-28T12:28:59.531Z"
+}

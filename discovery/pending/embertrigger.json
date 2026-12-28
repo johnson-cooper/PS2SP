@@ -1,0 +1,15 @@
+{
+  "repository": "DuanLeeDom/EmberTrigger",
+  "repositoryId": "1514715562",
+  "url": "https://github.com/DuanLeeDom/EmberTrigger",
+  "description": "Unofficial open source mod menu toolkit for Devil May Cry (2001) Trial Edition (SLPM-65023) on PCSX2: Cheat Engine table, noclip, free camera and pnach patches. No game files included.",
+  "score": 75,
+  "evidence": [
+    "PS2-specific topic"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-28T12:28:59.531Z",
+  "checkedAt": "2026-12-28T12:28:59.531Z"
+}

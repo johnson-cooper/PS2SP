@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-28T03:19:57.460Z"
+        "lastScannedAt": "2026-12-28T12:28:59.531Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-28T03:19:57.460Z",
-    "finishedAt": "2026-12-28T03:21:42.841Z",
+    "startedAt": "2026-12-28T12:28:59.531Z",
+    "finishedAt": "2026-12-28T12:30:58.846Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 6,
-    "ignored": 124,
+    "published": 6,
+    "queued": 10,
+    "ignored": 127,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9475,7 +9475,20 @@
       "itzfor/living-lethal-skies",
       "haveniiii/pes-6-ps2-android",
       "projectlibertyps2/projectliberty-ps2-builder",
-      "thebozos/the_lord_of_the_rings_the_return_of_the_king_recomp"
+      "thebozos/the_lord_of_the_rings_the_return_of_the_king_recomp",
+      "ievy3/2wist",
+      "canalqb/blueretro",
+      "lawliet1516/crash-twinsanity-beyond---android",
+      "lemiur/crazy-taxi-usa-decomp",
+      "lemiur/crazy-taxi-usa-retail-decomp",
+      "blackdog2305/dmc1-vita",
+      "mtech208/fnaf2-ps2",
+      "whokilledsen/nfsuserver",
+      "nex86/openspira-psp",
+      "mercybydegrees/project-nina",
+      "v0idwalker-ai855/projectalteredbeast-ps5-builder",
+      "josephsdeadish/ps2-texture-database-mod-",
+      "chancrisp/rejak"
     ]
   }
 }
