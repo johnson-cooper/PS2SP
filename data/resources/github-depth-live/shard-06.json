@@ -8259,6 +8259,19 @@
         ]
       },
       {
+        "name": "roby65/PS2Recomp — branch: sceGsSyncV-fix",
+        "url": "https://github.com/roby65/PS2Recomp/tree/sceGsSyncV-fix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "roby65/PS2Recomp",
+          "sceGsSyncV-fix"
+        ]
+      },
+      {
         "name": "RompEmu/ARMSX2 — branch: romp",
         "url": "https://github.com/RompEmu/ARMSX2/tree/romp",
         "keywords": [
@@ -8763,6 +8776,19 @@
           "repository",
           "sky7068/Open-PS2-Loader",
           "revert-1149-stopUsingFioFunctions"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp — branch: fix/waitsema-runtoken-lockorder-deadlock",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/fix/waitsema-runtoken-lockorder-deadlock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "smmathews/PS2Recomp",
+          "fix/waitsema-runtoken-lockorder-deadlock"
         ]
       },
       {
@@ -119348,6 +119374,21 @@
         ]
       },
       {
+        "name": "Sh2dow/PS2RecompNFSHP2@main — tools",
+        "url": "https://github.com/Sh2dow/PS2RecompNFSHP2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Sh2dow/PS2RecompNFSHP2",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "shaganazabbas/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/shaganazabbas/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -121436,6 +121477,201 @@
           "SlyCooperReloadCoded/sly1",
           "working",
           "disc"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feat/ultramodern-scheduler — android",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feat/ultramodern-scheduler/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feat/ultramodern-scheduler",
+          "android"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/01-gs-prim-prmodecont — ps2xStudio",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/01-gs-prim-prmodecont/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/01-gs-prim-prmodecont",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/09-recompiler-giant-function — ps2xRecomp",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/09-recompiler-giant-function/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/09-recompiler-giant-function",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/18-mpeg-host-feed — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/18-mpeg-host-feed/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/18-mpeg-host-feed",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/18-mpeg-host-feed — ps2xRuntime",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/18-mpeg-host-feed/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/18-mpeg-host-feed",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/18-mpeg-host-feed — ps2xTest",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/18-mpeg-host-feed/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/18-mpeg-host-feed",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/25-rasterizer-depth — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/25-rasterizer-depth/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/25-rasterizer-depth",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/25-rasterizer-depth — ps2xRuntime",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/25-rasterizer-depth/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/25-rasterizer-depth",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/25-rasterizer-depth — ps2xTest",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/25-rasterizer-depth/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/25-rasterizer-depth",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/31-vf0-codegen-write-discard — ps2xIOP/src/modules",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/31-vf0-codegen-write-discard/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/31-vf0-codegen-write-discard",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/32-sif-sendcmd-eabi-arg-registers — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/32-sif-sendcmd-eabi-arg-registers/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/32-sif-sendcmd-eabi-arg-registers",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/32-sif-sendcmd-eabi-arg-registers — ps2xRuntime",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/32-sif-sendcmd-eabi-arg-registers/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/32-sif-sendcmd-eabi-arg-registers",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/32-sif-sendcmd-eabi-arg-registers — ps2xTest",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/32-sif-sendcmd-eabi-arg-registers/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/32-sif-sendcmd-eabi-arg-registers",
+          "ps2xTest"
         ]
       },
       {
@@ -129376,6 +129612,66 @@
           "TheTesla/FreeMcBoot",
           "master",
           "modules/mcsio2"
+        ]
+      },
+      {
+        "name": "theurbanninja1993-sketch/PS2Recomp@feature/iop-emulator — ps2xAnalyzer",
+        "url": "https://github.com/theurbanninja1993-sketch/PS2Recomp/tree/feature/iop-emulator/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theurbanninja1993-sketch/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "theurbanninja1993-sketch/PS2Recomp@feature/iop-emulator — ps2xRecomp/tools",
+        "url": "https://github.com/theurbanninja1993-sketch/PS2Recomp/tree/feature/iop-emulator/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theurbanninja1993-sketch/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "theurbanninja1993-sketch/PS2Recomp@vcs-bringup — ps2xBuilder/tools",
+        "url": "https://github.com/theurbanninja1993-sketch/PS2Recomp/tree/vcs-bringup/ps2xBuilder/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theurbanninja1993-sketch/PS2Recomp",
+          "vcs-bringup",
+          "ps2xBuilder/tools"
+        ]
+      },
+      {
+        "name": "theurbanninja1993-sketch/PS2Recomp@wip-parallel-gs — android",
+        "url": "https://github.com/theurbanninja1993-sketch/PS2Recomp/tree/wip-parallel-gs/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theurbanninja1993-sketch/PS2Recomp",
+          "wip-parallel-gs",
+          "android"
         ]
       },
       {

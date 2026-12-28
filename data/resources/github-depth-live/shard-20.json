@@ -117830,6 +117830,21 @@
         ]
       },
       {
+        "name": "seekup/PS2Recomp@feature/performance-patch-1 — ps2xTest",
+        "url": "https://github.com/seekup/PS2Recomp/tree/feature/performance-patch-1/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "seekup/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "semedfloriano2026-maker/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/L",
         "url": "https://github.com/semedfloriano2026-maker/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/L",
         "keywords": [
@@ -119619,6 +119634,36 @@
         ]
       },
       {
+        "name": "siddharthakumar-98/PS2Recomp@Burnout3 — ps2xIOP/src/modules",
+        "url": "https://github.com/siddharthakumar-98/PS2Recomp/tree/Burnout3/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/PS2Recomp",
+          "Burnout3",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "siddharthakumar-98/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/siddharthakumar-98/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "siddharthakumar-98/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "signal-alchemist/pcsx2@master — tests/ctest/core/GS",
         "url": "https://github.com/signal-alchemist/pcsx2/tree/master/tests/ctest/core/GS",
         "keywords": [
@@ -120548,6 +120593,126 @@
           "sly547/Open-PS2-Loader",
           "master",
           "pc"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/01-gs-prim-prmodecont — ps2xRuntime",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/01-gs-prim-prmodecont/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/01-gs-prim-prmodecont",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/04-intc-pending-latch-drain — ps2xTest",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/04-intc-pending-latch-drain/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/04-intc-pending-latch-drain",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/11-mc-slot-validation — ps2xIOP/src/modules",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/11-mc-slot-validation/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/11-mc-slot-validation",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/17-present-fill-window — ps2xAnalyzer",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/17-present-fill-window/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/17-present-fill-window",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/17-present-fill-window — ps2xRecomp/tools",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/17-present-fill-window/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/17-present-fill-window",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/20-gssyncv-test-determinism — ps2xRecomp",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/20-gssyncv-test-determinism/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/20-gssyncv-test-determinism",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@feature/24-vf0-pin-context — ps2xRecomp",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/feature/24-vf0-pin-context/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "feature/24-vf0-pin-context",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "smmathews/PS2Recomp@wip/main-snapshot-before-dq8base — ps2xStudio",
+        "url": "https://github.com/smmathews/PS2Recomp/tree/wip/main-snapshot-before-dq8base/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "smmathews/PS2Recomp",
+          "wip/main-snapshot-before-dq8base",
+          "ps2xStudio"
         ]
       },
       {
@@ -125673,6 +125838,21 @@
         ]
       },
       {
+        "name": "tealalchemist/PS2Recomp@rasterizer — ps2xRecomp",
+        "url": "https://github.com/tealalchemist/PS2Recomp/tree/rasterizer/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "tealalchemist/PS2Recomp",
+          "rasterizer",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "techlover83949/Open-PS2-Loader@main — modules/ds34bt/ee",
         "url": "https://github.com/techlover83949/Open-PS2-Loader/tree/main/modules/ds34bt/ee",
         "keywords": [
@@ -128802,6 +128982,21 @@
           "TheTesla/FreeMcBoot",
           "master",
           "modules/mcsp"
+        ]
+      },
+      {
+        "name": "theurbanninja1993-sketch/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/theurbanninja1993-sketch/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theurbanninja1993-sketch/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
         ]
       },
       {
@@ -133308,6 +133503,36 @@
           "Tsuey/jak-project",
           "master",
           "goal_src/jak2/levels/city/port"
+        ]
+      },
+      {
+        "name": "turg1991/PS2Recomp@main — android",
+        "url": "https://github.com/turg1991/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "turg1991/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "turg1991/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/turg1991/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "turg1991/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
         ]
       },
       {
