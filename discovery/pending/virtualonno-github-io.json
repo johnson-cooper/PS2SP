@@ -1,0 +1,16 @@
+{
+  "repository": "virtualonno/virtualonno.github.io",
+  "repositoryId": "1515395050",
+  "url": "https://github.com/virtualonno/virtualonno.github.io",
+  "description": "Index of public matching decompilation repositories and technical monographs by virtualonno",
+  "score": 80,
+  "evidence": [
+    "PS2-specific topic",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-28T23:00:26.965Z",
+  "checkedAt": "2026-12-28T23:00:26.965Z"
+}

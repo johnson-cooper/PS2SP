@@ -1,0 +1,16 @@
+{
+  "repository": "rykotxet/udpfsd-for-openwrt",
+  "repositoryId": "1515760843",
+  "url": "https://github.com/rykotxet/udpfsd-for-openwrt",
+  "description": "Configure an OpenWrt router to run an UDPFS server. Useful for loading PlayStation 2 videogames over ethernet on real hardware. Subject of interest for PS2 Slim owners",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-28T23:00:26.965Z",
+  "checkedAt": "2026-12-28T23:00:26.965Z"
+}

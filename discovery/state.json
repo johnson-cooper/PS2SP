@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-28T12:28:59.531Z"
+        "lastScannedAt": "2026-12-28T23:00:26.965Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-28T12:28:59.531Z",
-    "finishedAt": "2026-12-28T12:30:58.846Z",
+    "startedAt": "2026-12-28T23:00:26.965Z",
+    "finishedAt": "2026-12-28T23:02:37.800Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 6,
-    "queued": 10,
-    "ignored": 127,
+    "published": 9,
+    "queued": 9,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9488,7 +9488,15 @@
       "mercybydegrees/project-nina",
       "v0idwalker-ai855/projectalteredbeast-ps5-builder",
       "josephsdeadish/ps2-texture-database-mod-",
-      "chancrisp/rejak"
+      "chancrisp/rejak",
+      "thebozos/kuon_recomp",
+      "alexpritt/ps2-media-library",
+      "fatalitydevelopment/px86-ps2bios",
+      "hunk2/silent-hill-3-decomp",
+      "mtlgames/tenshou-gakuen-gekkouroku-en",
+      "mtlgames/tenshou-gakuen-gensouroku-en",
+      "potatorecomp/ultramannexus-ps2recomp",
+      "lemiur/world-manager-2002-europe-decomp"
     ]
   }
 }
