@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-27T12:56:35Z'
+  lastCommit: '2026-12-28T17:18:31Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.20-chs.5
+  name: VP2S_Recomp 0.1.20-chs.5
+  publishedAt: '2026-12-28T17:18:31Z'
+  url: 'https://github.com/SylphiaWindy/VP2S_Recomp/releases/tag/v0.1.20-chs.5'
 activity:
-  lastSynchronized: '2026-12-27T14:00:09.342Z'
+  lastSynchronized: '2026-12-28T17:53:01.372Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a3f3289660ad5bcf06b45ea22af7a3336ea1c28e70c853cb7af1cfc828f6adca"
+    releasesEtag: W/"951363077c645ec4fcfc8c322788f2331bf5b12568dd6c6d76a44205727baa5e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
@@ -49,5 +52,4 @@ relationships:
   forkOf: TheBozos/VP2S_Recomp
   source: TheBozos/VP2S_Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

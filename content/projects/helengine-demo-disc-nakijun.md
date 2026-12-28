@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T17:47:00.663Z'
+  lastSynchronized: '2026-12-28T17:50:21.829Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d364737107fa565aabe46beffd232be6e90768f119ee07b552872962d6349f7d"
-    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
+    repoEtag: W/"026b6557009983e5eb194af0d4c0aa4bd960ecaa757ca2ee36b6fd4440847b68"
+    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
 discovery:
   method: 'fork-network:helworks/helengine-demo-disc'
   confidence: 95

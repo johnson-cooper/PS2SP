@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T17:49:14.947Z'
+  lastSynchronized: '2026-12-28T17:52:58.048Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3a2a03f92599fe8822df6c71d1520dea8e22bdc3c3cd33b704e74c70c16c1120"
-    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
+    repoEtag: W/"682e903e6ece715910c3f5a9618d24762bb0290ef2d0ed20aaa1649d1895ade5"
+    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
 discovery:
   method: 'fork-network:Wellinator/tyracraft'
   confidence: 100

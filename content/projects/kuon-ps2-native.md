@@ -23,18 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-25T20:07:24Z'
+  lastCommit: '2026-12-26T04:55:29Z'
 latestRelease:
-  tag: v0.0.1-dev
-  name: KUON 0.0.1-dev
-  publishedAt: '2026-12-25T20:07:24Z'
-  url: 'https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.1-dev'
+  tag: v0.0.2-dev
+  name: KUON 0.0.2-dev
+  publishedAt: '2026-12-26T04:55:30Z'
+  url: 'https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.2-dev'
 activity:
-  lastSynchronized: '2026-12-25T23:12:52.396Z'
+  lastSynchronized: '2026-12-28T17:50:38.200Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"e68db05ff3e89f2c8d8ca2a4470dc3ae393bafd9771329eddee0d6da91826216"
+    releasesEtag: W/"4208e00af1fabe73003705d68c187466f2bd3ca120fa6e762e04d0a8deb627f1"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -48,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

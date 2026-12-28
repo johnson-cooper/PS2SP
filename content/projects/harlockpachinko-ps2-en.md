@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-24T08:38:59Z'
   url: 'https://github.com/shadwolf-labs/harlockpachinko-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-25T17:46:56.967Z'
+  lastSynchronized: '2026-12-28T17:50:17.662Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19703bb62b99621ec2f3d30446df65ef3b686538f97debdba09c97af773ea7f8"
-    releasesEtag: W/"bf88347614257f79dd5732cdb46b1fdceb0aa0405b6b93d1f3598fcc42cbf39a"
+    repoEtag: W/"531aeb5d77f36313fc3e66075da00c2daee47f7becad4131972588c2e8da218c"
+    releasesEtag: W/"1056b7a6c559de96967b05863aff6d3e67d0973fd3d595d39aab7bffb625e18c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

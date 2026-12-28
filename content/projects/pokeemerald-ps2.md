@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-30T03:20:09Z'
   url: 'https://github.com/dnllnoe/pokeemerald-ps2/releases/tag/v0.1.0-ps2'
 activity:
-  lastSynchronized: '2026-12-25T17:48:15.917Z'
+  lastSynchronized: '2026-12-28T17:51:48.533Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e422fc49a6cb1654d3e82c23ce4bab65d693073f0bc5767f2d07b2edf87cd1d0"
-    releasesEtag: W/"6cc792caf313bb00f68002edf29463ce3ac2f01bebf6be039e74954eea118d69"
+    repoEtag: W/"1b2207a1dbf3bf4f0436f16038107ebfcc8840fe635c0f3dfb7a81185fab0ac4"
+    releasesEtag: W/"719e6c2d643ee3fa2ea000e95882b1f7b4529f35c5e13357b9361c68a01ff249"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

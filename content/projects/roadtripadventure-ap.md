@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 1
-  lastCommit: '2026-10-24T03:20:49Z'
+  lastCommit: '2026-12-28T05:41:41Z'
 latestRelease:
   tag: v0.3.1
   name: v0.3.1
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Phenra/RoadTripAdventure-AP/releases/tag/v0.3.1'
 activity:
   lastChecked: '2026-10-01T03:27:44.437Z'
-  lastSynchronized: '2026-12-25T17:49:03.489Z'
+  lastSynchronized: '2026-12-28T17:52:43.086Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"912965606fb2ce8f1169fdee9ca7fb096cc570e38530f697f6017dadf0467d6b"
-    releasesEtag: W/"ceb1820c72800eea25583d96e09e3bdf54bc7e13fd7d476a61239e9fc609ae16"
+    repoEtag: W/"f69d96b57c731eb99f0ebef535ee5245483ec8a55db22515ff067ef7a70deb51"
+    releasesEtag: W/"bb3ddded698652691f26efad64d991f671ffe5446b04e1077ea7d161f1eeebc5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

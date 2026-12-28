@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2023-12-31T19:41:07Z'
   url: 'https://github.com/quisys/hdl-dump-m1-binary/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T17:46:58.470Z'
+  lastSynchronized: '2026-12-28T17:50:19.295Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"674c97427a2de8908f3133a4b178681d76643321bcdec37626d9935fd5f9923d"
-    releasesEtag: W/"506bf75895b5f2cadf780b4bbd9bc5c047e6a79837e2931bb5fcc41c812a5cce"
+    repoEtag: W/"bf28a4427e46edaedf87848f1a514c9a80e42b6b5fb4654be2228fa9fb9f9ec3"
+    releasesEtag: W/"8c730b219a990ddc0bd0330a4c4ead971df91be6109b4a667d83a52ad9375766"
 discovery:
   method: 'fork-network:ps2homebrew/hdl-dump'
   confidence: 100

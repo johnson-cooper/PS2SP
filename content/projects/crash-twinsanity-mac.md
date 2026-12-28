@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/HAB3X/Crash-Twinsanity-Mac/releases/tag/v0.3.0'
 activity:
   lastChecked: '2026-10-11T09:18:35.593Z'
-  lastSynchronized: '2026-12-25T17:46:37.887Z'
+  lastSynchronized: '2026-12-28T17:49:54.912Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"afe61e82e6fa6fd4c4e40354af87ac52ef2fbacc05377911dfd7e01a19257328"
-    releasesEtag: W/"96f3ee2fcabe54ac8467feb8d810a25e48bc0d70752017c32ab1e211cc351508"
+    repoEtag: W/"be26003167d7ee00500eb04f772bc60874313d2c6d20fc2136589c8fe78ea63b"
+    releasesEtag: W/"9e85592a9767482e0bc7f8994c6515bb13c58459208c98e8c6cedb763818782d"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 39
+  stars: 42
   forks: 4
   lastCommit: '2026-12-09T04:52:17Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T17:49:07.815Z'
+  lastSynchronized: '2026-12-28T17:52:49.343Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0c8b7df7bea70cdd1f62087ef25316dfa4954db36381be386fdc301222498db"
-    releasesEtag: '"430e7951a0f5423d20259f1ba50ed48a434daa49cefcabc237dd68bac416c817"'
+    repoEtag: W/"b9a1cf827b1fcdc4d0834401a618f2383671de886b078e1ce6220a1c2818a864"
+    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

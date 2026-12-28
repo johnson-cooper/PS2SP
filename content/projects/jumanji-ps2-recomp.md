@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-20T00:43:06Z'
   url: 'https://github.com/fenomp12/jumanji-ps2-recomp/releases/tag/v1.0.1'
 activity:
-  lastSynchronized: '2026-12-25T17:47:12.672Z'
+  lastSynchronized: '2026-12-28T17:50:35.674Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a65f7aa957057d157555871b86c8867616d9a898681463237e53c2ef2607642"
-    releasesEtag: W/"065d50df47ea9ef814444190a197c4da5fc649c7e4cbd639dcf67a3bfba44d7b"
+    repoEtag: W/"27c6ca9cc4f4bb4b99546a1b73a6edad434d7371f0cae8a320e7b905e22d3d45"
+    releasesEtag: W/"a09b2dd65a292b30c30369918bbde56ca62073570854fc71897974733e0b0d2c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

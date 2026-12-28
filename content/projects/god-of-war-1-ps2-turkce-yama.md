@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-25T03:44:33Z'
+  lastCommit: '2026-12-28T01:51:31Z'
 latestRelease:
   tag: v1.0.0
   name: v1.0.0 — God of War (2005) PS2 Türkçe Yama
   publishedAt: '2026-12-25T03:37:13Z'
   url: 'https://github.com/iHernux/god-of-war-1-ps2-turkce-yama/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-25T17:46:53.007Z'
+  lastSynchronized: '2026-12-28T17:50:12.921Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"91ff3fc098011cffb4d31a2ec1ec6a588f778934b63da5c7f2da958f989b0bf5"
-    releasesEtag: W/"39cabf44bbe3bd4afd7f57a7b504a6732753674107b75b1e3b813a6fdef27947"
+    repoEtag: W/"b5143a82fb9f76ac73d2316821c7a7c679154086143c809389cff68092f068f2"
+    releasesEtag: W/"22a0ea52aed129afddb663b9c60bd6b6227571408627cdf777cb5b1ed81a2804"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

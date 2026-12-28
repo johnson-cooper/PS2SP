@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/joyrider3774/waternet_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
-  lastSynchronized: '2026-12-25T17:49:18.578Z'
+  lastSynchronized: '2026-12-28T17:53:02.528Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"50ed233ebae2b81c03428cbc792d9842d79caa30f2d2a841c1b484de5b772517"
-    releasesEtag: W/"fdeb1f083cf3136c8a0b8dbe9c0f18f35a01f3ffbebcbc22f36216db7dd22604"
+    repoEtag: W/"79d2177b43e9d2c5b3d6a5fc7eab9b695edfe1be47da586122941b5472297387"
+    releasesEtag: W/"d827ea202fc2d098b83584226352d56e9c83dc6ed26b73b80c6ddf77de3cc476"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

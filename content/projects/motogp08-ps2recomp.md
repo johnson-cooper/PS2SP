@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 5
   forks: 0
-  lastCommit: '2026-12-24T10:48:59Z'
+  lastCommit: '2026-12-28T11:53:06Z'
 latestRelease:
-  tag: v0.1.0
-  name: MotoGP 08 v0.1.0
-  publishedAt: '2026-12-24T10:37:39Z'
-  url: 'https://github.com/PotatoRecomp/MotoGP08-PS2Recomp/releases/tag/v0.1.0'
+  tag: v0.1.1
+  name: MotoGP 08 v0.1.1
+  publishedAt: '2026-12-26T05:37:41Z'
+  url: 'https://github.com/PotatoRecomp/MotoGP08-PS2Recomp/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-24T10:57:03.582Z'
-  lastSynchronized: '2026-12-25T17:47:23.450Z'
+  lastSynchronized: '2026-12-28T17:50:48.731Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bcfc42f1f573e0f770aa58bb0866c72f3631e61c25a23cbbc9e7946e0a6fe30b"
-    releasesEtag: W/"cd36ddd7180bf8e45e3e04a41b2354143cbc42d8e20c6385aa4110a513e311da"
+    repoEtag: W/"caf0599db3b68337c6d6024f23c57b8a60acaa246d65f524235392027fa237b8"
+    releasesEtag: W/"eed7c84260a653ecc8ce87a04e2b0e4da2c6f30c537f430d6ed7e47707bd3843"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
