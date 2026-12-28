@@ -2019,6 +2019,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: moderngl20_superoptimisedvertices",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20_superoptimisedvertices",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "moderngl20_superoptimisedvertices"
+        ]
+      },
+      {
         "name": "DanielSant0s/AthenaEnv — branch: main",
         "url": "https://github.com/DanielSant0s/AthenaEnv/tree/main",
         "keywords": [
@@ -11063,6 +11076,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx/Test/imagefilter",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx/Test/imagefilter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test/imagefilter"
+        ]
+      },
+      {
         "name": "1247847495/wOPL@wOPL-base — labs/lwnbdsvr",
         "url": "https://github.com/1247847495/wOPL/tree/wOPL-base/labs/lwnbdsvr",
         "keywords": [
@@ -15755,6 +15783,51 @@
           "acklavidian/decomp_wots2",
           "master",
           "src/game"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/glad",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/soundtouch",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2-qt/Tools"
         ]
       },
       {
@@ -34776,6 +34849,81 @@
           "czhang0227/libsmb2",
           "endianness-tests",
           "lib"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — src/freetype",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/src/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "src/freetype"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/xbox",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/xbox"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/switch"
         ]
       },
       {
@@ -114099,6 +114247,51 @@
           "reminon/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/opltestiso",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/opltestiso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/iremsndpatch"
         ]
       },
       {

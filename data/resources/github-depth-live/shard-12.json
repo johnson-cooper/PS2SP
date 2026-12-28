@@ -1785,6 +1785,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: master",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "master"
+        ]
+      },
+      {
         "name": "DanielAbrante/codeeasy-ps2 — branch: main",
         "url": "https://github.com/DanielAbrante/codeeasy-ps2/tree/main",
         "keywords": [
@@ -10950,6 +10963,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx/Test/fonts",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx/Test/fonts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test/fonts"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSUMS",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSUMS",
         "keywords": [
@@ -15327,6 +15355,51 @@
           "achristensen6/wLaunchELF",
           "travis_test",
           "loader"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/fast_float",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "tests/ctest/core"
         ]
       },
       {
@@ -34295,6 +34368,186 @@
           "czhang0227/libsmb2",
           "small",
           "lib"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/3ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/gba",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/gba"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/3ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/gba",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/gba"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/vita",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/vita"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MouseTest — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MouseTest/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MouseTest",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc"
         ]
       },
       {
@@ -115009,6 +115262,51 @@
         ]
       },
       {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/opltestiso/ee",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/ee"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/debug/udptty-ingame",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/debug/udptty-ingame"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/ds34usb",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb"
+        ]
+      },
+      {
         "name": "requeijaum/FreeMcBoot@master — Changed source for external projects/gsKit/ee",
         "url": "https://github.com/requeijaum/FreeMcBoot/tree/master/Changed%20source%20for%20external%20projects/gsKit/ee",
         "keywords": [
@@ -146138,6 +146436,78 @@
         ]
       },
       {
+        "name": "eclipsebladestudioficial/NaedalusX64@master — submodule: Source/third_party/glfw",
+        "url": "https://github.com/glfw/glfw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "chaoticgd/wrench",
+          "master",
+          "thirdparty/glfw",
+          "https://github.com/glfw/glfw",
+          "open-goal/jak-project",
+          "decomp/tippy",
+          "third-party/glfw",
+          "0xSaturno/wrench",
+          "moby-skeletal-mesh-graft",
+          "AI-Depot/wrench",
+          "mobyanim",
+          "CrypticTM99/wrench",
+          "cualquiercosa327/wrench",
+          "Dnawrkshp/wrench",
+          "feature/fix-tie-tfrag-uvs",
+          "feature/fix-tie-tfrags",
+          "feature/tfrag-normals",
+          "feature/tie-normals-wip",
+          "forge",
+          "misc-fixes",
+          "electrogecko/wrench",
+          "GhostCoder6969/wrench",
+          "fix-docs-spelling",
+          "gnaomo/wrench",
+          "hashsploit/wrench",
+          "ltsyk/wrench",
+          "fix/docs-typos-0730000052",
+          "maikelwever/wrench",
+          "ManDude/wrench",
+          "memcard_rewrite",
+          "moby_gltf",
+          "MilchRatchet/wrench",
+          "asset_system",
+          "Pritchy96/wrench",
+          "gui-touchups",
+          "isofile",
+          "model_viewer_cleanup",
+          "stiantoften/wrench",
+          "matrix-fix",
+          "matrix-parse",
+          "tfrag_parse",
+          "CollectingW/jak-project",
+          "w/fake-target",
+          "w/s6-merge-changes",
+          "CutieKoboldSkylarie/jak-project",
+          "w/shrub-goal-formats",
+          "w/tfrag-investigation",
+          "gogoasa-c/jak-project",
+          "Guilt3d/jak-project",
+          "w/type-pass-2",
+          "iHR4K/jak-project",
+          "liziyang168/jak-project",
+          "LKNSI/jak-project",
+          "muscularcandy67/jak-project",
+          "rafalekkB/jak-project",
+          "TheRealIndianBoi/jak-project",
+          "TROYNELSON12/jak-project",
+          "vbreuibvso/jak-project",
+          "ZornTaov/jak-project",
+          "eclipsebladestudioficial/NaedalusX64",
+          "Source/third_party/glfw"
+        ]
+      },
+      {
         "name": "Jeffiest/ChronicleTwo@port/wave/port-pr18 — submodule: tools/mwccgap",
         "url": "https://github.com/Adubbz/mwccgap",
         "keywords": [
@@ -146307,76 +146677,6 @@
           "main",
           "builds/libretro/libretro-common",
           "https://github.com/libretro/libretro-common"
-        ]
-      },
-      {
-        "name": "open-goal/jak-project@w/type-pass-2 — submodule: third-party/glfw",
-        "url": "https://github.com/glfw/glfw",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "chaoticgd/wrench",
-          "master",
-          "thirdparty/glfw",
-          "https://github.com/glfw/glfw",
-          "open-goal/jak-project",
-          "decomp/tippy",
-          "third-party/glfw",
-          "0xSaturno/wrench",
-          "moby-skeletal-mesh-graft",
-          "AI-Depot/wrench",
-          "mobyanim",
-          "CrypticTM99/wrench",
-          "cualquiercosa327/wrench",
-          "Dnawrkshp/wrench",
-          "feature/fix-tie-tfrag-uvs",
-          "feature/fix-tie-tfrags",
-          "feature/tfrag-normals",
-          "feature/tie-normals-wip",
-          "forge",
-          "misc-fixes",
-          "electrogecko/wrench",
-          "GhostCoder6969/wrench",
-          "fix-docs-spelling",
-          "gnaomo/wrench",
-          "hashsploit/wrench",
-          "ltsyk/wrench",
-          "fix/docs-typos-0730000052",
-          "maikelwever/wrench",
-          "ManDude/wrench",
-          "memcard_rewrite",
-          "moby_gltf",
-          "MilchRatchet/wrench",
-          "asset_system",
-          "Pritchy96/wrench",
-          "gui-touchups",
-          "isofile",
-          "model_viewer_cleanup",
-          "stiantoften/wrench",
-          "matrix-fix",
-          "matrix-parse",
-          "tfrag_parse",
-          "CollectingW/jak-project",
-          "w/fake-target",
-          "w/s6-merge-changes",
-          "CutieKoboldSkylarie/jak-project",
-          "w/shrub-goal-formats",
-          "w/tfrag-investigation",
-          "gogoasa-c/jak-project",
-          "Guilt3d/jak-project",
-          "w/type-pass-2",
-          "iHR4K/jak-project",
-          "liziyang168/jak-project",
-          "LKNSI/jak-project",
-          "muscularcandy67/jak-project",
-          "rafalekkB/jak-project",
-          "TheRealIndianBoi/jak-project",
-          "TROYNELSON12/jak-project",
-          "vbreuibvso/jak-project",
-          "ZornTaov/jak-project"
         ]
       },
       {

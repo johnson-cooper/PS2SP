@@ -1733,6 +1733,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: WebTouch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebTouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "WebTouch"
+        ]
+      },
+      {
         "name": "damienLeveque/sly1 — branch: Mioun_addMoreDoc",
         "url": "https://github.com/damienLeveque/sly1/tree/Mioun_addMoreDoc",
         "keywords": [
@@ -11174,6 +11187,36 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — libjpeg_ps2_addons",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/libjpeg_ps2_addons",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "libjpeg_ps2_addons"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — madplay/ee",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/madplay/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "madplay/ee"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop",
         "keywords": [
@@ -16154,6 +16197,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/freesurround",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@ps2 — lib",
         "url": "https://github.com/adamwilt/libsmb2/tree/ps2/lib",
         "keywords": [
@@ -20040,6 +20098,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "tutorials/02-sprite"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/fmv",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/fmv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/fmv"
         ]
       },
       {
@@ -35444,6 +35517,156 @@
           "CZ2746isback/Open-PS2-Loader",
           "master",
           "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/3ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/ps4",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/saturn",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/saturn"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/ps4",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/saturn",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/saturn"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/ios",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/ios"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@modern_2.0-beta173 — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/modern_2.0-beta173/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "modern_2.0-beta173",
+          "Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/n64"
         ]
       },
       {
@@ -114027,6 +114250,36 @@
           "reminon/pcsx2",
           "master",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/ds34bt/ee",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/iopcore/patches/apemodpatch",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/iopcore/patches/apemodpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/apemodpatch"
         ]
       },
       {

@@ -11099,6 +11099,36 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — romfs",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/romfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "romfs"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlttf",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlttf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlttf"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSUdpfs/ministack",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSUdpfs/ministack",
         "keywords": [
@@ -15946,6 +15976,66 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/libzip",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2-qt",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2-qt"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@builtin-ntlmssp — lib",
         "url": "https://github.com/adamwilt/libsmb2/tree/builtin-ntlmssp/lib",
         "keywords": [
@@ -19637,6 +19727,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "engine/src/loaders"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port"
         ]
       },
       {
@@ -35472,6 +35577,111 @@
           "D00MK1D/ps2-covers",
           "patch-1",
           "tools"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AcceleratedPNG — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AcceleratedPNG/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AcceleratedPNG",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/ps3",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/ps3"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/3ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@Snowy — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Snowy/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "Snowy",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@softwareRasterizer — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/softwareRasterizer/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "softwareRasterizer",
+          "Game"
         ]
       },
       {
@@ -115167,6 +115377,51 @@
           "reminon/pcsx2",
           "master",
           "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/debug/ps2link",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/debug/ps2link",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/hdd/xhdd",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/hdd/xhdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "Renan2010p/fnwf@main — platform/ps2",
+        "url": "https://github.com/Renan2010p/fnwf/tree/main/platform/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Renan2010p/fnwf",
+          "main",
+          "platform/ps2"
         ]
       },
       {

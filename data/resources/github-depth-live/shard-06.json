@@ -1564,6 +1564,45 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: dcoptim",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "dcoptim"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: dcsound",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "dcsound"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: moderngl20_optimisedVertices",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20_optimisedVertices",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "moderngl20_optimisedVertices"
+        ]
+      },
+      {
         "name": "damienLeveque/sly1 — branch: work_stuff",
         "url": "https://github.com/damienLeveque/sly1/tree/work_stuff",
         "keywords": [
@@ -15572,6 +15611,21 @@
           "acostadanilo23/xerabora-fix-lang",
           "fix/translations-pt-br",
           "client/tools"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/vixl"
         ]
       },
       {
@@ -33992,6 +34046,81 @@
           "CZ2746isback/Open-PS2-Loader",
           "master",
           "pc/genvmc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/wii",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/wii"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePicking — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePicking/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePicking",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@ParticleCollisions — src/Client",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/ParticleCollisions/src/Client",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "ParticleCollisions",
+          "src/Client"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/gc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/symbian",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/symbian"
         ]
       },
       {
@@ -113557,6 +113686,51 @@
           "reminon/pcsx2",
           "master",
           "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/genvmclab",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/genvmclab"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — pc/iso2opl",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/pc/iso2opl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "Renan2010p/fnwf@main — game",
+        "url": "https://github.com/Renan2010p/fnwf/tree/main/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Renan2010p/fnwf",
+          "main",
+          "game"
         ]
       },
       {

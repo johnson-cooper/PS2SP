@@ -10434,6 +10434,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — sdlmixer/test",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlmixer/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlmixer/test"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive@main — src/platform/ps2/gs",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/main/src/platform/ps2/gs",
         "keywords": [
@@ -34171,6 +34186,81 @@
           "CZ2746isback/Open-PS2-Loader",
           "master",
           "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/os2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/symbian",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/symbian"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@Trippy — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Trippy/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "Trippy",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/ps4",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/wii",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/wii"
         ]
       },
       {
@@ -113951,6 +114041,36 @@
           "reminon/pcsx2",
           "master",
           "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/iopcore/resetspu",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/iopcore/resetspu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/resetspu"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — pc",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/pc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "pc"
         ]
       },
       {

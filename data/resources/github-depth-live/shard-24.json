@@ -1707,6 +1707,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: modern_2.0-beta173",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/modern_2.0-beta173",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "modern_2.0-beta173"
+        ]
+      },
+      {
         "name": "Daniel-McCarthy/pcsx2_patches — branch: FixBrokenCommentsTypo",
         "url": "https://github.com/Daniel-McCarthy/pcsx2_patches/tree/FixBrokenCommentsTypo",
         "keywords": [
@@ -15920,6 +15933,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@dce-unfragment-ioctl — examples",
         "url": "https://github.com/adamwilt/libsmb2/tree/dce-unfragment-ioctl/examples",
         "keywords": [
@@ -19941,6 +19969,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "tutorials/08-skybox-debug"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/game",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/game"
         ]
       },
       {
@@ -35911,6 +35954,156 @@
           "czhang0227/libsmb2",
           "ps2",
           "examples"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/build_scripts",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/build_scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/build_scripts"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/gc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePicking — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePicking/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePicking",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePickingII — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePickingII/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePickingII",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@modern_2.0 — Plugin",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/modern_2.0/Plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "modern_2.0",
+          "Plugin"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/3ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/android",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/android"
         ]
       },
       {

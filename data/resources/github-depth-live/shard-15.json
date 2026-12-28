@@ -1694,6 +1694,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: MobilePicking",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePicking",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "MobilePicking"
+        ]
+      },
+      {
         "name": "DANCEEVOLUTION-ARCADE/pcsx2 — branch: masterbackup",
         "url": "https://github.com/DANCEEVOLUTION-ARCADE/pcsx2/tree/masterbackup",
         "keywords": [
@@ -15406,6 +15419,21 @@
           "opl",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/libchdr",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/libchdr"
         ]
       },
       {
@@ -34452,6 +34480,171 @@
           "czhang0227/libsmb2",
           "test",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/wiiu",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/wiiu"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/amiga",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/amiga"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@moderngl20 — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "moderngl20",
+          "Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/dreamcast"
         ]
       },
       {
@@ -73644,6 +73837,36 @@
           "jusefn/opl-mmce",
           "mmce_support",
           "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/wav2agb",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/wav2agb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/wav2agb"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/wav2agb",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/wav2agb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/wav2agb"
         ]
       },
       {
@@ -113378,6 +113601,21 @@
           "reminon/RepairBox-PSX-XMB-Apps-Installer",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/lwnbdsvr",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/lwnbdsvr"
         ]
       },
       {

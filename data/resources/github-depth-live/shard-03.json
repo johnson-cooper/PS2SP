@@ -4,6 +4,19 @@
     "description": "Continuously refreshed branch index across every published GitHub PS2 project, including forks and forks-of-forks.",
     "links": [
       {
+        "name": "1247847495/ps2sdk-ports — branch: master",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2sdk-ports",
+          "master"
+        ]
+      },
+      {
         "name": "362053534/cue2pops — branch: israpps-patch-1",
         "url": "https://github.com/362053534/cue2pops/tree/israpps-patch-1",
         "keywords": [
@@ -10847,6 +10860,21 @@
           "1247847495/PS2HDDTester",
           "master",
           "iop/atad"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx/Test/rotozoom",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx/Test/rotozoom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test/rotozoom"
         ]
       },
       {
@@ -35068,6 +35096,111 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/os2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/build_scripts",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/build_scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/build_scripts"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/build_scripts",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/build_scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/build_scripts"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@experimental — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/experimental/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "experimental",
+          "Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/ps3",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/ps3"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePicking — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePicking/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePicking",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/os2"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader@master — modules/ds34bt/ee",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master/modules/ds34bt/ee",
         "keywords": [
@@ -49603,6 +49736,21 @@
           "EboChain/pcsx2-libretro",
           "newrebasing",
           "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "eclipsebladestudioficial/NaedalusX64@master — Source/SysPSP/PRX/MediaEngine",
+        "url": "https://github.com/eclipsebladestudioficial/NaedalusX64/tree/master/Source/SysPSP/PRX/MediaEngine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "eclipsebladestudioficial/NaedalusX64",
+          "master",
+          "Source/SysPSP/PRX/MediaEngine"
         ]
       },
       {
@@ -75120,6 +75268,36 @@
           "JustBeanie/PS2Recomp",
           "headless-ghidra-export",
           "ps2xStudio"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — test/headless",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/test/headless",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "test/headless"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — test/headless",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/test/headless",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "test/headless"
         ]
       },
       {
@@ -115115,6 +115293,21 @@
           "reminon/pcsx2",
           "master",
           "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/ds34usb/ee",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/ds34usb/ee"
         ]
       },
       {

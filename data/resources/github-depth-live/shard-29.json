@@ -1577,6 +1577,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: MouseTest",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MouseTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "MouseTest"
+        ]
+      },
+      {
         "name": "daniele-pecora/PS2Recomp — branch: main",
         "url": "https://github.com/daniele-pecora/PS2Recomp/tree/main",
         "keywords": [
@@ -11436,6 +11449,51 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — libid3tag",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/libid3tag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "libid3tag"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdl",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdl"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx/Test",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx/Test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSSMB",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSSMB",
         "keywords": [
@@ -15786,6 +15844,36 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/rainterface",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/rapidjson",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@dcerpc — examples",
         "url": "https://github.com/adamwilt/libsmb2/tree/dcerpc/examples",
         "keywords": [
@@ -19417,6 +19505,21 @@
           "Andreisgl/tyra",
           "master",
           "tutorials/10-sprite-sheet"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/shaders/test",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/shaders/test"
         ]
       },
       {
@@ -34749,6 +34852,36 @@
           "czhang0227/libsmb2",
           "dce-unfragment-ioctl",
           "examples"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/vita",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/vita"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/msdos",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/msdos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/msdos"
         ]
       },
       {

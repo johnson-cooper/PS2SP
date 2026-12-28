@@ -1746,6 +1746,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: Slopelyay",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Slopelyay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "Slopelyay"
+        ]
+      },
+      {
         "name": "danielt3/binutils-gdb — branch: cagney_convert-20030606-branch",
         "url": "https://github.com/danielt3/binutils-gdb/tree/cagney_convert-20030606-branch",
         "keywords": [
@@ -4979,6 +4992,19 @@
           "branch",
           "repository",
           "K1ckBut0wski/ps2-covers",
+          "main"
+        ]
+      },
+      {
+        "name": "kactusken/King-of-Colosseum-II-English — branch: main",
+        "url": "https://github.com/kactusken/King-of-Colosseum-II-English/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kactusken/King-of-Colosseum-II-English",
           "main"
         ]
       },
@@ -11206,6 +11232,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — aalib/src",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/aalib/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "aalib/src"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive@SNESticleAurora-main-cn — src/platform/ps2/iop",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/SNESticleAurora-main-cn/src/platform/ps2/iop",
         "keywords": [
@@ -16040,6 +16081,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/googletest",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/googletest"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@dce-unfragment-ioctl — cmake/Modules",
         "url": "https://github.com/adamwilt/libsmb2/tree/dce-unfragment-ioctl/cmake/Modules",
         "keywords": [
@@ -19864,6 +19920,21 @@
           "AndersonVarchar/Open-PS2-Loader",
           "v1.1.z",
           "modules/isofs"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/math",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/math",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/math"
         ]
       },
       {
@@ -34010,6 +34081,171 @@
           "czhang0227/libsmb2",
           "super-small",
           "examples"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AcceleratedPNG — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AcceleratedPNG/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AcceleratedPNG",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/wii",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/wii"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/atari_st",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/xbox360",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/xbox360"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/xbox360",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/xbox360"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@DebugMalloc — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/DebugMalloc/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "DebugMalloc",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@ParticleCollisions — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/ParticleCollisions/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "ParticleCollisions",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@Shadlyay — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Shadlyay/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "Shadlyay",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/nds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/nds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/nds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/wii",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/wii"
         ]
       },
       {
@@ -114033,6 +114269,21 @@
           "reminon/pcsx2",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/iopcore/cdvdfsv",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/iopcore/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/cdvdfsv"
         ]
       },
       {

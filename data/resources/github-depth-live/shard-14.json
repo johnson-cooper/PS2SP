@@ -1993,6 +1993,58 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: LightMod",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/LightMod",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "LightMod"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: modern_2.0",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/modern_2.0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "modern_2.0"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: moderngl20_furtherTests",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20_furtherTests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "moderngl20_furtherTests"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: moderngl20_shadows",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20_shadows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "moderngl20_shadows"
+        ]
+      },
+      {
         "name": "Daleang/FreeDVDBoot — branch: master",
         "url": "https://github.com/Daleang/FreeDVDBoot/tree/master",
         "keywords": [
@@ -15636,6 +15688,36 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — tools",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "tools"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@master — examples",
         "url": "https://github.com/adamwilt/libsmb2/tree/master/examples",
         "keywords": [
@@ -19419,6 +19501,36 @@
           "Andreisgl/tyra",
           "master",
           "tutorials/09-manual-mode"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/input",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/render",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/render"
         ]
       },
       {
@@ -34081,6 +34193,126 @@
           "czhang0227/libsmb2",
           "sp2",
           "examples"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/ps2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@GUIRE12 — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GUIRE12/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "GUIRE12",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@GuiRewrite72618 — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GuiRewrite72618/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "GuiRewrite72618",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePicking — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePicking/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePicking",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/msdos",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/msdos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/msdos"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/ps2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/ps2"
         ]
       },
       {
@@ -75126,6 +75358,51 @@
           "JustBeanie/PS2Recomp",
           "feature/iop-emulator",
           "ps2xIOP"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/scaninc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/scaninc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/scaninc"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — psp/tools",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/psp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "psp/tools"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/scaninc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/scaninc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/scaninc"
         ]
       },
       {

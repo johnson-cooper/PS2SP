@@ -1590,6 +1590,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: DebugMalloc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/DebugMalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "DebugMalloc"
+        ]
+      },
+      {
         "name": "damicomarcelodanyel-cloud/Open-PS2-Loader — branch: master",
         "url": "https://github.com/damicomarcelodanyel-cloud/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -11260,6 +11273,36 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — aalib",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/aalib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "aalib"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — ode/OPCODE/Ice",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/ode/OPCODE/Ice",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "ode/OPCODE/Ice"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive@main — src/nes",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/main/src/nes",
         "keywords": [
@@ -16603,6 +16646,21 @@
           "acklavidian/decomp_wots2",
           "master",
           "mods"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/libzip/lib"
         ]
       },
       {
@@ -35275,6 +35333,171 @@
           "CZ2746isback/Open-PS2-Loader",
           "master",
           "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@InventoryUIMerge — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/InventoryUIMerge/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "InventoryUIMerge",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@InventoryUIMerge — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/InventoryUIMerge/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "InventoryUIMerge",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/gc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/os2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/wiiu",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/wiiu"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MobilePickingII — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MobilePickingII/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MobilePickingII",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@moderngl20_optimisedVertices — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20_optimisedVertices/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "moderngl20_optimisedVertices",
+          "Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/ios",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/ios"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@WebErrorCodes — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebErrorCodes/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "WebErrorCodes",
+          "misc"
         ]
       },
       {
@@ -74725,6 +74948,36 @@
           "JustBeanie/PS2Recomp",
           "headless-ghidra-export",
           "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/rsfont",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/rsfont",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/rsfont"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/rsfont",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/rsfont",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/rsfont"
         ]
       },
       {

@@ -1603,6 +1603,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: armdebug",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/armdebug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "armdebug"
+        ]
+      },
+      {
         "name": "damicomarcelodanyel-cloud/Open-PS2-Loader — branch: master_old",
         "url": "https://github.com/damicomarcelodanyel-cloud/Open-PS2-Loader/tree/master_old",
         "keywords": [
@@ -10685,6 +10698,51 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — libmad",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/libmad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "libmad"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — libmad/ee/src",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/libmad/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "libmad/ee/src"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx/Test/gfxprimitives",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx/Test/gfxprimitives",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test/gfxprimitives"
+        ]
+      },
+      {
         "name": "1247847495/wLaunchELF_R3Z@wlauncheelf4.8 — iop/ds34bt/ee",
         "url": "https://github.com/1247847495/wLaunchELF_R3Z/tree/wlauncheelf4.8/iop/ds34bt/ee",
         "keywords": [
@@ -16416,6 +16474,21 @@
           "acklavidian/decomp_wots2",
           "master",
           "include/game"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
         ]
       },
       {
@@ -35891,6 +35964,171 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/wiiu",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/wiiu"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@D3D9Debug_II — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/D3D9Debug_II/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "D3D9Debug_II",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@D3D9Debug_II — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/D3D9Debug_II/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "D3D9Debug_II",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/atari_st",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/xbox",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/xbox"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/32x",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/32x"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/nds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/nds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/nds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/wiiu",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/wiiu"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader@optimize-ingame-atad-driver — modules/debug/udptty-ingame",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/optimize-ingame-atad-driver/modules/debug/udptty-ingame",
         "keywords": [
@@ -40043,6 +40281,21 @@
           "Dev-Leandr0/Open-PS2-Loader",
           "master",
           "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "devin-thomas/mvc2-ps2@main — build-inputs",
+        "url": "https://github.com/devin-thomas/mvc2-ps2/tree/main/build-inputs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "devin-thomas/mvc2-ps2",
+          "main",
+          "build-inputs"
         ]
       },
       {

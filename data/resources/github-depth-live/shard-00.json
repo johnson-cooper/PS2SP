@@ -1512,6 +1512,45 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: AcceleratedPNG",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AcceleratedPNG",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "AcceleratedPNG"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: moderngl20",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/moderngl20",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "moderngl20"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: Snowy",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Snowy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "Snowy"
+        ]
+      },
+      {
         "name": "daleking/retronas — branch: main",
         "url": "https://github.com/daleking/retronas/tree/main",
         "keywords": [
@@ -1821,6 +1860,19 @@
           "repository",
           "Derekko-web/pcsx2",
           "master"
+        ]
+      },
+      {
+        "name": "devin-thomas/mvc2-ps2 — branch: main",
+        "url": "https://github.com/devin-thomas/mvc2-ps2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "devin-thomas/mvc2-ps2",
+          "main"
         ]
       },
       {
@@ -10494,6 +10546,36 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — madplay",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/madplay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "madplay"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlgfx",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlgfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlgfx"
+        ]
+      },
+      {
         "name": "1247847495/SNESticleRevive@main — src/modules/cdfs_stream",
         "url": "https://github.com/1247847495/SNESticleRevive/tree/main/src/modules/cdfs_stream",
         "keywords": [
@@ -18970,6 +19052,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "tutorials/11-texture-region-repeat"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/shaders",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/shaders",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/shaders"
         ]
       },
       {
@@ -34083,6 +34180,111 @@
           "czhang0227/libsmb2",
           "ps2ips",
           "lib"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/nds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/nds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/nds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/wii",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/wii"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@GuiRewrite72618 — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GuiRewrite72618/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "GuiRewrite72618",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/atari_st",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@WebTouch — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebTouch/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "WebTouch",
+          "misc"
         ]
       },
       {
@@ -75301,6 +75503,96 @@
         ]
       },
       {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/gbafix",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/gbafix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/gbafix"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/gbagfx",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/gbagfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/gbagfx"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/preproc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/preproc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/preproc"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/gbafix",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/gbafix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/gbafix"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/gbagfx",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/gbagfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/gbagfx"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/preproc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/preproc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/preproc"
+        ]
+      },
+      {
         "name": "JvanFlorez/wLaunchELF_ISR@master — iop/ds34bt/ee",
         "url": "https://github.com/JvanFlorez/wLaunchELF_ISR/tree/master/iop/ds34bt/ee",
         "keywords": [
@@ -115100,6 +115392,36 @@
           "reminon/pcsx2",
           "master",
           "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/ds34bt",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/ds34bt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/ds34bt"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/network/httpclient",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/network/httpclient",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/network/httpclient"
         ]
       },
       {

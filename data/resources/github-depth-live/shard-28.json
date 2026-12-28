@@ -1486,6 +1486,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: experimental",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/experimental",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "experimental"
+        ]
+      },
+      {
         "name": "Danhanado/pcsx2_patches — branch: main",
         "url": "https://github.com/Danhanado/pcsx2_patches/tree/main",
         "keywords": [
@@ -10728,6 +10741,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — sdl/src",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdl/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdl/src"
+        ]
+      },
+      {
         "name": "1247847495/wOPL@1247847495-patch-2 — labs/opltestiso/iop/freeram",
         "url": "https://github.com/1247847495/wOPL/tree/1247847495-patch-2/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -15260,6 +15288,36 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2/GS",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@endianness-tests — cmake/Modules",
         "url": "https://github.com/adamwilt/libsmb2/tree/endianness-tests/cmake/Modules",
         "keywords": [
@@ -19032,6 +19090,21 @@
           "AndersonVarchar/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/ui",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/ui"
         ]
       },
       {
@@ -34070,6 +34143,141 @@
           "czhang0227/libsmb2",
           "share-enum",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/ds",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/ds"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@armdebug — src/Client",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/armdebug/src/Client",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "armdebug",
+          "src/Client"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@DebugMalloc — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/DebugMalloc/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "DebugMalloc",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MouseTest — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MouseTest/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MouseTest",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@T2S — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/T2S/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "T2S",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/android/app"
         ]
       },
       {
@@ -114003,6 +114211,21 @@
           "reminon/pcsx2",
           "master",
           "common"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/network/nbns",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/network/nbns",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/network/nbns"
         ]
       },
       {

@@ -355,6 +355,19 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2 — branch: master",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ad4013124alpha-source/pcsx2",
+          "master"
+        ]
+      },
+      {
         "name": "adrianfilip8-maker/sly1 — branch: main",
         "url": "https://github.com/adrianfilip8-maker/sly1/tree/main",
         "keywords": [
@@ -16075,6 +16088,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/zydis",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
         "name": "adikoloadikbaba/Open-PS2-Loader@v1.1.z — modules/mcemu",
         "url": "https://github.com/adikoloadikbaba/Open-PS2-Loader/tree/v1.1.z/modules/mcemu",
         "keywords": [
@@ -19704,6 +19732,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "tutorials/04-de_dust2"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/test",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/test"
         ]
       },
       {
@@ -34890,6 +34933,96 @@
           "czhang0227/libsmb2",
           "super-small",
           "lib"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AndroidUI — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/vita",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/vita"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/vita",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/vita"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/xbox",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/xbox"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/amiga",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/amiga"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/ios",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/ios"
         ]
       },
       {
@@ -74879,6 +75012,36 @@
         ]
       },
       {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools"
+        ]
+      },
+      {
         "name": "kacper-serewis/jak-project@master — goal_src/jak1/examples",
         "url": "https://github.com/kacper-serewis/jak-project/tree/master/goal_src/jak1/examples",
         "keywords": [
@@ -114819,6 +114982,36 @@
           "reminon/pcsx2",
           "master",
           "updater"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/opltestiso/iop",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/opltestiso/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/pademu",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/pademu"
         ]
       },
       {

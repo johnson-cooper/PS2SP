@@ -1993,6 +1993,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: GuiRewrite72618",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GuiRewrite72618",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "GuiRewrite72618"
+        ]
+      },
+      {
         "name": "Da-TWiG/PCSX2 — branch: patch-1",
         "url": "https://github.com/Da-TWiG/PCSX2/tree/patch-1",
         "keywords": [
@@ -19256,6 +19269,36 @@
         ]
       },
       {
+        "name": "andreyvdl/ico-pc@main — android/app",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "android/app"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — docs/port",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "docs/port"
+        ]
+      },
+      {
         "name": "AngelloExplora/FreeMcBoot-Installer-fork-Angello-Explora@master — mbr/EELOAD",
         "url": "https://github.com/AngelloExplora/FreeMcBoot-Installer-fork-Angello-Explora/tree/master/mbr/EELOAD",
         "keywords": [
@@ -34238,6 +34281,171 @@
           "czhang0227/libsmb2",
           "master",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/symbian",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/symbian"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/symbian",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/symbian"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@InventoryUIMerge — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/InventoryUIMerge/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "InventoryUIMerge",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/32x",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/32x"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/xbox360",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/xbox360"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/amiga",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/amiga"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — src/freetype",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/src/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "src/freetype"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@WebErrorCodes — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebErrorCodes/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "WebErrorCodes",
+          "doc"
         ]
       },
       {
@@ -112631,6 +112839,36 @@
           "reminon/RepairBox-PSX-XMB-Apps-Installer",
           "main",
           "include/apps"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/network/SMSUTILS",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSUTILS"
         ]
       },
       {

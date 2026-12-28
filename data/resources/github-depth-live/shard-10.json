@@ -1837,6 +1837,32 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: Trippy",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Trippy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "Trippy"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: VU1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "VU1"
+        ]
+      },
+      {
         "name": "Daniel-McCarthy/pcsx2_patches — branch: Action-DetectBadLines",
         "url": "https://github.com/Daniel-McCarthy/pcsx2_patches/tree/Action-DetectBadLines",
         "keywords": [
@@ -15743,6 +15769,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/rcheevos",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
         "name": "adeyholar/pcsx2@master — 3rdparty/rapidjson",
         "url": "https://github.com/adeyholar/pcsx2/tree/master/3rdparty/rapidjson",
         "keywords": [
@@ -19391,6 +19432,36 @@
           "Andre-Cardozo-Web/LbFn-Andre-Cardozo-1080p",
           "master",
           "loader"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/data",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/data"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/render/tools",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/render/tools"
         ]
       },
       {
@@ -34998,6 +35069,96 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/amiga",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/amiga"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/ios",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/ios"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@DebugMalloc — misc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/DebugMalloc/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "DebugMalloc",
+          "misc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@modern_2.0-beta173 — Plugin",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/modern_2.0-beta173/Plugin",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "modern_2.0-beta173",
+          "Plugin"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@TestLiquids — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/TestLiquids/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "TestLiquids",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — src/freetype",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/src/freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "src/freetype"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader@optimize-ingame-atad-driver — modules/ds34usb/ee",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/optimize-ingame-atad-driver/modules/ds34usb/ee",
         "keywords": [
@@ -49965,6 +50126,21 @@
           "EboChain/pcsx2-libretro",
           "newrebasing",
           "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "eclipsebladestudioficial/NaedalusX64@master — Source/SysPSP/PRX/DveMgr",
+        "url": "https://github.com/eclipsebladestudioficial/NaedalusX64/tree/master/Source/SysPSP/PRX/DveMgr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "eclipsebladestudioficial/NaedalusX64",
+          "master",
+          "Source/SysPSP/PRX/DveMgr"
         ]
       },
       {
@@ -116549,6 +116725,51 @@
           "reminon/RepairBox-PSX-XMB-Apps-Installer",
           "game-install",
           "tools"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — ee_core",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "ee_core"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/smblab",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/smblab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/smblab"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — modules/isofs",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/modules/isofs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "modules/isofs"
         ]
       },
       {

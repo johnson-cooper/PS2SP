@@ -1863,6 +1863,32 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: InventoryUIMerge",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/InventoryUIMerge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "InventoryUIMerge"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: WebErrorCodes",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebErrorCodes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "WebErrorCodes"
+        ]
+      },
+      {
         "name": "dan69p/firmware — branch: main",
         "url": "https://github.com/dan69p/firmware/tree/main",
         "keywords": [
@@ -11363,6 +11389,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — ode/drawstuff/src",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/ode/drawstuff/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "ode/drawstuff/src"
+        ]
+      },
+      {
         "name": "1247847495/wLaunchELF_R3Z@master — iop/vmcman",
         "url": "https://github.com/1247847495/wLaunchELF_R3Z/tree/master/iop/vmcman",
         "keywords": [
@@ -16359,6 +16400,21 @@
           "acostadanilo23/xerabora-fix-lang",
           "fix/translations-pt-br",
           "tools"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2-gsrunner",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2-gsrunner"
         ]
       },
       {
@@ -35778,6 +35834,201 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube@AndroidUI2 — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AndroidUI2",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/android",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/android"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@beta173 — Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/beta173/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "beta173",
+          "Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/os2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/os2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/os2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/os2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@InventoryUIMerge — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/InventoryUIMerge/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "InventoryUIMerge",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/ps3",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/ps3"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@master — misc/wiiu",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/master/misc/wiiu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "master",
+          "misc/wiiu"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/gba",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/gba"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/switch",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/switch"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@WebErrorCodes — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/WebErrorCodes/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "WebErrorCodes",
+          "android/app"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader@master — modules/debug/udptty-ingame",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
         "keywords": [
@@ -50394,6 +50645,21 @@
           "EboChain/pcsx2-libretro",
           "refactor-branch",
           "common"
+        ]
+      },
+      {
+        "name": "eclipsebladestudioficial/NaedalusX64@master — Source/SysPSP/PRX/ExceptionHandler",
+        "url": "https://github.com/eclipsebladestudioficial/NaedalusX64/tree/master/Source/SysPSP/PRX/ExceptionHandler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "eclipsebladestudioficial/NaedalusX64",
+          "master",
+          "Source/SysPSP/PRX/ExceptionHandler"
         ]
       },
       {

@@ -1629,6 +1629,19 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: FireStuff",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/FireStuff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "FireStuff"
+        ]
+      },
+      {
         "name": "DanielSant0s/AthenaEnv — branch: dot3",
         "url": "https://github.com/DanielSant0s/AthenaEnv/tree/dot3",
         "keywords": [
@@ -10721,6 +10734,21 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — libid3tag/ee",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/libid3tag/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "libid3tag/ee"
+        ]
+      },
+      {
         "name": "1247847495/Simple-Media-System@master — iop/SMSUdpfs/udpfs",
         "url": "https://github.com/1247847495/Simple-Media-System/tree/master/iop/SMSUdpfs/udpfs",
         "keywords": [
@@ -15818,6 +15846,51 @@
           "achristensen6/wLaunchELF",
           "travis_test",
           "oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — updater",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "updater"
         ]
       },
       {
@@ -34809,6 +34882,141 @@
           "czhang0227/libsmb2",
           "sp2",
           "lib"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/32x",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/32x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/32x"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/ps4",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/xbox",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/xbox",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/xbox"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/dreamcast",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@FireStuff — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/FireStuff/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "FireStuff",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@GuiRewrite72618 — src",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GuiRewrite72618/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "GuiRewrite72618",
+          "src"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/saturn",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/saturn"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/xbox360",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/xbox360"
         ]
       },
       {
@@ -75419,6 +75627,21 @@
         ]
       },
       {
+        "name": "kactusken/King-of-Colosseum-II-English@main — tools",
+        "url": "https://github.com/kactusken/King-of-Colosseum-II-English/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kactusken/King-of-Colosseum-II-English",
+          "main",
+          "tools"
+        ]
+      },
+      {
         "name": "Kadaz/Open-PS2-Loader@master — labs/opltestiso/ee",
         "url": "https://github.com/Kadaz/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
         "keywords": [
@@ -115776,6 +115999,21 @@
           "ReiTheodore/pcsx2",
           "master",
           "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "remove-before-flight/Open-PS2-Loader@master — pc/genvmc",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/pc/genvmc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "pc/genvmc"
         ]
       },
       {
