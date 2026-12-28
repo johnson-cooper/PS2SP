@@ -10053,6 +10053,19 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp — branch: main",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "yanm1103/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "yocxy2/god-of-war-recomp — branch: vu1-simd",
         "url": "https://github.com/yocxy2/god-of-war-recomp/tree/vu1-simd",
         "keywords": [
@@ -140117,6 +140130,21 @@
         ]
       },
       {
+        "name": "WengJunFeng/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/WengJunFeng/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WengJunFeng/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "Wesleyjor6/Open-PS2-Loader@El_Patas/lang_czechlng-deleted-1446596645251 — elfldr",
         "url": "https://github.com/Wesleyjor6/Open-PS2-Loader/tree/El_Patas/lang_czechlng-deleted-1446596645251/elfldr",
         "keywords": [
@@ -140249,6 +140277,36 @@
           "Whizboy-Arnold/AthenaEnv",
           "main",
           "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@ci/gcc-clang-v2 — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/ci/gcc-clang-v2/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "ci/gcc-clang-v2",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-11-vu0-macro — ps2xRecomp/tools",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-11-vu0-macro/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-11-vu0-macro",
+          "ps2xRecomp/tools"
         ]
       },
       {
@@ -143713,6 +143771,21 @@
           "yang123vc/libsmb2",
           "share-enum",
           "lib"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xRecomp",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xRecomp"
         ]
       },
       {

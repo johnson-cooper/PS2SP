@@ -134434,6 +134434,21 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "ufodriverr/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/ufodriverr/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [
@@ -138616,6 +138631,66 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@fix-syscall-0x74-setsyscall — ps2xRecomp",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix-syscall-0x74-setsyscall/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix-syscall-0x74-setsyscall",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@fix/linux-compatible — ps2xAnalyzer",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix/linux-compatible/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix/linux-compatible",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-14-cop0-fcr-ctc2 — ps2xRecomp/tools",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-14-cop0-fcr-ctc2/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-14-cop0-fcr-ctc2",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-91-ghidra-input-path — ps2xRecomp",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-91-ghidra-input-path/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-91-ghidra-input-path",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@ata_bd — iop/ds34bt/ee",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/ata_bd/iop/ds34bt/ee",
         "keywords": [
@@ -141675,6 +141750,66 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/performance-patch-1 — ps2xIOP/src/modules",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xRuntime/vita/module",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xTest",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — android/app",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/ps1",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/ps1",
         "keywords": [
@@ -142572,6 +142707,36 @@
           "zachary-cauchi/hdl-dump",
           "master",
           "execli"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xRuntime/include/runtime/gs"
         ]
       },
       {

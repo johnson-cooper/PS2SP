@@ -10339,6 +10339,19 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp — branch: issue-11-vu0-macro",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-11-vu0-macro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "issue-11-vu0-macro"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR — branch: conf_iop_ldr",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/conf_iop_ldr",
         "keywords": [
@@ -133536,6 +133549,21 @@
         ]
       },
       {
+        "name": "turgALT/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/turgALT/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "turgALT/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "tw-mobile-xian/libsmb2@master — cmake/Modules",
         "url": "https://github.com/tw-mobile-xian/libsmb2/tree/master/cmake/Modules",
         "keywords": [
@@ -138055,6 +138083,51 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-14-cop0-fcr-ctc2 — ps2xRecomp",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-14-cop0-fcr-ctc2/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-14-cop0-fcr-ctc2",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-90-syscall-0x83 — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-90-syscall-0x83/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-90-syscall-0x83",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@ata_bd — iop/ds34usb/iop",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/ata_bd/iop/ds34usb/iop",
         "keywords": [
@@ -141270,6 +141343,111 @@
           "yangjun289519474/libsmb2",
           "endianness-tests",
           "examples"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@feature/iop-emulator — ps2xTest",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/iop-emulator/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xIOP",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xRuntime",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xAnalyzer",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xRecomp/tools",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xRecomp/tools"
         ]
       },
       {

@@ -140693,6 +140693,21 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-13-pad — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-13-pad/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-13-pad",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@704x480 — iop/ds34usb",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/704x480/iop/ds34usb",
         "keywords": [
@@ -142855,6 +142870,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@damage_bug_match — include/sf33rd/Source/Game",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/damage_bug_match/include/sf33rd/Source/Game",
         "keywords": [
@@ -144037,6 +144067,51 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — ps2xIOP",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/xbox",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/xbox",
         "keywords": [
@@ -144759,6 +144834,51 @@
         ]
       },
       {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — ps2xStudio",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xRecomp",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xRecomp",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "zahirkelloud/Open-PS2-Loader@master — modules/pademu",
         "url": "https://github.com/zahirkelloud/Open-PS2-Loader/tree/master/modules/pademu",
         "keywords": [
@@ -145101,6 +145221,21 @@
           "zhaog100/neutrino",
           "v1.6.z",
           "iop/fhi_file"
+        ]
+      },
+      {
+        "name": "zianksm/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/zianksm/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "zianksm/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {

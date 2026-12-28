@@ -10014,6 +10014,19 @@
         ]
       },
       {
+        "name": "turgALT/PS2Recomp — branch: main",
+        "url": "https://github.com/turgALT/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "turgALT/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "tw-mobile-xian/libsmb2 — branch: ps2",
         "url": "https://github.com/tw-mobile-xian/libsmb2/tree/ps2",
         "keywords": [
@@ -138780,6 +138793,21 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@ci/gcc-clang — ps2xRecomp/tools",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/ci/gcc-clang/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "ci/gcc-clang",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "wiibur/HDLGameInstaller@main — hdlfs",
         "url": "https://github.com/wiibur/HDLGameInstaller/tree/main/hdlfs",
         "keywords": [
@@ -141030,6 +141058,36 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — android",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "xirtus/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@effinit-uncom — include/sf33rd/Source/Game",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/effinit-uncom/include/sf33rd/Source/Game",
         "keywords": [
@@ -142244,6 +142302,66 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/performance-patch-1 — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — ps2xRecomp/tools",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xIOP",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xRecomp",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/ios",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/ios",
         "keywords": [
@@ -143158,6 +143276,51 @@
           "zachary-cauchi/hdl-dump",
           "master",
           "gui"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — ps2xRuntime",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xAnalyzer",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xAnalyzer",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xAnalyzer"
         ]
       },
       {

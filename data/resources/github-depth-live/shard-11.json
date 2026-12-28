@@ -10209,6 +10209,19 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp — branch: feature/mc0-io",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/feature/mc0-io",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "feature/mc0-io"
+        ]
+      },
+      {
         "name": "whozghiar/jak-project — branch: master",
         "url": "https://github.com/whozghiar/jak-project/tree/master",
         "keywords": [
@@ -10466,6 +10479,19 @@
           "repository",
           "Yakuru-43/PS2Recomp",
           "pr/gs-window-wrap"
+        ]
+      },
+      {
+        "name": "yehudy-hr-dev/PS2Recomp — branch: main",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "yehudy-hr-dev/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -139456,6 +139482,36 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xRecomp/tools",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xStudio",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@704x480 — iop/ds34bt",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/704x480/iop/ds34bt",
         "keywords": [
@@ -142292,6 +142348,66 @@
           "yang123vc/libsmb2",
           "master",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — android/app",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "android/app"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xTest",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xTest"
         ]
       },
       {

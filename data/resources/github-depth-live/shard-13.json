@@ -10482,6 +10482,19 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp — branch: issue-13-pad",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-13-pad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "issue-13-pad"
+        ]
+      },
+      {
         "name": "wildfirebill-sony-ps2/Open-PS2-Loader — branch: master",
         "url": "https://github.com/wildfirebill-sony-ps2/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -10635,6 +10648,19 @@
           "repository",
           "xiaogdgenuine/libsmb2",
           "chaining"
+        ]
+      },
+      {
+        "name": "xirtus/PS2Recomp — branch: main",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "xirtus/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -10856,6 +10882,19 @@
           "repository",
           "zengelan/Open-PS2-LoaderFritz",
           "master"
+        ]
+      },
+      {
+        "name": "zianksm/PS2Recomp — branch: main",
+        "url": "https://github.com/zianksm/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "zianksm/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -135430,6 +135469,21 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "ufodriverr/pcsx2@master — 3rdparty/d3d12memalloc",
         "url": "https://github.com/ufodriverr/pcsx2/tree/master/3rdparty/d3d12memalloc",
         "keywords": [
@@ -139771,6 +139825,36 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-63-func-end — ps2xRuntime",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-63-func-end/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-63-func-end",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@bdtable — iop/ds34bt/iop",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/bdtable/iop/ds34bt/iop",
         "keywords": [
@@ -142779,6 +142863,36 @@
         ]
       },
       {
+        "name": "yehudy-hr-dev/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yehudy-hr-dev/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "yehudy-hr-dev/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yehudy-hr-dev/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "yeriferndandocondorimontero-design/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/ds34usb",
         "url": "https://github.com/yeriferndandocondorimontero-design/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/ds34usb",
         "keywords": [
@@ -143466,6 +143580,51 @@
           "zachary-cauchi/hdl-dump",
           "0.8.x",
           "gui"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — ps2xAnalyzer",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xRecomp/tools",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xRecomp/tools",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xRecomp/tools"
         ]
       },
       {

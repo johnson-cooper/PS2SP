@@ -134948,6 +134948,21 @@
         ]
       },
       {
+        "name": "turgALT/PS2Recomp@main — ps2xRuntime/vita/module",
+        "url": "https://github.com/turgALT/PS2Recomp/tree/main/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "turgALT/PS2Recomp",
+          "main",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
         "name": "tw-mobile-xian/libsmb2@builtin-ntlmssp — lib",
         "url": "https://github.com/tw-mobile-xian/libsmb2/tree/builtin-ntlmssp/lib",
         "keywords": [
@@ -139430,6 +139445,51 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-13-pad — ps2xRecomp",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-13-pad/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-13-pad",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-fun — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-fun/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-fun",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xAnalyzer",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@conf_iop_ldr — iop/ps2host",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/conf_iop_ldr/iop/ps2host",
         "keywords": [
@@ -141427,6 +141487,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@efff0 — include/port",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/efff0/include/port",
         "keywords": [
@@ -142438,6 +142513,21 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/android/app",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/android/app",
         "keywords": [
@@ -142450,6 +142540,21 @@
           "yansigit/ClassiCube",
           "master",
           "misc/android/app"
+        ]
+      },
+      {
+        "name": "yehudy-hr-dev/PS2Recomp@main — android",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yehudy-hr-dev/PS2Recomp",
+          "main",
+          "android"
         ]
       },
       {
@@ -143098,6 +143203,81 @@
         ]
       },
       {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — android/app",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "android/app"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xTest/gs_cache",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xTest/gs_cache",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "zahirkelloud/Open-PS2-Loader@master — modules/network/nbns",
         "url": "https://github.com/zahirkelloud/Open-PS2-Loader/tree/master/modules/network/nbns",
         "keywords": [
@@ -143470,6 +143650,21 @@
           "zhaojun297/wLaunchELF_R3Z",
           "master",
           "iop/oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "zianksm/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/zianksm/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "zianksm/PS2Recomp",
+          "main",
+          "ps2xRecomp"
         ]
       },
       {

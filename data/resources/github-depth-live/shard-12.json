@@ -10326,6 +10326,19 @@
         ]
       },
       {
+        "name": "WengJunFeng/PS2Recomp — branch: main",
+        "url": "https://github.com/WengJunFeng/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "WengJunFeng/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "Whizboy-Arnold/AthenaEnv — branch: main",
         "url": "https://github.com/Whizboy-Arnold/AthenaEnv/tree/main",
         "keywords": [
@@ -135291,6 +135304,36 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — android",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "android"
+        ]
+      },
+      {
+        "name": "Tweezit/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "ufodriverr/decomp.wtf@main — site/tools",
         "url": "https://github.com/ufodriverr/decomp.wtf/tree/main/site/tools",
         "keywords": [
@@ -139653,6 +139696,21 @@
         ]
       },
       {
+        "name": "WengJunFeng/PS2Recomp@main — ps2xRecomp",
+        "url": "https://github.com/WengJunFeng/PS2Recomp/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WengJunFeng/PS2Recomp",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "Wesleyjor6/Open-PS2-Loader@master — modules/debug/ioptrap",
         "url": "https://github.com/Wesleyjor6/Open-PS2-Loader/tree/master/modules/debug/ioptrap",
         "keywords": [
@@ -139755,6 +139813,36 @@
           "Wesleyjor6/Open-PS2-Loader",
           "test",
           "pc"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@fix-syscall-0x74-setsyscall — ps2xStudio",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix-syscall-0x74-setsyscall/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix-syscall-0x74-setsyscall",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-91-ghidra-input-path — ps2xStudio",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-91-ghidra-input-path/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-91-ghidra-input-path",
+          "ps2xStudio"
         ]
       },
       {
@@ -141933,6 +142021,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@damage_bug_match — include/cri/ee",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/damage_bug_match/include/cri/ee",
         "keywords": [
@@ -143057,6 +143160,81 @@
           "yang123vc/libsmb2",
           "builtin-ntlmssp",
           "examples"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@feature/iop-emulator — ps2xRuntime/vita/module",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xTest/gs_cache",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xTest/gs_cache"
         ]
       },
       {

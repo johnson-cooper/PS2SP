@@ -133958,6 +133958,51 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "Tweezit/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Tweezit/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "ufodriverr/pcsx2@master — 3rdparty/fast_float",
         "url": "https://github.com/ufodriverr/pcsx2/tree/master/3rdparty/fast_float",
         "keywords": [
@@ -138333,6 +138378,81 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@fix-syscall-0x74-setsyscall — ps2xRuntime",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix-syscall-0x74-setsyscall/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix-syscall-0x74-setsyscall",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@fix-syscall-0x74-setsyscall — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix-syscall-0x74-setsyscall/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix-syscall-0x74-setsyscall",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-91-ghidra-input-path — ps2xRuntime",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-91-ghidra-input-path/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-91-ghidra-input-path",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-91-ghidra-input-path — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-91-ghidra-input-path/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-91-ghidra-input-path",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@bdtable — iop/ds34usb",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/bdtable/iop/ds34usb",
         "keywords": [
@@ -141422,6 +141542,51 @@
           "yamir-cady/FreeMcBoot",
           "master",
           "Changed source for external projects/libcdvd/iop"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — android/app",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "android/app"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xStudio",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xRuntime/vita/module",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xRuntime/vita/module"
         ]
       },
       {

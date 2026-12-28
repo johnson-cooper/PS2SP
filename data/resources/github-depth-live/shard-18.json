@@ -139883,6 +139883,51 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@fix/linux-compatible — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix/linux-compatible/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix/linux-compatible",
+          "ps2xTest"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-11-vu0-macro — ps2xRuntime",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-11-vu0-macro/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-11-vu0-macro",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@ata_bd — iop/AllowDVDV",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/ata_bd/iop/AllowDVDV",
         "keywords": [
@@ -141820,6 +141865,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "xixi52/ps2-covers@main — tools",
         "url": "https://github.com/xixi52/ps2-covers/tree/main/tools",
         "keywords": [
@@ -143009,6 +143069,51 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xTest/gs_cache",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xAnalyzer",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/vita",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/vita",
         "keywords": [
@@ -143730,6 +143835,21 @@
           "Granite",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — ps2xIOP/src/modules",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "ps2xIOP/src/modules"
         ]
       },
       {

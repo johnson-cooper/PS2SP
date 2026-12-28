@@ -10222,6 +10222,19 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp — branch: main",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Tweezit/PS2Recomp",
+          "main"
+        ]
+      },
+      {
         "name": "UnstableZero/pcsx2_patches — branch: Code-Lyoko-Updates",
         "url": "https://github.com/UnstableZero/pcsx2_patches/tree/Code-Lyoko-Updates",
         "keywords": [
@@ -10700,6 +10713,32 @@
           "repository",
           "Wellinator/tyracraft",
           "feature/block-compression"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp — branch: fix-syscall-0x74-setsyscall",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix-syscall-0x74-setsyscall",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "fix-syscall-0x74-setsyscall"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp — branch: issue-91-ghidra-input-path",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-91-ghidra-input-path",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "issue-91-ghidra-input-path"
         ]
       },
       {
@@ -135928,6 +135967,21 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — android/app",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "android/app"
+        ]
+      },
+      {
         "name": "ufodriverr/pcsx2@master — tests/ctest/common",
         "url": "https://github.com/ufodriverr/pcsx2/tree/master/tests/ctest/common",
         "keywords": [
@@ -140192,6 +140246,21 @@
         ]
       },
       {
+        "name": "WengJunFeng/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/WengJunFeng/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "WengJunFeng/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
         "name": "Wesleyjor6/Open-PS2-Loader@El_Patas/lang_czechlng-deleted-1446596645251 — pc",
         "url": "https://github.com/Wesleyjor6/Open-PS2-Loader/tree/El_Patas/lang_czechlng-deleted-1446596645251/pc",
         "keywords": [
@@ -140294,6 +140363,21 @@
           "Wesleyjor6/Open-PS2-Loader",
           "psx_core/the-most-accurate-and-correct-translatio-1384761167035",
           "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-14-cop0-fcr-ctc2 — ps2xAnalyzer",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-14-cop0-fcr-ctc2/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-14-cop0-fcr-ctc2",
+          "ps2xAnalyzer"
         ]
       },
       {
@@ -143482,6 +143566,66 @@
           "yamir-cady/FreeMcBoot",
           "master",
           "launcher2/init"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xRuntime",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xRuntime"
         ]
       },
       {

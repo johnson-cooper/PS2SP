@@ -10079,6 +10079,19 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp — branch: fix/linux-compatible",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix/linux-compatible",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "fix/linux-compatible"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR — branch: fdvd",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/fdvd",
         "keywords": [
@@ -133296,6 +133309,21 @@
         ]
       },
       {
+        "name": "Tweezit/PS2Recomp@main — ps2xTest/gs_cache",
+        "url": "https://github.com/Tweezit/PS2Recomp/tree/main/ps2xTest/gs_cache",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Tweezit/PS2Recomp",
+          "main",
+          "ps2xTest/gs_cache"
+        ]
+      },
+      {
         "name": "ufogxl/libsmb2@master — examples",
         "url": "https://github.com/ufogxl/libsmb2/tree/master/examples",
         "keywords": [
@@ -137662,6 +137690,21 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@fix/linux-compatible — ps2xRecomp",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/fix/linux-compatible/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "fix/linux-compatible",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@704x480 — iop/oldlibs/libcdvd/example",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/704x480/iop/oldlibs/libcdvd/example",
         "keywords": [
@@ -141059,6 +141102,66 @@
           "yangjun289519474/libsmb2",
           "endianness-tests",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu1-efu-opcodes — ps2xRuntime/vita/module",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu1-efu-opcodes/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu1-efu-opcodes",
+          "ps2xRuntime/vita/module"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — android",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "android"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@wotm — ps2xStudio",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/wotm/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "wotm",
+          "ps2xStudio"
         ]
       },
       {

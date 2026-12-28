@@ -10365,6 +10365,32 @@
         ]
       },
       {
+        "name": "ZackLucas/PS2Recomp-GOW2 — branch: main",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2 — branch: release",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release"
+        ]
+      },
+      {
         "name": "Ziemas/binutils-gdb — branch: ee-v2.41.0",
         "url": "https://github.com/Ziemas/binutils-gdb/tree/ee-v2.41.0",
         "keywords": [
@@ -136150,6 +136176,21 @@
         ]
       },
       {
+        "name": "turgALT/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/turgALT/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "turgALT/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "tw-mobile-xian/libsmb2@share-enum — lib",
         "url": "https://github.com/tw-mobile-xian/libsmb2/tree/share-enum/lib",
         "keywords": [
@@ -140988,6 +141029,21 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-63-func-end — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-63-func-end/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-63-func-end",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@bdtable — iop/oldlibs/ps2ftpd",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/bdtable/iop/oldlibs/ps2ftpd",
         "keywords": [
@@ -143210,6 +143266,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@efff0 — include/cri/ee",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/efff0/include/cri/ee",
         "keywords": [
@@ -144339,6 +144410,36 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/iop-emulator — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/android",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/android",
         "keywords": [
@@ -144366,6 +144467,21 @@
           "yansigit/ClassiCube",
           "master",
           "misc/wii"
+        ]
+      },
+      {
+        "name": "yehudy-hr-dev/PS2Recomp@main — android/app",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yehudy-hr-dev/PS2Recomp",
+          "main",
+          "android/app"
         ]
       },
       {
@@ -145131,6 +145247,21 @@
           "z3xox/parallel-gs",
           "clut-forwarding",
           "gs"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — android",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "android"
         ]
       },
       {
