@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T06:22:23.249Z'
+  lastSynchronized: '2026-12-28T06:35:40.052Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"31f16cc1d30718c4759d4573e1220a79224e312cc73e5564bff72487d85f86fa"
-    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
+    repoEtag: W/"6e8dcb1c10d91678c85eab4cbff0d09ee650e80d7f2c68955e8069cd87bc4f7c"
+    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
 discovery:
   method: 'fork-network:FranciscoDA/ps2mcfs'
   confidence: 100

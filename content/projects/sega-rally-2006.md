@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
+  stars: 9
   forks: 0
-  lastCommit: '2026-12-19T15:11:25Z'
+  lastCommit: '2026-12-28T05:13:31Z'
 latestRelease:
-  tag: v0.1.16
-  name: Sega Rally 2006 Recomp v0.1.16
-  publishedAt: '2026-12-19T15:11:25Z'
-  url: 'https://github.com/PipeKnight/sega-rally-2006/releases/tag/v0.1.16'
+  tag: v1.0.0
+  name: Sega Rally 2006 Recomp v1.0.0
+  publishedAt: '2026-12-28T05:13:31Z'
+  url: 'https://github.com/PipeKnight/sega-rally-2006/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
-  lastSynchronized: '2026-12-20T06:22:57.907Z'
+  lastSynchronized: '2026-12-28T06:36:13.666Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ce01e9b160e28a109d577b89cc0d21a35800d1100f065efe77285f4113c1aa2a"
-    releasesEtag: W/"2d1a6fe416b099ae0c38fa38c643c7c28336bc80d904ca07ed377ceef760ddab"
+    repoEtag: W/"26f868f80248248f669bbeec39a5f4c3b0500921c406539863044bb21fa9598a"
+    releasesEtag: W/"71917ab22ac2c63105d495c16bef0c0c2f44343b0ac11a1c552fbea2404a7bd6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

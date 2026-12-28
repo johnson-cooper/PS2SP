@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-22T09:08:23Z'
   url: 'https://github.com/JackerGamer/PCSX2/releases/tag/main-20261122-707e1d32b'
 activity:
-  lastSynchronized: '2026-12-20T06:21:33.440Z'
+  lastSynchronized: '2026-12-28T06:34:51.188Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"811319da8d0e72457f10685f12998e3a95aed19a01850f2f5c8be96738fb1d85"
-    releasesEtag: W/"218b6902245111ae409f759233ab8586d9b3540d066e9fcf8ba790865521674d"
+    repoEtag: W/"b84789ea2efbbb28c2d31b328c50ba1432fc3fbec58c298e85d5097527262b64"
+    releasesEtag: W/"e83dcdda6f2eede516478bfc6ed25c53f76456fa415b27115e09fe40d4d3b4bf"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

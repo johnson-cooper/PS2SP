@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 104
+  stars: 105
   forks: 11
   lastCommit: '2021-11-23T04:40:12Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2020-03-29T23:33:56Z'
   url: 'https://github.com/Tom-Bruise/PS2-OPL-CFG-Database/releases/tag/v1.1-tb'
 activity:
-  lastSynchronized: '2026-12-20T06:22:06.100Z'
+  lastSynchronized: '2026-12-28T06:35:23.051Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1366c5d6c460ed437b057c4b5c1e97b0eacf2833d72198475c520eae98ae9a8"
-    releasesEtag: W/"8fddd42d15fff8d5f05667b63a3d64db9d941706cd4accd55312a2122db65c4a"
+    repoEtag: W/"875b9174eef95ae0f3d57013f33804b052dec477db93c71ac645873e4ac4a6f3"
+    releasesEtag: W/"cf409d18ec3dd466116df083e751f61181f8de462c9289fb270886845f2aadd4"
 discovery:
   method: 'fork-network:VTSTech/PS2-OPL-CFG'
   confidence: 100

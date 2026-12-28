@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 144
+  stars: 147
   forks: 0
   lastCommit: '2026-11-27T17:24:08Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/Gageformer/Ember/releases/tag/v0.8'
 activity:
   lastChecked: '2026-09-29T00:28:03.014Z'
-  lastSynchronized: '2026-12-20T06:20:22.572Z'
+  lastSynchronized: '2026-12-28T06:33:40.084Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d08a3749b5b68f0e0349518d21403d003a2da544f968cdd51da60486a24925e1"
-    releasesEtag: W/"de3958a67754543404d5a0bfd91c25895160e717e9a0b05090b51e54d2827d73"
+    repoEtag: W/"8bd49aa1fe0c2a279e9b18554cdb1381e3cea287bd2bde15da52ec0355493be6"
+    releasesEtag: W/"4feb31e62b7c91fe3242ad1d74054938e3abf184db2e519dcd351efb3493d6ea"
 discovery:
   method: github-search
   confidence: 100

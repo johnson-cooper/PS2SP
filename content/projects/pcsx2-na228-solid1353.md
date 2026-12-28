@@ -20,19 +20,19 @@ repository:
   defaultBranch: na228
   stars: 0
   forks: 0
-  lastCommit: '2026-12-20T04:57:28Z'
+  lastCommit: '2026-12-27T14:09:28Z'
 latestRelease:
-  tag: na228-1f4b6c80fa6d
-  name: PCSX2-NA228 1f4b6c80fa6d
-  publishedAt: '2026-12-18T18:07:30Z'
-  url: 'https://github.com/solid1353/PCSX2-NA228/releases/tag/na228-1f4b6c80fa6d'
+  tag: na228-e86c7a0f59d2
+  name: PCSX2-NA228 e86c7a0f59d2
+  publishedAt: '2026-12-26T01:46:17Z'
+  url: 'https://github.com/solid1353/PCSX2-NA228/releases/tag/na228-e86c7a0f59d2'
 activity:
-  lastSynchronized: '2026-12-20T06:21:35.767Z'
+  lastSynchronized: '2026-12-28T06:34:53.528Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc89903c3ef7ea0842d0eac65259bb806bef5bcbdf417ec17aea6c02962790d6"
-    releasesEtag: W/"5bed524dcb26b213bdd8b3f7383e463ac9ebcfb4400e5612ae3df7b583b9298f"
+    repoEtag: W/"29a2869e40dc2d49ae8f1ce95e71fb2e267b58633548fc2e318ce04986221845"
+    releasesEtag: W/"3b264e4e342fd7835129646dcde4802aa51d808e99c7afc0307e6c3f7bb16ded"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

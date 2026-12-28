@@ -19,20 +19,20 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-12-15T05:50:03Z'
+  lastCommit: '2026-12-27T06:28:22Z'
 latestRelease:
-  tag: v3.5.1
-  name: Revenant Job System v3.5.1
-  publishedAt: '2026-12-15T03:48:22Z'
+  tag: v3.5.1a
+  name: Revenant Job System v3.5.1a
+  publishedAt: '2026-12-25T00:23:01Z'
   url: >-
-    https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/tag/v3.5.1
+    https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/tag/v3.5.1a
 activity:
-  lastSynchronized: '2026-12-20T06:20:24.541Z'
+  lastSynchronized: '2026-12-28T06:33:42.448Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c27f9356626521e9eacd5429ea9d9b9cfb0ac5f953a471d72edce8a5b01f0743"
-    releasesEtag: W/"e62fdf62e1c8c4c8042677724bbe855d3223e0071fd327ad078d610abb5ac76a"
+    repoEtag: W/"d7077384c4f51bd0a4d097b85557d866d70f9581f344ee2ce9ebda5eae1cb90a"
+    releasesEtag: W/"2f445ed8da3d27ad3eecd32f7306c2031c6fada0c66559d0e2a551a9463b0db0"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

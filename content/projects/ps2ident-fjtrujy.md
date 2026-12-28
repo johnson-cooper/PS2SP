@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2024-04-23T21:43:24Z'
   url: 'https://github.com/fjtrujy/PS2Ident/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T06:22:22.737Z'
+  lastSynchronized: '2026-12-28T06:35:39.547Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"906ab3b937f135697046cd592f933314e1661dd62549b046d93b4b5545e880ce"
-    releasesEtag: W/"907026b7ca011e46385c39e852a0db30a50c5655ff622269c6a102c8ddd0a230"
+    repoEtag: W/"3c733e758a7a433a6e8d13ae41a4339d585f04df2388f5ec37e75e1118b52834"
+    releasesEtag: W/"f7f65f6a53e72ecd7e1d29bb415c3cad2639499aef58898c4361da1d2679dac7"
 discovery:
   method: 'fork-network:AKuHAK/PS2Ident'
   confidence: 100

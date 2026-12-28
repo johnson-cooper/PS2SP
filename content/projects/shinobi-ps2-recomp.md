@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 87
+  stars: 89
   forks: 2
-  lastCommit: '2026-12-10T00:44:37Z'
+  lastCommit: '2026-12-27T23:33:56Z'
 latestRelease:
-  tag: v0.8.1
-  name: 'v0.8.1: hotfix (launcher feature list, smaller launcher)'
-  publishedAt: '2026-12-10T00:44:58Z'
-  url: 'https://github.com/TheRealAfsan/Shinobi-PS2-Recomp/releases/tag/v0.8.1'
+  tag: v0.8.2
+  name: 'v0.8.2: HD movies stay in sync, H.265 HD movies (hotfix)'
+  publishedAt: '2026-12-27T23:34:09Z'
+  url: 'https://github.com/TheRealAfsan/Shinobi-PS2-Recomp/releases/tag/v0.8.2'
 activity:
-  lastSynchronized: '2026-12-20T06:22:59.438Z'
+  lastSynchronized: '2026-12-28T06:36:15.276Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f77c2339a64c78678a39668dfb3be9e27503548de8524ebd96a44d937f1ec7ac"
-    releasesEtag: W/"ab1a091306ee5c5c851f1efe3b40dfc71215ddfc3b59c9edbfe6517e27627663"
+    repoEtag: W/"f1caa9dccdace1f39126c215a82201340a540beb2d8f0825962c4724e4aaf011"
+    releasesEtag: W/"7eaaf0c802929a08423efe599fbb12e8b71293d55d11aa295e441beb22b93d86"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

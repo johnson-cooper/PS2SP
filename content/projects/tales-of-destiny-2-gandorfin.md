@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-12T15:56:41Z'
   url: 'https://github.com/Gandorfin/Tales-of-Destiny-2/releases/tag/1.3.9'
 activity:
-  lastSynchronized: '2026-12-20T06:23:06.897Z'
+  lastSynchronized: '2026-12-28T06:36:22.905Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a6703cb3b2e01fbe27fd750fee277796fbdddf3c392f4c17a9addeec2bfd2fe0"
-    releasesEtag: W/"ee90066a9a65d1cfce2bcedc350641abd5ecc01254f2a1c483d3d90738bb753a"
+    repoEtag: W/"635258adb4f466552a540903be730362c537898c70badd0219cda8f70726e56f"
+    releasesEtag: W/"cc9d70aa50a086281c08d9e10f3f51eac4003ba6155b1037832fe38b2b787e07"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

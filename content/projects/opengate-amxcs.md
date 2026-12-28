@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: opengate
-  stars: 15
+  stars: 21
   forks: 2
   lastCommit: '2026-12-10T11:07:56Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-28T00:01:04Z'
   url: 'https://github.com/amxcs/OpenGate/releases/tag/v2.0'
 activity:
-  lastSynchronized: '2026-12-20T06:21:22.016Z'
+  lastSynchronized: '2026-12-28T06:34:40.006Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1ea13a03572ee1e01b9f3fae0dbd4c8a72b822ea81c0b5a43216d4f39477cbe6"
-    releasesEtag: W/"36b6ffcae2ab7b52e9d82f05b805babbb30d7aa913dad08dfd0a9a2486360ee4"
+    repoEtag: W/"1f3b70272c340f91eccab62476c4aeb3ba2c2031de0641dc6b82182042c72271"
+    releasesEtag: W/"b42685a17c9ab1ef463ab0baeab2f887fbff832accea8869bf33c7021451a9f8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

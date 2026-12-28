@@ -22,19 +22,19 @@ repository:
   defaultBranch: filter2d
   stars: 1
   forks: 0
-  lastCommit: '2026-12-18T14:59:56Z'
+  lastCommit: '2026-12-24T15:00:02Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T06:21:34.682Z'
+  lastSynchronized: '2026-12-28T06:34:52.439Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9c3cfab3f93db175962cb17ea6dbf24389f27530e30989b39ed2316f6e2a00d6"
-    releasesEtag: '"d1737ce675f42d596cb888362d0f49a9b42472f6fc71b26e5eb0315de400cf0d"'
+    repoEtag: W/"623a6fbc20d92f8b46bc661484c8e05ea869e5d3fd3377e9fbfbc33fde6c054d"
+    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

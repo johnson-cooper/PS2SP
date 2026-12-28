@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/OGmidway/Mortal-Kombat-Shaolin-Monks-Modding-Tool/releases/tag/v0.28.6
 activity:
-  lastSynchronized: '2026-12-20T06:21:03.059Z'
+  lastSynchronized: '2026-12-28T06:34:21.040Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"585cf65fad33921fc13ca4b1d0c261b80b8e363ea1c04d365d264a8f6900776b"
-    releasesEtag: W/"a275910dcc1ddd48c26c1c9cc87353054d1aebceec844d4d35a1800ce9d0cc8b"
+    repoEtag: W/"3549de27eb63f383b97489146bfc6cb820835783dae1a514922b19c6a14787d6"
+    releasesEtag: W/"151e923a3867efc7012b426b9bf18582ea2bcd34c1f2f81853eaf914d0b72884"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

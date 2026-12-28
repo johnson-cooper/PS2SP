@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: los-santos-link
-  stars: 0
+  stars: 2
   forks: 0
-  lastCommit: '2026-12-15T10:13:14Z'
+  lastCommit: '2026-12-23T05:23:04Z'
 latestRelease:
-  tag: v1.3.0
-  name: GTA - PS 2 DualScreen v1.3.0
-  publishedAt: '2026-12-09T22:24:39Z'
-  url: 'https://github.com/AliasGprime/GTA-PS-2-DualScreen/releases/tag/v1.3.0'
+  tag: v1.5.0
+  name: GTA - PS 2 DualScreen v1.5.0
+  publishedAt: '2026-12-23T05:23:05Z'
+  url: 'https://github.com/AliasGprime/GTA-PS-2-DualScreen/releases/tag/v1.5.0'
 activity:
-  lastSynchronized: '2026-12-20T06:20:59.961Z'
+  lastSynchronized: '2026-12-28T06:34:17.195Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1403eff0f137d9e4790f648c572a7e4a1ec332d179ef3ab77afa927df8fce8d7"
-    releasesEtag: W/"0e07b44d35dd51ecfd4c2cd6be3378eb8d023a6d77f6983c3f15cd69d4d0b046"
+    repoEtag: W/"d378fc39b79e015ddd8f6091b1be89635c434de618a89c137927eadbe7e29abb"
+    releasesEtag: W/"106d42bb565bf23f6a5787b793fdc24125cf4ab3e5479865607f18bf7f1bca2f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

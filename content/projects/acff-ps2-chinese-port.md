@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/AmuroRX-93/acff-ps2-chinese-port/releases/tag/v0.13.1-review-beta
 activity:
-  lastSynchronized: '2026-12-20T06:19:56.106Z'
+  lastSynchronized: '2026-12-28T06:33:13.613Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5d6bf11560117107da4241f8927d3b402b0d175260db3ef15729543c164dcbd7"
-    releasesEtag: W/"6be50ef1a3c7794f0d96f71f323bc7ee2a19384c54603f2d33914005f727e85f"
+    repoEtag: W/"ad3b48e10e67dc5a1121770ac5d37235978cd0ba21b39db0958ecbccc1bac051"
+    releasesEtag: W/"5b1105c0f11be95e1abd0881561e85729f43f448f123ddb5f79ed3548237d129"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

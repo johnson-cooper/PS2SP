@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 10
   forks: 0
-  lastCommit: '2026-12-13T22:01:27Z'
+  lastCommit: '2026-12-27T23:57:17Z'
 latestRelease:
   tag: v1.0.3
   name: Kessen II PC 1.0.3
   publishedAt: '2026-12-13T22:05:06Z'
   url: 'https://github.com/nacholuver1/Kessen2-Recomp/releases/tag/v1.0.3'
 activity:
-  lastSynchronized: '2026-12-20T06:20:48.535Z'
+  lastSynchronized: '2026-12-28T06:34:05.898Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f51e56ed14655ee8e9679fca64966956870ff889eb2046f5330b9a2607a05bbc"
-    releasesEtag: W/"d358de84690812cf874ef7d7309abdca8dbfea64e814a0b51865c2f73541e970"
+    repoEtag: W/"9a0d456588138dc990577cb27f8f6da41881907b9866be4334c44ab5be327c22"
+    releasesEtag: W/"17845950b8526148e7cafd45968a0c971bf018a4cc6a4a58b9b602c75ed9974b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

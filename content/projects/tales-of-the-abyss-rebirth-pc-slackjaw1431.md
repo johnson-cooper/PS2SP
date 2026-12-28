@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-20T05:59:30Z'
+  lastCommit: '2026-12-22T12:11:23Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:48:04.106Z'
+  lastSynchronized: '2026-12-28T06:36:23.400Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"66e3d65c34acf3946a76d5f60fbfe4de8a1f33617be72a4e0ffa2760fe6106af"
+    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: LostTheCodeInside/tales-of-the-abyss-rebirth-pc
   source: LostTheCodeInside/tales-of-the-abyss-rebirth-pc
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

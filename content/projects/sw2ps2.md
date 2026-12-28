@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 18
+  stars: 21
   forks: 0
-  lastCommit: '2026-12-09T11:12:08Z'
+  lastCommit: '2026-12-20T22:29:27Z'
 latestRelease:
   tag: v1.8.2
   name: SW2PS2 1.8.2
   publishedAt: '2026-12-08T22:29:50Z'
   url: 'https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.2'
 activity:
-  lastSynchronized: '2026-12-20T06:23:05.776Z'
+  lastSynchronized: '2026-12-28T06:36:21.778Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d5ed6dd0ab15ddf5c501b137ed10ffef32a78809e4236a13f3ac1477638099f0"
-    releasesEtag: W/"8187845d0d750748c5bb596effc0b76d8a098e05fcda86effa26b3047def7107"
+    repoEtag: W/"6b5f6e891c69322e2d5ea99156032e5a4acadcc5f7448a0303b9dcdc97c79c22"
+    releasesEtag: W/"3700840aecb8a218854eee61425953c6e4520d19f9726b0d27f4bd8d3d6bf2c4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T14:00:09.342Z'
+  lastSynchronized: '2026-12-28T06:33:37.365Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8980498d5f2ab78e3a557c0a16c01b1ff43e76714b8c44a87a7c48865cb1e3e1"
+    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
 discovery:
   method: 'fork-network:decompteam/decompdecomp'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: decompteam/decompdecomp
   source: decompteam/decompdecomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

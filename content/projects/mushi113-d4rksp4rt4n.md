@@ -25,16 +25,19 @@ repository:
   defaultBranch: mushi113
   stars: 0
   forks: 0
-  lastCommit: '2026-12-27T06:18:05Z'
+  lastCommit: '2026-12-28T03:00:26Z'
 latestRelease:
-  tag: setup-v1.0
-  name: Mushi113 setup 1.0
-  publishedAt: '2026-12-27T06:18:06Z'
-  url: 'https://github.com/d4rksp4rt4n/Mushi113/releases/tag/setup-v1.0'
+  tag: setup-v1.3
+  name: Mushi113 setup 1.3
+  publishedAt: '2026-12-28T03:00:27Z'
+  url: 'https://github.com/d4rksp4rt4n/Mushi113/releases/tag/setup-v1.3'
 activity:
-  lastSynchronized: '2026-12-27T06:36:28.118Z'
+  lastSynchronized: '2026-12-28T06:34:21.467Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"369170a138805e565015c70f5af758a3fc960234eca8a0e008a07e6146a22313"
+    releasesEtag: W/"b85edba686d7b9be8e311a32cb2b5332830520843bcab7ba89dea9bb7ccb8b53"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -52,5 +55,4 @@ relationships:
   forkOf: ran-j/PS2Recomp
   source: ran-j/PS2Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
