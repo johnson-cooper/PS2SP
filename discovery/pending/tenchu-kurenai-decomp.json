@@ -1,0 +1,16 @@
+{
+  "repository": "Fuuzetsu/tenchu-kurenai-decomp",
+  "repositoryId": "1516022377",
+  "url": "https://github.com/Fuuzetsu/tenchu-kurenai-decomp",
+  "description": "Byte-matching decompilation of Tenchu Kurenai (Japan, PlayStation 2, SLPS-25384)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-29T04:58:17.081Z",
+  "checkedAt": "2026-12-29T04:58:17.081Z"
+}

@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-28T23:00:26.965Z"
+        "lastScannedAt": "2026-12-29T04:58:17.081Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-28T23:00:26.965Z",
-    "finishedAt": "2026-12-28T23:02:37.800Z",
+    "startedAt": "2026-12-29T04:58:17.081Z",
+    "finishedAt": "2026-12-29T05:00:29.539Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 9,
-    "ignored": 129,
+    "published": 5,
+    "queued": 5,
+    "ignored": 132,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9496,7 +9496,22 @@
       "mtlgames/tenshou-gakuen-gekkouroku-en",
       "mtlgames/tenshou-gakuen-gensouroku-en",
       "potatorecomp/ultramannexus-ps2recomp",
-      "lemiur/world-manager-2002-europe-decomp"
+      "lemiur/world-manager-2002-europe-decomp",
+      "jay23606/armsx2",
+      "presidenten/armsx2",
+      "armsx2/dual-screen",
+      "ironsniper1/opentyrian-ps2-port",
+      "fatalitydevelopment/px86",
+      "crazyp83/retronas",
+      "slowpokevg/revcs-vita",
+      "stormeredd/speed-racer-pc-port",
+      "cappuccin0pt/splashrecomp2",
+      "santolege/starcraft64ps2",
+      "antair267/the-fast-and-the-furious",
+      "wangblows2000/unleashed-ps2-decompilation",
+      "mangelsr/usb-ps2",
+      "hacktvis/video-ps2",
+      "vicente-crlt/volei-3d"
     ]
   }
 }
