@@ -314,6 +314,7 @@ export const KNOWN_UPSTREAM_CATEGORIES = {
   "VetriTheRetri/ssb-decomp-re": ["ports", "preservation"],
   "johnson-cooper/project-goat": ["ports", "games"],
   "Phenra/RoadTripAdventure-AP": ["utilities", "games"],
+  "sol-vin/solo_oasis_ps2": ["games", "ports"],
   "aap/ICOview": ["utilities"],
 
   // Emulators
