@@ -8987,6 +8987,19 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.39.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.39.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.39.2"
+        ]
+      },
+      {
         "name": "rickgaiser/uLaunchELF — branch: gcc5",
         "url": "https://github.com/rickgaiser/uLaunchELF/tree/gcc5",
         "keywords": [
@@ -116255,6 +116268,126 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib@cygwin_daemon — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin_daemon/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin_daemon",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-5-2 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-5-2/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-5-2",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — libgloss/m68k",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "winsup/doc"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@master — examples/performance",
         "url": "https://github.com/rickgaiser/ps2gl/tree/master/examples/performance",
         "keywords": [
@@ -123232,6 +123365,21 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-ul-engine/modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/libchdr",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/libchdr"
         ]
       },
       {

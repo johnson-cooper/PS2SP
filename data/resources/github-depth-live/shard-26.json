@@ -8610,6 +8610,19 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive — branch: perf/spc-voice-mmi",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi"
+        ]
+      },
+      {
         "name": "rickgaiser/newlib — branch: cagney_offbyone-20030303-branch",
         "url": "https://github.com/rickgaiser/newlib/tree/cagney_offbyone-20030303-branch",
         "keywords": [
@@ -8698,6 +8711,32 @@
           "repository",
           "rickgaiser/newlib",
           "unlabeled-1.13.30"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.133.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.133.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.133.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1370.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1370.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1370.2"
         ]
       },
       {
@@ -115990,6 +116029,51 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@perf/spc-voice-mmi — tools/romlab",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi/tools/romlab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi",
+          "tools/romlab"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — src/nes",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — tools",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "tools"
+        ]
+      },
+      {
         "name": "reyhan-darmawan15/ps2sdk@master — iop/hdd/fssk",
         "url": "https://github.com/reyhan-darmawan15/ps2sdk/tree/master/iop/hdd/fssk",
         "keywords": [
@@ -116407,6 +116491,36 @@
           "rickgaiser/newlib",
           "cagney-unwind-20030108-branch",
           "include/mpw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cv-branch-2 — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cv-branch-2/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cv-branch-2",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — libgloss/m68k",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "libgloss/m68k"
         ]
       },
       {
@@ -117999,6 +118113,21 @@
           "root670/ps2rd",
           "next",
           "ee/videomod"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/rcheevos",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/rcheevos"
         ]
       },
       {
@@ -123654,6 +123783,21 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "kernel/iop/titan_ar9271"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "pcsx2/ps2/Iop"
         ]
       },
       {

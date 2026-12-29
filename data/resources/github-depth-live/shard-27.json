@@ -8207,6 +8207,19 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.143.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.143.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.143.4"
+        ]
+      },
+      {
         "name": "rickgaiser/newlib — branch: unlabeled-1.17.4",
         "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.17.4",
         "keywords": [
@@ -8217,6 +8230,58 @@
           "repository",
           "rickgaiser/newlib",
           "unlabeled-1.17.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.188.2.1.8",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.188.2.1.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.188.2.1.8"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.188.2.1.8.2.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.188.2.1.8.2.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.188.2.1.8.2.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.27.12",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.27.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.27.12"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.64.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.64.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.64.2"
         ]
       },
       {
@@ -9010,6 +9075,19 @@
           "repository",
           "soyjxck/PS2Recomp",
           "main"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame — branch: texture-packs",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/texture-packs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "texture-packs"
         ]
       },
       {
@@ -115916,6 +115994,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — tools/mesencetest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/tools/mesencetest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "tools/mesencetest"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/rfauds2-backend — src/platform/ps2/gs",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/rfauds2-backend/src/platform/ps2/gs",
         "keywords": [
@@ -115928,6 +116021,51 @@
           "ReyFxck/SNESticleRevive",
           "fix/rfauds2-backend",
           "src/platform/ps2/gs"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@perf/spc-voice-mmi — tools/cputest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi/tools/cputest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi",
+          "tools/cputest"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@perf/spc-voice-mmi — tools/smbtest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi/tools/smbtest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi",
+          "tools/smbtest"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — src/app",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "src/app"
         ]
       },
       {
@@ -116438,6 +116576,81 @@
           "rickgaiser/newlib",
           "cagney_tramp-20040309-branch",
           "include/mpw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — newlib",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — libgloss/m68k",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — newlib",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "newlib"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — libgloss",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/libgloss",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "libgloss"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — libgloss/or1k/boards",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "libgloss/or1k/boards"
         ]
       },
       {
@@ -117820,6 +118033,51 @@
           "rorrexatnys/tyra",
           "master",
           "tutorials/06-audio"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/lzma",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — tests/ctest/core/gs",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "tests/ctest/core/gs"
         ]
       },
       {
@@ -122997,6 +123255,51 @@
         ]
       },
       {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/rainterface",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/winwil",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — pcsx2",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
         "name": "Soggy-Pancake/jak-project@master — goal_src/jak2/engine/game",
         "url": "https://github.com/Soggy-Pancake/jak-project/tree/master/goal_src/jak2/engine/game",
         "keywords": [
@@ -124194,6 +124497,21 @@
           "Sparkey333/jak-project",
           "master",
           "game"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@main — tools/steam-frame",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/main/tools/steam-frame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "main",
+          "tools/steam-frame"
         ]
       },
       {

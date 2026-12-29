@@ -8311,6 +8311,32 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.144.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.144.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.144.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.74.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.74.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.74.4"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2toolchain — branch: for-ps2dev",
         "url": "https://github.com/rickgaiser/ps2toolchain/tree/for-ps2dev",
         "keywords": [
@@ -116891,6 +116917,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — tools",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "tools"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — tools/romlab",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/tools/romlab",
         "keywords": [
@@ -116903,6 +116944,21 @@
           "ReyFxck/SNESticleRevive",
           "fix/general-workload-costs",
           "tools/romlab"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — tools/statetest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/tools/statetest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "tools/statetest"
         ]
       },
       {
@@ -117262,6 +117318,51 @@
           "repository internals",
           "rickgaiser/newlib",
           "cr-0x5f1",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cv-branch-2 — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cv-branch-2/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cv-branch-2",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1_7_29-release-branchpoint — winsup",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1_7_29-release-branchpoint/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1_7_29-release-branchpoint",
+          "winsup"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1_7_29-release-branchpoint — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1_7_29-release-branchpoint/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1_7_29-release-branchpoint",
           "winsup/testsuite/winsup.api/samples"
         ]
       },
@@ -118495,6 +118596,51 @@
           "rorrexatnys/Open-PS2-Loader",
           "master",
           "modules/network/httpclient"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/demangler",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/vulkan",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "platforms/ios/app/src/main/cpp"
         ]
       },
       {
@@ -123903,6 +124049,21 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "apps/wlaunchelf"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/ccc",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/ccc"
         ]
       },
       {
@@ -144114,6 +144275,36 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "tests/ctest"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — docs/re-platform",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/docs/re-platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "docs/re-platform"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — site/tools",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "site/tools"
         ]
       },
       {

@@ -8259,6 +8259,71 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1656.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1656.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1656.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.22.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.22.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.22.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.235.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.235.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.235.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.53.6",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.53.6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.53.6"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.93.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.93.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.93.2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2link — branch: master",
         "url": "https://github.com/rickgaiser/ps2link/tree/master",
         "keywords": [
@@ -116038,6 +116103,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — src/app",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/src/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "src/app"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@main — tools/cputest",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/main/tools/cputest",
         "keywords": [
@@ -116485,6 +116565,141 @@
           "rickgaiser/newlib",
           "cv-branch",
           "winsup/mingw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1_7_29-release-branchpoint — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1_7_29-release-branchpoint/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1_7_29-release-branchpoint",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-1-4 — winsup/cygwin/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-1-4/winsup/cygwin/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-1-4",
+          "winsup/cygwin/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — libgloss/or1k",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — newlib",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "newlib"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — winsup/mingw",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/winsup/mingw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — libgloss/or1k",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — newlib",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "newlib"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "winsup/testsuite"
         ]
       },
       {
@@ -118060,6 +118275,21 @@
           "rorrexatnys/Open-PS2-Loader",
           "master",
           "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/libzip/lib",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/libzip/lib"
         ]
       },
       {
@@ -144645,6 +144875,21 @@
           "yunkya2/libsmb2",
           "for-x68ksmbfs-6.2",
           "examples"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — plugins",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "plugins"
         ]
       },
       {

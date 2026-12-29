@@ -8389,6 +8389,45 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1856.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1856.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1856.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.23.16",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.23.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.23.16"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.234.16",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.234.16",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.234.16"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2toolchain — branch: move-to-newlib",
         "url": "https://github.com/rickgaiser/ps2toolchain/tree/move-to-newlib",
         "keywords": [
@@ -116779,6 +116818,66 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib@cygwin_daemon — winsup/mingw/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin_daemon/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin_daemon",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — winsup",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — newlib/libm/mathfp",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — winsup/cygwin/tzcode",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/winsup/cygwin/tzcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "winsup/cygwin/tzcode"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2sdk-ports@for-ps2dev — ode/ode/test",
         "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/for-ps2dev/ode/ode/test",
         "keywords": [
@@ -117993,6 +118092,21 @@
           "rorrexatnys/Open-PS2-Loader",
           "master",
           "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/cpuinfo"
         ]
       },
       {
@@ -124011,6 +124125,21 @@
         ]
       },
       {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
         "name": "Soggy-Pancake/jak-project@master — custom_assets",
         "url": "https://github.com/Soggy-Pancake/jak-project/tree/master/custom_assets",
         "keywords": [
@@ -125527,6 +125656,21 @@
           "spartanxjoe/PS2Recomp",
           "main",
           "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@main — tools/lightgun",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/main/tools/lightgun",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "main",
+          "tools/lightgun"
         ]
       },
       {
@@ -143124,6 +143268,21 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@main — site",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {

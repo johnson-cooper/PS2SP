@@ -8597,6 +8597,32 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.107.12",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.107.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.107.12"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.69.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.69.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.69.4"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2sdk-ports — branch: master",
         "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/master",
         "keywords": [
@@ -8724,6 +8750,19 @@
           "repository",
           "RompEmu/RomP",
           "main"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14 — branch: master",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rote66/ARMSX2_IOS14",
+          "master"
         ]
       },
       {
@@ -119507,6 +119546,36 @@
         ]
       },
       {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/libretro",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/zydis",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/zydis"
+        ]
+      },
+      {
         "name": "RoyB12/sly1@main — src",
         "url": "https://github.com/RoyB12/sly1/tree/main/src",
         "keywords": [
@@ -125145,6 +125214,51 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-neutrino-engine/iop/patch_freemem"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/cubeb",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/imgui",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/winpixeventruntime"
         ]
       },
       {
@@ -146930,7 +147044,68 @@
         ]
       },
       {
-        "name": "pauloost/OrionSX.@orionsx/stage1-preview — submodule: plutovg",
+        "name": "ps2homebrew/pfsshell@master — submodule: external/meson_toolchains",
+        "url": "https://github.com/uyjulian/meson_toolchains",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "israpps/pfsshell",
+          "CBShell",
+          "external/meson_toolchains",
+          "https://github.com/uyjulian/meson_toolchains.git",
+          "CI4Cmake",
+          "CMake",
+          "codeblocks",
+          "master",
+          "patch-1",
+          "patch-2",
+          "NathanNeurotic/pfsshell",
+          "8Mb",
+          "cache_pol",
+          "cache_pol2",
+          "ext2",
+          "fuse",
+          "pfs2tar-improvements",
+          "work/pfsshell-8mb-windows",
+          "ps2homebrew/pfsshell",
+          "copilot/fix-pfsshell-build-issue",
+          "copilot/replace-fuse-with-fuse3",
+          "362053534/pfsshell",
+          "alberttheturkey/pfsshell",
+          "arcnmx/pfsshell",
+          "stdin-eof",
+          "Darkshadow2/pfsshell",
+          "DucRP/pfsshell",
+          "Hajime0512/pfsshell",
+          "jkopanski/pfsshell",
+          "mwtremblay/pfsshell",
+          "nfract/pfsshell",
+          "parrado/pfsshell",
+          "pfsfuse-dokany",
+          "phy1um/pfsshell",
+          "SolomLorr/PS2---pfsshell"
+        ]
+      },
+      {
+        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
+        "url": "https://github.com/Purplesmaug96/Atg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Purplesmaug96/Butterscotch",
+          "x360-xdk",
+          "vendor/Atg",
+          "https://github.com/Purplesmaug96/Atg.git"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — submodule: plutovg",
         "url": "https://github.com/sammycage/plutovg",
         "keywords": [
           "PS2",
@@ -147040,68 +147215,8 @@
           "android-ui-recovered",
           "pauloost/OrionSX.",
           "orionsx/stage1-base",
-          "orionsx/stage1-preview"
-        ]
-      },
-      {
-        "name": "ps2homebrew/pfsshell@master — submodule: external/meson_toolchains",
-        "url": "https://github.com/uyjulian/meson_toolchains",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "israpps/pfsshell",
-          "CBShell",
-          "external/meson_toolchains",
-          "https://github.com/uyjulian/meson_toolchains.git",
-          "CI4Cmake",
-          "CMake",
-          "codeblocks",
-          "master",
-          "patch-1",
-          "patch-2",
-          "NathanNeurotic/pfsshell",
-          "8Mb",
-          "cache_pol",
-          "cache_pol2",
-          "ext2",
-          "fuse",
-          "pfs2tar-improvements",
-          "work/pfsshell-8mb-windows",
-          "ps2homebrew/pfsshell",
-          "copilot/fix-pfsshell-build-issue",
-          "copilot/replace-fuse-with-fuse3",
-          "362053534/pfsshell",
-          "alberttheturkey/pfsshell",
-          "arcnmx/pfsshell",
-          "stdin-eof",
-          "Darkshadow2/pfsshell",
-          "DucRP/pfsshell",
-          "Hajime0512/pfsshell",
-          "jkopanski/pfsshell",
-          "mwtremblay/pfsshell",
-          "nfract/pfsshell",
-          "parrado/pfsshell",
-          "pfsfuse-dokany",
-          "phy1um/pfsshell",
-          "SolomLorr/PS2---pfsshell"
-        ]
-      },
-      {
-        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
-        "url": "https://github.com/Purplesmaug96/Atg",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Purplesmaug96/Butterscotch",
-          "x360-xdk",
-          "vendor/Atg",
-          "https://github.com/Purplesmaug96/Atg.git"
+          "orionsx/stage1-preview",
+          "rote66/ARMSX2_IOS14"
         ]
       },
       {

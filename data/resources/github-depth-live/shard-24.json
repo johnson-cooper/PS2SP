@@ -8311,6 +8311,32 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1710.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1710.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1710.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.32.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.32.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.32.2"
+        ]
+      },
+      {
         "name": "rickgaiser/newlib — branch: unlabeled-1.5.2",
         "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.5.2",
         "keywords": [
@@ -116907,6 +116933,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — src/platform/ps2/gs",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "RgeditV1/pcsx2@master — 3rdparty/fast_float",
         "url": "https://github.com/RgeditV1/pcsx2/tree/master/3rdparty/fast_float",
         "keywords": [
@@ -117309,6 +117350,81 @@
           "rickgaiser/newlib",
           "cr-0x9d",
           "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cv-branch-2 — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cv-branch-2/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cv-branch-2",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygnus — include/mpw",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygnus/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygnus",
+          "include/mpw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — libgloss/pa",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/pa"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "winsup/testsuite/winsup.api/samples"
         ]
       },
       {
@@ -118901,6 +119017,21 @@
           "rorrexatnys/tyra",
           "master",
           "tutorials/01-hello"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/plutovg",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/plutovg"
         ]
       },
       {
@@ -125362,6 +125493,21 @@
           "Sparkey333/jak-project",
           "master",
           "goal_src/jak2/levels/demo"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@main — tools",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "main",
+          "tools"
         ]
       },
       {

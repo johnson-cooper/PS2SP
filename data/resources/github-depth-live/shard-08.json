@@ -9013,6 +9013,19 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.50.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.50.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.50.2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2sdk-ports — branch: move-libc-to-newlib",
         "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/move-libc-to-newlib",
         "keywords": [
@@ -116580,6 +116593,51 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — src/nes",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/src/nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "src/nes"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@perf/spc-voice-mmi — irx",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi/irx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi",
+          "irx"
+        ]
+      },
+      {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — tools/superfxtest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/tools/superfxtest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "tools/superfxtest"
+        ]
+      },
+      {
         "name": "rflpazini/PSBBN-Definitive-Project@macos-native — scripts/helper/darwin-arm64",
         "url": "https://github.com/rflpazini/PSBBN-Definitive-Project/tree/macos-native/scripts/helper/darwin-arm64",
         "keywords": [
@@ -116997,6 +117055,111 @@
           "rickgaiser/newlib",
           "cv-branch",
           "winsup/cygwin/regexp"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cv-branch-2 — winsup/mingw",
+        "url": "https://github.com/rickgaiser/newlib/tree/cv-branch-2/winsup/mingw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cv-branch-2",
+          "winsup/mingw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygnus — config/mpw",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygnus/config/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygnus",
+          "config/mpw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-3 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-3/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-3",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — libgloss/or1k",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — libgloss/or1k/boards",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — winsup/cygwin/tzcode",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/winsup/cygwin/tzcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "winsup/cygwin/tzcode"
         ]
       },
       {
@@ -124062,6 +124225,36 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-neutrino-engine/iop/fhi_bd"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/vixl",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — tools",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "tools"
         ]
       },
       {
@@ -144192,6 +144385,21 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "tests/ctest/common"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — projects/demo-fork/tools",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "projects/demo-fork/tools"
         ]
       },
       {

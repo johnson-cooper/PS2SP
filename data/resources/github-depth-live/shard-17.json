@@ -8688,6 +8688,84 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1010.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1010.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1010.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.125.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.125.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.125.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.134.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.134.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.134.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.167.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.167.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.167.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.66.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.66.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.66.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.88.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.88.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.88.2"
+        ]
+      },
+      {
         "name": "rixnobis/ps2sdk — branch: erl/erl-id-names",
         "url": "https://github.com/rixnobis/ps2sdk/tree/erl/erl-id-names",
         "keywords": [
@@ -116280,6 +116358,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — src/modules",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "src/modules"
+        ]
+      },
+      {
         "name": "reyhan-darmawan15/ps2sdk@master — iop/dev9/aifdev9",
         "url": "https://github.com/reyhan-darmawan15/ps2sdk/tree/master/iop/dev9/aifdev9",
         "keywords": [
@@ -116682,6 +116775,96 @@
           "rickgaiser/newlib",
           "cv-branch",
           "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — winsup/mingw/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — newlib/libc/xdr",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — newlib/libc/xdr",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — newlib",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/newlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "newlib"
         ]
       },
       {

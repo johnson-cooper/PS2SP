@@ -8350,6 +8350,71 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.100.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.100.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.100.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1563.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1563.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1563.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.188.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.188.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.188.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.19.12",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.19.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.19.12"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.238.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.238.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.238.4"
+        ]
+      },
+      {
         "name": "ridhachikha/Open-PS2-Loader — branch: v1.1.z",
         "url": "https://github.com/ridhachikha/Open-PS2-Loader/tree/v1.1.z",
         "keywords": [
@@ -8958,6 +9023,19 @@
           "repository",
           "soaresden/ps2_drivers",
           "main"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2 — branch: master",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SoftVidigal/pcsx2",
+          "master"
         ]
       },
       {
@@ -116057,6 +116135,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — tools/romlab",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/tools/romlab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "tools/romlab"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — tools",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/tools",
         "keywords": [
@@ -116566,6 +116659,81 @@
           "rickgaiser/newlib",
           "cr-0x9c",
           "winsup/bz2lib"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — newlib/libm/mathfp",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — libgloss",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/libgloss",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "libgloss"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "newlib/libc/sys/linux/include/rpc"
         ]
       },
       {
@@ -117603,6 +117771,36 @@
           "root670/ps2rd",
           "next",
           "iop"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/imgui",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — pcsx2-eerunner",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "pcsx2-eerunner"
         ]
       },
       {
@@ -143848,6 +144046,21 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — projects/demo-fork",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "projects/demo-fork"
         ]
       },
       {

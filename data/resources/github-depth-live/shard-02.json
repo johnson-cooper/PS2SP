@@ -8337,6 +8337,58 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1019.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1019.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1019.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.135.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.135.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.135.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.45.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.45.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.45.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.81.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.81.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.81.2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2-packer — branch: master",
         "url": "https://github.com/rickgaiser/ps2-packer/tree/master",
         "keywords": [
@@ -114589,6 +114641,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — tools/statetest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/tools/statetest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "tools/statetest"
+        ]
+      },
+      {
         "name": "reyhan-darmawan15/ps2sdk@master — iop/dev9/ata_bd",
         "url": "https://github.com/reyhan-darmawan15/ps2sdk/tree/master/iop/dev9/ata_bd",
         "keywords": [
@@ -115081,6 +115148,81 @@
           "rickgaiser/newlib",
           "cr-0x9d",
           "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-5 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-5/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-5",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — libgloss/m68k",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — libgloss/m68k",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/libgloss/m68k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "libgloss/m68k"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — newlib/libm/mathfp",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "newlib/libm/mathfp"
         ]
       },
       {
@@ -121516,6 +121658,21 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-neutrino-engine/iop/usbd_null"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/demangler",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/demangler"
         ]
       },
       {
@@ -142346,6 +142503,21 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {

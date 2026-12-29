@@ -8844,6 +8844,19 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.23.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.23.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.23.2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2stuff — branch: fixes",
         "url": "https://github.com/rickgaiser/ps2stuff/tree/fixes",
         "keywords": [
@@ -115911,6 +115924,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — src/platform/ps2/gs",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/src/platform/ps2/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "src/platform/ps2/gs"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@main — irx",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/main/irx",
         "keywords": [
@@ -116223,6 +116251,36 @@
           "rickgaiser/newlib",
           "cr-0x9d",
           "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin_daemon — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin_daemon/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin_daemon",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-5-3 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-5-3/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-5-3",
+          "winsup/w32api"
         ]
       },
       {
@@ -117425,6 +117483,21 @@
           "rorrexatnys/tyra",
           "master",
           "tutorials/05-animation"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "platforms/android/app/src/main/cpp"
         ]
       },
       {
@@ -123047,6 +123120,36 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-ul-engine/labs/genvmclab"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/googletest",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — tests/ctest/core",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "tests/ctest/core"
         ]
       },
       {
@@ -143651,6 +143754,21 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {

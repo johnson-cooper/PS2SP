@@ -8337,6 +8337,58 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1042.2.1.4.2.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1042.2.1.4.2.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1042.2.1.4.2.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1042.2.1.4.2.4.2.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1042.2.1.4.2.4.2.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1042.2.1.4.2.4.2.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.24.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.24.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.24.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.44.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.44.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.44.4"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2toolchain — branch: ee-parameters",
         "url": "https://github.com/rickgaiser/ps2toolchain/tree/ee-parameters",
         "keywords": [
@@ -114579,6 +114631,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@test/pcsx2-headless — tools/smbtest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/test/pcsx2-headless/tools/smbtest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "test/pcsx2-headless",
+          "tools/smbtest"
+        ]
+      },
+      {
         "name": "reyhan-darmawan15/ps2sdk@master — iop/hdd/pfs-xosd",
         "url": "https://github.com/reyhan-darmawan15/ps2sdk/tree/master/iop/hdd/pfs-xosd",
         "keywords": [
@@ -114996,6 +115063,51 @@
           "rickgaiser/newlib",
           "cr-0x9e",
           "winsup/mingw"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-6-3 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-6-3/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-6-3",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "winsup/cygserver"
         ]
       },
       {
@@ -116198,6 +116310,36 @@
           "rorrexatnys/tyracraft",
           "master",
           "inc/entities/items/tools"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/plutosvg",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/plutosvg"
         ]
       },
       {
@@ -122117,6 +122259,21 @@
         ]
       },
       {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/glad",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "SolomLorr/PS2---Open-PS2-Loader@master — modules/debug/ps2link",
         "url": "https://github.com/SolomLorr/PS2---Open-PS2-Loader/tree/master/modules/debug/ps2link",
         "keywords": [
@@ -123365,6 +123522,21 @@
           "Sparkey333/jak-project",
           "master",
           "scripts/examples"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@texture-packs — tools",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/texture-packs/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "texture-packs",
+          "tools"
         ]
       },
       {
@@ -142915,6 +143087,21 @@
           "yuujin-sky/HDLGameInstaller",
           "main",
           "hdlfs"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — src/decompnet/app",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "src/decompnet/app"
         ]
       },
       {

@@ -115895,6 +115895,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@codex/starfox-pcsx2-optimizations — tools/smbtest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations/tools/smbtest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations",
+          "tools/smbtest"
+        ]
+      },
+      {
         "name": "ReyFxck/SNESticleRevive@fix/general-workload-costs — src/app",
         "url": "https://github.com/ReyFxck/SNESticleRevive/tree/fix/general-workload-costs/src/app",
         "keywords": [
@@ -116447,6 +116462,66 @@
           "rickgaiser/newlib",
           "cr-0x5f1",
           "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1-3-6-5 — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1-3-6-5/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1-3-6-5",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — libgloss/or1k/boards",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — libgloss/pa",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "libgloss/pa"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.3.0 — libgloss/or1k",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.3.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.3.0",
+          "libgloss/or1k"
         ]
       },
       {
@@ -118084,6 +118159,51 @@
           "rorrexatnys/tyra",
           "master",
           "demo"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/libzip",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/simpleini",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — pcsx2",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "pcsx2"
         ]
       },
       {
@@ -145384,6 +145504,24 @@
           "move-libc-to-newlib",
           "libtap",
           "git://github.com/mlafeldt/libtap.git"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@texture-packs — submodule: external/armsx2",
+        "url": "https://github.com/SPD13/armsx2-steam-frame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "lightgun-model",
+          "external/armsx2",
+          "https://github.com/SPD13/armsx2-steam-frame.git",
+          "main",
+          "runtime-settings",
+          "texture-packs"
         ]
       },
       {

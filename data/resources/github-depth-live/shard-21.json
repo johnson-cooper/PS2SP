@@ -8155,6 +8155,58 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.112.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.112.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.112.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.20.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.20.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.20.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.226.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.226.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.226.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.253.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.253.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.253.2"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2link — branch: for-ps2dev",
         "url": "https://github.com/rickgaiser/ps2link/tree/for-ps2dev",
         "keywords": [
@@ -114252,6 +114304,66 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib@cygwin-2.0 — libgloss/hp74x",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — newlib/libc/xdr",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — libgloss/hp74x",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — libgloss",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/libgloss",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "libgloss"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@fixes — examples/box",
         "url": "https://github.com/rickgaiser/ps2gl/tree/fixes/examples/box",
         "keywords": [
@@ -115659,6 +115771,36 @@
           "rorrexatnys/tyracraft",
           "master",
           "src/entities/items/tools"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/glad",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/soundtouch",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/soundtouch"
         ]
       },
       {
@@ -121280,6 +121422,21 @@
           "sobecapaklebs-dev/project-titan-magenta-edition",
           "main",
           "modules/titan-ul-engine/modules/debug/ps2link"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/d3d12memalloc"
         ]
       },
       {

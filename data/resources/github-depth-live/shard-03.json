@@ -8337,6 +8337,19 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.31.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.31.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.31.4"
+        ]
+      },
+      {
         "name": "rihab03/Open-PS2-Loader — branch: master",
         "url": "https://github.com/rihab03/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -8971,6 +8984,19 @@
           "repository",
           "sozud/sfiii-decomp",
           "main"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame — branch: lightgun-model",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/lightgun-model",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "lightgun-model"
         ]
       },
       {
@@ -116421,6 +116447,66 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib@cygwin_daemon — winsup/w32api",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin_daemon/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin_daemon",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-2.0 — libgloss/or1k/boards",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-2.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-2.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — winsup/testsuite",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-acl — libgloss/or1k/boards",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-acl/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-acl",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@fixes — examples/logo",
         "url": "https://github.com/rickgaiser/ps2gl/tree/fixes/examples/logo",
         "keywords": [
@@ -123219,6 +123305,21 @@
         ]
       },
       {
+        "name": "SoftVidigal/pcsx2@master — pcsx2-qt/Tools",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
         "name": "Solom-Lorr/Open-PS2-Loader@master — labs/opltestiso/ee",
         "url": "https://github.com/Solom-Lorr/Open-PS2-Loader/tree/master/labs/opltestiso/ee",
         "keywords": [
@@ -124478,6 +124579,21 @@
           "spartanxjoe/PS2Recomp",
           "main",
           "android/app"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@main — host",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/main/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "main",
+          "host"
         ]
       },
       {

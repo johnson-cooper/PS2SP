@@ -8896,6 +8896,32 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.1042.2.1.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.1042.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.1042.2.1.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.116.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.116.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.116.4"
+        ]
+      },
+      {
         "name": "rickgaiser/newlib — branch: unlabeled-1.2.2",
         "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.2.2",
         "keywords": [
@@ -8906,6 +8932,45 @@
           "repository",
           "rickgaiser/newlib",
           "unlabeled-1.2.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.24.4",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.24.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.24.4"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.44.2",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.44.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.44.2"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: vendor",
+        "url": "https://github.com/rickgaiser/newlib/tree/vendor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "vendor"
         ]
       },
       {
@@ -117115,6 +117180,21 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive@perf/spc-voice-mmi — tools/mesencetest",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/perf/spc-voice-mmi/tools/mesencetest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ReyFxck/SNESticleRevive",
+          "perf/spc-voice-mmi",
+          "tools/mesencetest"
+        ]
+      },
+      {
         "name": "reyhan-darmawan15/ps2sdk@master — iop/dev9/hdpro_atad",
         "url": "https://github.com/reyhan-darmawan15/ps2sdk/tree/master/iop/dev9/hdpro_atad",
         "keywords": [
@@ -117607,6 +117687,81 @@
           "rickgaiser/newlib",
           "cv-branch",
           "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-1_7_29-release-branchpoint — winsup/cygserver",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-1_7_29-release-branchpoint/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-1_7_29-release-branchpoint",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — winsup/testsuite/winsup.api/samples",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/winsup/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "winsup/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — winsup/doc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.0.0 — winsup",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.0.0/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.0.0",
+          "winsup"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ezannoni_pie-20030916-branch — include/mpw",
+        "url": "https://github.com/rickgaiser/newlib/tree/ezannoni_pie-20030916-branch/include/mpw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ezannoni_pie-20030916-branch",
+          "include/mpw"
         ]
       },
       {
@@ -118899,6 +119054,21 @@
           "rorrexatnys/tyra",
           "master",
           "tutorials/03-minecraft"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/winwil",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/winwil"
         ]
       },
       {
@@ -124192,6 +124362,51 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/udp_echo_server_ee"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — 3rdparty/freesurround",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "SoftVidigal/pcsx2@master — tests/ctest/core/GS",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "tests/ctest/core/GS"
         ]
       },
       {
@@ -143605,6 +143820,21 @@
           "yunkya2/libsmb2",
           "for-x68kzremotedrv",
           "examples"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {

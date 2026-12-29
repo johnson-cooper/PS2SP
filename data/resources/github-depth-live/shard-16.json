@@ -8649,6 +8649,19 @@
         ]
       },
       {
+        "name": "ReyFxck/SNESticleRevive — branch: codex/starfox-pcsx2-optimizations",
+        "url": "https://github.com/ReyFxck/SNESticleRevive/tree/codex/starfox-pcsx2-optimizations",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ReyFxck/SNESticleRevive",
+          "codex/starfox-pcsx2-optimizations"
+        ]
+      },
+      {
         "name": "rickgaiser/newlib — branch: binutils-2_19-branch",
         "url": "https://github.com/rickgaiser/newlib/tree/binutils-2_19-branch",
         "keywords": [
@@ -8737,6 +8750,19 @@
           "repository",
           "rickgaiser/newlib",
           "reverse-20080717-branch"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib — branch: unlabeled-1.106.8",
+        "url": "https://github.com/rickgaiser/newlib/tree/unlabeled-1.106.8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "rickgaiser/newlib",
+          "unlabeled-1.106.8"
         ]
       },
       {
@@ -115562,6 +115588,66 @@
         ]
       },
       {
+        "name": "rickgaiser/newlib@cygwin-3_0-branch — libgloss/hp74x",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-3_0-branch/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-branch — newlib/libc/sys/linux/include/rpc",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-branch/newlib/libc/sys/linux/include/rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/sys/linux/include/rpc"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@cygwin-64bit-premerge-branch — winsup",
+        "url": "https://github.com/rickgaiser/newlib/tree/cygwin-64bit-premerge-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "cygwin-64bit-premerge-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "rickgaiser/newlib@ee-v4.1.0 — winsup",
+        "url": "https://github.com/rickgaiser/newlib/tree/ee-v4.1.0/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/newlib",
+          "ee-v4.1.0",
+          "winsup"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@master — examples/shared_code",
         "url": "https://github.com/rickgaiser/ps2gl/tree/master/examples/shared_code",
         "keywords": [
@@ -117046,6 +117132,21 @@
           "rorrexatnys/tyra",
           "master",
           "template"
+        ]
+      },
+      {
+        "name": "rote66/ARMSX2_IOS14@master — 3rdparty/rapidyaml",
+        "url": "https://github.com/rote66/ARMSX2_IOS14/tree/master/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rote66/ARMSX2_IOS14",
+          "master",
+          "3rdparty/rapidyaml"
         ]
       },
       {
@@ -122516,6 +122617,21 @@
         ]
       },
       {
+        "name": "SoftVidigal/pcsx2@master — tests/ctest/common",
+        "url": "https://github.com/SoftVidigal/pcsx2/tree/master/tests/ctest/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SoftVidigal/pcsx2",
+          "master",
+          "tests/ctest/common"
+        ]
+      },
+      {
         "name": "Soggy-Pancake/jak-project@master — decompiler",
         "url": "https://github.com/Soggy-Pancake/jak-project/tree/master/decompiler",
         "keywords": [
@@ -123895,6 +124011,21 @@
           "SparrowLii/libsmb2",
           "master",
           "examples/picow"
+        ]
+      },
+      {
+        "name": "SPD13/arm-sx2-vr-steam-frame@main — tools/trailer",
+        "url": "https://github.com/SPD13/arm-sx2-vr-steam-frame/tree/main/tools/trailer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/arm-sx2-vr-steam-frame",
+          "main",
+          "tools/trailer"
         ]
       },
       {
@@ -142493,6 +142624,51 @@
           "yussefsamir26-prog/pcsx2x",
           "master",
           "tools"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@main — plugins",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — site",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "site"
+        ]
+      },
+      {
+        "name": "ywkuno/decomp.wtf@planning/dauntless-first-re-backlog — src/decompnet/app/static/demo",
+        "url": "https://github.com/ywkuno/decomp.wtf/tree/planning/dauntless-first-re-backlog/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ywkuno/decomp.wtf",
+          "planning/dauntless-first-re-backlog",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
