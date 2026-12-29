@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-29T04:58:17.081Z"
+        "lastScannedAt": "2026-12-29T13:59:06.072Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-29T04:58:17.081Z",
-    "finishedAt": "2026-12-29T05:00:29.539Z",
+    "startedAt": "2026-12-29T13:59:06.072Z",
+    "finishedAt": "2026-12-29T14:01:39.739Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 5,
-    "queued": 5,
-    "ignored": 132,
+    "published": 24,
+    "queued": 3,
+    "ignored": 118,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9511,7 +9511,19 @@
       "wangblows2000/unleashed-ps2-decompilation",
       "mangelsr/usb-ps2",
       "hacktvis/video-ps2",
-      "vicente-crlt/volei-3d"
+      "vicente-crlt/volei-3d",
+      "ems87/alteredbeastps2-recompiled",
+      "lofras43/bloody-roar-4-pc",
+      "fatbalddad/caintroller",
+      "haaglar/chronicle",
+      "retro-trans/kikou-souhei-armodyne",
+      "mugigi/openfayth",
+      "zyzalfors/ps3savehandler",
+      "joseph-digiovanni/snd989",
+      "kingtaven/treasureplanetps2recomp",
+      "mcm190/wildarms3recomp",
+      "designgears/xenosaga-pc",
+      "mjsxi/openfayth"
     ]
   }
 }
