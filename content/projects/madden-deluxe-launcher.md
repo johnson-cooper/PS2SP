@@ -23,20 +23,20 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-21T19:20:09Z'
+  lastCommit: '2026-12-24T05:20:23Z'
 latestRelease:
-  tag: v1.0.0
-  name: v1.0.0
-  publishedAt: '2026-12-20T19:07:30Z'
-  url: 'https://github.com/maddendeluxe/madden-deluxe-launcher/releases/tag/v1.0.0'
+  tag: v1.0.1
+  name: v1.0.1
+  publishedAt: '2026-12-24T05:52:45Z'
+  url: 'https://github.com/maddendeluxe/madden-deluxe-launcher/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-12-18T19:16:29.471Z'
-  lastSynchronized: '2026-12-22T01:26:42.142Z'
+  lastSynchronized: '2026-12-29T01:55:37.650Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4b9b6f28fe6da0d73c37e9054bd9a4380086431de7018205128ca39d2d844a88"
-    releasesEtag: W/"f5294308fdee55aa19420c3f05224a8826cdb8f391b317a37d6406b63df844bd"
+    repoEtag: W/"af44cbfff87a43f9a22dc0f5de22ad19c606b342509f6d038310fa5d2191607e"
+    releasesEtag: W/"fe9d335e069a6230b17eb01a9c1912434c65733a30c2edef44142d16236f2162"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

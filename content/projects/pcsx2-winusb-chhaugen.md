@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2026-12-26T02:09:59Z'
   url: 'https://github.com/chhaugen/pcsx2-winusb/releases/tag/v2.9.265'
 activity:
-  lastSynchronized: '2026-12-26T03:23:32.969Z'
+  lastSynchronized: '2026-12-29T01:56:21.405Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9cb9f992136de82324a6e9cf9cdc293771b4e8ef6cafa5eb886a2860a59da060"
+    releasesEtag: W/"6a187f6fb800bd3f4aa5285df467259d1905bb8dd026d405f226877b1962535e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -47,5 +50,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

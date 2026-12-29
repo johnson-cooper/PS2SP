@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-23T18:26:08Z'
   url: 'https://github.com/nyathea/OunceSX2/releases/tag/1.1'
 activity:
-  lastSynchronized: '2026-12-22T01:28:44.670Z'
+  lastSynchronized: '2026-12-29T01:57:42.676Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"275b61255d2511f716a0d66a38eb2c5b1f7ead5a765f063909f59536b3d80ad7"
-    releasesEtag: W/"96307ae4bcb87cc0bda5f196a9d7d0017722899e50a259494cf16f615de8bc2b"
+    repoEtag: W/"39610ada986de042fdc383236662a3efa494e789df12d1650c4710272a2d35be"
+    releasesEtag: W/"f23e982523038c9a09af33884d4a9a639e2ca8d923e66ebf818c98f148e2e7c3"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

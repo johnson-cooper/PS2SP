@@ -18,23 +18,23 @@ source:
   repository: PotatoRecomp/GodHand-PS2Recomp
   repositoryId: '1497490969'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
-  stars: 22
-  forks: 0
-  lastCommit: '2026-12-21T06:49:06Z'
+  stars: 33
+  forks: 1
+  lastCommit: '2026-12-25T11:36:31Z'
 latestRelease:
   tag: v1.0.3
   name: God Hand Recomp v1.0.3
   publishedAt: '2026-12-21T06:55:38Z'
   url: 'https://github.com/PotatoRecomp/GodHand-PS2Recomp/releases/tag/v1.0.3'
 activity:
-  lastSynchronized: '2026-12-22T01:26:19.925Z'
+  lastSynchronized: '2026-12-29T01:55:16.091Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0534c404efab6c17440c45a2c66e6d5af834c01d41ff14ba4658680861a9f5e5"
-    releasesEtag: W/"6ad3c574ed3972e5af47a94f067c9b8f94912e9619f7a640c2edd7df3e81331e"
+    repoEtag: W/"1722f0ae75781c64d91ac085a58c79a65e34a217088c81344d45bca651c269f3"
+    releasesEtag: W/"24a9e699f7e8873a92e760322ef24b82552c6df363474cb7e9677f52f3eebd6c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

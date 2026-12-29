@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-11T15:19:15Z'
   url: 'https://github.com/NamasteJasutin/PSXBootInspectionTool/releases/tag/v1.2.0'
 activity:
-  lastSynchronized: '2026-12-22T01:27:55.313Z'
+  lastSynchronized: '2026-12-29T01:56:52.647Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"050da0984b2b57826f25b6f802b52ed26056742fc145d822dfbdb09976508543"
-    releasesEtag: W/"0f1e342903f937aad259ae8e05a1b96664aedb9f96837d6c41ecaf478053a1b2"
+    repoEtag: W/"4b55edda832598cd18108b24d37ea2030f4a81ad093129ce8e3105c5f895d516"
+    releasesEtag: W/"f65d3c38ab433279988716f014137d705c2cb770a566f9b2845ab37d2dc8f498"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

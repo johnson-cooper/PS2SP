@@ -23,7 +23,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 19
-  forks: 1
+  forks: 0
   lastCommit: '2026-11-21T00:06:40Z'
 latestRelease:
   tag: v1.3.6
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/jeddhor/GauntletDLRedone/releases/tag/v1.3.6'
 activity:
   lastChecked: '2026-11-14T07:02:10.381Z'
-  lastSynchronized: '2026-12-22T01:26:17.355Z'
+  lastSynchronized: '2026-12-29T01:55:13.179Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1a77db55455ad801152b5119f828d89bf953e58a9b3ed13b7c9ffa89d2d88048"
-    releasesEtag: W/"1eae4c508ea2e348a5ffb65dad80570a192d66124b8f49d69be3aadb358ecf00"
+    repoEtag: W/"13c518d995bd5ae6fc28ca3b6f5a34745dc9743511e0c6f022c098e41b5b2508"
+    releasesEtag: W/"251d96c0f2be172fb64b7d0cdd0055388b3708bbc44a6a0758bf5a99fc3a0b73"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

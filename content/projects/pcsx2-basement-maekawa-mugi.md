@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-12-20T18:59:58Z'
+  lastCommit: '2026-12-24T01:30:43Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T01:27:10.838Z'
+  lastSynchronized: '2026-12-29T01:56:07.074Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c54dc3b96ad0cbd4df547a584b7ae730b11ce937c01ae1e1129e621fb9f0905f"
-    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
+    repoEtag: W/"29b3f1332bb2ca2e0943d7a38cb1923a6c90863945bd14b69f35fca6ea35a2f2"
+    releasesEtag: '"2652c3bb3c15c2aafa0d4aa5830d7b45d2ca828f606df0035b2ddd146ec8b788"'
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 95

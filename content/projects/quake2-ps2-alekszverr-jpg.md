@@ -28,19 +28,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-26T08:18:33Z'
+  lastCommit: '2026-12-27T08:30:27Z'
 latestRelease:
   tag: v0.1.0-alpha.72
   name: Quake II PS2 0.1.0-alpha.72
   publishedAt: '2026-09-13T14:27:52Z'
   url: 'https://github.com/alekszverr-jpg/quake2-ps2/releases/tag/v0.1.0-alpha.72'
 activity:
-  lastSynchronized: '2026-12-22T01:28:14.414Z'
+  lastSynchronized: '2026-12-29T01:57:10.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4926a91ac6e5598830c60c823bdbc48be1809b500232a560ee71a5ad0bb382f3"
-    releasesEtag: W/"8015709a81f352378b9a5b9823d12218d2cf454fd195e432e95c61221520a5f7"
+    repoEtag: W/"b0efceae4b0234c78fa285ea4e73293ea7e654b41acc58e483b5e6ed794d9a7e"
+    releasesEtag: W/"a500756c9e3a1aa89531ea7aeb06c16d92f04d812a03ef78d2c7f73a06868df9"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

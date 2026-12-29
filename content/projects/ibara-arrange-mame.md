@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/PaulAtreides67/ibara-arrange-mame/releases/tag/v1.0'
 activity:
   lastChecked: '2026-11-27T04:32:55.319Z'
-  lastSynchronized: '2026-12-22T01:26:28.171Z'
+  lastSynchronized: '2026-12-29T01:55:24.477Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9dca91612b78dc8697eac01bb8afc0447eeb033107dcb47841ff7c5c2deff84e"
-    releasesEtag: W/"515d7b85e18b432f9875020a966039f969115bb82f6bae1557f04c45c28dba00"
+    repoEtag: W/"025b2c96a73477ff6020c6e483b45e54992cc4129d127d5a4ce1abb97d27de71"
+    releasesEtag: W/"3b7e071eace4e9fcb49e0b27729c2b1b227203b8120c94e6e3b6541a6cc76dde"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

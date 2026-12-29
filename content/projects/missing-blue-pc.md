@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/deltadork/missing-blue-pc/releases/tag/v0.9.0'
 activity:
   lastChecked: '2026-12-18T19:16:29.471Z'
-  lastSynchronized: '2026-12-22T01:26:43.957Z'
+  lastSynchronized: '2026-12-29T01:55:40.436Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"42167bcd51e60a3a9aa6a5c5705f85fab9e4feffc6ee85b8e746b2dd6c5c685d"
-    releasesEtag: W/"dd05a0c425f5037bc1c3b18f60677cb2361c92c2d213c778cd7ab7c039899a24"
+    repoEtag: W/"d1c2d13150528d5652c99b6c8d0241a704216f87d48d7a192b6b96e32c7e38e3"
+    releasesEtag: W/"edb07f63ab7b3616073abcd025262adc2776ea591872e21e86e5458d9ed8cc2a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

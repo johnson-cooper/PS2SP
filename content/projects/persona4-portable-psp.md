@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 6
   forks: 0
   lastCommit: '2026-12-17T00:59:08Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.3
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
-  lastSynchronized: '2026-12-22T01:27:28.058Z'
+  lastSynchronized: '2026-12-29T01:56:23.525Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"250f220b8ac7b9c276290a9db454aee34ea4e2ee40913ca6accfed03ef9cd858"
-    releasesEtag: W/"d8226c13cdee417d4e8733e4ed92f56fb537d9162b7b0a6858e0480b8d6fa3cd"
+    repoEtag: W/"904ef3bc5b7af55da36341fab60fb495d78e0fb0ffa716dd07a7691ceb79afd2"
+    releasesEtag: W/"532bc51941b02e24bc59698fb8abb5d4f01cebbf7196f936e66565f610667b3b"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

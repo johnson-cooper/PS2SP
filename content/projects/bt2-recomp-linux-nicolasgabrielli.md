@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-05T02:26:01Z'
   url: 'https://github.com/nicolasgabrielli/BT2-Recomp-Linux/releases/tag/v0.3-linux'
 activity:
-  lastSynchronized: '2026-12-22T01:25:57.714Z'
+  lastSynchronized: '2026-12-29T01:54:52.513Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1520424ef2611e2f858938d0967af1874e9c92e7e4fdfe54481b223990e18b4a"
-    releasesEtag: W/"a0e7e70da70cb7c5cee1f1b33b5b08b0004894f1faa08b61fa97a8e771dd7f10"
+    repoEtag: W/"8680671eec628dfad6390c0e2801349b8c99f84b43394fc936afdcf8151de119"
+    releasesEtag: W/"b72614bd18c6dbaf80db28974452e3596578e08a0420d9d6c53a0ac9927d93c6"
 discovery:
   method: 'fork-network:oric212/BT2-Recomp'
   confidence: 95

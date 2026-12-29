@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-05T09:26:47Z'
   url: 'https://github.com/zerosdk/ps2-network-doctor/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-22T01:27:49.224Z'
+  lastSynchronized: '2026-12-29T01:56:45.578Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"56a271bb9ae6d011139fe5df1196285476af73542ab54e41c199341fae19a8b5"
-    releasesEtag: W/"bb7151bc52b2cac46bbb67fb1d771dd31a23bc1092276cd3fe46d54beddcb8be"
+    repoEtag: W/"44d77c78e3472a7e2e6e005309eaf5aab00a392393e14e925f63027f8c11e142"
+    releasesEtag: W/"da46468742992d0e6bb9473aeb026fa020b74405e7c5dc5ad7b472f88272dead"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

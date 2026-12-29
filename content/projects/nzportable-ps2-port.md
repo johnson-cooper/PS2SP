@@ -36,12 +36,12 @@ latestRelease:
   url: 'https://github.com/johnson-cooper/vril-engine/releases/tag/v1.1'
 activity:
   lastChecked: '2026-09-29T10:00:00Z'
-  lastSynchronized: '2026-12-22T01:26:51.873Z'
+  lastSynchronized: '2026-12-29T01:55:48.388Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"55c44220aad4b23dc03d78796ffea1be75dbbdaf8f01ee3537a4838c695ced09"
-    releasesEtag: W/"18f366329b08bdd96d03e8c7ee3e4507c0b83c8c25bfc0db94710d3eece151d3"
+    repoEtag: W/"4fbc2e629a7a46575c59a0ba3052b146dbc11d23e0c0dc858cb382ca7da41c4e"
+    releasesEtag: W/"08a9929b67afde43d1164388679fd04f5b0e5cb1661376207a574ad765871aaf"
 discovery:
   method: curated
   confidence: 100

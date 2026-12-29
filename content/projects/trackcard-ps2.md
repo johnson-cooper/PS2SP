@@ -37,7 +37,7 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-25T20:18:17Z'
+  lastCommit: '2026-12-26T13:58:33Z'
 latestRelease:
   tag: v0.9.61-beta
   name: TrackCard 0.9.61 beta
@@ -45,9 +45,12 @@ latestRelease:
   url: 'https://github.com/classiphil/trackcard-ps2/releases/tag/v0.9.61-beta'
 activity:
   lastChecked: '2026-12-25T21:47:00Z'
-  lastSynchronized: '2026-12-24T23:16:00.121Z'
+  lastSynchronized: '2026-12-29T01:57:33.992Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8ef37c872940cadcceaea1a68e0a932d632f8708efec7d46feee74ed5e06210c"
+    releasesEtag: W/"877f3a5cac2b470de38662115ed0d02b3e0748b1d0491b7ebb90d4a87bb4352a"
 discovery:
   method: curated
   confidence: 100

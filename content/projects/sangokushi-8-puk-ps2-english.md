@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-12-21T20:59:59Z'
 latestRelease:
@@ -28,9 +28,12 @@ latestRelease:
   url: >-
     https://github.com/damon-daemon/sangokushi-8-puk-ps2-english/releases/tag/v0.9.0
 activity:
-  lastSynchronized: '2026-12-22T01:52:56.822Z'
+  lastSynchronized: '2026-12-29T01:57:24.888Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d7df3f2424bdd6468abd8cd6766a8d33493604f3e5fe107947a709ce3870060c"
+    releasesEtag: W/"b41225b00e1cc8f3f3e1b6a08b4cc4648352836c66bd4258550b8a41ca5774d5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

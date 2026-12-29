@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/HamzaDevz/ARMSX2/releases/tag/odin3-20261218-1033-0c7b4c82f7
 activity:
-  lastSynchronized: '2026-12-22T01:25:49.337Z'
+  lastSynchronized: '2026-12-29T01:54:43.983Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0cf095cd03697509c9ae990be8acf43313b14bdc29cf3fc03410571dcfb67a25"
-    releasesEtag: W/"de829e1e0985f2bbe46e9a7ee6a59a8f9a872f57613976c454d5d52475103b5d"
+    repoEtag: W/"a07ccde1ee23f1318e3e1b971011f2a3798c3094faada9e0a03458b88207afb3"
+    releasesEtag: W/"274704fad51fc3c968b1200482ddba681ceaa7a120f90f606ee8da7e39c6dc18"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

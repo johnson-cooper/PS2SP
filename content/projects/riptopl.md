@@ -20,20 +20,20 @@ repository:
   defaultBranch: rebuild/main
   stars: 65
   forks: 7
-  lastCommit: '2026-11-29T04:06:46Z'
+  lastCommit: '2026-12-25T01:53:23Z'
 latestRelease:
   tag: rolling-korium
   name: Korium
-  publishedAt: '2026-11-29T03:57:24Z'
+  publishedAt: '2026-12-25T00:59:30Z'
   url: >-
     https://github.com/NathanNeurotic/Open-PS2-Loader/releases/tag/rolling-korium
 activity:
-  lastSynchronized: '2026-12-22T01:28:24.555Z'
+  lastSynchronized: '2026-12-29T01:57:20.896Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d67e09e489a414d4436dbdd9beb427c128f07882d34ad1faedc356d634a22f35"
-    releasesEtag: W/"a73f869ac793d789fc9dda16f90d7e71d5493be5578757887b023bd5148768b6"
+    repoEtag: W/"60ce8e327b5dc4d19247958d95d8474d28b630562bb0bd4a0561cb849e76d92a"
+    releasesEtag: W/"8aafd03dc2f517b3d63416289a28b5094d35f366c4e3a7cae517596b6cc112ce"
 discovery:
   method: curated-owner
   confidence: 100

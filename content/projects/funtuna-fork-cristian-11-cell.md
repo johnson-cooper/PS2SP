@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T01:26:16.354Z'
+  lastSynchronized: '2026-12-29T01:55:12.181Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"885b86aac5866f947bd545aebb950dbe72aa3b9273ca05b5ad48fd3d8c3b58a3"
-    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
+    repoEtag: W/"c282e306e5a0d452d11f7889e1e62fae8998c8850b51e995d046a677d0221651"
+    releasesEtag: '"2652c3bb3c15c2aafa0d4aa5830d7b45d2ca828f606df0035b2ddd146ec8b788"'
 discovery:
   method: 'fork-network:israpps/Funtuna-Fork'
   confidence: 95

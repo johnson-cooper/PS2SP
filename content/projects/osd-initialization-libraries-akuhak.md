@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2022-06-09T15:36:28Z'
   url: 'https://github.com/AKuHAK/OSD-Initialization-Libraries/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-22T01:27:08.311Z'
+  lastSynchronized: '2026-12-29T01:56:04.425Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"20bf7363e441e6b69cf61adbcf81a23f8b50f79b727d29830d6e36fbbc189cb9"
-    releasesEtag: W/"7b89d62cfd232dc8e5e366d0a1b33a2a196e07b3f927be0df36b202ab2c3cac3"
+    repoEtag: W/"a20375897d93680bca27ff7e6e34ccf3f29d5588a88f3de7a53f989a5e8b2c92"
+    releasesEtag: W/"7f9d0f610139c5c0878e35600bbdb5fa092836a81d40d632297210bfc1ec94f1"
 discovery:
   method: 'fork-network:ps2homebrew/OSD-Initialization-Libraries'
   confidence: 95

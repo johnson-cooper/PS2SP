@@ -23,20 +23,20 @@ repository:
   defaultBranch: ps2
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T19:55:10Z'
+  lastCommit: '2026-12-26T19:02:26Z'
 latestRelease:
-  tag: v1.1.0
-  name: v1.1.0
-  publishedAt: '2026-12-03T20:37:12Z'
-  url: 'https://github.com/ps2max32/duke3d/releases/tag/v1.1.0'
+  tag: v1.1.1
+  name: v1.1.1
+  publishedAt: '2026-12-26T19:04:05Z'
+  url: 'https://github.com/ps2max32/duke3d/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-22T01:26:05.042Z'
+  lastSynchronized: '2026-12-29T01:55:00.870Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df301489a7c76256069b2d433a7325a9dbbaea887ac610ef895d97bbd754785a"
-    releasesEtag: W/"119b1405fb0e821af0106536d2859d8b51155fa9ecf1bd53ce96a4a23611936c"
+    repoEtag: W/"6de714ee6e2daef6f235f54056f86d7aa14c2fa08ab341c872e6068c2de1edf5"
+    releasesEtag: W/"bbea1b956a0c49eb7668380deed54c65841cf3afc2e33b332530e9406ed9a20f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

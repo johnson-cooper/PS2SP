@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 11
   forks: 0
-  lastCommit: '2026-12-16T12:28:33Z'
+  lastCommit: '2026-12-27T13:47:46Z'
 latestRelease:
-  tag: v0.1.3
-  name: Steambot_Chronicles_Recomp 0.1.3
-  publishedAt: '2026-12-16T12:36:36Z'
-  url: 'https://github.com/TheBozos/Steambot_Chronicles_Recomp/releases/tag/v0.1.3'
+  tag: v0.1.6
+  name: Steambot_Chronicles_Recomp 0.1.6
+  publishedAt: '2026-12-27T13:55:55Z'
+  url: 'https://github.com/TheBozos/Steambot_Chronicles_Recomp/releases/tag/v0.1.6'
 activity:
-  lastSynchronized: '2026-12-22T01:28:33.533Z'
+  lastSynchronized: '2026-12-29T01:57:30.172Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"96fbf981601e71b51ac9f437ff46ab0bccf9f1fad8c362dc5312a73b34502464"
-    releasesEtag: W/"65ba80479e2a9445cab9fa0c9f3201543ab840cfb9dd595155ad5a23b0eef320"
+    repoEtag: W/"b2dbb7f727e7b4290a53edff418507ca86e6b54d267a19bc20530a4413aa024f"
+    releasesEtag: W/"4d97b9fc40c8e18b442ce3e0cd706857c403c5d35b78eeb9825e759c27c97222"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

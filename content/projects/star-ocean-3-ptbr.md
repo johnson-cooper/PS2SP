@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-06T18:15:17Z'
+  lastCommit: '2026-12-28T17:28:14Z'
 latestRelease:
-  tag: v1.8
-  name: 'Star Ocean: Till the End of Time — Tradução PT-BR v1.8'
-  publishedAt: '2026-12-06T18:15:18Z'
-  url: 'https://github.com/dhverso/star-ocean-3-ps2-ptbr/releases/tag/v1.8'
+  tag: v1.9.1
+  name: 'Star Ocean: Till the End of Time — Tradução PT-BR v1.9.1'
+  publishedAt: '2026-12-28T17:28:15Z'
+  url: 'https://github.com/dhverso/star-ocean-3-ps2-ptbr/releases/tag/v1.9.1'
 activity:
-  lastSynchronized: '2026-12-22T01:28:32.972Z'
+  lastSynchronized: '2026-12-29T01:57:29.517Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2d2b4baa1527e29639ea0321c4df4695406083bf33bbc388387ca4e702172bf6"
-    releasesEtag: W/"508bdb1b515d43116f21de5db9105fefb2e4aa16f67d91f65749f25f80cf957e"
+    repoEtag: W/"7f4f4ada232bf4dacda3357327418b957cd85d65aad43f8d2808ce79a5e626ac"
+    releasesEtag: W/"099cd690a01532e95c3096ed145830dca054798ce3abc9be41b7548375b692c1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

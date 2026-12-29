@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 30
+  stars: 38
   forks: 0
   lastCommit: '2026-12-21T02:55:53Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/almost-drowned-rat/God-of-War-2-Recompiled/releases/tag/v0.6.0
 activity:
-  lastSynchronized: '2026-12-22T01:26:18.901Z'
+  lastSynchronized: '2026-12-29T01:55:14.716Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"34f1b0f18165925660886fd2d6eef4b4b6b7eac261b40490e044fc6e70aacc02"
-    releasesEtag: W/"7420bb000574e33cfbc212259f0a78b889ed72abe1465763170881ed9b209a7f"
+    repoEtag: W/"d0c038eb4191fa8d823427cd5eb7eb8d6f6b870f0d5eeb23a5aab33c73624410"
+    releasesEtag: W/"929d2c8fc5866d49d22ea3a79910658c859dbfb88217183750ebbb7b31396e46"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

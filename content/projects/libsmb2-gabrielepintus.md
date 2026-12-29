@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T01:26:38.625Z'
+  lastSynchronized: '2026-12-29T01:55:34.177Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1bb251318dac630ae6484cbb453743fbdaf3c172c6c803d3d8b4844c9153d487"
-    releasesEtag: '"ab334ba345afe860cf197cbfb6ad0ddb240a81edff5df9c32d4be708a8df33f7"'
+    repoEtag: W/"050d262a4d422769776e581f267fe25d7d8f2a8c1d06a4f6462395d7a5c5eea1"
+    releasesEtag: '"2652c3bb3c15c2aafa0d4aa5830d7b45d2ca828f606df0035b2ddd146ec8b788"'
 discovery:
   method: 'fork-network:sahlberg/libsmb2'
   confidence: 95

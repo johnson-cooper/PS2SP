@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 70
+  stars: 73
   forks: 4
   lastCommit: '2026-12-13T22:03:28Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/jcsix694/def-jam-vendetta-recomp/releases/tag/v0.8.2'
 activity:
   lastChecked: '2026-10-12T16:07:57.694Z'
-  lastSynchronized: '2026-12-22T01:26:04.041Z'
+  lastSynchronized: '2026-12-29T01:54:59.802Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"80799dbd6d164db4a840f8a1dd00e52ec47d4b3cf195824621571b59b3eacbcb"
-    releasesEtag: W/"64494d927722e4e8a2e263c2fcc207c017562e8ef0417e6b2a0b20169d42b72f"
+    repoEtag: W/"9dc0e26f9ee3b51c953e8a1dc2b41f898d5c71b884c361e0f73427b5a1163102"
+    releasesEtag: W/"a47c003b89893ab178a4e73d24f1b814adb98129d476bd3ed17633852b49412e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

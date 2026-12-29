@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/gta191977649/hp2_godot/releases/tag/beta-v6'
 activity:
   lastChecked: '2026-11-15T17:59:08.973Z'
-  lastSynchronized: '2026-12-22T01:26:27.603Z'
+  lastSynchronized: '2026-12-29T01:55:23.999Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b3c6aa2c0c8fbc854d462b7985ae77006e85d62631ce59d04eeda4510ad31843"
-    releasesEtag: W/"78955825422bf1190e35ed6fbb8533095873ada8a6d4f2c3e50c9dc9e0223559"
+    repoEtag: W/"f79ce68e587a84f6d616823c41c64e121a4facea5a865fb0f31ecc5785be33d3"
+    releasesEtag: W/"37deefecdde6753cd4a7119ff7d58c8aef34ce323b98ef68becec84a1851d4c0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

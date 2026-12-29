@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 7
   forks: 0
-  lastCommit: '2026-12-21T00:03:21Z'
+  lastCommit: '2026-12-28T21:14:53Z'
 latestRelease:
-  tag: v0.1.17
-  name: Tokyo Xtreme Racer 3 Recomp v0.1.17
-  publishedAt: '2026-12-21T00:03:21Z'
-  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/tag/v0.1.17'
+  tag: v1.0.1
+  name: Tokyo Xtreme Racer 3 Recomp v1.0.1
+  publishedAt: '2026-12-28T14:48:08Z'
+  url: 'https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-12-16T12:53:56.132Z'
-  lastSynchronized: '2026-12-22T01:28:35.172Z'
+  lastSynchronized: '2026-12-29T01:57:32.371Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"545745e91504ccc404c53825ef5ecf7699e8dd893ec6e3cda6a31a8e53d7858c"
-    releasesEtag: W/"6c109b5d5de48dca551290d7ef65df7a4c7e511ceda7eac05206e474467d96d2"
+    repoEtag: W/"4e11e835f00cdcc678511317a307e0740545b5d20071ab9620bda57284e25a0d"
+    releasesEtag: W/"97cd8aa8eed9f5d134b76031dec903232b2267215be1e63e08ce566d0664de27"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

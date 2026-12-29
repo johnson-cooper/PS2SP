@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/dkwrdie/CastlevaniaLOI-3D-Extractor'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-26T19:42:26Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.2
+  name: 'v1.2 — Castlevania: Lament of Innocence 3D Extractor (Windows)'
+  publishedAt: '2026-12-26T19:24:56Z'
+  url: 'https://github.com/dkwrdie/CastlevaniaLOI-3D-Extractor/releases/tag/v1.2'
 activity:
   lastChecked: '2026-12-26T20:28:54.017Z'
+  lastSynchronized: '2026-12-29T01:54:54.553Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"ce634e5304a76e6233208f4f5d12cd590147be848273e89a7bd920f12f73ae9a"
+    releasesEtag: W/"78a347f629178a6308dd7d44528c53c65fc5fb43b49ca065b5b901e005957556"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

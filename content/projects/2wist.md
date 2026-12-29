@@ -13,7 +13,7 @@ tags:
   - prerelease-only
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/ievy3/2wist'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-28T17:30:33Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.2
+  name: '2wist 0.1.2 · fewer stalls, less memory'
+  publishedAt: '2026-12-28T17:14:06Z'
+  url: 'https://github.com/ievy3/2wist/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-12-28T03:19:57.460Z'
+  lastSynchronized: '2026-12-29T01:54:41.566Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9ba04ca308850bb98f5b1c32eec9c1a77f6a273618580cd52e056dbc21149f32"
+    releasesEtag: W/"b0a72aac556c2fe773889d11cf984da06319574ec14da23e13757f1fcc36e479"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

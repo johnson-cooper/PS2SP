@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-21T19:25:10Z'
   url: 'https://github.com/ClausValcaTD/OpenROM-Beta/releases/tag/nodtool-main'
 activity:
-  lastSynchronized: '2026-12-22T01:27:05.911Z'
+  lastSynchronized: '2026-12-29T01:56:02.084Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f385fdd649544f95a09e25346a0e4bd7b4f14182e3ca860c1391681b1949f6c8"
-    releasesEtag: W/"99ea52b6054ff1a7d520e06a9ffd9f4896f1d0553369d0619983ddbe5ea68534"
+    repoEtag: W/"ffadafe34bb57c3c015c81e22bd106f8534dd2f2bd34d96a36dde2116f590d46"
+    releasesEtag: W/"eeb84374e35619f008bff9defbf68620e33875baea29080d3e70455d4cf6cbfb"
 discovery:
   method: 'fork-network:M5Devs/OpenROM'
   confidence: 95

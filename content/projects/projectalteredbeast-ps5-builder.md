@@ -19,19 +19,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-28T02:40:14Z'
+  lastCommit: '2026-12-28T20:39:42Z'
 latestRelease:
-  tag: v0.1.0
-  name: v0.1.0 (test release)
-  publishedAt: '2026-12-28T02:24:29Z'
+  tag: v0.2.3
+  name: ProjectAlteredBeast-PS5-Builder 0.2.3
+  publishedAt: '2026-12-28T20:39:42Z'
   url: >-
-    https://github.com/v0idwalker-ai855/ProjectAlteredBeast-PS5-Builder/releases/tag/v0.1.0
+    https://github.com/v0idwalker-ai855/ProjectAlteredBeast-PS5-Builder/releases/tag/v0.2.3
 activity:
-  lastSynchronized: '2026-12-28T03:19:57.460Z'
+  lastSynchronized: '2026-12-29T01:56:36.059Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2f02eb085b2a32193d6f42b698976e10cccae1aad2c302a7380fe1b953db79bf"
+    releasesEtag: W/"cdc90c67dca84acf88f21d7a57b2a8e1eafab95611411fa58270e4b71936bd23"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2016-10-26T17:56:30Z'
   url: 'https://github.com/ElPatas1/Open-PS2-Loader/releases/tag/0.9.3%2B'
 activity:
-  lastSynchronized: '2026-12-22T01:26:58.139Z'
+  lastSynchronized: '2026-12-29T01:55:54.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0fdbdd3eea1da1fd57db388ddf2033f33e2175fa0d0478beae156586c8d9109e"
-    releasesEtag: W/"9c09a7dbc15ca663a1d3acfb505df1a27e0140c8ae0a8a470b1837cf8778cd3e"
+    repoEtag: W/"afb3670bda8e4c61dc85301adaa06c09df6513fb0b8938dad3c6f781402f033e"
+    releasesEtag: W/"ac3a270d04c6001ffb3546d9a380429f22b7a28caa2deb1345a6798e2532b9c4"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

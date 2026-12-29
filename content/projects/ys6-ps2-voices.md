@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-21T13:25:20Z'
+  lastCommit: '2026-12-27T08:57:07Z'
 latestRelease:
-  tag: v1.1.0
-  name: Ys VI PS2 Voices v1.1.0
-  publishedAt: '2026-12-21T13:25:21Z'
-  url: 'https://github.com/zzRed255/ys6-ps2-voices/releases/tag/v1.1.0'
+  tag: v1.1.1
+  name: Ys VI PS2 Voices v1.1.1
+  publishedAt: '2026-12-27T08:55:26Z'
+  url: 'https://github.com/zzRed255/ys6-ps2-voices/releases/tag/v1.1.1'
 activity:
-  lastSynchronized: '2026-12-22T01:28:45.219Z'
+  lastSynchronized: '2026-12-29T01:57:43.191Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"adf455e74b0be08b0e323d49349d724207da26bab0e455caa6be87a22b36efd9"
-    releasesEtag: W/"67ef78b93973a746dcda5641df53a81590749bc3586fb92efae319ec8f1dea33"
+    repoEtag: W/"48dd36a1c40c34439639c0687bf3c7f1f316aad5f261f1c2f06cd612b218a464"
+    releasesEtag: W/"da52fe8b0d91f967a14353b757e7729cf92525a156ab512dc81864a6f70e8efd"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

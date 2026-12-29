@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-16T16:58:11Z'
   url: 'https://github.com/giancoppola/ESR-Patcher-for-Mac/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-22T01:26:07.141Z'
+  lastSynchronized: '2026-12-29T01:55:02.965Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"efd3f75ba33d7b4c0a34713436746c95624dc69a9dcde7801e4ccb41a7fe66c3"
-    releasesEtag: W/"a498a67d11216b328a76d2e114cf8c63691466d88d5db71eafae158c4363c1fe"
+    repoEtag: W/"e171ee236a956522d7147fafe4899016909b6401f823e7ae3c36726fbafb5a8e"
+    releasesEtag: W/"ced09244ec3103ef6216b475b692cdc2019267f1943548113a5adfc0b8e17cbb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

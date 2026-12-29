@@ -24,7 +24,7 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-12-18T15:28:17Z'
+  lastCommit: '2026-12-23T02:58:32Z'
 latestRelease:
   tag: v1.0.0
   name: v1.0.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ps2build/cmake/releases/tag/v1.0.0'
 activity:
   lastChecked: '2026-11-05T11:30:04.104Z'
-  lastSynchronized: '2026-12-22T01:26:01.348Z'
+  lastSynchronized: '2026-12-29T01:54:57.290Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"28c5fef6fb3f83d81fbaa1fb70e3c5693607c14d62b618064eeef2cb1198b5c2"
-    releasesEtag: W/"8695648e7054485a8ea7f36d5475bc6356d7e8646f6b4d25a5afe1bc6ce3cc7d"
+    repoEtag: W/"2f0b76e9a2b57db57829b02d671e1db2616d7e53c8bf4f5490bcf89bbf98cf13"
+    releasesEtag: W/"847c027c5ab26393612c7ce90d6f39766e1d7775618b7f2c4813bb9b55169349"
 discovery:
   method: 'pending-promotion:starred:NathanNeurotic'
   confidence: 85

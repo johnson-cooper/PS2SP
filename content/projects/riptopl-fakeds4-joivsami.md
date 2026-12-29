@@ -20,19 +20,19 @@ repository:
   defaultBranch: rebuild/main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-21T23:39:56Z'
+  lastCommit: '2026-12-24T17:31:41Z'
 latestRelease:
-  tag: FakeDS4
-  name: RiptOPL FakeDS4 pre-release (USB only)
-  publishedAt: '2026-12-21T19:18:53Z'
-  url: 'https://github.com/Joivsami/RiptOPL-FakeDS4/releases/tag/FakeDS4'
+  tag: v1
+  name: RiptOPL FakeDS4 v1 (USB only)
+  publishedAt: '2026-12-22T06:39:03Z'
+  url: 'https://github.com/Joivsami/RiptOPL-FakeDS4/releases/tag/v1'
 activity:
-  lastSynchronized: '2026-12-22T01:28:23.878Z'
+  lastSynchronized: '2026-12-29T01:57:20.231Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"780996d988ccc48a0f1ba0ffe83ce4d0033e10618c984360fb45f1ac015a5c6b"
-    releasesEtag: W/"52b0ec20fcef01cec4f3d330c941a26a8bc690ee19945afaa8655e34410a5f86"
+    repoEtag: W/"dbd7d5b32dc8db0fbb1af415c610c8f73bd528a3c24a980d970e1815bd0c0802"
+    releasesEtag: W/"fe627673919dbcd7d3400448b2de5c51de757ffebffeff74a10448c17d509979"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

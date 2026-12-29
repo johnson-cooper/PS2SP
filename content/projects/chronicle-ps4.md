@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/odiecay/chronicle-ps4/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-10-14T14:03:13.565Z'
-  lastSynchronized: '2026-12-22T01:25:59.763Z'
+  lastSynchronized: '2026-12-29T01:54:55.620Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"187fa6408e65823d4796742536eb8c1d998639b9972d9c048fa7f80fe9759ae6"
-    releasesEtag: W/"4b0f1c23c31e27b40b010b763f586bf46a666e523cc1917cbb9d82f3d9260860"
+    repoEtag: W/"f83478abae0520c3ab1a260b130f61eeea05afabf75852d2351b3095e7420b08"
+    releasesEtag: W/"0ff53e0932bc25c172fdc6cb94f4ff8b4b2bf7cedfc50a63ed655529d8e78d0a"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

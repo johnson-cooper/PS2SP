@@ -23,20 +23,20 @@ repository:
   defaultBranch: ps2
   stars: 0
   forks: 0
-  lastCommit: '2026-12-07T19:55:14Z'
+  lastCommit: '2026-12-26T19:01:24Z'
 latestRelease:
-  tag: v1.1.1
-  name: v1.1.1
-  publishedAt: '2026-12-03T20:37:10Z'
-  url: 'https://github.com/ps2max32/quake2/releases/tag/v1.1.1'
+  tag: v1.1.2
+  name: v1.1.2
+  publishedAt: '2026-12-26T19:02:33Z'
+  url: 'https://github.com/ps2max32/quake2/releases/tag/v1.1.2'
 activity:
   lastChecked: '2026-11-22T18:03:17.818Z'
-  lastSynchronized: '2026-12-22T01:28:15.085Z'
+  lastSynchronized: '2026-12-29T01:57:11.472Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc853489c9da6c2ac299d08b4fc614305265f573fda7b81a4fa772b6a63f6ca7"
-    releasesEtag: W/"79a4521a29a50ca95b4fb408f54aa1222b0066981f85900189c9f444878c06e4"
+    repoEtag: W/"e10d84dea256563d4332e079fd20590528dd94ba41c37c4eef1d7f11d80bb321"
+    releasesEtag: W/"934ed45ff32b72ff3d0cb59a3ce89add4eb4e0998a5e534d62d72e060fef82d1"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70
