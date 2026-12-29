@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T19:00:26.218Z'
+  lastSynchronized: '2026-12-29T18:03:47.924Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e36aad2a1f6044e339c84053a990722e892a58feedec7810fd96259c340915cb"
-    releasesEtag: '"f39a369b3b6108244acc3973d0d811eb8ca516dcc91545faf6480fb369eeb0c9"'
+    repoEtag: W/"8a347c68ed3d17ddd5a8a18441bc6c68fa8a6e6192d365e37887f7050e6e79bc"
+    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
 discovery:
   method: 'fork-network:Smartkin/PS2ImageMaker'
   confidence: 100

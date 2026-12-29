@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-02-18T13:04:47Z'
   url: 'https://github.com/Wolf3s/ps2glx/releases/tag/0.14'
 activity:
-  lastSynchronized: '2026-12-21T19:00:25.585Z'
+  lastSynchronized: '2026-12-29T18:03:47.301Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a51593b94519dd6f6344329099bb4330c912f521a17efa9aced40225a6194fd4"
-    releasesEtag: W/"aab10b9d3f2c7d6845b235f588c811532d9cb9f1b466bb8b11c19bbe70f03296"
+    repoEtag: W/"696c740317cfa5164f2f305716630a20f61d7344fe600903c37b4abe31e6b6ae"
+    releasesEtag: W/"f22beaf3dc81feaa1a5d8f0ffa07d1b659c64b732b2b2fcad7e7893c071a2ace"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

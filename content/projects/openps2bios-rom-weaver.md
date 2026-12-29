@@ -22,20 +22,22 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T23:03:37Z'
+  lastCommit: '2026-12-26T02:15:49Z'
 latestRelease:
-  tag: rom-weaver-memory-cards-b20bb7a
-  name: OpenPS2BIOS 0.8 with memory card and controller modules (b20bb7a)
-  publishedAt: '2026-12-17T22:01:29Z'
+  tag: rom-weaver-memory-cards-5e6493f
+  name: >-
+    OpenPS2BIOS 0.8 with memory card, controller, multitap and sound modules
+    (5e6493f)
+  publishedAt: '2026-12-25T22:34:05Z'
   url: >-
-    https://github.com/rom-weaver/OpenPS2BIOS/releases/tag/rom-weaver-memory-cards-b20bb7a
+    https://github.com/rom-weaver/OpenPS2BIOS/releases/tag/rom-weaver-memory-cards-5e6493f
 activity:
-  lastSynchronized: '2026-12-21T18:59:23.562Z'
+  lastSynchronized: '2026-12-29T18:02:37.435Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"daa33ec37fa0e29575ab8e85bb56be3e8029ee14dcb902aecf928aa95d713436"
-    releasesEtag: W/"1a940251ec3299928b84b4c5e6d2026f2dd5b7dfd1819923dfd43696350321be"
+    repoEtag: W/"6caf7cfea8f70f825af92e910eedd8149c2b9f5bcc3da16b5274e6b3f057326c"
+    releasesEtag: W/"d47b4aba52fa0089b06fdbfdc59406cbf5fc61bc0b06a4f41f9dde395f48939f"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

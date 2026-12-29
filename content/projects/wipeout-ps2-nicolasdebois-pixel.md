@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-18T08:42:01Z'
   url: 'https://github.com/nicolasdebois-pixel/wipeout-ps2/releases/tag/v1.0-ps2v'
 activity:
-  lastSynchronized: '2026-12-21T19:01:02.658Z'
+  lastSynchronized: '2026-12-29T18:04:28.490Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"565e87f9419b7755fad7d2c998597bcae9cd5636b0c66d0d5ca3197bfd7c80cd"
-    releasesEtag: W/"1a2a60529af7f06d49a1198bf6c9220cc79c6926f8a93b38bf4e929f6708fbbf"
+    repoEtag: W/"b044a7a3ff52b1dbe19ca15f60cbcde2e495448f7f94d22d5c9126fdf94c0f37"
+    releasesEtag: W/"ba13a5250a037713f0d3d5e21dce44ee44dd0394fd55d0d25e14e6889e3db8e3"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

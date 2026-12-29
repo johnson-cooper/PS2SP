@@ -23,20 +23,22 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-11-21T21:54:54Z'
+  lastCommit: '2026-12-24T19:24:39Z'
 latestRelease:
-  tag: v0.5.0
-  name: 'ReBruised 0.5.0: first public release'
-  publishedAt: '2026-11-21T20:04:58Z'
-  url: 'https://github.com/Hotwire114/ReBruised/releases/tag/v0.5.0'
+  tag: v0.6.0
+  name: >-
+    ReBruised 0.6.0: options in the game, faster fights, no more stretched
+    pictures
+  publishedAt: '2026-12-24T19:25:20Z'
+  url: 'https://github.com/Hotwire114/ReBruised/releases/tag/v0.6.0'
 activity:
   lastChecked: '2026-11-21T21:54:17.097Z'
-  lastSynchronized: '2026-12-21T19:00:49.464Z'
+  lastSynchronized: '2026-12-29T18:04:13.269Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74776ed88a8f2aea247039a63be8ed4fd7ba4b95e079c98decbb30ac06fddf42"
-    releasesEtag: W/"6b27fb1cf92a50bf8059279247a0d91d7edfcabd611fc808745af0777e50e282"
+    repoEtag: W/"6e62ee7296bf6dc9dcab6dc78619bc11dc05d59e00f2cbaea750690e25967996"
+    releasesEtag: W/"90575097e8525487d6c3e0fb852a9e1415095e623419e16d286282aa9f6fc913"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

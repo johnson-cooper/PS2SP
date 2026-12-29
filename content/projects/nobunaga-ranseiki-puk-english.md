@@ -25,21 +25,21 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-11-28T06:21:52Z'
+  lastCommit: '2026-12-22T11:18:10Z'
 latestRelease:
-  tag: v0.9.3
-  name: v0.9.3 (beta)
-  publishedAt: '2026-11-28T06:21:53Z'
+  tag: v0.9.4
+  name: v0.9.4 (beta)
+  publishedAt: '2026-12-22T11:18:11Z'
   url: >-
-    https://github.com/damon-daemon/nobunaga-ranseiki-puk-english/releases/tag/v0.9.3
+    https://github.com/damon-daemon/nobunaga-ranseiki-puk-english/releases/tag/v0.9.4
 activity:
   lastChecked: '2026-11-08T02:43:01.487Z'
-  lastSynchronized: '2026-12-21T18:59:10.475Z'
+  lastSynchronized: '2026-12-29T18:02:23.141Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1d37df4aed9ac211743fbb8a83ee96eeb5568349388513246c8e1393d4d640f2"
-    releasesEtag: W/"2dd485df2a7bfec7275005a9841b21d07d04037f6ab76a8a88ebdc6c599f8948"
+    repoEtag: W/"39079478dc9b35fc55724456fec49648796ad66021bbe0125f1739f10b938ca5"
+    releasesEtag: W/"f81060857826a73041ba54f479c89026cb641d5f5204a864a174aca5bfcff095"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

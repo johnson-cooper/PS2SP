@@ -22,19 +22,19 @@ repository:
   defaultBranch: gamevault
   stars: 2
   forks: 1
-  lastCommit: '2026-12-10T03:00:37Z'
+  lastCommit: '2026-12-26T05:43:45Z'
 latestRelease:
-  tag: gv-top-2.0.9.41
-  name: XBSX2 for Game Vault 2.0.9.41 (self-update)
-  publishedAt: '2026-12-10T03:00:37Z'
-  url: 'https://github.com/skitzellez/XBSX2-GameVault/releases/tag/gv-top-2.0.9.41'
+  tag: gv-top-2.0.9.43
+  name: XBSX2 for Game Vault 2.0.9.43 (self-update)
+  publishedAt: '2026-12-24T14:47:48Z'
+  url: 'https://github.com/skitzellez/XBSX2-GameVault/releases/tag/gv-top-2.0.9.43'
 activity:
-  lastSynchronized: '2026-12-21T19:01:05.579Z'
+  lastSynchronized: '2026-12-29T18:04:32.788Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6412fc3eb20713777d8d6c3ca18eb36bfb38cad0fc55b030ea3ee5b28a260293"
-    releasesEtag: W/"8f125e0da59a0817e5b7c6b5e8718fd3f3278e92327132095153918a721c16c0"
+    repoEtag: W/"838db701e15ccac2ca898d30d8a12a9f799cfccf7f597e25faa8d33e6bd96697"
+    releasesEtag: W/"571f75c0570ac3913586f1fb403c5a0157bfc390df4dd8d9fc13924a308aecde"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

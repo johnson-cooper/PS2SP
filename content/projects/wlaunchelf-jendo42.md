@@ -28,19 +28,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-13T20:20:57Z'
+  lastCommit: '2026-12-29T17:27:06Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T19:01:03.179Z'
+  lastSynchronized: '2026-12-29T18:04:29.168Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0bdbe0dca5152f9c00e5227f5ed97a5ac586964133e9523027d553472010dc26"
-    releasesEtag: '"f39a369b3b6108244acc3973d0d811eb8ca516dcc91545faf6480fb369eeb0c9"'
+    repoEtag: W/"7e0d14fdcd19637a56c0cbbfb74bfeefbc5ae83a68d84da66efd2c31d577e61c"
+    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

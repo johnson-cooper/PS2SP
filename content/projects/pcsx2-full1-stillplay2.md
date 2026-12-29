@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-21T18:59:35.077Z'
+  lastSynchronized: '2026-12-29T18:02:53.993Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8cea9d51dda7471c0f724f81b78b07e3b8ee4c8d462b6b72a606355acac84a75"
-    releasesEtag: '"f39a369b3b6108244acc3973d0d811eb8ca516dcc91545faf6480fb369eeb0c9"'
+    repoEtag: W/"38aac98d3262766ae8f6519594bd1a2b014eaa31891d9fddb2152ac8943b6d33"
+    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
 discovery:
   method: 'fork-network:DiscoStarslayer/pcsx2-reliquary'
   confidence: 100

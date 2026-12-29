@@ -17,18 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 16
   forks: 0
-  lastCommit: '2026-12-23T16:10:12Z'
+  lastCommit: '2026-12-29T10:50:17Z'
 latestRelease:
-  tag: v0.1.5-preview
-  name: Bianca v0.1.5-preview for Windows and Linux x64
-  publishedAt: '2026-12-23T16:09:56Z'
-  url: 'https://github.com/K1ngst0m/Bianca/releases/tag/v0.1.5-preview'
+  tag: v0.4.1
+  name: Bianca v0.4.1
+  publishedAt: '2026-12-29T10:50:18Z'
+  url: 'https://github.com/K1ngst0m/Bianca/releases/tag/v0.4.1'
 activity:
-  lastSynchronized: '2026-12-23T18:13:38.289Z'
+  lastSynchronized: '2026-12-29T18:01:30.739Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5a033ebc41ae641b67b16beed899400e8b43b4c60795bde17700be9c5184d841"
+    releasesEtag: W/"b1431d617bf4da4d6eb2942b709cf615ae3019d90f3554bb1ed7de96673b7d5d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

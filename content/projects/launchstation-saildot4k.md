@@ -15,26 +15,26 @@ license: null
 homepage: 'https://nathanneurotic.github.io/Launchstation/'
 source:
   provider: github
-  repository: saildot4k/Launchstation
+  repository: saildot4k/R3LaunchELF
   repositoryId: '1430565175'
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-21T01:59:08Z'
+  lastCommit: '2026-12-24T22:50:59Z'
 latestRelease:
   tag: latest
-  name: Launchstation Rolling - 2026-12-14 (a1df366)
+  name: R3LaunchELF Rolling - 2026-12-24 (b0e683e)
   publishedAt: '2026-10-24T06:45:39Z'
-  url: 'https://github.com/saildot4k/Launchstation/releases/tag/latest'
+  url: 'https://github.com/saildot4k/R3LaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-21T18:59:00.803Z'
+  lastSynchronized: '2026-12-29T18:02:12.422Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"687a1247f4e9970f88ac92fc91391d304936e0fb91aa68f5b80cbb32ec727114"
-    releasesEtag: W/"56f7a496b003d18913b11d1517f55be44d619879cf2fa1cb3f0e5dc938c0c6ef"
+    repoEtag: W/"0628a7150f24dbde6c6ecfcb63e8d84826bae0c8e3275fe9b4a9c917b8dc71e7"
+    releasesEtag: W/"eeca3288cefba3dfd33815b3d555c5cb60e48a2e1fff0a312423a8aab83979e9"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-19T23:26:20Z'
   url: 'https://github.com/suddenlythis/endonesia-ps2-english/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-21T18:58:39.447Z'
+  lastSynchronized: '2026-12-29T18:01:47.124Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9c348bb125b277659bdd53260e2c10f2081c0b618186a004bc287ab0d82312c8"
-    releasesEtag: W/"f140f8c71d9e32428d0ac305662c3078a2d91ee16f65ca7cc42873df66a5b10f"
+    repoEtag: W/"228561cedeeba915b19750d261f4c14d410a3e1ca9bad9112c46bc647abab65d"
+    releasesEtag: W/"cb1bbd64ac7cdabec9034dad3b379d6e86b9c124e30372fe5854d5e841aa804d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

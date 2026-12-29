@@ -23,20 +23,20 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-20T18:04:22Z'
+  lastCommit: '2026-12-27T10:24:42Z'
 latestRelease:
-  tag: v0.3.3-rumble
-  name: FCEUmm-PS2 v0.3.3_dual shock2_vibration
-  publishedAt: '2026-12-19T19:52:50Z'
+  tag: v0.4.8_box_art_search_vibration
+  name: FCEUmm-PS2 v0.4.8_Box_art_Vibration_search_Option
+  publishedAt: '2026-12-27T06:36:41Z'
   url: >-
-    https://github.com/jigargajjar1812-code/Fceumm-PS2/releases/tag/v0.3.3-rumble
+    https://github.com/jigargajjar1812-code/Fceumm-PS2/releases/tag/v0.4.8_box_art_search_vibration
 activity:
-  lastSynchronized: '2026-12-21T18:58:41.757Z'
+  lastSynchronized: '2026-12-29T18:01:49.654Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"70ad0cbc4078bd137690a7d8cb6dd0f6783b99335827a7c629c6900dcc7c39ec"
-    releasesEtag: W/"17aad38e7ffa5a18151f7fc286921ec7a8803325489733700564e54bb56d21e4"
+    repoEtag: W/"d6f0b24b471b1b1f0626cd37c6969c4b718fbbc28b99b02308424ecf744e3a44"
+    releasesEtag: W/"fa435130b1eab1f09abedbb988e2a3ea8c8b0993bb10830e2650ae8e3fa794db"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-04T17:11:36Z'
   url: 'https://github.com/SolaireRocks/ARMSX2/releases/tag/armsx2-custom-latest'
 activity:
-  lastSynchronized: '2026-12-21T18:58:23.238Z'
+  lastSynchronized: '2026-12-29T18:01:26.594Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"713e47373dc569c4f6bc0abd158ca515c95427c76c335eccd5a62c3ee39f892f"
-    releasesEtag: W/"3c243b91d2fcfea9574b051b813998fda31c05c00439e9bf4efe3b127aea4543"
+    repoEtag: W/"422958153e8606bf9aec09ae772bc56ea5afc70c0e8d035e3404b02b2826bc44"
+    releasesEtag: W/"9dbca774f3b274d37204fbc5400bdf1f4ed446b41fba366ed0529c64089878bf"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
