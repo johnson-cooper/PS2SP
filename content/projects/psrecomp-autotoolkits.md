@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/Vorlain/PSRecomp-AutoToolkits/releases/tag/v1.2.0'
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
-  lastSynchronized: '2026-12-27T23:56:42.443Z'
+  lastSynchronized: '2026-12-29T23:42:38.802Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2f3e91f667cbe41c7156d0b9ee1b94c73afe1dbe54428f7425ba2146dd971674"
-    releasesEtag: W/"3bfb1024bc27aa438855edc92e9b3f5d8f597f85db938d3bb429472932125055"
+    repoEtag: W/"71d0cb74254bf593dd8beeaae8e332b17459b4437b50b477682fd94a11e9f223"
+    releasesEtag: W/"c12fb6f5cfcb63e4f3e7c13020f4805288ee738d35e1e3596a2be613f3292531"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

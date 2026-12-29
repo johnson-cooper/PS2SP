@@ -25,9 +25,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 25
+  stars: 26
   forks: 0
-  lastCommit: '2026-12-22T02:14:24Z'
+  lastCommit: '2026-12-29T17:23:32Z'
 latestRelease:
   tag: v1.6.0
   name: JANUS v1.6.0
@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/NellInc/Janus/releases/tag/v1.6.0'
 activity:
   lastChecked: '2026-12-11T21:26:41.532Z'
-  lastSynchronized: '2026-12-27T23:54:52.674Z'
+  lastSynchronized: '2026-12-29T23:40:11.338Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"26752bdc2c9181f06f9ac3bed280977a4e02f649c703b9ae25caec668270c4af"
-    releasesEtag: W/"2917b3c776a25eb3f9fb7e5eb200715cc8f54e8e7587d7369578207bb8014287"
+    repoEtag: W/"11cae076a43ed791f9a5e9a9b73c4af71bf94dbb9748bfbcdf03fca9794949c6"
+    releasesEtag: W/"4d48ebc4c66f97746d92fb9d5f8f189cab87c30f6c0e06d511b8ef29552ab42d"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 75

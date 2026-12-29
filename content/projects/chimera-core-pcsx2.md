@@ -22,21 +22,21 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 3
-  lastCommit: '2026-12-27T21:13:45Z'
+  lastCommit: '2026-12-28T14:34:42Z'
 latestRelease:
-  tag: nightly-2026-12-16
-  name: 'Nightly 2026-12-16 (16d8e186, made 2026-12-16 00:10 CET)'
-  publishedAt: '2026-12-16T01:46:43Z'
+  tag: nightly-2026-12-28
+  name: 'Nightly 2026-12-28 (40881c59, made 2026-12-27 22:13 CET)'
+  publishedAt: '2026-12-28T14:34:43Z'
   url: >-
-    https://github.com/ToolAssisted-run/chimera-core-pcsx2/releases/tag/nightly-2026-12-16
+    https://github.com/ToolAssisted-run/chimera-core-pcsx2/releases/tag/nightly-2026-12-28
 activity:
   lastChecked: '2026-09-29T00:28:45.721Z'
-  lastSynchronized: '2026-12-27T23:54:13.637Z'
+  lastSynchronized: '2026-12-29T23:39:18.308Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c12634274c1c6eaa10bb51f8988b63a8cf7d05e32ae353dc5adc5bed4a62fb33"
-    releasesEtag: W/"9897822bda99da76e93ef209fa698ff2fbedbce5fe77e7287c35c4141a34bdb7"
+    repoEtag: W/"67013be6a0f794ebd021cab41f7dc4741a109c5386576c83e9f34d65638556dd"
+    releasesEtag: W/"6ca957a93d73af78f3ac6f15673a39d90688c5a8431647f7f38187db5d295db0"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

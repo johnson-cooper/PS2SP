@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-07T22:27:52Z'
   url: 'https://github.com/TheBozos/JC2_Recomp/releases/tag/v0.1.1'
 activity:
-  lastSynchronized: '2026-12-27T23:54:53.163Z'
+  lastSynchronized: '2026-12-29T23:40:11.950Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"000e5e02e890b52f35cffc5e4522a456a9193416bfee0ea1466053a726312845"
-    releasesEtag: W/"dbe78956e192cbe58071aae8625e476ed2e8b301f8854bc3eb3d77d75b47ff6d"
+    repoEtag: W/"5650ab68fd9a3ae75215dfc292edb0ff58191d48edda03e68822e3597deb1734"
+    releasesEtag: W/"64bf00048866c020ac06baa5832037c3412be0f25c33802484e60479428e2eea"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

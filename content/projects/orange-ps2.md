@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-27T18:26:18Z'
+  lastCommit: '2026-12-29T13:01:22Z'
 latestRelease:
-  tag: v1.1.1
-  name: Orange PS2 v1.1.1
-  publishedAt: '2026-12-27T18:26:19Z'
-  url: 'https://github.com/zakponeck/orange-ps2/releases/tag/v1.1.1'
+  tag: v1.1.2
+  name: Orange PS2 v1.1.2
+  publishedAt: '2026-12-29T13:01:22Z'
+  url: 'https://github.com/zakponeck/orange-ps2/releases/tag/v1.1.2'
 activity:
-  lastSynchronized: '2026-12-27T23:55:29.616Z'
+  lastSynchronized: '2026-12-29T23:41:01.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8ccbfcc9f8082e1ad84c8ab1574f595521f96d6f124a03c443d190c4b21aae0f"
-    releasesEtag: W/"79efcf8a9734a3a1fcb7bfef0a992eebe1f9646b634d4170d9c7d46753aa7eb2"
+    repoEtag: W/"dfcd71cbd2f7ca3e1c0a00dbed6a71a4befcd15e569745b2af615eb6cc0a532d"
+    releasesEtag: W/"dd416bbe15c4f50fa8d95edfaa21a5e55d3659b9bf342acf76783f96a5af4498"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 182
+  stars: 184
   forks: 7
   lastCommit: '2026-12-25T18:13:38Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.19'
 activity:
   lastChecked: '2026-11-13T18:46:35.249Z'
-  lastSynchronized: '2026-12-27T23:55:10.036Z'
+  lastSynchronized: '2026-12-29T23:40:34.668Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ee15afb60de6d2ddcd9324aff6656d178fa42547ff28a7d458a5c2b602d4a907"
-    releasesEtag: W/"6c0e944367e19d2fcb38c25f27a413b23d515db97ccc6badc446840d2010e022"
+    repoEtag: W/"bde226394fb5a152fb8596721a3992b267b2f3e21c674c30362263e7ad8b2057"
+    releasesEtag: W/"fca74be62ade3872e25c157280792e867d1bb3b1ede575f4744f6a6052f4d1b7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

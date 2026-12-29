@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:56:41.439Z'
+  lastSynchronized: '2026-12-29T23:42:37.528Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c059a59ccd4f52ff2facaded5744bfce7d20c69629fdc5ff79e03fb064a5cba"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"3f7d568aa62b26cb73c45e6f2ab7e2e3ed52d38ad9bdd464e6045c6ba3aad47f"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:emtee40/PSBBN-Definitive-English-Patch'
   confidence: 95

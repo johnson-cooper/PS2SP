@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:57:05.859Z'
+  lastSynchronized: '2026-12-29T23:43:11.602Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ad81406c1aa181dc8c06726ab7f6a318ee2b9329c96b65dd361bb64230e51a3d"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"c888f23c9938bc84894101bef5d557f20b4c51c812ce3962338fd56f23d4a69f"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:israpps/udpbd-server'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-01-19T08:55:16Z'
   url: 'https://github.com/AKuHAK/kelftool/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-27T23:54:54.343Z'
+  lastSynchronized: '2026-12-29T23:40:14.161Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c9b4d8eb422bdc7dffd0c006992f43977081c5f131b0c86e16ef59eb90f9049"
-    releasesEtag: W/"0b8b5894c4ab99ec58f60e409d65f4547e09048526a37695fcc6a1c5a1cdb32f"
+    repoEtag: W/"a1f611715bffff70ad8ea1c214418bdf6bb9827f90770a101a72dd33c70754d4"
+    releasesEtag: W/"1e6cea490ffef023f1acfaf691ee59fe4bf4474b4c813984ca7ff55566450f91"
 discovery:
   method: 'fork-network:ps2homebrew/kelftool'
   confidence: 95

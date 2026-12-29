@@ -23,23 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 141
+  stars: 147
   forks: 20
-  lastCommit: '2026-12-27T23:02:11Z'
+  lastCommit: '2026-12-29T23:08:02Z'
 latestRelease:
-  tag: v0.24.2
-  name: >-
-    MHForever 0.24.2: mods and HD textures in Dos, damage numbers in Portable
-    3rd
-  publishedAt: '2026-12-27T23:02:12Z'
-  url: 'https://github.com/Mango77x/MHForever/releases/tag/v0.24.2'
+  tag: v0.25.0
+  name: 'MHForever 0.25.0: Monster Hunter 3 Ultimate'
+  publishedAt: '2026-12-28T15:31:21Z'
+  url: 'https://github.com/Mango77x/MHForever/releases/tag/v0.25.0'
 activity:
-  lastSynchronized: '2026-12-27T23:55:02.644Z'
+  lastSynchronized: '2026-12-29T23:40:24.843Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"24f6122e0fbed3bf60b3654ce4ed59732d01aa98cf13561f41b1b8ca134afa76"
-    releasesEtag: W/"4101bfe6e211971ee0d83ac5488e459d34805de834939df561d880ae413159e6"
+    repoEtag: W/"435aa4d6c6dd8e26348147e938f154c8ca61fb758efcda00b09534c3b7cf31de"
+    releasesEtag: W/"c16cbf8826bce8548029b77d5b83a0ece1ecbc1c2562293eace289b7e26604d4"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/BeeLTL/Tenkaichi3Decomp/releases/tag/web-0.1.37'
 activity:
   lastChecked: '2026-10-13T19:32:43.126Z'
-  lastSynchronized: '2026-12-27T23:56:56.613Z'
+  lastSynchronized: '2026-12-29T23:42:59.264Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ddedd4b36d4cb0ab78a505b5393b46a413d164071c8584121dbc61068fd94d3f"
-    releasesEtag: W/"541cc51006f51715fa8745437ce7fb53e1f770c0385f2a2234115689a66ebb0e"
+    repoEtag: W/"95ba4d0bc3e29c37d419db9701cef45ee742b8516809be323c633b65535e35e7"
+    releasesEtag: W/"7ce0688383cbe89bc0e866f7a126bd86da6723b4de43dbb211e112e135cad407"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80

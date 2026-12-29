@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-27T06:25:55Z'
   url: 'https://github.com/TremxNeo/openspades-ps2/releases/tag/build-14.2'
 activity:
-  lastSynchronized: '2026-12-27T23:55:24.558Z'
+  lastSynchronized: '2026-12-29T23:40:55.051Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ea42e5f79671f924fe2103215ad236138b1e16b44344f755c283461626040ece"
-    releasesEtag: W/"25eea722bcaa26e7071d74fcfb42e69cc973ee11f264c113514822f6edaf167a"
+    repoEtag: W/"7f50fe37a855f5b3c1a8f573984a662d284cb2e6ac8ce801b8345217d649f87d"
+    releasesEtag: W/"e0bbae82afa6767872123d58a0ddec96dbd45cde274fafc5761a16f8bb639b26"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

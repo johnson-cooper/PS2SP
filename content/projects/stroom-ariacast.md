@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:56:54.471Z'
+  lastSynchronized: '2026-12-29T23:42:56.634Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"03577a3a7dcc67f6ae38109aa0cb6f4bd03441d78dd47dc1c29945c655be8706"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"f0615fe390881d602cb807b4bf183818906cff33523c17854067f5d279a4c6c1"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:somemisopaste/Stroom'
   confidence: 100

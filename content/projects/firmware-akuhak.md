@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-27T20:31:24Z'
+  lastCommit: '2026-12-28T06:59:59Z'
 latestRelease:
   tag: nightly
   name: nightly
   publishedAt: '2025-03-03T21:03:56Z'
   url: 'https://github.com/AKuHAK/firmware/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-27T23:54:25.655Z'
+  lastSynchronized: '2026-12-29T23:39:35.184Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6973743f7298e8b2525f91ebcbb1ee4e86f362d1d914c3255646ee146ddb119e"
-    releasesEtag: W/"e88f83c10bb283601a5c981e7cd4ad672c0aa8efee7a30cd91ca0d9f2ae880ed"
+    repoEtag: W/"194aee2149c1ea150e1db49f8d70e20220d1a4352e0346c2748661432613468c"
+    releasesEtag: W/"694877087b3ce3fb52ae5f62cbff254e1934498d415acff17f14a94715f3d3e2"
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

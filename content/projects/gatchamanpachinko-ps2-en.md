@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-24T07:45:05Z'
   url: 'https://github.com/shadwolf-labs/gatchamanpachinko-ps2-en/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-27T23:54:34.762Z'
+  lastSynchronized: '2026-12-29T23:39:46.479Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9947a4fc2d2096a90e99260f0ecd2bba6e08362b6f6f4744c5a1466fdcf901f5"
-    releasesEtag: W/"b8f541888b5ad95a26074fdb664c399ce2645edb3e79a3f8136025d32f529231"
+    repoEtag: W/"de167156bf795ee594bbba7b2c0dd0f5bdd6e7b8664f4caf59701f029ba3dc9a"
+    releasesEtag: W/"342adeb2e92c02fa4e89d31d37161ab5f68bb5bf35065c2f9320bc7bcf2829b5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

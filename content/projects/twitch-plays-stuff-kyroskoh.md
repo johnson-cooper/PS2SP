@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:56:59.843Z'
+  lastSynchronized: '2026-12-29T23:43:03.828Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e881c0ce42152ff57984ca1866b96664b19016f81737c3e82420ce3de3536cec"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"4cdbc6ed26d3d0f9c5e1e148591b423907b471cf1688654ed36c634b4189ad11"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:WhatAboutGaming/Twitch-Plays-Stuff'
   confidence: 95

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-19T12:27:22Z'
   url: 'https://github.com/nabilgames/njemu-projet-1/releases/tag/development'
 activity:
-  lastSynchronized: '2026-12-27T23:55:11.647Z'
+  lastSynchronized: '2026-12-29T23:40:36.796Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6e98048f54b579a0fb59b53103dc9c04a545889bac61d460585096a001bada3f"
-    releasesEtag: W/"db2a8fd5ff690c196b8213cf8b41ad5e875d92e1115b1e6a4e9db45ca15d77a1"
+    repoEtag: W/"63d052c9c016ee4bb25686185c91d5e26a4e28e26c402a3e3001e37b982a0aa9"
+    releasesEtag: W/"fd2bcd555a4fc59c017f1f2484e4407d7f749fc4e1a17e5c70705b8e141d828d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

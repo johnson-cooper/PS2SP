@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:54:36.413Z'
+  lastSynchronized: '2026-12-29T23:39:48.458Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"43d317f62e51d3a099b6164bc0b9b3ec27eb02166b3ea7a2a4c55b6d1298536a"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"4e04e9a1f827d5c06232be9541472d7766afe5e71acb35e84b78e4865fb20fe4"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

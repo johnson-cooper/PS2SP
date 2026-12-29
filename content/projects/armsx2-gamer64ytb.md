@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Gamer64ytb/ARMSX2/releases/tag/come.nanodata.armsx2-nightly-1.0.5-20251119-1828
 activity:
-  lastSynchronized: '2026-12-27T23:53:59.928Z'
+  lastSynchronized: '2026-12-29T23:39:00.243Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f154a508c29a181b4761b19d65c877bd00b2d4037cf3bd313d1aadfe33f92146"
-    releasesEtag: W/"92a515e25d64960716511ea34c650bc6a96a1d2f2c05e59e7499f0a2be5ae5ce"
+    repoEtag: W/"8fef9836071b430f1f7805b2976fd84ef2a8853d9b2167466aadc4e614f21d6d"
+    releasesEtag: W/"8cb2d2a79f7d4d6936eaefc88d82c2f743ff79d5691f463ca26bcc87c5d9ef8b"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

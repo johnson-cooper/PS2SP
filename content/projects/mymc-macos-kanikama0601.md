@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-05T07:44:26Z'
   url: 'https://github.com/kanikama0601/mymc-macos/releases/tag/build-intel'
 activity:
-  lastSynchronized: '2026-12-27T23:55:04.751Z'
+  lastSynchronized: '2026-12-29T23:40:27.374Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"754e0413db1c339487f0b801805ca3c08fffdd1e2305fa5eb4e1f275d1c15718"
-    releasesEtag: W/"f038103a8bac3a3fb67bed8e76e8f6f5c2af286d6d97ba46eceaca869ca6f984"
+    repoEtag: W/"50ed1c47315a4e5cd4fd8495695bdf7ac9b9e65b3b6dfb57525c629262d47f6a"
+    releasesEtag: W/"45dac66ec3683fe4c7189092d156a110caad1a57aeeda8bba591eba1fb5be469"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

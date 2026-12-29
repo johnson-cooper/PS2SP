@@ -20,7 +20,7 @@ repository:
   defaultBranch: master
   stars: 51
   forks: 3
-  lastCommit: '2026-12-27T04:26:19Z'
+  lastCommit: '2026-12-29T05:58:44Z'
 latestRelease:
   tag: deprecated
   name: 'PCSX2-Fork-With-Plugins Version 1 [Deprecated]'
@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/ASI-Factory/PCSX2-Fork-With-Plugins/releases/tag/deprecated
 activity:
-  lastSynchronized: '2026-12-27T23:55:36.895Z'
+  lastSynchronized: '2026-12-29T23:41:12.350Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9588c43e35bfb2f08646b31b27929b8fb28d21407184405d24d4d73efa90d1c1"
-    releasesEtag: W/"1733342129ee4c2792a9abe8f642dd5cf112cf2c814dabceb7068f8d41f74460"
+    repoEtag: W/"aabd5343ebd1c4880a548dc69b4e3470efb8b089a244871692fe1b4f0f9ab786"
+    releasesEtag: W/"7698550157566a6b724f4d4ccc84367518dd30e73fcbd274b55ccea059a8c70f"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

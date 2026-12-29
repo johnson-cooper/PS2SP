@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-14T23:10:40Z'
   url: 'https://github.com/pairomaniac/udpfsd-launcher/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-27T23:57:06.386Z'
+  lastSynchronized: '2026-12-29T23:43:12.196Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ff7df9336082f250622577db2cdc5af6be24cb0d0e42d1548554b151d62315bf"
-    releasesEtag: W/"0fd5594c8eb7222a7ed949999c4ff6d9a0fbe222b440afd5a640e7f768532dd8"
+    repoEtag: W/"ef0183067efe8feccf37d0810c8f846975e9d6e4a5056dd7dbc71d20ea5365c1"
+    releasesEtag: W/"74161e446f7ca07de71a6eec95cc2b14271c706af340e597f66f162956827e90"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

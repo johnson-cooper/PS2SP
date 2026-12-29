@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-14T11:28:22Z'
   url: 'https://github.com/xulthikrorth-hue/opentennis/releases/tag/beta'
 activity:
-  lastSynchronized: '2026-12-27T23:55:25.129Z'
+  lastSynchronized: '2026-12-29T23:40:55.770Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93c5a7cb328fb7983ce8a97f6455058c647a85a6d27a964fded7ea966c0b9491"
-    releasesEtag: W/"7f7f0ea25527409278f6052af02d385fe396610ef1063926beeec2a4a97a09a2"
+    repoEtag: W/"14ae725bc5b30a10cc2c2c884112060a27efacfc94b33123eec8e578bd4a28e7"
+    releasesEtag: W/"efb15e2e8a1953fd21999160fc91029a932ab8486082116b238821d375af66b7"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

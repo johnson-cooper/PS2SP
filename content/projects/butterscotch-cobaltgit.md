@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 13
+  stars: 14
   forks: 4
   lastCommit: '2026-11-19T16:43:18Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-08-24T09:16:38Z'
   url: 'https://github.com/cobaltgit/Butterscotch/releases/tag/onion-v2'
 activity:
-  lastSynchronized: '2026-12-27T23:54:08.903Z'
+  lastSynchronized: '2026-12-29T23:39:12.219Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"32f89a84de85e800c2a76a0e0ece67a1ecd389f458e72b34f6162e1b0bca2986"
-    releasesEtag: W/"8418183ad218352ffb0b6bb5296ed5f67d31e20e46b48e4656ef5398f6794656"
+    repoEtag: W/"7583bca346e8f1aad0e9d8e447abef61f4332219fdcec4f82a895b18b2371de3"
+    releasesEtag: W/"37bb55f18c6b1fc3876ecb34574558edb158e9f274c370ea65cafee83b83eb8a"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

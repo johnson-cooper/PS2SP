@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-06-10T22:11:57Z'
   url: 'https://github.com/israpps/KelfTwinSigner/releases/tag/Latest'
 activity:
-  lastSynchronized: '2026-12-27T23:54:54.930Z'
+  lastSynchronized: '2026-12-29T23:40:14.758Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c00e039d24dcd602c294b7403d2d86d0c10aa43ac1ca84ecec315451e2865db4"
-    releasesEtag: W/"f6eb608a80cc9614838f8be96e1153e67f9189449238b6571e973590b8f27cc1"
+    repoEtag: W/"fa7cc70f5febbec5a162708ed8a1a75ce9222d602e2e8142af37923d9841829f"
+    releasesEtag: W/"4781c1f4cb65694ac16acc8c2bae61ec40c831c16b0cb606c5d22620ba69463e"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

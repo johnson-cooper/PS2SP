@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2026-11-28T22:12:01Z'
   url: 'https://github.com/AKuHAK/PS2Ident/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-27T23:56:22.079Z'
+  lastSynchronized: '2026-12-29T23:42:11.983Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"218e58117a993da76d171cb2492fa14578bfd2321caa58ff4271b9b4e7e549f9"
-    releasesEtag: W/"fe3fa54913fd77094045661d974a1908cacca879aabb2d8a21e6d4fe99a061e3"
+    repoEtag: W/"bfc7db92e989f76ccb7f7d7ca2e0e70d5cfd09213c88da3dd063e1045143a29d"
+    releasesEtag: W/"e3697ecf850affad8555e0780358f169be6e95c5f9a03889a0f644333388b13a"
 discovery:
   method: 'fork-network:ps2homebrew/PS2Ident'
   confidence: 100

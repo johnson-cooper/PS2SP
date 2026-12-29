@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/thebardockgames/Precursor/releases/tag/v0.2.1-beta'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-12-27T23:55:59.759Z'
+  lastSynchronized: '2026-12-29T23:41:41.466Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6c75a52cf577beadd10a5ea4c12ecd4c60a309bb066ec82d3bf85bf986b54af"
-    releasesEtag: W/"d3b22f23d9041ea043dc1b4f19df605c831f226faba6deefd5713d48056c04c1"
+    repoEtag: W/"a7b9853534c4688fce5b6e9f34b797cb611be4552149e519866dcfb03ed79a26"
+    releasesEtag: W/"fd240edc233e9061b118bcb89683897110996daee55bdf3f14e266e784af5cee"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 80

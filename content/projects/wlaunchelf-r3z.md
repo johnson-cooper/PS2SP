@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/saildot4k/wLaunchELF_R3Z/releases/tag/4.80'
 activity:
   lastChecked: '2026-09-29T00:27:15.652Z'
-  lastSynchronized: '2026-12-27T23:57:09.494Z'
+  lastSynchronized: '2026-12-29T23:43:16.021Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"326302d7aac08a6fa4e1dbae8ccd3ec192d039ab06a699bec30b569ba5773b91"
-    releasesEtag: W/"f7abb8e9ed8ca45aa87cfb5e52c75252cb13188fed4434df15856ad5cb4ec079"
+    repoEtag: W/"fb7f78ef45dde4916771f9d3b718d1be83e18a06157d7ae75ab3a82b5cdbf3f9"
+    releasesEtag: W/"cb0010d46d105b398693f797d6fd08b11bd37295cd4d0b176ad476f66a638851"
 discovery:
   method: curated
   confidence: 100

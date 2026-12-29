@@ -35,12 +35,12 @@ latestRelease:
   url: 'https://github.com/dvilelaf/battlestadium-don/releases/tag/v1.1'
 activity:
   lastChecked: '2026-11-02T15:20:22.952Z'
-  lastSynchronized: '2026-12-27T23:54:07.251Z'
+  lastSynchronized: '2026-12-29T23:39:10.176Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df097013762064667945b14440fd7247a39a66bfc78a664b4fb01db3dfb1e423"
-    releasesEtag: W/"545c02d565cbf8c7c9b80fa6f1bc3d58721f2bb71f58abb4125896dbc0fd83d2"
+    repoEtag: W/"488336dd420b6a71e97b26da52f909d7c56525576a1e842addc899bc46b3e1f6"
+    releasesEtag: W/"5aaf615b29cc800428b094ab51ff0982cd9dd3d800b6ce0cb4a4db1074cd092d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

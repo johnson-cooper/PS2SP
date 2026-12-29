@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T23:56:07.827Z'
+  lastSynchronized: '2026-12-29T23:41:52.129Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"89e97e51bdb02f8a7ff6743753f10c199637658702fdb140e6f3c69c0f5ff618"
-    releasesEtag: '"078b0dc045a284c9b669dbf05d7dc7d25beb744055b6776faee70eb69c69a66c"'
+    repoEtag: W/"9ae7c147d9209f0ec18a1fa9efb3976b8bd7906dabfbea340b45a707b1dd8719"
+    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
 discovery:
   method: 'fork-network:glampert/ps2-homebrew'
   confidence: 100
