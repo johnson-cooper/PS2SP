@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-16T02:41:49Z'
   url: 'https://github.com/Hydrax90/PS2-Disc-Dumper/releases/tag/PS2Dumper'
 activity:
-  lastSynchronized: '2026-12-26T10:01:34.505Z'
+  lastSynchronized: '2026-12-29T09:39:12.181Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4b5dfb951437be24602e08dded578dfea79e3f7673093da4aaa9153a4b1fe85"
-    releasesEtag: W/"c029e4212e2e5570ac65b2ed207657606206323f257b50c7c34d9b64475080fe"
+    repoEtag: W/"f582f35ed5a163c56faffe1e37ca21eb440a0570b60a7f721159c57971e59af0"
+    releasesEtag: W/"71e78dae7b1aa5f3ec5fadd8c070ac7c61ddec7e18ea0db5c3d6068fab9e993d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

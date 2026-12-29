@@ -22,19 +22,19 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 1
-  lastCommit: '2026-10-13T12:28:01Z'
+  lastCommit: '2026-12-28T15:15:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T10:00:09.580Z'
+  lastSynchronized: '2026-12-29T09:37:37.809Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ce756ec2d6e91854eb0b1e0a96d39ce5e1b89de75b0654409f348a3412e8c114"
-    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
+    repoEtag: W/"7c2f290c7ca70fc20e778222cd45ffb1624a0efec81d01f5a7f2c6a639f66bf5"
+    releasesEtag: '"988accabb486035ba44b6031f7ca8a0be82ff6c71573c331d2e35a24846a58c4"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

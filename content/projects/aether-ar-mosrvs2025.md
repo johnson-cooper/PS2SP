@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T09:59:09.370Z'
+  lastSynchronized: '2026-12-29T09:36:26.178Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a878f00848bf640e0c46d28d77d5db0ebcd5cb34efe3d09ab29c32cb91b1ae6d"
-    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
+    repoEtag: W/"792ecedff709a03bb693dec8d0c550196fb4fd854c5e034d6c3b1d509ca404bc"
+    releasesEtag: '"988accabb486035ba44b6031f7ca8a0be82ff6c71573c331d2e35a24846a58c4"'
 discovery:
   method: 'fork-network:AETHER-AR/aether-ar'
   confidence: 100

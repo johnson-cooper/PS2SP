@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-11-13T08:18:55Z'
   url: 'https://github.com/SgtBilko76/gt4-vr/releases/tag/v0.3.2-beta-specii'
 activity:
-  lastSynchronized: '2026-12-26T09:59:58.178Z'
+  lastSynchronized: '2026-12-29T09:37:25.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9eafce148377232ed0b4cf47f643a240400f61f6b65eea87ede9753a523f8bc7"
-    releasesEtag: W/"72591bd096f291c0c559b3e81a01ffa487d3c204fe1252c1c0621517778197e0"
+    repoEtag: W/"d2e33068dee7a0a5196b150f4720638528efc6aee5b76f0d97c3527b2af33718"
+    releasesEtag: W/"be56329cba8b1fdfc8c5b83edea694e00123208e7cad77caa015d4bf61d730b8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

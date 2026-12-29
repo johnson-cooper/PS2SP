@@ -9,30 +9,30 @@ tags:
   - auto-discovered
 features: []
 authors: []
-license: null
-homepage: null
+license: GPL-3.0
+homepage: 'https://designgears.github.io/xenosaga-pc/'
 source:
   provider: github
-  repository: designgears/xsg-i-decomp
+  repository: designgears/xenosaga-pc
   repositoryId: '1433686584'
 repository:
   archived: false
-  defaultBranch: pc-port
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-26T09:22:05Z'
+  lastCommit: '2026-12-29T09:25:29Z'
 latestRelease:
-  tag: v0.1.48
-  name: v0.1.48
-  publishedAt: '2026-12-10T23:29:47Z'
-  url: 'https://github.com/designgears/xsg-i-decomp/releases/tag/v0.1.48'
+  tag: v0.1.51
+  name: v0.1.51
+  publishedAt: '2026-12-29T08:26:57Z'
+  url: 'https://github.com/designgears/xenosaga-pc/releases/tag/v0.1.51'
 activity:
-  lastSynchronized: '2026-12-26T10:02:32.313Z'
+  lastSynchronized: '2026-12-29T09:40:17.287Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"86f587ac2a3a15a0c489bd6aaaf989987a5f890de9c42c55a08a883c3f1cc513"
-    releasesEtag: W/"84387aa23209d8bc118b44f4e4a1d8215a7f0a3e1e73cea99d14ff99f476418e"
+    repoEtag: W/"37cf6be2650cbe8861cde627404c3ff3881face46fd609c7d3ada6e6a875c896"
+    releasesEtag: W/"372ec0e49c71ba21ff8fc1cfee24696c27cb6e3b03c9a9168ea46b5f05915f80"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

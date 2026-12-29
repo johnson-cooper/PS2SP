@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2020-05-20T20:25:20Z'
   url: 'https://github.com/fjtrujy/ps2dev/releases/tag/v0.0.1'
 activity:
-  lastSynchronized: '2026-12-26T10:01:47.025Z'
+  lastSynchronized: '2026-12-29T09:39:26.034Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d03342841567890dccedc2e34e560ed8ced215e4479d940f916fd355b4bce382"
-    releasesEtag: W/"486866ac6c04697a38bc5cf8c6904819961899b8f706eff745d5120aa0123167"
+    repoEtag: W/"76552b07211840dc3cf9e3699b51d879118d72226445340af0d14a1c7468f662"
+    releasesEtag: W/"097223a5f92a72392b8642ae894b041f28f04f9553f53ea61504785851e13f25"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

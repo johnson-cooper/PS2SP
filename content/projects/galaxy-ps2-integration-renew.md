@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/Notimagination/galaxy-ps2-integration-renew/releases/tag/2.2.9
 activity:
-  lastSynchronized: '2026-12-26T09:59:52.879Z'
+  lastSynchronized: '2026-12-29T09:37:19.163Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"930fbdf3b494508e73d979046099d1da0b8d87d26d4720a850778d817c53e7c3"
-    releasesEtag: W/"f34c2e9cd9222db6a907dbcc8a7cf54395586294d616bedc80f18927d09398eb"
+    repoEtag: W/"94e56150dd8389ce2fca641d4e50592e825336d93c7bec1d3f3f993c0b4e5b24"
+    releasesEtag: W/"28448e12d81276ac3af475f6317a292fef877ce254694205654f664f32a9ebcf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

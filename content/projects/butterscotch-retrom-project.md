@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/retrom-project/Butterscotch/releases/tag/retrom-core-g0c94bfb05e3c-r1
 activity:
-  lastSynchronized: '2026-12-26T09:59:29.697Z'
+  lastSynchronized: '2026-12-29T09:36:50.111Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"14f34bbd8e63d4616e5555b6952abb553b84b36d1acb64ac249f94d5479a5553"
-    releasesEtag: W/"485195c9de513cc9ac0e5ac3b08f4d3ac834b3329bc0f1e9e4c8c33d2f563c78"
+    repoEtag: W/"a5ad5b4c5502890fb05a4b7a4a5eb8c39567f9453017cdfd7647c620805dff96"
+    releasesEtag: W/"0895bcc438f28d22616b73e71399300404171c8d4e289a0615e8e0764caaba82"
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

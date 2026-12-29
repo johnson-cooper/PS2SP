@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/BrunoAraujo99/gow_overlay/releases/tag/beta-0.6.5'
 activity:
   lastChecked: '2026-11-09T07:12:30.852Z'
-  lastSynchronized: '2026-12-26T09:59:57.098Z'
+  lastSynchronized: '2026-12-29T09:37:24.001Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b536c0f5d7c8a01bba0aaedda1981adc1fd37b9bed4e71343ab7606a40828c04"
-    releasesEtag: W/"6b1e13c6c063163c848ac939710094d2964be752a9ec87eb7c2133731348d9fd"
+    repoEtag: W/"216078fa39fac50cfca15938da0baf55a11d939d4b5d86a727d25f9cc5ff8898"
+    releasesEtag: W/"a20d8715d9ed775eeb4fe37e5e6ae53e63a6e4d85252062d3c72cb8d29d812d3"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

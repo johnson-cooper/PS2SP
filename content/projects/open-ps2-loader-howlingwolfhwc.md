@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2024-12-14T05:54:46Z'
   url: 'https://github.com/HowlingWolfHWC/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-26T10:00:39.363Z'
+  lastSynchronized: '2026-12-29T09:38:09.433Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aa7a20b330657390b7fd0da1356456640268b4c8055f8ab9b2c0e5af8fe2fb53"
-    releasesEtag: W/"8e397e22020fbc08cd60821021581c8df98fb5a52339401ef28f13d2b24d43c5"
+    repoEtag: W/"c5611136ee7d743bd4c6fec12ef73c6f303d69aa242eb32b17c0d0600bc00a5c"
+    releasesEtag: W/"9b1ac6bd459f8089255e760f9cbc68e05ab59ed140272b2ab215468cd2e56c72"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

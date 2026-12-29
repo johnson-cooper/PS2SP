@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T10:01:52.763Z'
+  lastSynchronized: '2026-12-29T09:39:32.204Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4435fed8d4d09b4bb8d2b2350ecde0f8501552b53601ea3613525067e7f5114e"
-    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
+    repoEtag: W/"fff8d5fac8822351c0ca07e8b35fe0512506f939390bc822f3d6349df5586b3d"
+    releasesEtag: '"988accabb486035ba44b6031f7ca8a0be82ff6c71573c331d2e35a24846a58c4"'
 discovery:
   method: 'fork-network:SandstoneDev/PS2RC'
   confidence: 100

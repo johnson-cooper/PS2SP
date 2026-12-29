@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-14T06:18:10Z'
   url: 'https://github.com/nekochochas-creator/ZIM-Studio-PS2/releases/tag/v2.3'
 activity:
-  lastSynchronized: '2026-12-26T10:02:33.947Z'
+  lastSynchronized: '2026-12-29T09:40:19.292Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"02cac7cf5f561a724dde55f4f89644d40e7d49cca8820d0631bba6a3c54bec0b"
-    releasesEtag: W/"bc07ecec95a420a88b0abf013a0541e498d576876d42f579b75e2e1ddc72c1b5"
+    repoEtag: W/"6427067a3f84a44466384e932109292e5a913e3795c13f91e732302bade5058e"
+    releasesEtag: W/"f7e58c78c20ab5a669b2bef7a375fa043370b4b8e2b55ad35d9a267b80f9b6a1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

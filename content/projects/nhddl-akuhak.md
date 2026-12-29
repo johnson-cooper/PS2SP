@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2024-12-05T13:59:45Z'
   url: 'https://github.com/AKuHAK/nhddl/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-26T10:00:31.633Z'
+  lastSynchronized: '2026-12-29T09:38:00.986Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aff28193064ea3e4505983075dc3473b7dbd8d764098450eff65d75b220f2af5"
-    releasesEtag: W/"dfe33e27ae4f3f6639a45c63bff08312987f42237bb39ab359f756b08686e75a"
+    repoEtag: W/"3d4eb99eda97cc5a64380357a34c8facc672c455ab37c7f63248aa63414f5009"
+    releasesEtag: W/"1e3545e160772f1f9105960816b4c83a43b151e33b68d3045d743cd329450a72"
 discovery:
   method: 'fork-network:pcm720/nhddl'
   confidence: 95

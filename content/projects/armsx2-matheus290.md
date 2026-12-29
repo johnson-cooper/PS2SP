@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Matheus290/Unofficial-ARMSX2-RK3588/releases/tag/v2026.11.09
 activity:
-  lastSynchronized: '2026-12-26T09:59:17.118Z'
+  lastSynchronized: '2026-12-29T09:36:35.701Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6af7416c135b47912a25077748e1871fa5eb15b9298f1274d9c3ebfdd08b82d5"
-    releasesEtag: W/"7e18670d9da912c30d71a762a7bce4f7918d65af9dad682c160fd12fe02a63c8"
+    repoEtag: W/"bc4c29b0293f2d4db04f5bedc63a28bd1e1ea46a7ec0fb7579cb69ffc34f3a13"
+    releasesEtag: W/"75923796fe8841b916a6d15d895450e9320f07a43bdc97cee4eef85d9c7f1446"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

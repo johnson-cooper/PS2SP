@@ -14,26 +14,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: zyzalfors/PSVResigner
+  repository: zyzalfors/PS3SaveHandler
   repositoryId: '1356134056'
 repository:
   archived: false
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-15T13:58:08Z'
+  lastCommit: '2026-12-27T14:31:15Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T10:02:07.130Z'
+  lastSynchronized: '2026-12-29T09:39:49.241Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19036026511c1d77968adace87d8d86b471b48e1ca16a6532d06e0a977637099"
-    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
+    repoEtag: W/"53aad9943b5d8ce62255b09d63727fa6ae7a820ea84ba91068bfbb65037a1d37"
+    releasesEtag: '"988accabb486035ba44b6031f7ca8a0be82ff6c71573c331d2e35a24846a58c4"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T10:00:26.313Z'
+  lastSynchronized: '2026-12-29T09:37:54.926Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b0790024aed8f653a80c271f7067f9223ffc93916a2b56aef689013d8fb92f28"
-    releasesEtag: '"116367b74aea73603ccb24cf361848baa18f4ad89c60a9c1008263f10c4e5ec3"'
+    repoEtag: W/"517d1a07927cc68f07127b200a2cd6fc9d98954fc577457494800ba5ccce1863"
+    releasesEtag: '"988accabb486035ba44b6031f7ca8a0be82ff6c71573c331d2e35a24846a58c4"'
 discovery:
   method: 'fork-network:lombyte-project/Lombyte'
   confidence: 100
