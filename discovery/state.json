@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-29T13:59:06.072Z"
+        "lastScannedAt": "2026-12-29T21:35:24.100Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-29T13:59:06.072Z",
-    "finishedAt": "2026-12-29T14:01:39.739Z",
+    "startedAt": "2026-12-29T21:35:24.100Z",
+    "finishedAt": "2026-12-29T21:37:24.842Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 24,
-    "queued": 3,
-    "ignored": 118,
+    "published": 7,
+    "queued": 7,
+    "ignored": 124,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9523,7 +9523,36 @@
       "kingtaven/treasureplanetps2recomp",
       "mcm190/wildarms3recomp",
       "designgears/xenosaga-pc",
-      "mjsxi/openfayth"
+      "mjsxi/openfayth",
+      "byrgenwerth-labs/alias-prototype-decomp",
+      "feiyunwill/awakening-of-mono",
+      "itzsyuk/bfbb-psp",
+      "alexandrepa/buzz_ps2_reloaded",
+      "byrgenwerth-labs/centre-court-hard-hitter-decomp",
+      "sol-vin/citrine",
+      "aslantahir317-dot/classicube",
+      "tzeentchnet/dirge_blender",
+      "pelludo/ffx-ps2-pal-fr-undub-60hz",
+      "byrgenwerth-labs/go-go-golf-europe-decomp",
+      "byrgenwerth-labs/hard-hitter-2-europe-decomp",
+      "byrgenwerth-labs/hard-hitter-2-japan-decomp",
+      "byrgenwerth-labs/hard-hitter-japan-decomp",
+      "byrgenwerth-labs/hard-hitter-tennis-decomp",
+      "nacholuver1/kessen3-pc",
+      "saildot4k/r3launchelf",
+      "byrgenwerth-labs/lowrider-japan-decomp",
+      "dabrown95/pcsx2",
+      "morganizerr/ps2-elf-recomp-sdk",
+      "rgsilva/ps2nt",
+      "byrgenwerth-labs/reveal-fantasia-japan-decomp",
+      "songyunqi/rust-ps2",
+      "riosporteador124/virtua-fighter-4-evolution-r36s",
+      "byrgenwerth-labs/warjetz-europe-decomp",
+      "byrgenwerth-labs/warjetz-usa-decomp",
+      "byrgenwerth-labs/world-challenge-europe-decomp",
+      "byrgenwerth-labs/wreckless-europe-decomp",
+      "byrgenwerth-labs/wreckless-usa-decomp",
+      "byrgenwerth-labs/xgra-usa-decomp"
     ]
   }
 }
