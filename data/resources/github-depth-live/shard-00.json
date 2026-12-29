@@ -797,6 +797,19 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports — branch: master",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "astrelsky/ps2sdk-ports",
+          "master"
+        ]
+      },
+      {
         "name": "ATEM990/ps2-covers — branch: main",
         "url": "https://github.com/ATEM990/ps2-covers/tree/main",
         "keywords": [
@@ -8243,6 +8256,19 @@
           "repository",
           "rickgaiser/newlib",
           "unlabeled-1.27.8"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2 — branch: fix/bitwise",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise"
         ]
       },
       {
@@ -22110,6 +22136,96 @@
           "3rdparty/zstd/zstd",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ode/OPCODE/Ice",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ode/OPCODE/Ice",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ode/OPCODE/Ice"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ucl/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ucl/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ucl/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — lua/etc",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/lua/etc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "lua/etc"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — romfs/tools/genromfs",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/romfs/tools/genromfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "romfs/tools/genromfs"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdlgfx/Test/fonts",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdlgfx/Test/fonts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdlgfx/Test/fonts"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — ode",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/ode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "ode"
         ]
       },
       {
@@ -116786,6 +116902,36 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — libdcerpc/dcerpcd",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/libdcerpc/dcerpcd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "libdcerpc/dcerpcd"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — examples",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "examples"
+        ]
+      },
+      {
         "name": "Rider-UwU-Black/R2Engine@main — R2Engine.Runtime",
         "url": "https://github.com/Rider-UwU-Black/R2Engine/tree/main/R2Engine.Runtime",
         "keywords": [
@@ -146835,22 +146981,7 @@
         ]
       },
       {
-        "name": "BrownNPC/MagicBetaClient@master — submodule: external/wavpack",
-        "url": "https://github.com/libsdl-org/wavpack",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "BrownNPC/MagicBetaClient",
-          "master",
-          "external/wavpack",
-          "https://github.com/libsdl-org/wavpack.git"
-        ]
-      },
-      {
-        "name": "chaoticgd/wrench@master — submodule: thirdparty/libpng",
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — submodule: libpng/src",
         "url": "https://github.com/glennrp/libpng",
         "keywords": [
           "PS2",
@@ -146902,7 +147033,24 @@
           "ManDude/wrench",
           "memcard_rewrite",
           "moby_gltf",
-          "MilchRatchet/wrench"
+          "MilchRatchet/wrench",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff"
+        ]
+      },
+      {
+        "name": "BrownNPC/MagicBetaClient@master — submodule: external/wavpack",
+        "url": "https://github.com/libsdl-org/wavpack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "BrownNPC/MagicBetaClient",
+          "master",
+          "external/wavpack",
+          "https://github.com/libsdl-org/wavpack.git"
         ]
       },
       {

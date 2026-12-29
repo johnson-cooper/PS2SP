@@ -115153,6 +115153,21 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — include/picow",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "include/picow"
+        ]
+      },
+      {
         "name": "rihab03/Open-PS2-Loader@master — pc/genvmc",
         "url": "https://github.com/rihab03/Open-PS2-Loader/tree/master/pc/genvmc",
         "keywords": [

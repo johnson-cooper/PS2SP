@@ -22303,6 +22303,66 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — aalib/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/aalib/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "aalib/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libconfig-1.4.5",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libconfig-1.4.5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libconfig-1.4.5"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — madplay/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/madplay/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "madplay/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — romfs/regress",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/romfs/regress",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "romfs/regress"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/vulkan",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/vulkan",
         "keywords": [

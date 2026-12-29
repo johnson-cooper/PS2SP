@@ -23034,6 +23034,38 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libid3tag/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libid3tag/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libid3tag/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libtap",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@vu1-clamp-shadow — 3rdparty/googletest/googlemock",
         "url": "https://github.com/at-ima/pcsx2/tree/vu1-clamp-shadow/3rdparty/googletest/googlemock",
         "keywords": [
@@ -117623,6 +117655,21 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — cmake/Modules",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "cmake/Modules"
+        ]
+      },
+      {
         "name": "ridhachikha/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
         "url": "https://github.com/ridhachikha/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
         "keywords": [
@@ -146781,6 +146828,36 @@
           "ioncodes/iris",
           "KornelHajto/iris",
           "Link4Electronics/iris"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — submodule: micropython",
+        "url": "https://github.com/astrelsky/micropython",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "micropython",
+          "https://github.com/astrelsky/micropython.git"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — submodule: libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
         ]
       },
       {

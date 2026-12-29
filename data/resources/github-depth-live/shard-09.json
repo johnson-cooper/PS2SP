@@ -23420,6 +23420,111 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libmikmod",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libmikmod",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libmikmod"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ode/ode/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ode/ode/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ode/ode/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — ode",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/ode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "ode"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdlgfx",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdlgfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdlgfx"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libid3tag",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libid3tag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libid3tag"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdl",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdl"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — sdlmixer/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/sdlmixer/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "sdlmixer/test"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/imgui",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/imgui",
         "keywords": [
@@ -117777,6 +117882,21 @@
           "rickgaiser/newlib",
           "Z-emcb-cygwin_daemon",
           "winsup/cygwin/regexp"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2-packer@for-ps2dev — stub/zlib",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/for-ps2dev/stub/zlib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "for-ps2dev",
+          "stub/zlib"
         ]
       },
       {

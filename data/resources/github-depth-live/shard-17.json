@@ -22784,6 +22784,21 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libpng/orig",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libpng/orig",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libpng/orig"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/cubeb",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/cubeb",
         "keywords": [
@@ -117060,6 +117075,36 @@
           "RickyL1213/FreeMcBoot",
           "master",
           "launcher1"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — examples/picow",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — libdcerpc",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/libdcerpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "libdcerpc"
         ]
       },
       {

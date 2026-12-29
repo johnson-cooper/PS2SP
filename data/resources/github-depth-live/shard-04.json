@@ -823,6 +823,19 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports — branch: fix_freetype",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype"
+        ]
+      },
+      {
         "name": "atlasbez-dot/rac2-gc-decomp — branch: codex/rc2-sync-0675708204cd",
         "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-0675708204cd",
         "keywords": [
@@ -22285,6 +22298,81 @@
           "asrafaha1-spec/ARMSX2ios",
           "master",
           "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — libid3tag/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libid3tag/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libid3tag/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — libmad/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libmad/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libmad/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — ode/OPCODE",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/ode/OPCODE",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "ode/OPCODE"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — madplay",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/madplay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "madplay"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — madplay/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/madplay/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "madplay/ee/src"
         ]
       },
       {
@@ -117382,6 +117470,21 @@
         ]
       },
       {
+        "name": "rickgaiser/ps2-packer@for-ps2dev — stub/ucl",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/for-ps2dev/stub/ucl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "for-ps2dev",
+          "stub/ucl"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@for-ps2dev — examples/shared_code",
         "url": "https://github.com/rickgaiser/ps2gl/tree/for-ps2dev/examples/shared_code",
         "keywords": [
@@ -117576,6 +117679,21 @@
           "rickgaiser/ps2sdk-ports",
           "revert-3-master",
           "sdl/src"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — libdcerpc/dcerpcd/axpy",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/libdcerpc/dcerpcd/axpy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "libdcerpc/dcerpcd/axpy"
         ]
       },
       {

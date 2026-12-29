@@ -22536,6 +22536,83 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — aalib",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/aalib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "aalib"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libid3tag",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libid3tag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libid3tag"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — freetype2/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/freetype2/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "freetype2/src",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — madplay/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/madplay/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "madplay/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — sdlgfx/Test/fonts",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/sdlgfx/Test/fonts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "sdlgfx/Test/fonts"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@vu1-clamp-shadow — 3rdparty/zydis",
         "url": "https://github.com/at-ima/pcsx2/tree/vu1-clamp-shadow/3rdparty/zydis",
         "keywords": [

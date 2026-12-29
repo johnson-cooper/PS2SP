@@ -22346,6 +22346,81 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@master — libpng",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libpng",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libpng"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdl/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdl/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdl/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libmad/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libmad/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libmad/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — lua/etc",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/lua/etc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "lua/etc"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — aalib",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/aalib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "aalib"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — tests/ctest/common",
         "url": "https://github.com/at-ima/pcsx2/tree/master/tests/ctest/common",
         "keywords": [
@@ -115533,6 +115608,21 @@
           "rickgaiser/newlib",
           "cygwin-acl",
           "libgloss"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2-packer@for-ps2dev — lzma",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/for-ps2dev/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "for-ps2dev",
+          "lzma"
         ]
       },
       {

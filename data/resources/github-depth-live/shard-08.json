@@ -9039,6 +9039,32 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2 — branch: fix/lease_break_request_reply_handling",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/lease_break_request_reply_handling",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "RidaShamasneh/libsmb2",
+          "fix/lease_break_request_reply_handling"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2 — branch: fix/smb2_lease_state_no_auto_ack",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/smb2_lease_state_no_auto_ack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "RidaShamasneh/libsmb2",
+          "fix/smb2_lease_state_no_auto_ack"
+        ]
+      },
+      {
         "name": "rodrigo1593-dev/Open-PS2-Loader — branch: master",
         "url": "https://github.com/rodrigo1593-dev/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -22867,6 +22893,96 @@
           "aStenciledBee/ps2",
           "libretroization",
           "libretro"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libmad/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libmad/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libmad/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libpng/orig/contrib/pngminim/decoder",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libpng/orig/contrib/pngminim/decoder",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libpng/orig/contrib/pngminim/decoder"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ode/OPCODE",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ode/OPCODE",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ode/OPCODE"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — romfs/regress",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/romfs/regress",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "romfs/regress"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdlmixer/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdlmixer/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdlmixer/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — freetype-2.4.12/builds/amiga",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/freetype-2.4.12/builds/amiga",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "freetype-2.4.12/builds/amiga"
         ]
       },
       {
@@ -117163,6 +117279,21 @@
         ]
       },
       {
+        "name": "rickgaiser/ps2-packer@master — stub/ucl",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/master/stub/ucl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "master",
+          "stub/ucl"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@fixes — vu1",
         "url": "https://github.com/rickgaiser/ps2gl/tree/fixes/vu1",
         "keywords": [
@@ -117325,6 +117456,21 @@
           "RickyL1213/FreeMcBoot",
           "master",
           "launcher2/elf_loader"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — libdcerpc/dcerpcd/example",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/libdcerpc/dcerpcd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "libdcerpc/dcerpcd/example"
         ]
       },
       {

@@ -23459,6 +23459,96 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — freetype2/orig/src/tools/ftfuzzer",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/freetype2/orig/src/tools/ftfuzzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "freetype2/orig/src/tools/ftfuzzer"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ode",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ode"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — ode/OPCODE",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/ode/OPCODE",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "ode/OPCODE"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — ode/OPCODE/Ice",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/ode/OPCODE/Ice",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "ode/OPCODE/Ice"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — freetype-2.4.12/src/tools/ftrandom",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/freetype-2.4.12/src/tools/ftrandom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "freetype-2.4.12/src/tools/ftrandom"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — lua/etc",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/lua/etc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "lua/etc"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/demangler",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/demangler",
         "keywords": [
@@ -116625,6 +116715,21 @@
           "rickgaiser/uLaunchELF",
           "gcc5",
           "oldlibs/SMS/drv/SMSUTILS"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — libdcerpc/dcerpcd",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/libdcerpc/dcerpcd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "libdcerpc/dcerpcd"
         ]
       },
       {

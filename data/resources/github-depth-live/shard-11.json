@@ -22866,6 +22866,128 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libpng/orig/contrib/pngminim/preader",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libpng/orig/contrib/pngminim/preader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libpng/orig/contrib/pngminim/preader"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — ode/drawstuff/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/ode/drawstuff/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "ode/drawstuff/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — libjpeg/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libjpeg/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libjpeg/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdl/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdl/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdl/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libmad",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libmad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libmad"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libpng/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libpng/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libpng/src",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libjpeg",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libjpeg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libjpeg"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libjpeg/lib",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libjpeg/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libjpeg/lib"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/winpixeventruntime",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/winpixeventruntime",
         "keywords": [
@@ -116878,6 +117000,21 @@
         ]
       },
       {
+        "name": "rickgaiser/ps2-packer@for-ps2dev — stub/lzo",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/for-ps2dev/stub/lzo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "for-ps2dev",
+          "stub/lzo"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2sdk-ports@for-ps2dev — ode/ode/test",
         "url": "https://github.com/rickgaiser/ps2sdk-ports/tree/for-ps2dev/ode/ode/test",
         "keywords": [
@@ -116997,6 +117134,36 @@
           "rickgaiser/uLaunchELF",
           "gcc5",
           "oldlibs/libcdvd/example"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — include/picow",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — libdcerpc/tests",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/libdcerpc/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "libdcerpc/tests"
         ]
       },
       {

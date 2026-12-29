@@ -23450,6 +23450,96 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libpng",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libpng",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libpng"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libtiff",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libtiff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libtiff"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — ode/OPCODE",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/ode/OPCODE",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "ode/OPCODE"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — romfs",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/romfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "romfs"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — sdl",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/sdl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "sdl"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — sdl/lib",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/sdl/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "sdl/lib"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/fmt",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/fmt",
         "keywords": [
@@ -117059,6 +117149,36 @@
         ]
       },
       {
+        "name": "rickgaiser/ps2-packer@master — stub",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/master/stub",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "master",
+          "stub"
+        ]
+      },
+      {
+        "name": "rickgaiser/ps2-packer@master — stub/lzo",
+        "url": "https://github.com/rickgaiser/ps2-packer/tree/master/stub/lzo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "rickgaiser/ps2-packer",
+          "master",
+          "stub/lzo"
+        ]
+      },
+      {
         "name": "rickgaiser/ps2gl@nehe — examples/nehe/lesson05",
         "url": "https://github.com/rickgaiser/ps2gl/tree/nehe/examples/nehe/lesson05",
         "keywords": [
@@ -117178,6 +117298,81 @@
           "RickyL1213/FreeMcBoot",
           "master",
           "launcher2/chkesr"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — cmake/Modules",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — libdcerpc/dcerpcd/axpy",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/libdcerpc/dcerpcd/axpy",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "libdcerpc/dcerpcd/axpy"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/lease_break_request_reply_handling — libdcerpc/examples",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/lease_break_request_reply_handling/libdcerpc/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/lease_break_request_reply_handling",
+          "libdcerpc/examples"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/smb2_lease_state_no_auto_ack — libdcerpc/examples",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/smb2_lease_state_no_auto_ack/libdcerpc/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/smb2_lease_state_no_auto_ack",
+          "libdcerpc/examples"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — libdcerpc/dcerpcd",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/libdcerpc/dcerpcd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "libdcerpc/dcerpcd"
         ]
       },
       {
@@ -147779,6 +147974,40 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — submodule: freetype2/src",
+        "url": "https://git.savannah.gnu.org/git/freetype/freetype2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "AKuHAK/ps2sdk-ports",
+          "libsmb2",
+          "freetype2/src",
+          "https://git.savannah.gnu.org/git/freetype/freetype2",
+          "Based-Skid/ps2sdk-ports",
+          "master",
+          "belek666/ps2sdk-ports",
+          "xz",
+          "dhustkoder/ps2sdk-ports",
+          "gmegidish/ps2sdk-ports",
+          "israpps/ps2sdk-ports",
+          "v1.0-arcade",
+          "jogdenmt/ps2sdk-ports",
+          "jrandis/ps2sdk-ports",
+          "leecloudvictor/ps2sdk-ports",
+          "morenoruiz/ps2sdk-ports",
+          "rickgaiser/ps2sdk-ports",
+          "for-ps2dev",
+          "move-libc-to-newlib",
+          "sl1pkn07/ps2sdk-ports",
+          "tmator/ps2sdk-ports",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff"
+        ]
+      },
+      {
         "name": "freshollie/mk64-ps2@sound-disasm — submodule: tools/blender/fast64",
         "url": "https://github.com/Fast-64/fast64",
         "keywords": [
@@ -147934,38 +148163,6 @@
           "master",
           "libtap",
           "git://github.com/mlafeldt/libtap.git"
-        ]
-      },
-      {
-        "name": "tmator/ps2sdk-ports@master — submodule: freetype2/src",
-        "url": "https://git.savannah.gnu.org/git/freetype/freetype2",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "AKuHAK/ps2sdk-ports",
-          "libsmb2",
-          "freetype2/src",
-          "https://git.savannah.gnu.org/git/freetype/freetype2",
-          "Based-Skid/ps2sdk-ports",
-          "master",
-          "belek666/ps2sdk-ports",
-          "xz",
-          "dhustkoder/ps2sdk-ports",
-          "gmegidish/ps2sdk-ports",
-          "israpps/ps2sdk-ports",
-          "v1.0-arcade",
-          "jogdenmt/ps2sdk-ports",
-          "jrandis/ps2sdk-ports",
-          "leecloudvictor/ps2sdk-ports",
-          "morenoruiz/ps2sdk-ports",
-          "rickgaiser/ps2sdk-ports",
-          "for-ps2dev",
-          "move-libc-to-newlib",
-          "sl1pkn07/ps2sdk-ports",
-          "tmator/ps2sdk-ports"
         ]
       },
       {

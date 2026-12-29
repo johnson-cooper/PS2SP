@@ -8363,6 +8363,19 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2 — branch: add-python-bindings-info",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info"
+        ]
+      },
+      {
         "name": "robsengitty/NetherSX2-patch — branch: main",
         "url": "https://github.com/robsengitty/NetherSX2-patch/tree/main",
         "keywords": [
@@ -22259,6 +22272,83 @@
           "asrafaha1-spec/ARMSX2ios",
           "ios16-compat",
           "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libtap",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — lua",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/lua",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "lua"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — ode/ode/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/ode/ode/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "ode/ode/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdlgfx/Test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdlgfx/Test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdlgfx/Test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdlgfx/Test/framerate",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdlgfx/Test/framerate",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdlgfx/Test/framerate"
         ]
       },
       {
@@ -116838,6 +116928,21 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — libdcerpc/dcerpcd/example",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/libdcerpc/dcerpcd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "libdcerpc/dcerpcd/example"
+        ]
+      },
+      {
         "name": "RidaShamasneh/libsmb2@master — tests",
         "url": "https://github.com/RidaShamasneh/libsmb2/tree/master/tests",
         "keywords": [
@@ -147405,6 +147510,21 @@
     "category": "GitHub — Repository Submodules Live",
     "description": "Git submodules discovered inside PS2 repositories and their branches, including cross-host dependencies and repositories nested inside repositories.",
     "links": [
+      {
+        "name": "astrelsky/ps2sdk-ports@master — submodule: libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
+        ]
+      },
       {
         "name": "jpd002/Play-@wildarms4 — submodule: deps/AltKit",
         "url": "https://github.com/jpd002/AltKit",

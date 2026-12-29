@@ -22267,6 +22267,53 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — lua",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/lua",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "lua"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — freetype2/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/freetype2/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "freetype2/src",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — romfs/tools/genromfs",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/romfs/tools/genromfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "romfs/tools/genromfs"
+        ]
+      },
+      {
         "name": "AthenaENV-PS2-GAMES/AthenaEnv@fix/VRAM_SHARED_BLOCK — old/iop_modules/ds34bt/iop",
         "url": "https://github.com/AthenaENV-PS2-GAMES/AthenaEnv/tree/fix/VRAM_SHARED_BLOCK/old/iop_modules/ds34bt/iop",
         "keywords": [
@@ -114706,6 +114753,51 @@
           "RickyL1213/FreeMcBoot",
           "master",
           "modules/mcsio2"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — libdcerpc/tests",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/libdcerpc/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "libdcerpc/tests"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/lease_break_request_reply_handling — libdcerpc/dcerpcd",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/lease_break_request_reply_handling/libdcerpc/dcerpcd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/lease_break_request_reply_handling",
+          "libdcerpc/dcerpcd"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/smb2_lease_state_no_auto_ack — libdcerpc/dcerpcd",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/smb2_lease_state_no_auto_ack/libdcerpc/dcerpcd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/smb2_lease_state_no_auto_ack",
+          "libdcerpc/dcerpcd"
         ]
       },
       {

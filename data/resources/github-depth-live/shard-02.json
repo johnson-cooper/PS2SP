@@ -22589,6 +22589,113 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@master — libpng/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libpng/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libpng/src",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — lua/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/lua/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "lua/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — romfs",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/romfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "romfs"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — expat",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/expat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "expat"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — ode",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/ode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "ode"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — ode/ode/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/ode/ode/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "ode/ode/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — aalib/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/aalib/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "aalib/src"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/d3d12memalloc",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/d3d12memalloc",
         "keywords": [
@@ -115418,6 +115525,36 @@
           "rickgaiser/ps2sdk-ports",
           "revert-3-master",
           "freetype-2.4.12/builds/amiga"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/lease_break_request_reply_handling — tests",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/lease_break_request_reply_handling/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/lease_break_request_reply_handling",
+          "tests"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/smb2_lease_state_no_auto_ack — tests",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/smb2_lease_state_no_auto_ack/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/smb2_lease_state_no_auto_ack",
+          "tests"
         ]
       },
       {

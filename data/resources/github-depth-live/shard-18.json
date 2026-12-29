@@ -22298,6 +22298,156 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@master — libconfig",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libconfig",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libconfig"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — libjpeg",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/libjpeg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "libjpeg"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdl",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdl"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@master — sdlgfx/Test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/master/sdlgfx/Test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "master",
+          "sdlgfx/Test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libpng",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libpng",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libpng"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdl/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdl/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdl/test"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — freetype-2.4.12",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/freetype-2.4.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "freetype-2.4.12"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libconfig-1.4.5",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libconfig-1.4.5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libconfig-1.4.5"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libtiff",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libtiff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libtiff"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — ode/ode/test",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/ode/ode/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "ode/ode/test"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/soundtouch",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/soundtouch",
         "keywords": [
@@ -116406,6 +116556,21 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — cmake/Modules",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "cmake/Modules"
+        ]
+      },
+      {
         "name": "ridhachikha/Open-PS2-Loader@master — modules/ds34usb/ee",
         "url": "https://github.com/ridhachikha/Open-PS2-Loader/tree/master/modules/ds34usb/ee",
         "keywords": [
@@ -146396,7 +146561,7 @@
         ]
       },
       {
-        "name": "chaoticgd/wrench@master — submodule: thirdparty/zlib",
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — submodule: zlib/src",
         "url": "https://github.com/madler/zlib",
         "keywords": [
           "PS2",
@@ -146458,7 +146623,9 @@
           "memcard_rewrite",
           "moby_gltf",
           "MilchRatchet/wrench",
-          "asset_system"
+          "asset_system",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff"
         ]
       },
       {

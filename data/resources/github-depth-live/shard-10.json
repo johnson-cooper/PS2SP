@@ -22300,6 +22300,68 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — libmad",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/libmad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "libmad"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libjpeg/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libjpeg/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libjpeg/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libtap",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — ode/drawstuff/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/ode/drawstuff/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "ode/drawstuff/src"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/glad",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/glad",
         "keywords": [
@@ -118361,6 +118423,66 @@
         ]
       },
       {
+        "name": "RidaShamasneh/libsmb2@fix/bitwise — tests",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/bitwise/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/bitwise",
+          "tests"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/lease_break_request_reply_handling — cmake/Modules",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/lease_break_request_reply_handling/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/lease_break_request_reply_handling",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/smb2_lease_state_no_auto_ack — cmake/Modules",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/smb2_lease_state_no_auto_ack/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/smb2_lease_state_no_auto_ack",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@fix/srv_copychunk_ioctl_reply — lib",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/fix/srv_copychunk_ioctl_reply/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "fix/srv_copychunk_ioctl_reply",
+          "lib"
+        ]
+      },
+      {
         "name": "ridhachikha/Open-PS2-Loader@master — modules/network/lwnbdsvr",
         "url": "https://github.com/ridhachikha/Open-PS2-Loader/tree/master/modules/network/lwnbdsvr",
         "keywords": [
@@ -146898,6 +147020,21 @@
           "alex-free/tonyhax",
           "Anonymous941/tonyhax",
           "master-1"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@revert-3-master — submodule: libtap",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/revert-3-master/libtap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "astrelsky/ps2sdk-ports",
+          "revert-3-master",
+          "libtap",
+          "git://github.com/mlafeldt/libtap.git"
         ]
       },
       {

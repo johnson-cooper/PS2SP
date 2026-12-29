@@ -22114,6 +22114,66 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — expat",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/expat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "expat"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@fix_freetype — freetype2/orig",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/fix_freetype/freetype2/orig",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "fix_freetype",
+          "freetype2/orig"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — libid3tag/ee/src",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/libid3tag/ee/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "libid3tag/ee/src"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk-ports@merge_stuff — sdlgfx/Test/imagefilter",
+        "url": "https://github.com/astrelsky/ps2sdk-ports/tree/merge_stuff/sdlgfx/Test/imagefilter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk-ports",
+          "merge_stuff",
+          "sdlgfx/Test/imagefilter"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — 3rdparty/googletest/googlemock",
         "url": "https://github.com/at-ima/pcsx2/tree/master/3rdparty/googletest/googlemock",
         "keywords": [
@@ -116779,6 +116839,21 @@
           "rickgaiser/uLaunchELF",
           "master",
           "oldlibs/libcdvd/ee"
+        ]
+      },
+      {
+        "name": "RidaShamasneh/libsmb2@add-python-bindings-info — lib",
+        "url": "https://github.com/RidaShamasneh/libsmb2/tree/add-python-bindings-info/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "RidaShamasneh/libsmb2",
+          "add-python-bindings-info",
+          "lib"
         ]
       },
       {
