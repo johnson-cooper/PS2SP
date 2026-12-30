@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-30T02:15:39.362Z"
+        "lastScannedAt": "2026-12-30T09:54:45.343Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-30T02:15:39.362Z",
-    "finishedAt": "2026-12-30T02:17:48.522Z",
+    "startedAt": "2026-12-30T09:54:45.343Z",
+    "finishedAt": "2026-12-30T09:56:52.051Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 20,
-    "queued": 3,
-    "ignored": 115,
+    "published": 4,
+    "queued": 5,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9567,7 +9567,28 @@
       "rgsilva/tinygo-ps2-demos",
       "cualquiercosa327/space_invaders_project",
       "solomon1999/space_invaders_project",
-      "sirprise/space_invaders_project"
+      "sirprise/space_invaders_project",
+      "mbrankin03/armsx2",
+      "arthasdeux/avp-extinction-fr",
+      "testing-apps477/better-pcsx2",
+      "zakic419-cell/bps2",
+      "critical20error/burnout3-rg-rotate",
+      "danielnuld/freak-engine",
+      "rgsilva/gokart",
+      "sassysandwiches/industrialpark",
+      "savesincero/jak2-traducao-ptbr",
+      "matcxz/neutrino",
+      "damotak257-web/pcx52",
+      "tonybola/point-blank-time-crisis-es",
+      "themattvision/ps2-recomp-switch-experiment",
+      "difgkldfg/ps2-usbhdl-v2.0",
+      "rgsilva/ps2go",
+      "legendarydoors/reunite",
+      "mtlgames/school-days-lxh-en",
+      "sonicblue555/shadow-hearts-background-extractor",
+      "danielnuld/soccer-freaks",
+      "blitzjoans/tfa-recomp-preservation",
+      "pipeknight/toca-race-driver-2"
     ]
   }
 }

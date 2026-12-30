@@ -1,0 +1,16 @@
+{
+  "repository": "ADHD-TISM/Kingdom-Hearts-Recomp",
+  "repositoryId": "1517594491",
+  "url": "https://github.com/ADHD-TISM/Kingdom-Hearts-Recomp",
+  "description": "Kingdom Hearts (PS2, USA) native Windows recompilation. Work in progress: plays to the first save point. No game data included.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-30T09:54:45.343Z",
+  "checkedAt": "2026-12-30T09:54:45.343Z"
+}
