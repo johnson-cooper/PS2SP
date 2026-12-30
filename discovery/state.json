@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-29T21:35:24.100Z"
+        "lastScannedAt": "2026-12-30T02:15:39.362Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-29T21:35:24.100Z",
-    "finishedAt": "2026-12-29T21:37:24.842Z",
+    "startedAt": "2026-12-30T02:15:39.362Z",
+    "finishedAt": "2026-12-30T02:17:48.522Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 7,
-    "queued": 7,
-    "ignored": 124,
+    "published": 20,
+    "queued": 3,
+    "ignored": 115,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9552,7 +9552,22 @@
       "byrgenwerth-labs/world-challenge-europe-decomp",
       "byrgenwerth-labs/wreckless-europe-decomp",
       "byrgenwerth-labs/wreckless-usa-decomp",
-      "byrgenwerth-labs/xgra-usa-decomp"
+      "byrgenwerth-labs/xgra-usa-decomp",
+      "aunali1/armsx2-ios-build",
+      "pedrogamesytyt-netizen/blocolandia-ps2-edition",
+      "abreumatheus/dvdtwo",
+      "emezer0/ed-edd-n-eddy-the-mis-edventures-ps2-castellano",
+      "emezer0/evil-dead-a-fistful-of-boomstick-ps2-castellano",
+      "sandrscore/herz-eva2",
+      "ajlffvii-ctrl/lendas-do-norte",
+      "willsamp/maximo-xbox360",
+      "rohitdev963/rudra-retro",
+      "bachel0r/sly2-wiiu",
+      "memorix101/space_invaders_project",
+      "rgsilva/tinygo-ps2-demos",
+      "cualquiercosa327/space_invaders_project",
+      "solomon1999/space_invaders_project",
+      "sirprise/space_invaders_project"
     ]
   }
 }
