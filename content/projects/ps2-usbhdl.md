@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/binkynz/ps2-usbhdl/releases/tag/v0.2.1-alpha'
 activity:
   lastChecked: '2026-09-29T00:27:09.872Z'
-  lastSynchronized: '2026-12-28T06:35:30.685Z'
+  lastSynchronized: '2026-12-30T06:29:27.272Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bd685073f43737530fbe7eb97ee974c21f5184b4d6e0f8af9ac0f6c720e9ec17"
-    releasesEtag: W/"35c02322e4867378b0f2c7e8d5bc8ded55ef344c787acc0021f55939647cfcf1"
+    repoEtag: W/"0bd38be3e51fc92e5a3e257ec1226cde907eb4d80ec9870f43ae6ac900e0be30"
+    releasesEtag: W/"10fb2da9b0c1a15614084653bd894120f5bbe109ed3608b6277814111fd88263"
 discovery:
   method: github-search
   confidence: 100

@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/damon-daemon/taiko-risshiden-4-english/releases/tag/v0.9.3
 activity:
   lastChecked: '2026-11-10T22:32:01.296Z'
-  lastSynchronized: '2026-12-28T06:36:22.352Z'
+  lastSynchronized: '2026-12-30T06:30:31.407Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"278707afaa0ca33e9cd6428e89b6af45b927e6ebd529d5e633b9b9b88d1966e4"
-    releasesEtag: W/"d06a5ef05199d57d6d71b26b5750bf7fbb90d8bda2e6adef13eecf2f23d1dd3e"
+    repoEtag: W/"53fc30ae153bdc0d743ccd4c6a832e00a23353e20b57d967f2307e8c1da27e54"
+    releasesEtag: W/"032dad98ae37301096a9967000eadc1c23dd96f763b10cad666826b9847ca2b5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

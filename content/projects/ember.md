@@ -18,22 +18,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 147
+  stars: 151
   forks: 0
-  lastCommit: '2026-11-27T17:24:08Z'
+  lastCommit: '2026-12-28T20:52:44Z'
 latestRelease:
-  tag: v0.8
-  name: Ember v0.8
-  publishedAt: '2026-11-24T18:27:06Z'
-  url: 'https://github.com/Gageformer/Ember/releases/tag/v0.8'
+  tag: v0.81
+  name: Ember v0.81
+  publishedAt: '2026-12-28T20:22:16Z'
+  url: 'https://github.com/Gageformer/Ember/releases/tag/v0.81'
 activity:
   lastChecked: '2026-09-29T00:28:03.014Z'
-  lastSynchronized: '2026-12-28T06:33:40.084Z'
+  lastSynchronized: '2026-12-30T06:27:17.871Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8bd49aa1fe0c2a279e9b18554cdb1381e3cea287bd2bde15da52ec0355493be6"
-    releasesEtag: W/"4feb31e62b7c91fe3242ad1d74054938e3abf184db2e519dcd351efb3493d6ea"
+    repoEtag: W/"72fe8ff9eaee6cae91be122757b6f212c4b6806914dc87dea4ed50089deb1737"
+    releasesEtag: W/"aac796112dbfcfa9ef6467fcfb926a685838f0c04e71187e73cfebc68ccbce51"
 discovery:
   method: github-search
   confidence: 100

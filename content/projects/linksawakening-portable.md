@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-21T20:08:31Z'
   url: 'https://github.com/sp00nznet/linksawakening-portable/releases/tag/v0.2.1'
 activity:
-  lastSynchronized: '2026-12-28T06:34:16.309Z'
+  lastSynchronized: '2026-12-30T06:28:00.756Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e72567b7519c87d591ffc16208dc734a4f22838a516db156971cb0c7cc7b8f38"
-    releasesEtag: W/"e6c5fe6354687f70282f62fa0ea540a78e0d7b9195831912619d1769eab4d6de"
+    repoEtag: W/"97404a61264a0a594c97335e38ba67eff931ab843dcd34c17af2bd2332131119"
+    releasesEtag: W/"b0d3586bd387a5e2c82da855ab2810a4ae45d30756b87e8665029a3a75e92c42"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

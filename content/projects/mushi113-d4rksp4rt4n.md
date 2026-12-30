@@ -23,21 +23,21 @@ source:
 repository:
   archived: false
   defaultBranch: mushi113
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-28T03:00:26Z'
+  lastCommit: '2026-12-28T13:33:29Z'
 latestRelease:
-  tag: setup-v1.3
-  name: Mushi113 setup 1.3
-  publishedAt: '2026-12-28T03:00:27Z'
-  url: 'https://github.com/d4rksp4rt4n/Mushi113/releases/tag/setup-v1.3'
+  tag: setup-v1.4
+  name: Mushi113 setup 1.4
+  publishedAt: '2026-12-28T13:33:29Z'
+  url: 'https://github.com/d4rksp4rt4n/Mushi113/releases/tag/setup-v1.4'
 activity:
-  lastSynchronized: '2026-12-28T06:34:21.467Z'
+  lastSynchronized: '2026-12-30T06:28:06.954Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"369170a138805e565015c70f5af758a3fc960234eca8a0e008a07e6146a22313"
-    releasesEtag: W/"b85edba686d7b9be8e311a32cb2b5332830520843bcab7ba89dea9bb7ccb8b53"
+    repoEtag: W/"94ab9160e34e6d844110e608df68ec436f630f8a8811a08270eba76153daaa2e"
+    releasesEtag: W/"488252a4edf87e7db8e59d4131ab16f430e9f0a8598ca17be3593967204e27b1"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

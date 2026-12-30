@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T06:35:11.851Z'
+  lastSynchronized: '2026-12-30T06:29:05.650Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"490bb9a7ee4e44e71e8f0b82d5b89a1fee7ffb92320830b731d0970f99ac293f"
-    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
+    repoEtag: W/"f3861816a39ae1ab40d9f94a273f3229c2eb26f4653aebb7adc57eb2a28c84f2"
+    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
 discovery:
   method: 'fork-network:EmiMidnight/Play-'
   confidence: 100

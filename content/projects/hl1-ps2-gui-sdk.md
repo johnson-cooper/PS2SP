@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-04-24T18:27:01Z'
   url: 'https://github.com/jonnypaes/hl1-ps2-gui-sdk/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-28T06:33:55.653Z'
+  lastSynchronized: '2026-12-30T06:27:37.019Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"202cbfc648a3f0ebfd0a38ec3f6375ac7dbd5c0e64a1e55e14f013a9c215b33d"
-    releasesEtag: W/"bf5df3d5f5126fd50b417ce4328e30c0173e0a1bc7a006c4c0d77fcd5ab0ce1b"
+    repoEtag: W/"d6cdefe9cdd24aaec9cc92d7de01be0cbe7bcac9cf39a9ad18f60949d8400d5f"
+    releasesEtag: W/"6b55d2dbba6b973f68e9c973d58defd66250ee580186a497625e8757cba48666"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

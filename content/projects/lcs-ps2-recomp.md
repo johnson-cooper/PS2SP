@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 187
+  stars: 188
   forks: 0
   lastCommit: '2026-12-23T12:43:38Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-23T12:18:32Z'
   url: 'https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.2'
 activity:
-  lastSynchronized: '2026-12-28T06:34:07.270Z'
+  lastSynchronized: '2026-12-30T06:27:50.670Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3d565a2eedb14f2da1b5c3e53e9ddb8d06c3c4891a476e51779d2919515b4d6b"
-    releasesEtag: W/"124bd409673b1589d88b8a52be75f26d9786afb30de215bfc899355b06c0dee0"
+    repoEtag: W/"07ea096eb1d03f950fa405dcdde41651e319ad42919f6214dfd990a008d02386"
+    releasesEtag: W/"03e520b21ed929c93dc2b006f70c223628e6befe4a2e309050e428297ef34692"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

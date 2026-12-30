@@ -18,21 +18,21 @@ source:
 repository:
   archived: false
   defaultBranch: legacy
-  stars: 173
+  stars: 174
   forks: 18
-  lastCommit: '2026-12-26T00:32:40Z'
+  lastCommit: '2026-12-30T01:59:30Z'
 latestRelease:
   tag: v1.2.2
   name: v1.2.2
   publishedAt: '2026-04-05T15:50:56Z'
   url: 'https://github.com/pcm720/nhddl/releases/tag/v1.2.2'
 activity:
-  lastSynchronized: '2026-12-28T06:34:28.998Z'
+  lastSynchronized: '2026-12-30T06:28:15.522Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"810df5d02362bf5e7d71ef1869bef2f96ca3ff7a7cafb758140127e71a798480"
-    releasesEtag: W/"07a40e04ec9be1b859e4dca603034bc7acc4826227854fe05c161b3edf1898da"
+    repoEtag: W/"5ac511fe8ea9de80d400c1124e27dcbf6f7270de8f3e39945f49ce3cc4370a81"
+    releasesEtag: W/"5751d87cc113be4b068c64bcd47867e1d679f5022083eeae9755d60b1f8a0d03"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

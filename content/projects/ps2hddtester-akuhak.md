@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T06:35:38.998Z'
+  lastSynchronized: '2026-12-30T06:29:37.110Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c6c11634e252add22036e75e0c627e4ece3c314a3cb997987739da342b0096a9"
-    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
+    repoEtag: W/"ee807536f088385e4a360fad2f46e11391fe415060436d3ee055d0c4a6db4053"
+    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
 discovery:
   method: 'fork-network:ps2homebrew/PS2HDDTester'
   confidence: 100

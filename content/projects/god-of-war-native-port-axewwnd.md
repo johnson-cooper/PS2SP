@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/Axewwnd/God-Of-War-Native-Port/releases/tag/ares-turnip-driver-test-v0.2.0
 activity:
-  lastSynchronized: '2026-12-28T06:33:49.810Z'
+  lastSynchronized: '2026-12-30T06:27:29.474Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dccf1dd37c435eb43dae8932bc967e618bab6602579e46b016121aa08437fc8e"
-    releasesEtag: W/"1d83a242ea195a56850e0a4a1ab98c8c1ff190d5c1680fee24052936cc8cbda5"
+    repoEtag: W/"6abca9a9106dcef2e892e84e454d9aa4b6c31167857c0950d204f29134a13fb0"
+    releasesEtag: W/"bf9afcd0a4a39c44acdfb83c400515ecae4ab43aeec8f54b9562e05aa301872a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

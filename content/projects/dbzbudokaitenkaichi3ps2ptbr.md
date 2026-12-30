@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-09-17T02:10:35Z'
   url: 'https://github.com/refresh50/DBZBudokaiTenkaichi3PS2PTBR/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-28T06:33:31.800Z'
+  lastSynchronized: '2026-12-30T06:27:08.148Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"649727e32bed748f532ae22eb769466cb413de3d4e43fd0bf226c0809fcdc1bb"
-    releasesEtag: W/"0c4b4b356375304643c6528e1e51ba9b983acb4c4f4f12cb060bbcbaed7e201e"
+    repoEtag: W/"8bf85915d0aa04e1b53c1ef92bbc0270a5b3731a263953ce6af1298e3f300cfb"
+    releasesEtag: W/"ec2e25b38522f784c36fd4284442511e8640fed607fa900ed4d189498924faca"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

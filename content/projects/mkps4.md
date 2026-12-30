@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ecklf/mkps4/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-10-08T22:28:32.502Z'
-  lastSynchronized: '2026-12-28T06:34:20.071Z'
+  lastSynchronized: '2026-12-30T06:28:05.213Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"15ad50cdb5b83245d165ff7a0c1382b160a4c4e5acc8e41e3fc8a1362ac50312"
-    releasesEtag: W/"a9445f8a83296da26e4194cac1866d9695270eb5b26046b7201e67088cf88f81"
+    repoEtag: W/"f2cdd69707983f029a2f71101ab21220926dbf937add8051cded3efb980660c8"
+    releasesEtag: W/"e48a70f8cc125eb821504eaaa749ba100b7ae69f2a87e649bdfff4805ad7764a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

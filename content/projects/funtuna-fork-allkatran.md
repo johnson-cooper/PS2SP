@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2025-09-13T09:41:11Z'
   url: 'https://github.com/allkatran/Funtuna-Fork/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-28T06:33:46.905Z'
+  lastSynchronized: '2026-12-30T06:27:26.304Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c703558bae6aeca76be67e1ad572debb6fac8731e68ce54930ba38b1e50e5bca"
-    releasesEtag: W/"a94b4c5d39a4bf8dbe6f4bca03bd86c569b8308e391b36e542453ce84bd5ef59"
+    repoEtag: W/"b8065c55d358cb46729e85f01d83e90f70b0d1f3f396c2502faceaf49c1b00f8"
+    releasesEtag: W/"36fdb3d0bbdcff132cc733fb4c0246d512394c0b5072be5f8cbcd8c3aa6a9285"
 discovery:
   method: 'fork-network:israpps/Funtuna-Fork'
   confidence: 100

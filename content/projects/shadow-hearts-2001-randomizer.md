@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/JimmyMcThiccus/Shadow-Hearts-2001-Randomizer/releases/tag/v1.2.1
 activity:
   lastChecked: '2026-11-25T01:05:51.309Z'
-  lastSynchronized: '2026-12-28T06:36:14.768Z'
+  lastSynchronized: '2026-12-30T06:30:22.261Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b878c51dd463bbb4d56e396174333eb5aeeb08a49c8144191fae93e91ca2d34"
-    releasesEtag: W/"96cb7c302c781048bb9e42c2ba7db013975e202cf6088d479f18d7d6487b1612"
+    repoEtag: W/"0d80c92be613ffa749f47c1dc213a1b246268ccc6ed99e2541ca74ea90930176"
+    releasesEtag: W/"a4ec4de848772e9a8401b118dd7e08b294cc6e25d31e06a41b59cbf8dd4c649a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

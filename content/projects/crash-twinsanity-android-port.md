@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/kasugaAyumu67/Twinsanity-Evolved-Android-Port/releases/tag/Release
 activity:
-  lastSynchronized: '2026-12-28T06:33:30.853Z'
+  lastSynchronized: '2026-12-30T06:27:07.056Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"656744f90656a6505aa6ee362f5aab38479e44f413f2955fbcba59a72fee222e"
-    releasesEtag: W/"dd801b5ff1201309d41d04a9daa74703fc16ef513790b239fa5fcd345cc60cd7"
+    repoEtag: W/"f8da042d0d2e70ef2e2d43dc245d1a4816e20b47eabd90ff60a78a810ee18feb"
+    releasesEtag: W/"c5add3bbe0da9544c83454e5a0f04ee604a79e10b63d72fa8237b4ca51de8d06"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

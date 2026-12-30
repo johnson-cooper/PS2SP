@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T06:33:56.592Z'
+  lastSynchronized: '2026-12-30T06:27:38.197Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1e0bcd326e160bcddb23638b644fe7b8b5fe94f7b4d5ad8fd58cbc34f5b45a3c"
-    releasesEtag: '"65c1b4f620f38d91cea34f17d0aaf058a18b95cd6ca88fd4674127d5f8c92b06"'
+    repoEtag: W/"faea33014f9eb5299cbabc1d9784ee2b6286214138d886414e333c8efd5044c4"
+    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
 discovery:
   method: 'fork-network:nathanialf/ico-pc'
   confidence: 100

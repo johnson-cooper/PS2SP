@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/tag/v0.3
 activity:
-  lastSynchronized: '2026-12-28T06:33:21.622Z'
+  lastSynchronized: '2026-12-30T06:26:55.313Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4bf0ed8e55e4ade1a99b43060de580fc43c44a8d71b7f9d5a027370274b0b0c"
-    releasesEtag: W/"2ee132cc632b1f9d219f6e4d547475731a2b2834cedd1a72009bcebf70f84c1d"
+    repoEtag: W/"51c1d6dc0d33985e8b47564a19ccc50101efa6145fd3e43b7e73e0f0904f9ca2"
+    releasesEtag: W/"6ec8ce3805c574de483fc7e5419e1914b95d77dd982486364ab1a716cfcb9623"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

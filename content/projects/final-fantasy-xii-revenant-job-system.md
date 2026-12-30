@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/ZodiarkDuoDecim/Final-Fantasy-XII-Revenant-Job-System/releases/tag/v3.5.1a
 activity:
-  lastSynchronized: '2026-12-28T06:33:42.448Z'
+  lastSynchronized: '2026-12-30T06:27:20.772Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d7077384c4f51bd0a4d097b85557d866d70f9581f344ee2ce9ebda5eae1cb90a"
-    releasesEtag: W/"2f445ed8da3d27ad3eecd32f7306c2031c6fada0c66559d0e2a551a9463b0db0"
+    repoEtag: W/"1469ff0da5f58c43bb0cf98990e919fa2cebd1331ff02e8c91fc4e0377f55008"
+    releasesEtag: W/"1000350bb2073ede5f3cd44e4b1bc54c3d7a3ea2797098675b6bf2a68f1c24db"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
