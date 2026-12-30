@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 25
+  stars: 31
   forks: 1
-  lastCommit: '2026-11-25T17:10:59Z'
+  lastCommit: '2026-12-30T05:44:56Z'
 latestRelease:
-  tag: v1.9.2
-  name: OpenTennis 1.9.2
-  publishedAt: '2026-11-23T20:59:04Z'
-  url: 'https://github.com/FIZL0/opentennis/releases/tag/v1.9.2'
+  tag: v2.5.2
+  name: OpenTennis 2.5.2
+  publishedAt: '2026-12-15T19:21:10Z'
+  url: 'https://github.com/FIZL0/opentennis/releases/tag/v2.5.2'
 activity:
   lastChecked: '2026-10-09T16:35:29.097Z'
-  lastSynchronized: '2026-11-26T15:17:36.036Z'
+  lastSynchronized: '2026-12-30T15:11:52.914Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"365a6bee044622d8c0ddb5b6064b3501829058aa4bf8052784071f6293163e60"
-    releasesEtag: W/"4ce878f0ebcc0515c4649731db085a374a380f215d6a33b541d557479fec20da"
+    repoEtag: W/"2cb40108bff0ac8c39a560e7c42dc578cfd01faf6436119949ce1b9e6d39c5ca"
+    releasesEtag: W/"5b8e5e983c5327ac17d37ca5f315ca4d1b2bd6c00ac11dc95e178723571bf9bb"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

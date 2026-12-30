@@ -12,7 +12,7 @@ tags:
   - fork
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -21,10 +21,10 @@ source:
   url: 'https://github.com/nadiv/ps-recomp'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-15T17:18:45Z'
 latestRelease:
   tag: null
   name: null
@@ -32,8 +32,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-03T21:50:01.848Z'
+  lastSynchronized: '2026-12-30T15:13:16.824Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"8f113cf639573544efd9134efe088becea035ac8e9077116ec520dfa9399dacf"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -49,5 +53,4 @@ relationships:
   forkOf: plaught-armor/ps-recomp
   source: plaught-armor/ps-recomp
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

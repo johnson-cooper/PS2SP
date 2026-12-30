@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Uncle-Uee/PSXMC/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-10-04T08:48:40.209Z'
-  lastSynchronized: '2026-11-26T15:19:52.264Z'
+  lastSynchronized: '2026-12-30T15:14:00.791Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"911bae9a1f89db72904a51f462bc2f638793442fc05fc1cdd9180377b3e9eb06"
-    releasesEtag: W/"69ba109d18559d2bbf3d3baed569642eecc265f830421cbbcbadc52aa67234c6"
+    repoEtag: W/"f9601eada881e833e01d6607080461b2b176dbe1ff871016efed84d43f378e0f"
+    releasesEtag: W/"32353ebf32f2cdd092ce71d5d3a9cbd852fe93a891958fca497d375e6908b274"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

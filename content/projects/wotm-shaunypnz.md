@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-11-01T09:23:16Z'
   url: 'https://github.com/shaunypnz/WoTM/releases/tag/v0.1.9-linux'
 activity:
-  lastSynchronized: '2026-11-26T15:20:14.231Z'
+  lastSynchronized: '2026-12-30T15:14:26.638Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"52418d1bc8dba7210c2bcb7fb9b7e9c453de9555001b471e9af0533d826f89e3"
-    releasesEtag: W/"25d81b42c9ee24b72814b55012b746ded5c7f27b5a430de9ee682fa28bc3f936"
+    repoEtag: W/"cf61c781c6e8a5bac3f43e594239a2dcde598242577459fac11e716f2776851c"
+    releasesEtag: W/"7da027b42960eca08d47188dcd9398160222a983cc321145a764b7790df057f1"
 discovery:
   method: 'fork-network:yanm1103/War_of_the_Monsters_recomp'
   confidence: 95

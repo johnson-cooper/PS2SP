@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 0
-  lastCommit: '2026-12-29T19:07:38Z'
+  lastCommit: '2026-12-30T00:48:18Z'
 latestRelease:
   tag: dev-latest
   name: Latest build
   publishedAt: '2026-09-06T19:26:38Z'
   url: 'https://github.com/rgsilva/tinygo-ps2-demos/releases/tag/dev-latest'
 activity:
-  lastSynchronized: '2026-12-29T21:35:24.100Z'
+  lastSynchronized: '2026-12-30T15:14:19.313Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1df331e27e3d38d8bdf529c3868f6c7b540f2b7206d94ed84097b2592d10203e"
+    releasesEtag: W/"1e462968ad56f908a23e5b8cc6447ac6c5d15d891fb1dd880678e86ed8fbf8ce"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

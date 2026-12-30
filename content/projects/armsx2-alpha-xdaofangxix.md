@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: testing-dev-plus
-  stars: 11
+  stars: 10
   forks: 0
   lastCommit: '2026-10-19T08:46:46Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-19T08:46:57Z'
   url: 'https://github.com/XDaoFangxiX/ARMSX2-Alpha/releases/tag/2.9.7-build.48'
 activity:
-  lastSynchronized: '2026-11-26T15:16:42.823Z'
+  lastSynchronized: '2026-12-30T15:11:01.043Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9793b1203ac7dd95c7d013708a5b6e168ff3092e6bf2b1e6c21f0e6fbb570455"
-    releasesEtag: W/"07178eb5e36a1f27cace1a3bc6b96ad726cdbfbe9f723831ba03f8fffe7a3a82"
+    repoEtag: W/"0dfa4b3cce5f367c830faf4c53aaf8a47d9b09957230e4f68344e082af13ba74"
+    releasesEtag: W/"2a28fba3beead8d7d59fbd9adfdc1c3968caa08f18ef4baea1d0c5db20fed4d2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

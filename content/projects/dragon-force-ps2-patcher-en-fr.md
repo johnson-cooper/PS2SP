@@ -17,22 +17,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
-  lastCommit: '2026-10-31T16:02:16Z'
+  lastCommit: '2026-12-09T16:14:16Z'
 latestRelease:
-  tag: v1.0
-  name: Dragon Force PS2 - FR/EN translation patches + patcher v1.0
-  publishedAt: '2026-10-31T16:02:16Z'
+  tag: v1.0.1-en
+  name: Dragon Force PS2 - EN patch 1.0.1 + Patcher 1.1.1
+  publishedAt: '2026-12-09T16:14:16Z'
   url: >-
-    https://github.com/madruck62-create/dragon-force-ps2-patcher-En-Fr/releases/tag/v1.0
+    https://github.com/madruck62-create/dragon-force-ps2-patcher-En-Fr/releases/tag/v1.0.1-en
 activity:
-  lastSynchronized: '2026-11-26T15:17:13.793Z'
+  lastSynchronized: '2026-12-30T15:11:31.369Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"453b86f71d1f30a210b0f7fe5d7284d98be78c1ceb66515c9edcccf5253e1be8"
-    releasesEtag: W/"ac5d330c37d6ae89b08b1f5e5c63cd07185795ec5b0c4c5d42f58d5ad5e49100"
+    repoEtag: W/"b73736502b4943a9f07ad706f40b07cb5c199cff90e62b9235104c64279d8047"
+    releasesEtag: W/"dd4a432e05657edc6c7a0f7911a8a4d7b42de91f35a6410ed19c88488c5b1d0b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

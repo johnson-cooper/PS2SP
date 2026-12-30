@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T15:18:44.567Z'
+  lastSynchronized: '2026-12-30T15:12:58.437Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7c026952c9cb0e5496733b2ca39d3b422749bdc5ad077ff5caadfa236c352c99"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"eab364d78096b5f6d32db651dcdd408b6a39ac41092a0e26b0fc76a17165ffbd"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'fork-network:Stereoscopic3D/pcsx2-stereoscopic'
   confidence: 95

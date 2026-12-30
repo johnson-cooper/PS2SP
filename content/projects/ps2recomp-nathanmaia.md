@@ -23,16 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-15T02:36:49Z'
+  lastCommit: '2026-12-21T22:02:46Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-15T05:41:11.389Z'
+  lastSynchronized: '2026-12-30T15:13:45.865Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a1bbcf08a28a633d02be14d4614a40cf80257f3b20191c44282ebaa01319c8fa"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -49,5 +52,4 @@ relationships:
   forkOf: Sinan-Karakaya/PS2Recomp
   source: ran-j/PS2Recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

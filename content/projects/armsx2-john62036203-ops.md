@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-26T21:39:55Z'
   url: 'https://github.com/john62036203-ops/ARMSX2/releases/tag/ios-arcade-intel-8'
 activity:
-  lastSynchronized: '2026-11-26T15:16:48.160Z'
+  lastSynchronized: '2026-12-30T15:11:05.325Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"eff547a0a9fa08c73f80e7329b80922e845c8c52f067ae176e679eef8d3a9c94"
-    releasesEtag: W/"bd481fe61fa32bb80df249d857e325e4b189a09a53322ff61df46da3e8075110"
+    repoEtag: W/"474f6570db949bf60813f8a1ceeb4ff5471f472567952688722795f326be23ce"
+    releasesEtag: W/"c9342e743147f8c4bcc45e81489253ba5b4c8ff7320f451d34d4e41098863b25"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

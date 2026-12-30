@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2024-09-09T08:21:33Z'
   url: 'https://github.com/grimdoomer/TonyHawksProStrcpy/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-11-26T15:20:09.158Z'
+  lastSynchronized: '2026-12-30T15:14:20.455Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e1f75e25642acaabe656281ab47d7b121e67a442a7ee6513b70349d9c22c7c92"
-    releasesEtag: W/"630a5db6dc68e3cdc7f05c8ff57d1aa1b36bb1c305a26a9862d7dba504824e33"
+    repoEtag: W/"7c200ae9f783e5a74b5ee6b9b24ed6c0f6ea51210ea3f3d22c875ae7890b0462"
+    releasesEtag: W/"fe50c0a8f11b246fb35a8e96aded42288594038fe43b279a98769ece749c0014"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

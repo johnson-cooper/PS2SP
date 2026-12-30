@@ -27,16 +27,19 @@ repository:
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-12-30T01:36:13Z'
+  lastCommit: '2026-12-30T13:05:24Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T02:15:39.362Z'
+  lastSynchronized: '2026-12-30T15:12:19.286Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4ff679683da2f8f837e1b7c64114b33d20d8f0a2e23ce8aa3d6892062158906d"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -53,5 +56,4 @@ relationships:
   forkOf: ps2max32/neutrino
   source: ps2max32/neutrino
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

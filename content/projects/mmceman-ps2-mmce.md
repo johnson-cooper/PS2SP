@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 26
+  stars: 29
   forks: 9
   lastCommit: '2026-11-24T11:54:30Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-03-10T19:27:00Z'
   url: 'https://github.com/ps2-mmce/mmceman/releases/tag/v2.1.1'
 activity:
-  lastSynchronized: '2026-11-26T15:17:56.346Z'
+  lastSynchronized: '2026-12-30T15:12:13.938Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fd058dd38918ef96324a5a0277467dd1e6156b8f534570e863c940575d0335a2"
-    releasesEtag: W/"559d7d6e999fd7350baa382920e2926e03b25581b507dc8bd8ecc95531a76b55"
+    repoEtag: W/"8db966952acfbd2622c16c7214c7dd9150ddf388e117adbc6ca7d94a7f03be84"
+    releasesEtag: W/"80dc8099e828a576387d1dc41c51ba0bac9ef25924a9120ce1c4dbf67ad8b3f7"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

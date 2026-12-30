@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-15T12:47:49Z'
+  lastCommit: '2026-12-10T02:39:21Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T15:18:06.303Z'
+  lastSynchronized: '2026-12-30T15:12:24.933Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"10fcb1a76e2d7a900ce861988f7e14356d9e43a8ebec816c72ff26453e222075"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"070adaa7903fec6d50297cb84b085b4bb2457d01e6ace98ccd77093b66ba9330"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'fork-network:LucianoDoS/oot-ps2'
   confidence: 100

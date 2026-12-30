@@ -21,8 +21,8 @@ repository:
   archived: false
   defaultBranch: main
   stars: 3
-  forks: 2
-  lastCommit: '2026-11-17T09:55:59Z'
+  forks: 1
+  lastCommit: '2026-11-27T12:51:26Z'
 latestRelease:
   tag: Suite_FULL_INSTALL_MC
   name: RETROVOLT_SUITE_FULL_INSTALL
@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Kyllemn/PS2TVCRT/releases/tag/Suite_FULL_INSTALL_MC'
 activity:
   lastChecked: '2026-10-18T18:16:42.637Z'
-  lastSynchronized: '2026-11-26T15:19:47.220Z'
+  lastSynchronized: '2026-12-30T15:13:55.808Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9465d481149d3b174fdb4f8e457bd2c2b2217f96cddd43fd5306efe1223053f4"
-    releasesEtag: W/"68bf81ac0eb851ee46231d2e30311021027b61142e8ff1ada6eaca018eddc65a"
+    repoEtag: W/"c29f55b460f9c29422417946bb3ccf24034a9d5e5d7714b42536b7fcc2c2df93"
+    releasesEtag: W/"f756fd832d9b2e844a1885e200e8e6d213877a2f242702008eece58e24afbbfc"
 discovery:
   method: 'pending-promotion:starred:NathanNeurotic'
   confidence: 70

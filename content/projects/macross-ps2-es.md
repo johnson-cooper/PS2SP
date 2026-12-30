@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 0
   forks: 0
-  lastCommit: '2026-12-11T00:42:38Z'
+  lastCommit: '2026-12-13T19:52:39Z'
 latestRelease:
-  tag: v1.0
-  name: v1.0
-  publishedAt: '2026-12-10T23:33:32Z'
-  url: 'https://github.com/Surematu88/macross-ps2-es/releases/tag/v1.0'
+  tag: v3
+  name: v3
+  publishedAt: '2026-12-12T18:38:17Z'
+  url: 'https://github.com/Surematu88/macross-ps2-es/releases/tag/v3'
 activity:
-  lastSynchronized: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-30T15:12:09.130Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3e5244dba7567a78c1fb048a3563f1e260b0443226d7fedeb60a70a4b48e8fc6"
+    releasesEtag: W/"1fc0f745d39a4dab102cdf803c5958ae8e48e513d3a7c5afba330e38c87cb7ff"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

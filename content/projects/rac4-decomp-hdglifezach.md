@@ -24,16 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T02:05:09Z'
+  lastCommit: '2026-12-22T04:19:45Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-19T02:41:09.559Z'
+  lastSynchronized: '2026-12-30T15:14:06.716Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b298d6a1f79b292e8f33ce5b286671f3bf3f0befadbde54aecf904386674e742"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95
@@ -49,5 +52,4 @@ relationships:
   forkOf: OpenRAC/rac4-decomp
   source: OpenRAC/rac4-decomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

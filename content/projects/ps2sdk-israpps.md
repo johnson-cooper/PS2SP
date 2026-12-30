@@ -24,19 +24,19 @@ repository:
   defaultBranch: master
   stars: 1
   forks: 0
-  lastCommit: '2026-07-26T17:25:27Z'
+  lastCommit: '2026-12-15T01:06:43Z'
 latestRelease:
   tag: IRX_debug
   name: latest IRX Binaries
   publishedAt: '2025-05-07T18:48:30Z'
   url: 'https://github.com/israpps/ps2sdk/releases/tag/IRX_debug'
 activity:
-  lastSynchronized: '2026-11-26T15:19:39.571Z'
+  lastSynchronized: '2026-12-30T15:13:49.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"68a2500de3ca1c4b73653bbbf1b36ad6e9096c68d07b5752943f711f95bb4139"
-    releasesEtag: W/"728c501058ee9b73358255ae02a719ed587dcc72be5a7772767008eaf86e577a"
+    repoEtag: W/"0bbe8ad92ff5c524694eb35a09fe3a994b1a37ddea8f0247ebe82bdf10ef03ad"
+    releasesEtag: W/"c07a7bbfe73d08d4f6fd50c993a1a8029fad0d17b1ead90f455bdc85dbb051e0"
 discovery:
   method: 'fork-network:ps2dev/ps2sdk'
   confidence: 100

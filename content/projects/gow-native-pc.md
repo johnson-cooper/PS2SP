@@ -26,9 +26,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 285
-  forks: 13
-  lastCommit: '2026-11-14T04:01:30Z'
+  stars: 314
+  forks: 16
+  lastCommit: '2026-11-29T02:23:55Z'
 latestRelease:
   tag: v0.6.1
   name: >-
@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2026-11-14T04:01:30Z'
   url: 'https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1'
 activity:
-  lastSynchronized: '2026-11-26T15:17:30.716Z'
+  lastSynchronized: '2026-12-30T15:11:47.591Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d50bd19a47d7461d9a164e0ee8828f641aebeac656a883a5f222d20344c7eafb"
-    releasesEtag: W/"17d953687c5e82a60083901ecc8b5f4ef346673a5e619e6b88b7706d0996f146"
+    repoEtag: W/"b0756ce6fc2f06578a556f51c0dbba12b5abb2e909338d0f5fac6b08de6fada5"
+    releasesEtag: W/"17095cb384b6d292a50e1bf42c4f4016b1835a4ed453fa92184d5b679aed493c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

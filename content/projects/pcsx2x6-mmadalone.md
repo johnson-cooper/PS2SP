@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-01T07:04:09Z'
   url: 'https://github.com/mmadalone/pcsx2x6/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-11-26T15:18:50.476Z'
+  lastSynchronized: '2026-12-30T15:13:03.533Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"756e4baaebab71e9ac7363ebcfbc40461e98943adc3fdc7a7c662bf23abe8955"
-    releasesEtag: W/"fff79d98c3f79857bcedee44500a2a0df46a2eb5a91fabcf5e1a092e41beaab2"
+    repoEtag: W/"eca387b4e76626f69374d31fd4a62518adc923dc28d6939053b9fcb431ec52d7"
+    releasesEtag: W/"e779402bc3051ddf1022b03f8138b8f9925a49704d4e394651bb564cd28397b1"
 discovery:
   method: 'fork-network:PS2Homebrew-arcade/pcsx2x6'
   confidence: 95

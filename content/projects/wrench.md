@@ -21,7 +21,7 @@ source:
 repository:
   archived: true
   defaultBranch: master
-  stars: 143
+  stars: 142
   forks: 18
   lastCommit: '2026-10-16T08:12:41Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/chaoticgd/wrench/releases/tag/v0.6'
 activity:
   lastChecked: '2026-09-29T09:05:43.442Z'
-  lastSynchronized: '2026-11-26T15:20:15.102Z'
+  lastSynchronized: '2026-12-30T15:14:27.412Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4e16badfce5e7d9e8167e3090b05dbccf0ebeb7c728913baf22bc12be2a9328"
-    releasesEtag: W/"974fb6b93296a85fe225f5caea1a26e253853acbef7b885b660a0bc12db7aac2"
+    repoEtag: W/"da38b222ee2f6aa793ee1b5247b1a7579768f99b1e788580d1748e622aa71bc5"
+    releasesEtag: W/"cfe881d43103744be3deaa5984f2768bd2015577f5c3f41067c6bd3d2b35a8fd"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

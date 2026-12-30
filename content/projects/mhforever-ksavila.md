@@ -31,9 +31,12 @@ latestRelease:
   publishedAt: '2026-11-23T00:35:00Z'
   url: 'https://github.com/ksavila/MHForever/releases/tag/v0.12.1-xbox-prompts.1'
 activity:
-  lastSynchronized: '2026-12-23T23:32:11.071Z'
+  lastSynchronized: '2026-12-30T15:12:13.389Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1eebf8f71e24a3d06af60d86dd9474ac1b29576105c1653d38850d9a1506bf8a"
+    releasesEtag: W/"f2deb40d5fdb8833a9a8405b9f27edd3335e0759c9e29de769cb1c7cd03309e2"
 discovery:
   method: 'fork-network:Mango77x/MHForever'
   confidence: 95
@@ -49,5 +52,4 @@ relationships:
   forkOf: Mango77x/MHForever
   source: Mango77x/MHForever
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

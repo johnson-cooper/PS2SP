@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-07-26T15:23:11Z'
   url: 'https://github.com/al3raQe/PS2-Launcher/releases/tag/PS2-Launcher'
 activity:
-  lastSynchronized: '2026-11-26T15:19:11.404Z'
+  lastSynchronized: '2026-12-30T15:13:24.559Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"96c5229276f4d664667cdea07a4f65898c4ebdff7766e7b7f587f8c9b7a4226b"
-    releasesEtag: W/"270bef064e29b2143eba9cc965e98e199ee1fca61426dbbd4be53382d8996ee1"
+    repoEtag: W/"c278239f0a721cd19dfeee015be79188bcc618aa00036400cba404a2e553d21e"
+    releasesEtag: W/"2e9596da1c8cb9acdbcd55885920ea012d46189e6f6469ea07532b5e250ffa1d"
 discovery:
   method: 'fork-network:Irfanlesnar/PS2-Launcher'
   confidence: 100

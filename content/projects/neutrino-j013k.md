@@ -21,25 +21,25 @@ homepage: null
 source:
   provider: github
   repository: J013k/neutrino
-  repositoryId: '1383680551'
+  repositoryId: '1515480706'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-09-23T15:12:20Z'
+  lastCommit: '2026-12-28T12:32:49Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-11T15:13:17.084Z'
+  lastSynchronized: '2026-12-30T15:12:18.674Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"943dd927a6ea17ba03fb3a9171c081735ee28aa7b468c56ced14db141152dd04"
-    releasesEtag: '"4429150f34678cedd74c64579b30809858d8cdb312b1ed77eb714a79c20f6fb1"'
+    repoEtag: W/"9dc7fd2a837f2661826be854c786d322e0d158f5045b5d65cd3144fe9c2dcd72"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'fork-network:ps2max32/neutrino'
   confidence: 95

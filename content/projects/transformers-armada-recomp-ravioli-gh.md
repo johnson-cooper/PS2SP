@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/ravioli-gh/transformers-armada-recomp/releases/tag/setup-v0.6.8
 activity:
-  lastSynchronized: '2026-11-26T15:20:09.886Z'
+  lastSynchronized: '2026-12-30T15:14:21.060Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8545c4acfe2801643f2b64e5c8b87f7a182bffa58e87aa4fa5ed96b037ead396"
-    releasesEtag: W/"99d0be1422ccb015faa5942b8c47f9bf711a566e75549e170cf522a987183f9f"
+    repoEtag: W/"02fdb467c306d876918734a72cf8e4531a5ce354d5f17c15d8e6f804a4925e8d"
+    releasesEtag: W/"9ce6064dd0315b4649f4673f4fa5ccb628a1c44eb7def61024bb361986de6d26"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

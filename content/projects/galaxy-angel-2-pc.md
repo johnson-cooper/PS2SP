@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
-  forks: 0
-  lastCommit: '2026-11-26T08:35:25Z'
+  stars: 5
+  forks: 1
+  lastCommit: '2026-12-23T12:33:21Z'
 latestRelease:
-  tag: v0.12.1
-  name: Galaxy Angel II PC 0.12.1
-  publishedAt: '2026-11-26T08:35:25Z'
-  url: 'https://github.com/ObeseCatLord/Galaxy-Angel-II-PC/releases/tag/v0.12.1'
+  tag: v0.14.3
+  name: Galaxy Angel II PC v0.14.3
+  publishedAt: '2026-12-23T14:47:54Z'
+  url: 'https://github.com/ObeseCatLord/Galaxy-Angel-II-PC/releases/tag/v0.14.3'
 activity:
-  lastSynchronized: '2026-11-26T15:17:27.662Z'
+  lastSynchronized: '2026-12-30T15:11:43.714Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3c3c558022ddf364a0646a5c14b26e543ef43129a2a9753fc3c1dd8247d44b40"
-    releasesEtag: W/"0eb3efd0bb7421dc1c4fd746535c714e2544837675d03c7592079176900b89f4"
+    repoEtag: W/"90b82625362b7ad942be47f6686d689a3d9097c7699be9128c9d720bc31582a3"
+    releasesEtag: W/"dbccc2f8468c334f2b1aaf24ad2e990d3129e56ee7d62fb6874c9bd9fd0dfd91"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

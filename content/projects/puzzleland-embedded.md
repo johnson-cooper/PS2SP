@@ -12,8 +12,8 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
-homepage: null
+license: MIT
+homepage: 'https://joyrider3774.github.io/puzzleland_embedded/'
 source:
   provider: github
   repository: joyrider3774/puzzleland_embedded
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/joyrider3774/puzzleland_embedded'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-22T10:39:09Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.1
+  name: Puzzleland Embedded v1.1
+  publishedAt: '2026-12-11T17:40:46Z'
+  url: 'https://github.com/joyrider3774/puzzleland_embedded/releases/tag/v1.1'
 activity:
   lastChecked: '2026-12-11T03:52:41.020Z'
+  lastSynchronized: '2026-12-30T15:14:02.024Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2b7b649898f6133a1fd800125f68e90a5d84935ac70bd675f79c4d0dd22c5a7a"
+    releasesEtag: W/"8f2b445401dc7cb9ae687bb1c0053121c28360569d829f3f9859877c94486829"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

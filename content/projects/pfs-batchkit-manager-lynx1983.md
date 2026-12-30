@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-04-24T13:05:14Z'
   url: 'https://github.com/lynx1983/PFS-BatchKit-Manager/releases/tag/v1.2.1-alpha'
 activity:
-  lastSynchronized: '2026-11-26T15:18:51.221Z'
+  lastSynchronized: '2026-12-30T15:13:04.127Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b820000abf368f6739e28b087174ea66b2bc384bb8d4d5abd8c42d29dbf5a5dc"
-    releasesEtag: W/"b810aec9b22a4621a1e4e31d921798fb98bb78bff846d826ac2b8c2112540a55"
+    repoEtag: W/"2efc9af72db5cc305528fb93c718bef1a2490c0e7dda8b5be59e2d7112fee64e"
+    releasesEtag: W/"a8e46f2c4fd8e39e0d32b7138c454e9963aaf6a2ad1d7fc250cee06fe56017b9"
 discovery:
   method: 'fork-network:GDX-X/PFS-BatchKit-Manager'
   confidence: 95

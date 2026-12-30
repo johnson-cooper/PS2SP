@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/Mc-muffin/ghidra-emotionengine-reloaded/releases/tag/unstable
 activity:
-  lastSynchronized: '2026-11-26T15:17:28.324Z'
+  lastSynchronized: '2026-12-30T15:11:44.337Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51c3caab15af59f91554d48786c310356c6c5d4afbd3356e9af13a4e527f4c5e"
-    releasesEtag: W/"447d1ec5b62b407f7cff768dafc76a183c1075e65340af7ec5e80f8f61624277"
+    repoEtag: W/"471dd2f522f114e39a3f0199b857cebbe680db61eacc53c1c2a115efa8fc80e0"
+    releasesEtag: W/"93eef9ba20741aeb103dc11faad362b1ab3a30830480b8e37deccea0fa0d77aa"
 discovery:
   method: 'fork-network:chaoticgd/ghidra-emotionengine-reloaded'
   confidence: 100

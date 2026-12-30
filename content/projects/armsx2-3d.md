@@ -21,19 +21,19 @@ repository:
   defaultBranch: quest-vr-stereo
   stars: 4
   forks: 0
-  lastCommit: '2026-11-01T11:37:53Z'
+  lastCommit: '2026-12-13T11:32:32Z'
 latestRelease:
   tag: v0.3-beta
   name: Beta 0.3
   publishedAt: '2026-09-23T11:45:33Z'
   url: 'https://github.com/SgtBilko76/ARMSX2-3D/releases/tag/v0.3-beta'
 activity:
-  lastSynchronized: '2026-11-26T15:16:41.897Z'
+  lastSynchronized: '2026-12-30T15:11:00.351Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"de940625cbce2b355579e4a6dbc4b7ec4c84aaf72822118cb8ca6a048990aa45"
-    releasesEtag: W/"660efb4021964d930738a390e689f0af23917e4645823a5bac7728ea5cd855b3"
+    repoEtag: W/"573e5e63136ca1c1fbb31e99c89b578035d915c0301ae744292cf2e108c2cfa5"
+    releasesEtag: W/"3e81224989601ddd2e1417e79e1d43f1fa8483c420405e2f52d2f9167c213475"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

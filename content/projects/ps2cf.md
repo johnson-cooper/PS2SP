@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-14T20:59:09Z'
   url: 'https://github.com/mihhru/PS2CF/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-11-26T15:19:25.313Z'
+  lastSynchronized: '2026-12-30T15:13:35.737Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f78f96b645a283deff14a566f6d3171342a27b3c6cb0c4f413736dc855025d4c"
-    releasesEtag: W/"a6379c87bc010f17af572d6e65f65a80cfdfef3df305ea06850aa009c190328a"
+    repoEtag: W/"429bd1513f283e988fe95346c1b5687395b433a6d1227503f627d5b0b42f2551"
+    releasesEtag: W/"076b5f31c710c8c2153655bbb383a68ad6cfb2a5e9810b35913401ba46db4f99"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

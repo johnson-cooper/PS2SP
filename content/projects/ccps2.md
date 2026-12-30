@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-14T18:49:43Z'
   url: 'https://github.com/nabrahma/CCPS2/releases/tag/v0.21.0'
 activity:
-  lastSynchronized: '2026-11-26T15:17:04.782Z'
+  lastSynchronized: '2026-12-30T15:11:22.043Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a3ce6d6dbefe67a51f7eb18d2c85610ceaa276e7599b3dac73597e1afbcd6974"
-    releasesEtag: W/"f39ffab606fcce5a7a1a90c04ba8677e64edbacb7ff3cd1b83f4927933d1b0e8"
+    repoEtag: W/"4af5502bbe9e1a39c59d6c3715a687ee5efbb7b28b5ab0710526e920df5b499f"
+    releasesEtag: W/"6b49f40f1479cdfe2d2fb2baf2056eadace0b5705dbe436f0fb9e294ed475772"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

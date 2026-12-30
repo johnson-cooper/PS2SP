@@ -19,18 +19,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 5
   forks: 1
-  lastCommit: '2026-12-21T04:12:18Z'
+  lastCommit: '2026-12-24T19:23:29Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: Release
+  name: '1.0'
+  publishedAt: '2026-12-21T12:30:50Z'
+  url: >-
+    https://github.com/Alberttrujishoo/DDR-Extreme-Omnimix-PS2/releases/tag/Release
 activity:
-  lastSynchronized: '2026-12-21T09:41:52.218Z'
+  lastSynchronized: '2026-12-30T15:11:25.871Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2937cb4e047e5c071d35bb3e386d7738038b2d585036747a9e0ec6d77bd5d8a4"
+    releasesEtag: W/"0bc0f7ef3e95358dd0a627630de64f6f2396de195d9744e5ebbadbb83501428c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95
@@ -42,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

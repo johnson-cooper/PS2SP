@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T15:17:31.319Z'
+  lastSynchronized: '2026-12-30T15:11:48.165Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"19548c18f684e4be9eb315fe6d738aa19ef865b2fb7dd60e9c831d0d4f4e52eb"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"9b33ca8197e09a47ae11949a0e884853ee3e84c0aceb5c907136525e4a222c00"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'fork-network:cxldsakeb/GoW2-nativo-PS2'
   confidence: 100

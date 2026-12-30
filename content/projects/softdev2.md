@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2021-09-06T20:32:56Z'
   url: 'https://github.com/parrado/SoftDev2/releases/tag/v1.0.5'
 activity:
-  lastSynchronized: '2026-11-26T15:20:08.512Z'
+  lastSynchronized: '2026-12-30T15:14:17.605Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b9d1ecb7c956bd90023c5e9bd0be2afcbc92f087946726f15d76da192a71b8c8"
-    releasesEtag: W/"376af80e6bed2cff0ce84115be5d0c2cc0422a34e9a0630bc70e91874070678c"
+    repoEtag: W/"fbdae5b8ed43548338b7f9c9c5da4e6dffe7c5c06b81859faaf5404265c02ce4"
+    releasesEtag: W/"1dfa8aa66b2dee95f5c0e9f73adc844ff4ce1a86c8b01fe78fe6904a0ed74cd4"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

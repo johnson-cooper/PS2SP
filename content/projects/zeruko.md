@@ -14,23 +14,26 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: felipebasurto/zeruko
+  repository: felipebasurto/caliza
   repositoryId: '1473140945'
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 36
   forks: 0
-  lastCommit: '2026-11-26T22:30:27Z'
+  lastCommit: '2026-12-18T16:38:04Z'
 latestRelease:
-  tag: v0.1.0
-  name: Zeruko v0.1.0
-  publishedAt: '2026-11-26T13:55:12Z'
-  url: 'https://github.com/felipebasurto/zeruko/releases/tag/v0.1.0'
+  tag: v0.7.0
+  name: 'Caliza v0.7.0 · PS4 performance, nine PAL profiles and library checks'
+  publishedAt: '2026-12-18T16:38:16Z'
+  url: 'https://github.com/felipebasurto/caliza/releases/tag/v0.7.0'
 activity:
-  lastSynchronized: '2026-11-26T22:35:59.439Z'
+  lastSynchronized: '2026-12-30T15:14:30.740Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"cf0061f4ee065bcc2e7e7e473a909cfdb5573c73d5e8340652e7589d0d0f4e89"
+    releasesEtag: W/"13c0e0828423d2b407e08492fc81de6950c2a468e3abd5182f7a65f3e33ffa30"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

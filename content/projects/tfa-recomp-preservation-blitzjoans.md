@@ -33,9 +33,12 @@ latestRelease:
   publishedAt: '2026-12-30T01:46:02Z'
   url: 'https://github.com/Blitzjoans/tfa-recomp-preservation/releases/tag/v0.23'
 activity:
-  lastSynchronized: '2026-12-30T02:15:39.362Z'
+  lastSynchronized: '2026-12-30T15:14:18.795Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f971af49652f3e05f89ddb7e0cfae116520f53fa8162dedf67e3a8f155b838df"
+    releasesEtag: W/"226aa34a06bbe89d865bb0a374abcac7f874bc00aa6e05e2e3d6d837f9207cc6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -55,5 +58,4 @@ relationships:
   forkOf: kayliox/transformers-armada-recomp
   source: kayliox/transformers-armada-recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

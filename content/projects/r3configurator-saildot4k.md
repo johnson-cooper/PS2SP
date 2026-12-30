@@ -18,22 +18,22 @@ source:
   repositoryId: '1177478063'
 repository:
   archived: false
-  defaultBranch: v1.3.X
-  stars: 14
-  forks: 3
-  lastCommit: '2026-08-18T18:34:33Z'
+  defaultBranch: v1.4.x
+  stars: 15
+  forks: 2
+  lastCommit: '2026-12-30T04:43:31Z'
 latestRelease:
-  tag: v1.3.2
-  name: v1.3.2
-  publishedAt: '2026-08-18T18:37:19Z'
-  url: 'https://github.com/saildot4k/R3CONFIGURATOR/releases/tag/v1.3.2'
+  tag: v1.4.0
+  name: v1.4.0 Hotfix
+  publishedAt: '2026-12-29T06:22:09Z'
+  url: 'https://github.com/saildot4k/R3CONFIGURATOR/releases/tag/v1.4.0'
 activity:
-  lastSynchronized: '2026-11-26T15:19:54.368Z'
+  lastSynchronized: '2026-12-30T15:14:03.177Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"316d5190dac28a4397ea12035246d1fc8f560a86e762006bea0657863814c2de"
-    releasesEtag: W/"b1c14956e88581e7d5063eaca4e3189a50c0c7ee3f2528668b4d7372fcbfddf6"
+    repoEtag: W/"2a12fd5caced3226409f2948a72d98965149ed8f792bf49838145f41d99e8c17"
+    releasesEtag: W/"014d48660bd6e15ba6b2e7c41f17d536bc73267c85576e28ff60b3ab7741c297"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

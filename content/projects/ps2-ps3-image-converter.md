@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-19T20:28:20Z'
   url: 'https://github.com/Laudadio93/ps2-ps3-image-converter/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-11-26T15:19:18.393Z'
+  lastSynchronized: '2026-12-30T15:13:29.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c906eb98aaa3df63c1e04600300fef367acd3496fdbd6a502fca6855b427f80b"
-    releasesEtag: W/"d7ef564705a6a8de043fee5179ecdd9683bb2fadd9b918d68c31c100685ddc3a"
+    repoEtag: W/"691f921d2ecbfc8120bc5c422795492cd9ed076c774918cb1d748b90d0a9ab53"
+    releasesEtag: W/"8a793bd452c6ee65fed7c61daddf3da47d554710f189ec243a3bdce162d1bc5a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

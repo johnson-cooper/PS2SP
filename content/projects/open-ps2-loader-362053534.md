@@ -25,21 +25,21 @@ source:
 repository:
   archived: false
   defaultBranch: 362053534-patch-1
-  stars: 17
+  stars: 18
   forks: 4
-  lastCommit: '2026-11-24T10:30:27Z'
+  lastCommit: '2026-12-13T10:26:26Z'
 latestRelease:
   tag: v0.9.3
   name: v0.9.3
   publishedAt: '2025-06-30T17:12:30Z'
   url: 'https://github.com/362053534/Open-PS2-Loader/releases/tag/v0.9.3'
 activity:
-  lastSynchronized: '2026-11-26T15:18:07.067Z'
+  lastSynchronized: '2026-12-30T15:12:26.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"538ee38297d9e1a708e3d21079124c7dfadda2d2cbfff3f4afa37719570c9738"
-    releasesEtag: W/"a2547aa62e1a690baf852058bcfe42663359cfa895fc5bce043587a544951941"
+    repoEtag: W/"7741227441dab1d72ba6703a56124dc73332faece00c8972500e03de5badbd0f"
+    releasesEtag: W/"e323d0da8bf841595a6aa6d9b4020ce4db0b1f34c3755ac1284f593dd6b29d47"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

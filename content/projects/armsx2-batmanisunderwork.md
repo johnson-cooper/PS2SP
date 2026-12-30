@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-02T06:24:53Z'
   url: 'https://github.com/batmanisunderwork/ARMSX2/releases/tag/netplay-test-39'
 activity:
-  lastSynchronized: '2026-11-26T15:16:44.485Z'
+  lastSynchronized: '2026-12-30T15:11:02.273Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"419ddf3995d321894c97bf90949a09408097a5cdc1410b12100429f6d1184f08"
-    releasesEtag: W/"fbc1b51bfec6ca97e752c1c24d6cc8103ae703cd6f6c2e624bc38fcaacc09c99"
+    repoEtag: W/"cdbedfd82f49b43f88fac74a8b6cb03a104358ec997327b2d591fc9231ccf312"
+    releasesEtag: W/"b5bc28a85212416258fabaf64d9916a4276999bd2f7c05bc66fe23f34ef4c0ba"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

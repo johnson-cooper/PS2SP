@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: remix-backend
-  stars: 2
+  stars: 4
   forks: 0
   lastCommit: '2026-09-28T16:18:56Z'
 latestRelease:
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-09-28T16:19:15Z'
   url: 'https://github.com/BRAGme/pcsx2-rtx-remix/releases/tag/remix-preview-5'
 activity:
-  lastSynchronized: '2026-11-26T15:18:41.908Z'
+  lastSynchronized: '2026-12-30T15:12:56.074Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98ca68ae9923a538ddd0010859f48e8c8235821da95fcf96ecefb82089a2fc82"
-    releasesEtag: W/"20a0b601102cc6716e6553d35621643c488768d56b52bf1cbd1687af9c91147d"
+    repoEtag: W/"77d74a62c9c3e8682f39ee1e38991a795aeff54ccdb8e9fa3a5d8dbab11723b6"
+    releasesEtag: W/"ebb1f50420ecc0b3acb5a92f93dea1164fa66bc351a36044ffb16cb252f3745f"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: rippcsx2
-  stars: 2
-  forks: 0
-  lastCommit: '2026-11-10T07:27:44Z'
+  stars: 3
+  forks: 1
+  lastCommit: '2026-12-11T17:38:48Z'
 latestRelease:
   tag: rolling
   name: RIPPCSX2
   publishedAt: '2026-10-29T07:37:33Z'
   url: 'https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling'
 activity:
-  lastSynchronized: '2026-11-26T15:20:02.179Z'
+  lastSynchronized: '2026-12-30T15:14:10.258Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a46e8f9ba35387f3efe813bde8bdc2096b9cc5027012a1d54cbcd9d6ec451abe"
-    releasesEtag: W/"d37f7eef9c741d4f30233fdf03d2fcb11338f8f1d3d3faa94c4a8851dfbd2bee"
+    repoEtag: W/"e1612a2796d6361cc0b08876dd91d54d3b165981660a9942c22afd5f0b71ebe1"
+    releasesEtag: W/"7ef4bc66fc6f352d19da5bc91d5a5d7270ffc4b630278c64c0e1c1d248602536"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

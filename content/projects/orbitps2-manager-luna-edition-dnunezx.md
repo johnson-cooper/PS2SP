@@ -23,19 +23,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 1
-  lastCommit: '2026-10-13T22:05:41Z'
+  lastCommit: '2026-12-11T00:22:47Z'
 latestRelease:
-  tag: v0.1.1
-  name: OrbitPS2 Manager - LUNA Edition v0.1.1
-  publishedAt: '2026-10-13T22:05:42Z'
-  url: 'https://github.com/dnunezx/OrbitPS2-Manager-LUNA-edition/releases/tag/v0.1.1'
+  tag: v2.0.0-beta.3
+  name: OrbitPS2 Manager – LUNA Edition v2.0.0 Beta 3
+  publishedAt: '2026-12-06T03:36:08Z'
+  url: >-
+    https://github.com/dnunezx/OrbitPS2-Manager-LUNA-edition/releases/tag/v2.0.0-beta.3
 activity:
-  lastSynchronized: '2026-11-26T15:18:26.297Z'
+  lastSynchronized: '2026-12-30T15:12:42.357Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5526ca889f194ffe9d6f65fba72af9c60589e4e6e3fac5869d55b17b9a73feea"
-    releasesEtag: W/"d711ea4b67ad6dab7e5db55e96ef6291fda18ee5d40f73642c9e94bea218a220"
+    repoEtag: W/"f85e557314ee72cdb784eec40f8bd8ff42fde06fe6a818eb7a789e5431c2660b"
+    releasesEtag: W/"8d9b28981edd302e8e0e752d8ba296ee7d1ada1cf8397d2893a83cb4537be878"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

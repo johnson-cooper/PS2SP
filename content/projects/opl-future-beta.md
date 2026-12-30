@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/brunlx/OPL-Future---BETA/releases/tag/v2.0.0'
 activity:
   lastChecked: '2026-09-29T00:27:07.113Z'
-  lastSynchronized: '2026-11-26T15:18:21.142Z'
+  lastSynchronized: '2026-12-30T15:12:38.156Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8f2b92894bc56698de9a0fae5931d3d64e8f53f0a69f33278a0e7824bf114a2f"
-    releasesEtag: W/"38df2705c171e2bcb4efa6e8e41d8695716af60c4b0cce6fa4a98b4005be7070"
+    repoEtag: W/"a35afdd5decaec38191e399a43dba69d330e8beda204b052cbb0e13294dbac7f"
+    releasesEtag: W/"13ad8a1c21ea25d9de9480c26ed2f9df91d3676298b409ce2c8e747804f7c2aa"
 discovery:
   method: github-search
   confidence: 100

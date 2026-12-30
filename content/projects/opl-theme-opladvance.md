@@ -27,12 +27,12 @@ latestRelease:
   url: 'https://github.com/PixeliGer/OPL-Theme-OPLAdvance/releases/tag/v1.3'
 activity:
   lastChecked: '2026-09-29T00:27:30.317Z'
-  lastSynchronized: '2026-11-26T15:18:23.001Z'
+  lastSynchronized: '2026-12-30T15:12:39.743Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d5e33336efab83a09e162fcee909b6ad05ceb96b7ccd2db01cd87851eff12989"
-    releasesEtag: W/"76f7cf205ce8ab557a669d7012917505e573790bf34c5e233cbb91441e6e5bba"
+    repoEtag: W/"95a582015f785d7f6bad68b45a82ded64e9af878267a82425ff96e7168a7c1d0"
+    releasesEtag: W/"f260088f7bf55d2dc484d032728b7cbdf711bbbd0e565d85b1b11e51f47c3f6d"
 discovery:
   method: github-search
   confidence: 100

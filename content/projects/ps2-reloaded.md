@@ -20,7 +20,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 7
   forks: 0
   lastCommit: '2026-12-26T23:08:20Z'
 latestRelease:
@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-26T23:08:21Z'
   url: 'https://github.com/eventanilha82/ps2-reloaded/releases/tag/v0.1.0-preview.1'
 activity:
-  lastSynchronized: '2026-12-27T00:05:40.260Z'
+  lastSynchronized: '2026-12-30T15:13:30.496Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4ab431f8b58d7f3b46acd68a12a028f4c8736816eb6f51b223d4af66350265e3"
+    releasesEtag: W/"f30c7e03b14d73e90331c548b824e41146846d873de0d3e68f1aa6533f276a91"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

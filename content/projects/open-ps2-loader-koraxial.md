@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2024-06-05T09:22:13Z'
   url: 'https://github.com/koraxial/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T15:18:13.729Z'
+  lastSynchronized: '2026-12-30T15:12:31.871Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"859ca8418adb9e71a2a0cc9b4db7de8fedb2847b450b8e8d7632b7078b7ac8ad"
-    releasesEtag: W/"0f165eb77ab4b3a836099675054a6fc1c577cc628912db443e583e734b4f253c"
+    repoEtag: W/"fb9e71e630f5483092ea71cecc916bc466be1fc3f3877a350b4b79a5241fd991"
+    releasesEtag: W/"60340b4e8dc104aca2685632f7ab571170ca0607610c7ec86a42fa00907f4129"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

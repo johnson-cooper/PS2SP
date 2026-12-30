@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T15:18:20.448Z'
+  lastSynchronized: '2026-12-30T15:12:37.591Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"68f36d71032305a30a16ab3de4aa90e34934c624e4eb85be701606125b76e494"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"471e7ad53b752c7bd690b9c469e2b24b4b4c5ee92201ac7e5bfb75338d9659c9"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'fork-network:citronalco/OPL-Daily-Builds'
   confidence: 95

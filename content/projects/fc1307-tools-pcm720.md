@@ -20,7 +20,7 @@ repository:
   archived: false
   defaultBranch: sce-security
   stars: 13
-  forks: 2
+  forks: 1
   lastCommit: '2026-08-03T18:09:58Z'
 latestRelease:
   tag: V3.72A
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-07-29T00:51:12Z'
   url: 'https://github.com/pcm720/fc1307-tools/releases/tag/V3.72A'
 activity:
-  lastSynchronized: '2026-11-26T15:17:15.824Z'
+  lastSynchronized: '2026-12-30T15:11:33.661Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5fc3730fd67c48a0e42ed66b6d1f16aebf38600c04b849b6ed8a2b29883bb30f"
-    releasesEtag: W/"718363e098f782008c8103ead6d0abbc252708367d637992c00260a4ec0f5d5a"
+    repoEtag: W/"bf709f17765a91a3b3485e161651f4217fae7f00d484a326fa08de34a51fc651"
+    releasesEtag: W/"8cf4ffa760d5b923405128faabe6a9bbdee8b730d429f59efa67ee55a73024e3"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

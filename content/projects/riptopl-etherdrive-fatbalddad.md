@@ -31,19 +31,19 @@ repository:
   defaultBranch: rebuild/main
   stars: 0
   forks: 0
-  lastCommit: '2026-09-23T12:04:50Z'
+  lastCommit: '2026-12-25T04:21:49Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: rolling-korium
+  name: Korium
+  publishedAt: '2026-12-25T04:21:48Z'
+  url: 'https://github.com/FatBaldDad/RiptOPL-EtherDrive/releases/tag/rolling-korium'
 activity:
-  lastSynchronized: '2026-11-26T15:20:02.954Z'
+  lastSynchronized: '2026-12-30T15:14:11.578Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aecc318a2182bf3d918ef683f2d0c7003d7d516e442d4e25d9e986934d558940"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"9c28be5997ce93a116855f3478a055df12d5b1f71f046613c5d5a12dd2e3045d"
+    releasesEtag: W/"c94841d9e0f43b979ca2fb16f59e359c3311cfb019f3c57e9e266f3ca8eeac1a"
 discovery:
   method: 'fork-network:NathanNeurotic/Open-PS2-Loader'
   confidence: 100

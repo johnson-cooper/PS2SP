@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/snowyegret23/pcsx2/releases/tag/PCSX2_x64_B_056de99_C_7235a04
 activity:
-  lastSynchronized: '2026-11-26T15:18:42.569Z'
+  lastSynchronized: '2026-12-30T15:12:56.706Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"896bd866aa6f201ba65ef0b70979209dba8fbf4fc5206a6e929493e56ae7e462"
-    releasesEtag: W/"b5738c5081178ef38ab7771253b05ba6c14c1f776115462822e0d0e3513e15d2"
+    repoEtag: W/"2c1319930d4dd4835de93eed5a42cbf6c990b5837b6734e71ef010e5c899a2d1"
+    releasesEtag: W/"0c57dfa23abf8489ab248cd6bff43a3bc33ceee589f816c117aee177de210620"
 discovery:
   method: 'fork-network:PCSX2/pcsx2'
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2017-08-25T12:11:06Z'
   url: 'https://github.com/AKuHAK/ps2toolchain/releases/tag/test'
 activity:
-  lastSynchronized: '2026-11-26T15:19:43.519Z'
+  lastSynchronized: '2026-12-30T15:13:52.718Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b48764b2c6aa6a31bb625b12b5aa23c45d1cf88034627f6e6138da77b08e974d"
-    releasesEtag: W/"61d29a339e43d6288475dc1ceaf82c625f0d864fc4f30fa00c18f5440bd5e96e"
+    repoEtag: W/"6d4c98d11beb61cc9167d98df5e845c1030ee085a4cb11266e454fd4126cc0fb"
+    releasesEtag: W/"f4baeebaf8ba03de5550b57fe52d303dbcb1c9ab7a7f13cdaac39c0fc6ec97c7"
 discovery:
   method: 'fork-network:ps2dev/ps2toolchain'
   confidence: 100

@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
-  forks: 0
+  stars: 7
+  forks: 1
   lastCommit: '2026-12-28T12:29:23Z'
 latestRelease:
   tag: v1.0
@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-28T11:57:40Z'
   url: 'https://github.com/HUNK2/silent-hill-3-decomp/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-28T12:28:59.531Z'
+  lastSynchronized: '2026-12-30T15:14:13.169Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"115bcf3c1f844b47e9d32ace0e8159f19fc6aff5bfdf8795e5e277d1f902eaf2"
+    releasesEtag: W/"a62ba13d272ac19f72a9407b5f715a5a4e7d3e93bd7fb12b9d745b8a1697edde"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

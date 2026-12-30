@@ -28,12 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Jetup13/ARMSX2/releases/tag/come.nanodata.armsx2-nightly-1.0.7-20251127-0924
 activity:
-  lastSynchronized: '2026-11-26T15:16:47.403Z'
+  lastSynchronized: '2026-12-30T15:11:04.674Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f54c33b214645ffb23fc36abf97b363ec02efe1b70533036fd8a1bba63ad3690"
-    releasesEtag: W/"2f4c7ad9afbbe1b1df212f194ce78e5bc813c288b84274902d7386373ffb4aa3"
+    repoEtag: W/"e3336956138da70c8f289b7aa078f7429c64623398ba346072b12a9afde23adf"
+    releasesEtag: W/"69697928cac30b8a2922538c75b3d52e0e278b39b8d744f29812afa8141415f7"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,24 @@ source:
   url: 'https://github.com/MoonSkulleu/marvel-ultimate-alliance-android'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 3
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-20T00:39:12Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v2.0.3
+  name: v2.0.3 — feels like a native game
+  publishedAt: '2026-12-20T00:39:13Z'
+  url: >-
+    https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/tag/v2.0.3
 activity:
   lastChecked: '2026-12-17T16:57:04.248Z'
+  lastSynchronized: '2026-12-30T15:12:10.765Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"222f75c1d63adcb134f532e83512546ec4c14f1669c0532207a28892fe301a7c"
+    releasesEtag: W/"a7426b686faa8613617b92476c3fa039de9b61d7225f347fc0a6dd3389d6ad27"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

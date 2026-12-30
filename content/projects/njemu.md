@@ -21,22 +21,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 16
-  forks: 7
-  lastCommit: '2026-11-26T03:29:19Z'
+  stars: 20
+  forks: 10
+  lastCommit: '2026-12-30T03:30:38Z'
 latestRelease:
-  tag: v3.1.0
-  name: NJEMU 3.1.0
-  publishedAt: '2026-11-01T11:55:08Z'
-  url: 'https://github.com/fjtrujy/NJEMU/releases/tag/v3.1.0'
+  tag: v3.2.0
+  name: NJEMU 3.2.0
+  publishedAt: '2026-12-27T21:48:31Z'
+  url: 'https://github.com/fjtrujy/NJEMU/releases/tag/v3.2.0'
 activity:
   lastChecked: '2026-10-04T08:48:40.209Z'
-  lastSynchronized: '2026-11-26T15:18:04.960Z'
+  lastSynchronized: '2026-12-30T15:12:23.330Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27a45c2c6e656eb31554e9c0c62072dcb2cd910126eae4dad21e6521470810b0"
-    releasesEtag: W/"6f61390d9280f9daf7816f0da52b7d3cb8772e426bea63f607760aa61a1ed297"
+    repoEtag: W/"c66db208400db887b1acdd768e305e536dea1d22b69b8323e84b36ba7e110d2a"
+    releasesEtag: W/"65c96404306dc5a3ed7d263b026160b68b65ffa74fa1ec799b4e8c3ecf3411d5"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

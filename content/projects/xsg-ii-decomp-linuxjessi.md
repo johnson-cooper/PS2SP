@@ -16,7 +16,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: LinuxJessi/xsg-ii-decomp
+  repository: JessiGodsibb/xsg-ii-decomp
   repositoryId: '1453254341'
 repository:
   archived: false
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-11-26T15:20:16.918Z'
+  lastSynchronized: '2026-12-30T15:14:29.401Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a744d956a2ddf62296f594905b41c7e5aa45a853232bee58a1e8a5647da8d21d"
-    releasesEtag: '"4a379f54e63716ee058ad0149b63163d56132c52d2eaa3a556019eed41a8343b"'
+    repoEtag: W/"c7fb82cbe35a4834e5c6b51d52cb08fc997e5a97096750ab10d90481d36c4c7e"
+    releasesEtag: '"2bd6d2fba916d704e3628c4c7d378356d6040c8505922d707c211a3c7e608715"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

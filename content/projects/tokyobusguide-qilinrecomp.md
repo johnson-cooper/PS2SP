@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/Qilin1066/TokyoBusGuide--QilinRecomp'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-27T22:34:06Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.4.0
+  name: Tokyo Bus Guide QilinRecomp 0.4.0
+  publishedAt: '2026-12-27T03:47:39Z'
+  url: 'https://github.com/Qilin1066/TokyoBusGuide--QilinRecomp/releases/tag/v0.4.0'
 activity:
   lastChecked: '2026-12-22T01:52:56.822Z'
+  lastSynchronized: '2026-12-30T15:14:19.922Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"4357f3cc8ca729add02d190e9a21a5912b575b959282b07b40583c0cd078cd56"
+    releasesEtag: W/"e136fe34f95031590068e82ff2af165b321073812ef775b825405d6141f83fe3"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

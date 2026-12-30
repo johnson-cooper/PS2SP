@@ -20,19 +20,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-24T22:49:33Z'
+  lastCommit: '2026-12-18T04:44:44Z'
 latestRelease:
   tag: latest
   name: Latest Build
   publishedAt: '2026-06-29T04:29:34Z'
   url: 'https://github.com/JordanTheToaster/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-11-26T15:18:36.814Z'
+  lastSynchronized: '2026-12-30T15:12:51.712Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"85bfd01a92fd737a6516a6113cd85c5aa1271bc1eda78207166df57b52e76d6c"
-    releasesEtag: W/"3999f1e5a74b3dc7dc1bdddb47cfaa9eaab4944f99087db91fd4c0b687b6db6c"
+    repoEtag: W/"a8cf1f419628d7f79a7806064fcae65c3180af4fae4edde268798c9354a85462"
+    releasesEtag: W/"7fefc19f3139d91875312ae7d419fa128ff57b038b6217a9cb95e10c6dcf927a"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95
