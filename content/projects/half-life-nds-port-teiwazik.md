@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T18:04:17.464Z'
+  lastSynchronized: '2026-12-30T22:32:31.261Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"fa1a4360b837809673c496a39a030a3b623640ff29ad08e307e247978c083ecd"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'fork-network:CrowbarDS/Half-Life-NDS-Port'
   confidence: 95
@@ -46,5 +49,4 @@ relationships:
   forkOf: CrowbarDS/Half-Life-NDS-Port
   source: CrowbarDS/Half-Life-NDS-Port
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

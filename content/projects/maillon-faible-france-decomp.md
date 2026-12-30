@@ -13,26 +13,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: lemiur/maillon-faible-france-decomp
+  repository: Byrgenwerth-Labs/maillon-faible-france-decomp
   repositoryId: '1511623721'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-25T17:16:22Z'
+  lastCommit: '2026-12-30T22:23:48Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T22:57:00.679Z'
+  lastSynchronized: '2026-12-30T22:32:52.028Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8bc976f2908520b174f74b8f088e72e2e6a3b082c7372852c09fbd77a64d9bd6"
-    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
+    repoEtag: W/"72d4c4e5b89493ac68c9962f8e1859c60ae6f7e6d3b3c58932f4a527a4d2a263"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

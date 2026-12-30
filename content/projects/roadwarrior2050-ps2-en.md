@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-15T00:42:17Z'
+  lastCommit: '2026-12-30T00:49:47Z'
 latestRelease:
   tag: v1.1
   name: Road Warrior 2050 English v1.1
   publishedAt: '2026-12-15T00:42:18Z'
   url: 'https://github.com/shadwolf-labs/roadwarrior2050-ps2-en/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-25T22:59:25.242Z'
+  lastSynchronized: '2026-12-30T22:35:21.464Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8d1e64d826bf7b6affd960a8ce6f7323172504811e8737c4e917cc296adea5ef"
-    releasesEtag: W/"6bda0ea232c94de62af6097acc7626ceab9fbc4b45bf28c553834e836c5edf4e"
+    repoEtag: W/"4622d4b854166ef1cfc419f506004993d910bc9cbaa5fa7a70ed115b2d9a42a0"
+    releasesEtag: W/"8787b033fdda895665937f39744534681063451980e81ca5d4eaea0dcc713920"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

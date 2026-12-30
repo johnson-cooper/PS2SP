@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-08T22:09:16Z'
   url: 'https://github.com/johnson-cooper/ps2-daw/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-25T22:58:22.014Z'
+  lastSynchronized: '2026-12-30T22:34:16.713Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"74ac0ff67d01fc0540622ca157c0564d4f46a6efdc63339d2836d0a4cfa1d83d"
-    releasesEtag: W/"8cb9306434dc724140fd24afb1feb21b1ccc30434123869fa8be7774dcc9377a"
+    repoEtag: W/"f41d454f3f139456f9dd9c7119cdb4b48cdd8d3c58a05769754c51e0ad3f6117"
+    releasesEtag: W/"aecd295e765a48332816072b4fdad06c22bf42b037e4e366205a032ed9dc7edb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

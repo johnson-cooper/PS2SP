@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T22:57:30.246Z'
+  lastSynchronized: '2026-12-30T22:33:22.672Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a1d8651d8b8ff2241da4a49285b0c67a07cc58da33a67bd426a0244ca9d8721e"
-    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
+    repoEtag: W/"3866639b467a2552573a617028a53a4ccb03b5e11b48afba8c8fe9623eedecb6"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

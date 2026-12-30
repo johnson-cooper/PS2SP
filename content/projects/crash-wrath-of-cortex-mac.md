@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-17T23:31:25Z'
+  lastCommit: '2026-12-26T05:35:47Z'
 latestRelease:
   tag: v0.1.4
   name: Crash Bandicoot The Wrath of Cortex for Mac 0.1.4
   publishedAt: '2026-10-15T04:07:26Z'
   url: 'https://github.com/HAB3X/Crash-Wrath-of-Cortex-Mac/releases/tag/v0.1.4'
 activity:
-  lastSynchronized: '2026-12-25T22:56:12.860Z'
+  lastSynchronized: '2026-12-30T22:31:58.955Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b5a5efe0e806db633f998eba8a01cde07a7efeeb0a60ff0017fbff98c12c5f0e"
-    releasesEtag: W/"da06b11a164f0f3ac8abb65238d29fc9e122202f901fa5309cbc00d7257d35e8"
+    repoEtag: W/"8306b02f2a874a5a1f851352842261c06eb98221519f46cddea46333e23c231d"
+    releasesEtag: W/"fe79ac7c3194fb1c94ab878cf928d7f5fbae7fc770b9698b7f15283815cb0b4a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

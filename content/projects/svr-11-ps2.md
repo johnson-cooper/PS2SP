@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-21T21:51:09Z'
   url: 'https://github.com/bigevilmods/SVR-11-PS2/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-25T22:59:34.426Z'
+  lastSynchronized: '2026-12-30T22:35:31.005Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5dc4ee0b322ca422d08af8116a73362c77059481c08e0e3be3069489ad583b6c"
-    releasesEtag: W/"24880cfe017bb0fcc620d1b237eefe8a5a5b3b1c1c1ddd857b5b4980bb0a82db"
+    repoEtag: W/"5aa13355d294616a922533b1edb1e6219e35289441dca35ca250198db2718703"
+    releasesEtag: W/"c462ec29f8b1b988d2aba49a5e3b1b07e842efeb8a906874c4fb7a472ec544ae"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

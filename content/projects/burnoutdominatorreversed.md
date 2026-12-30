@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 38
+  stars: 45
   forks: 2
-  lastCommit: '2026-11-29T16:53:48Z'
+  lastCommit: '2026-12-28T21:32:19Z'
 latestRelease:
-  tag: v1.6.1
-  name: 1.6.1
-  publishedAt: '2026-11-19T18:02:24Z'
-  url: 'https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.6.1'
+  tag: v1.7.2
+  name: 1.7.2
+  publishedAt: '2026-12-28T21:32:20Z'
+  url: 'https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.7.2'
 activity:
-  lastSynchronized: '2026-12-25T22:56:00.209Z'
+  lastSynchronized: '2026-12-30T22:31:45.872Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"538a873041a06b07db48f3f5ab9c23ec402000c154820fbed5a11f85e9f41107"
-    releasesEtag: W/"b2af6643a8ef207d3529000ce650e7b1efbad757c926d4153d5c2cc0dfd977cc"
+    repoEtag: W/"8b01651b6aa4fb9460becd5c3f3664e6d27e2a98c8a0c49579091f509623e8a8"
+    releasesEtag: W/"64a943061f5b74c77f88f467c7c36312cddb51900a2adc7c8dcbda9c4fd91290"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

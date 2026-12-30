@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T22:58:22.646Z'
+  lastSynchronized: '2026-12-30T22:34:17.356Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7bf3c8611901975689ae11e3793eb1e877679558e8efe8d605becb51cf555e5a"
-    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
+    repoEtag: W/"252d05a4c578ef39ee179023032c3c32b291510c5bccaddd6d6a70c3499b8eca"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'fork-network:fjtrujy/ps2_drivers'
   confidence: 100

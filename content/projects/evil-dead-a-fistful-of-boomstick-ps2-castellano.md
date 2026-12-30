@@ -30,9 +30,12 @@ latestRelease:
   url: >-
     https://github.com/EmeZer0/evil-dead-a-fistful-of-boomstick-ps2-castellano/releases/tag/v1.1
 activity:
-  lastSynchronized: '2026-12-29T21:35:24.100Z'
+  lastSynchronized: '2026-12-30T22:32:13.131Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9f7f8551dac107c02a9cdeff6d863e0649167738a79e36d3c71cc416c04bb893"
+    releasesEtag: W/"87abcbfc1d94fe633dd59c08656edac7cc7416a48bff3382862da9097f6b9a7f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

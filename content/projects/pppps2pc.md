@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/Tatsh/pppps2pc/releases/tag/v0.1.3'
 activity:
   lastChecked: '2026-09-29T00:28:23.273Z'
-  lastSynchronized: '2026-12-25T22:58:13.083Z'
+  lastSynchronized: '2026-12-30T22:34:05.544Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"98d303b04854ac0112f3d8a801c65d7f77f6a6dfc31541f619d82c427f801087"
-    releasesEtag: W/"22673c85637ecd20ecd394c5b472ca4eafabc6eb328d1764341fe610a7859fe5"
+    repoEtag: W/"3464aa714773f95a6a0e71d6a29de4340dab66f47ad1f136b735bf4d5f098b47"
+    releasesEtag: W/"43739858a506fd2919704bf08ae248c32aebb9196b7435307e5f3e75548e1abd"
 discovery:
   method: github-search
   confidence: 100

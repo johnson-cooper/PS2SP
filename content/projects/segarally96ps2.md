@@ -23,19 +23,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-23T21:29:18Z'
+  lastCommit: '2026-12-29T11:54:07Z'
 latestRelease:
-  tag: v1.0
-  name: Sega Rally Championship (PS2) VR 1.0
-  publishedAt: '2026-12-20T15:41:02Z'
-  url: 'https://github.com/Migcar69/segarally96ps2/releases/tag/v1.0'
+  tag: v1.1
+  name: Sega Rally Championship (PS2) VR 1.1
+  publishedAt: '2026-12-29T11:55:11Z'
+  url: 'https://github.com/Migcar69/segarally96ps2/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-25T22:59:29.542Z'
+  lastSynchronized: '2026-12-30T22:35:26.161Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2488d652649f80182a5a4a7090392947fa7c6e89a45a42b3ea512803a1c02114"
-    releasesEtag: W/"ad0f8c6b2fada700ce7bf3c971d3ffd9c4d218042a92ae3e5efd6384043d06b9"
+    repoEtag: W/"f07636030a051e2fa7dce2aa165869277dabdc30530c9c74fa09181448f913fd"
+    releasesEtag: W/"1afe32598157abc0faaa3454a76093173a6e23ec80869420924db864c74b03cb"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

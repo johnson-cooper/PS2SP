@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-25T11:37:43Z'
   url: 'https://github.com/bucanero/apollo-ps2/releases/tag/v2.5.0'
 activity:
-  lastSynchronized: '2026-12-25T22:55:41.221Z'
+  lastSynchronized: '2026-12-30T22:31:26.104Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f4f15216fdf762d7043aeade17e4d642c5a1d976a1d0d7436effc512ffb36e1d"
-    releasesEtag: W/"ef551aba2b4e05a8edc6e5db87d493f6691b54a2a95343d18e9621a262ac5033"
+    repoEtag: W/"95e992c59936caf041acaa0427c95bb1e2dd7726a7035b4865242604f912a8ad"
+    releasesEtag: W/"c4c11e1a8fbccc6f1a31075101fafcb12ee7eb111a3367f9fc3a2f0a99abdb44"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

@@ -14,22 +14,25 @@ homepage: 'http://purei.org'
 source:
   provider: github
   repository: cmlchung/Play-
-  repositoryId: '1470289352'
+  repositoryId: '1513722666'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T03:36:51Z'
+  lastCommit: '2026-12-30T17:28:47Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-02T00:23:32.861Z'
+  lastSynchronized: '2026-12-30T22:33:52.193Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"de0253c5635fbdff3affff4f6af9200558fa7d31d90ee18054b360f822057439"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'fork-network:jpd002/Play-'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: jpd002/Play-
   source: jpd002/Play-
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

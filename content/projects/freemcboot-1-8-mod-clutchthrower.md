@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T22:56:33.479Z'
+  lastSynchronized: '2026-12-30T22:32:21.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2035046eb4ffade16e600ed4f684f9e74140e1628a320ded683cde5017adc24d"
-    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
+    repoEtag: W/"af37a5e398d7929a67984a31f24cdb691b0ee9dfcfa0a31cee9d937990fce048"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'fork-network:projectZEUS01010101/FreeMcBoot_1.8_MOD'
   confidence: 95

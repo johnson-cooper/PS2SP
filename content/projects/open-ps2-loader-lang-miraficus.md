@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2025-10-05T09:40:01Z'
   url: 'https://github.com/miraficus/Open-PS2-Loader-lang/releases/tag/Czech'
 activity:
-  lastSynchronized: '2026-12-25T22:57:20.052Z'
+  lastSynchronized: '2026-12-30T22:33:11.461Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"136786abe97f013f55c9230cc74cdde285caa259df44ed3d8548e2a500728a6b"
-    releasesEtag: W/"13fbff12562bed68b9eba57a4367f5ff6bd2762b7645007a98250395292350ed"
+    repoEtag: W/"a8e751e1edfeae6718046234e683285cdb14731685dd9a3b30032a60bd342cab"
+    releasesEtag: W/"0990b0315f4802010a9fbeeb2bd824bda1d359a8a41b1ae84162796074d9923c"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader-lang'
   confidence: 95

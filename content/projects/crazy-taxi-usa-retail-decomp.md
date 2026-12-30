@@ -15,23 +15,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: lemiur/crazy-taxi-usa-retail-decomp
+  repository: Byrgenwerth-Labs/crazy-taxi-usa-retail-decomp
   repositoryId: '1514462228'
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-28T01:20:42Z'
+  lastCommit: '2026-12-30T22:23:58Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T03:19:57.460Z'
+  lastSynchronized: '2026-12-30T22:31:59.969Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1efe6252e5bc9025dc9fcb09e738321211dc9bbad3693eece0f0bfd8fcfa0b4c"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

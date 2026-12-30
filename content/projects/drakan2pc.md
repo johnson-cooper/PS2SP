@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 35
-  forks: 3
-  lastCommit: '2026-12-25T12:29:20Z'
+  stars: 37
+  forks: 4
+  lastCommit: '2026-12-28T01:27:10Z'
 latestRelease:
-  tag: v0.1.111
-  name: Drakan PC v0.1.111
-  publishedAt: '2026-12-25T12:29:21Z'
-  url: 'https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.111'
+  tag: v0.1.119
+  name: Drakan PC v0.1.119
+  publishedAt: '2026-12-28T01:27:10Z'
+  url: 'https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.119'
 activity:
   lastChecked: '2026-10-28T13:32:49.340Z'
-  lastSynchronized: '2026-12-25T22:56:23.158Z'
+  lastSynchronized: '2026-12-30T22:32:10.041Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"de8d840efe773336802a24ae60766689eb8604fd738711185baf75b926898ca6"
-    releasesEtag: W/"60957d9fe961fe03fc31a04f8e6f53cdc59a640590f0864f660b0291e925c5d4"
+    repoEtag: W/"f131690c252e3baf10408a147210660e641eb1a9d4fb26065f4993c5766bc92c"
+    releasesEtag: W/"5ee4d53c73bd44ce0873351eed3b1c899001115b4151410f4535197da6d419b9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

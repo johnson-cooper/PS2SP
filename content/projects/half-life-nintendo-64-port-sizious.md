@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T22:56:43.027Z'
+  lastSynchronized: '2026-12-30T22:32:31.886Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e4dc62d9664b65b7e9e5dacebf6853891e87c7b46e80ff33db0e3da0bb25dad0"
-    releasesEtag: '"fe0a4442813a38bdf2664427981d6fca936a3f2bb9df82d881ba16e5d3aee62b"'
+    repoEtag: W/"f6d25afed38a5342200ee538002fc8a1bdea0b5394f35c2b472dc000b271b290"
+    releasesEtag: '"010300385ed93f6b33019bd957a13a449a852ccc04c0fc62f16d903d45e095c1"'
 discovery:
   method: 'fork-network:ToxyCola/Half-Life-Nintendo-64-Port'
   confidence: 95

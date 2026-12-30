@@ -20,21 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 2
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-14T10:43:19Z'
+  lastCommit: '2026-12-30T20:54:40Z'
 latestRelease:
-  tag: v0.1.4
-  name: Moto_GP4_Recomp 0.1.4
-  publishedAt: '2026-12-14T10:52:44Z'
-  url: 'https://github.com/TheBozos/Moto_GP4_Recomp/releases/tag/v0.1.4'
+  tag: v0.1.8
+  name: Moto_GP4_Recomp 0.1.8
+  publishedAt: '2026-12-30T20:58:19Z'
+  url: 'https://github.com/TheBozos/Moto_GP4_Recomp/releases/tag/v0.1.8'
 activity:
-  lastSynchronized: '2026-12-25T22:57:05.753Z'
+  lastSynchronized: '2026-12-30T22:32:57.153Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"02cf3564298fe852bddb911975bb74cbcf00fab39a8c5594d27b58baa8dadbfe"
-    releasesEtag: W/"b063efdc83563411d8e12692157b54261003be3fcc1ff050e312c398b58f50b2"
+    repoEtag: W/"613d918a707dfb63052714b68f13f9392e4f8617bdcb2640105db0f93b7f7672"
+    releasesEtag: W/"299707684e866fc08f5aeb04ae090195d9d9313f3bef09e2fbd1d2b8516aff8d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

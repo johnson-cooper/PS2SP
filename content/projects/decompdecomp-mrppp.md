@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-11-18T10:03:43Z'
   url: 'https://github.com/mrppp/decompdecomp/releases/tag/v1.0.9-rr.2-mrppp.1'
 activity:
-  lastSynchronized: '2026-12-25T22:56:19.200Z'
+  lastSynchronized: '2026-12-30T22:32:06.239Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ac577831f983a04f702130c0f02e03251e7ca36fd3e30b141e7304be457b9c0f"
-    releasesEtag: W/"1f468f1b4a6435d847fea9141ba0a5c6a20bed2af0e28d4d61b295d36deed91e"
+    repoEtag: W/"2a590772b29f01000295467754ce0dcfe365de1f1efc86cd0d6ba1ced2bc825c"
+    releasesEtag: W/"410aa9f0041101755c9bac0b140f7bf0d6ced8ccd4b513de2d04d3ab25e1e685"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

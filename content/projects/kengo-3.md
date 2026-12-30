@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-09T10:29:40Z'
   url: 'https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.1'
 activity:
-  lastSynchronized: '2026-12-25T22:56:53.410Z'
+  lastSynchronized: '2026-12-30T22:32:43.927Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"445f1ff11d0c9d59bc757c483558031e9bfd1dd29b3ba18506fa3e6527240cff"
-    releasesEtag: W/"6b0cad33b89e939b6ed006f520470860c9d4adb0532926e551ae73110a5f744b"
+    repoEtag: W/"ad78bd4b300a0d510b91542e1cdb657bad2b2d62d2be4f5760465255ba96dbc0"
+    releasesEtag: W/"27306973122d0f799edc452c02a10bb46c45f3904cd00f81d7606181445d85c5"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

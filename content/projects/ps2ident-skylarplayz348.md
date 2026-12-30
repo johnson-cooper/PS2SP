@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-07-10T16:14:23Z'
   url: 'https://github.com/fuzzyghosty/PS2Ident/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T22:58:44.262Z'
+  lastSynchronized: '2026-12-30T22:34:39.352Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"280b5b988f91de1d0ea906b1f90821ab50c4871eb53d0d6b275a61a01bd9b9e7"
-    releasesEtag: W/"99cfe4cfe5bf887daa9fadf4cdfd0d3668f1fa15799999d49c3fd17f9aff3345"
+    repoEtag: W/"70c699eea134117b394dcdde7f4f1fe09ed34e6ac6d969a51fda756f46a42111"
+    releasesEtag: W/"e03b854f20efbd02ab3f3c62f5d9e1d5b62625fea2dffe435583f55e3b92deb3"
 discovery:
   method: 'fork-network:ps2homebrew/PS2Ident'
   confidence: 100
