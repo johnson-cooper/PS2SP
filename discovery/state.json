@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-30T09:54:45.343Z"
+        "lastScannedAt": "2026-12-30T18:04:17.464Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-30T09:54:45.343Z",
-    "finishedAt": "2026-12-30T09:56:52.051Z",
+    "startedAt": "2026-12-30T18:04:17.464Z",
+    "finishedAt": "2026-12-30T18:06:25.781Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 4,
-    "queued": 5,
-    "ignored": 129,
+    "published": 22,
+    "queued": 3,
+    "ignored": 117,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9588,7 +9588,25 @@
       "sonicblue555/shadow-hearts-background-extractor",
       "danielnuld/soccer-freaks",
       "blitzjoans/tfa-recomp-preservation",
-      "pipeknight/toca-race-driver-2"
+      "pipeknight/toca-race-driver-2",
+      "goodshepherd23/apeescape2-recomp",
+      "mavinaanisa-dot/armsx2",
+      "bauntiiii/bofv-matching-decomp-ai",
+      "byrgenwerth-labs/dakar-2-europe-decomp",
+      "byrgenwerth-labs/go-go-golf-japan-decomp",
+      "crowbards/half-life-nds-port",
+      "yarlleyzin/mamodo-battles-recompiled",
+      "sloppenberg/mineycrafta",
+      "freemchr/retrolink",
+      "byrgenwerth-labs/world-manager-2002-europe-decomp",
+      "cammcgug/xbsx2-controller-mic-test",
+      "jessigodsibb/xsg-ii-decomp",
+      "felipebasurto/caliza",
+      "orstkhoy/half-life-nds-port",
+      "cualquiercosa327/half-life-nds-port",
+      "radicalten/half-life-nds-port-crowbards",
+      "teiwazik/half-life-nds-port",
+      "newgbaxl/half-life-nds-port"
     ]
   }
 }
