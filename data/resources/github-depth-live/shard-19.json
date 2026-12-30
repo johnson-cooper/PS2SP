@@ -23345,6 +23345,66 @@
         ]
       },
       {
+        "name": "astrelsky/ps2sdk@adpenc — ee/erl/samples",
+        "url": "https://github.com/astrelsky/ps2sdk/tree/adpenc/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk",
+          "adpenc",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk@adpenc — ee/font/samples",
+        "url": "https://github.com/astrelsky/ps2sdk/tree/adpenc/ee/font/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk",
+          "adpenc",
+          "ee/font/samples"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk@master — ee/graph/samples",
+        "url": "https://github.com/astrelsky/ps2sdk/tree/master/ee/graph/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk",
+          "master",
+          "ee/graph/samples"
+        ]
+      },
+      {
+        "name": "astrelsky/ps2sdk@master — ee/rpc/remote/samples",
+        "url": "https://github.com/astrelsky/ps2sdk/tree/master/ee/rpc/remote/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "astrelsky/ps2sdk",
+          "master",
+          "ee/rpc/remote/samples"
+        ]
+      },
+      {
         "name": "at-ima/pcsx2@master — tests/ctest/common",
         "url": "https://github.com/at-ima/pcsx2/tree/master/tests/ctest/common",
         "keywords": [
@@ -24212,6 +24272,36 @@
           "axda3004-a11y/Open-PS2-Loader",
           "v1.1.z",
           "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "axolotljose/ps2sdk@master — iop/hdd/apa-xosd",
+        "url": "https://github.com/axolotljose/ps2sdk/tree/master/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "axolotljose/ps2sdk",
+          "master",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "axolotljose/ps2sdk@master — iop/hdd/fssk",
+        "url": "https://github.com/axolotljose/ps2sdk/tree/master/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "axolotljose/ps2sdk",
+          "master",
+          "iop/hdd/fssk"
         ]
       },
       {
@@ -25535,6 +25625,36 @@
         ]
       },
       {
+        "name": "belek666/ps2sdk@master — ee/rpc/pad/samples",
+        "url": "https://github.com/belek666/ps2sdk/tree/master/ee/rpc/pad/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "belek666/ps2sdk",
+          "master",
+          "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "belek666/ps2sdk@master — iop/dev9/poweroff",
+        "url": "https://github.com/belek666/ps2sdk/tree/master/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "belek666/ps2sdk",
+          "master",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
         "name": "benlee007/FreeMcBoot-Installer@gh-pages — _sass/lib/@primer/css/utilities",
         "url": "https://github.com/benlee007/FreeMcBoot-Installer/tree/gh-pages/_sass/lib/%40primer/css/utilities",
         "keywords": [
@@ -25712,6 +25832,81 @@
           "bignaux/wOPL",
           "west",
           "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "Bigoz005/ps2sdk@master — ee/rpc/multitap/samples",
+        "url": "https://github.com/Bigoz005/ps2sdk/tree/master/ee/rpc/multitap/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bigoz005/ps2sdk",
+          "master",
+          "ee/rpc/multitap/samples"
+        ]
+      },
+      {
+        "name": "Bigoz005/ps2sdk@master — ee/rpc/poweroff/samples",
+        "url": "https://github.com/Bigoz005/ps2sdk/tree/master/ee/rpc/poweroff/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bigoz005/ps2sdk",
+          "master",
+          "ee/rpc/poweroff/samples"
+        ]
+      },
+      {
+        "name": "Bigoz005/ps2sdk@master — iop/hdd/apa-xosd",
+        "url": "https://github.com/Bigoz005/ps2sdk/tree/master/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bigoz005/ps2sdk",
+          "master",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "Bigoz005/ps2sdk@revert-203-master — iop/hdd/pfs-osd",
+        "url": "https://github.com/Bigoz005/ps2sdk/tree/revert-203-master/iop/hdd/pfs-osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bigoz005/ps2sdk",
+          "revert-203-master",
+          "iop/hdd/pfs-osd"
+        ]
+      },
+      {
+        "name": "Bigoz005/ps2sdk@revert-215-dev9_improvements_hdd — iop/dev9/atad",
+        "url": "https://github.com/Bigoz005/ps2sdk/tree/revert-215-dev9_improvements_hdd/iop/dev9/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Bigoz005/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "iop/dev9/atad"
         ]
       },
       {
@@ -26885,6 +27080,36 @@
         ]
       },
       {
+        "name": "blackmagic0/ps2sdk@master — iop/dev9/extflash",
+        "url": "https://github.com/blackmagic0/ps2sdk/tree/master/iop/dev9/extflash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "blackmagic0/ps2sdk",
+          "master",
+          "iop/dev9/extflash"
+        ]
+      },
+      {
+        "name": "blackmagic0/ps2sdk@master — iop/hdd/pfs",
+        "url": "https://github.com/blackmagic0/ps2sdk/tree/master/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "blackmagic0/ps2sdk",
+          "master",
+          "iop/hdd/pfs"
+        ]
+      },
+      {
         "name": "BlackOspreyDigital/pcsx2@master — pcsx2-gsrunner",
         "url": "https://github.com/BlackOspreyDigital/pcsx2/tree/master/pcsx2-gsrunner",
         "keywords": [
@@ -28039,6 +28264,36 @@
           "bralynnb/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "Brenin1991/ps2sdk@master — ee/dma",
+        "url": "https://github.com/Brenin1991/ps2sdk/tree/master/ee/dma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Brenin1991/ps2sdk",
+          "master",
+          "ee/dma"
+        ]
+      },
+      {
+        "name": "Brenin1991/ps2sdk@master — iop/hdd",
+        "url": "https://github.com/Brenin1991/ps2sdk/tree/master/iop/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Brenin1991/ps2sdk",
+          "master",
+          "iop/hdd"
         ]
       },
       {
@@ -34036,6 +34291,51 @@
         ]
       },
       {
+        "name": "cualquiercosa327/ps2sdk@master — ee/rpc/memorycard/samples",
+        "url": "https://github.com/cualquiercosa327/ps2sdk/tree/master/ee/rpc/memorycard/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/ps2sdk",
+          "master",
+          "ee/rpc/memorycard/samples"
+        ]
+      },
+      {
+        "name": "cualquiercosa327/ps2sdk@master — iop/dev9/dev9",
+        "url": "https://github.com/cualquiercosa327/ps2sdk/tree/master/iop/dev9/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/ps2sdk",
+          "master",
+          "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "cualquiercosa327/ps2sdk@master — iop/hdd/pfs-xosd",
+        "url": "https://github.com/cualquiercosa327/ps2sdk/tree/master/iop/hdd/pfs-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/ps2sdk",
+          "master",
+          "iop/hdd/pfs-xosd"
+        ]
+      },
+      {
         "name": "cualquiercosa327/sfiii-decomp@main — src/anniversary/port",
         "url": "https://github.com/cualquiercosa327/sfiii-decomp/tree/main/src/anniversary/port",
         "keywords": [
@@ -35897,6 +36197,66 @@
           "cy33hc/libsmb2",
           "master",
           "examples/picow"
+        ]
+      },
+      {
+        "name": "CyberSys/ps2sdk@revert-215-dev9_improvements_hdd — ee",
+        "url": "https://github.com/CyberSys/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CyberSys/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee"
+        ]
+      },
+      {
+        "name": "CyberSys/ps2sdk@revert-215-dev9_improvements_hdd — ee/debug",
+        "url": "https://github.com/CyberSys/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CyberSys/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/debug"
+        ]
+      },
+      {
+        "name": "CyberSys/ps2sdk@revert-215-dev9_improvements_hdd — ee/rpc/audsrv/samples",
+        "url": "https://github.com/CyberSys/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CyberSys/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "CyberSys/ps2sdk@revert-215-dev9_improvements_hdd — ee/rpc/camera/samples",
+        "url": "https://github.com/CyberSys/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "CyberSys/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/rpc/camera/samples"
         ]
       },
       {
@@ -39112,6 +39472,126 @@
         ]
       },
       {
+        "name": "davidgfnet/ps2sdk@tim2move — ee/kernel/samples",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/tim2move/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "tim2move",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@tim2move — ee/rpc/pad/samples",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/tim2move/ee/rpc/pad/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "tim2move",
+          "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@tim2move — iop/dev9/poweroff",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/tim2move/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "tim2move",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@tim2move — iop/sio/mx4sio_bd",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/tim2move/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "tim2move",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@timeralarms — ee/kernel/samples",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/timeralarms/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "timeralarms",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@timeralarms — ee/rpc/pad/samples",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/timeralarms/ee/rpc/pad/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "timeralarms",
+          "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@timeralarms — iop/dev9/poweroff",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/timeralarms/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "timeralarms",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "davidgfnet/ps2sdk@timeralarms — iop/sio/mx4sio_bd",
+        "url": "https://github.com/davidgfnet/ps2sdk/tree/timeralarms/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "davidgfnet/ps2sdk",
+          "timeralarms",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
         "name": "davidroxedo-netizen/Open-PS2-Loader-Compatibility-list@create-pull-request/patch-wdb5han — List/W",
         "url": "https://github.com/davidroxedo-netizen/Open-PS2-Loader-Compatibility-list/tree/create-pull-request/patch-wdb5han/List/W",
         "keywords": [
@@ -40267,6 +40747,81 @@
         ]
       },
       {
+        "name": "deanblender/ps2sdk@master — ee/draw/samples",
+        "url": "https://github.com/deanblender/ps2sdk/tree/master/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deanblender/ps2sdk",
+          "master",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "deanblender/ps2sdk@revert-203-master — ee",
+        "url": "https://github.com/deanblender/ps2sdk/tree/revert-203-master/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deanblender/ps2sdk",
+          "revert-203-master",
+          "ee"
+        ]
+      },
+      {
+        "name": "deanblender/ps2sdk@revert-203-master — ee/debug",
+        "url": "https://github.com/deanblender/ps2sdk/tree/revert-203-master/ee/debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deanblender/ps2sdk",
+          "revert-203-master",
+          "ee/debug"
+        ]
+      },
+      {
+        "name": "deanblender/ps2sdk@revert-203-master — ee/rpc/audsrv/samples",
+        "url": "https://github.com/deanblender/ps2sdk/tree/revert-203-master/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deanblender/ps2sdk",
+          "revert-203-master",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "deanblender/ps2sdk@revert-203-master — ee/rpc/camera/samples",
+        "url": "https://github.com/deanblender/ps2sdk/tree/revert-203-master/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "deanblender/ps2sdk",
+          "revert-203-master",
+          "ee/rpc/camera/samples"
+        ]
+      },
+      {
         "name": "deckarep/decomp.wtf@main — site/tools",
         "url": "https://github.com/deckarep/decomp.wtf/tree/main/site/tools",
         "keywords": [
@@ -40309,6 +40864,36 @@
           "denzi-gh/crashwoc-decomp-ps2",
           "main",
           "config/pal103/status/sdk"
+        ]
+      },
+      {
+        "name": "derco0n/ps2sdk@master — ee/rpc/padx/samples",
+        "url": "https://github.com/derco0n/ps2sdk/tree/master/ee/rpc/padx/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "derco0n/ps2sdk",
+          "master",
+          "ee/rpc/padx/samples"
+        ]
+      },
+      {
+        "name": "derco0n/ps2sdk@master — ee/rpc/tcpips/samples",
+        "url": "https://github.com/derco0n/ps2sdk/tree/master/ee/rpc/tcpips/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "derco0n/ps2sdk",
+          "master",
+          "ee/rpc/tcpips/samples"
         ]
       },
       {
@@ -48540,6 +49125,36 @@
         ]
       },
       {
+        "name": "Duy-Thanh/ps2sdk@master — iop/dev9/extflash",
+        "url": "https://github.com/Duy-Thanh/ps2sdk/tree/master/iop/dev9/extflash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Duy-Thanh/ps2sdk",
+          "master",
+          "iop/dev9/extflash"
+        ]
+      },
+      {
+        "name": "Duy-Thanh/ps2sdk@master — iop/hdd/pfs",
+        "url": "https://github.com/Duy-Thanh/ps2sdk/tree/master/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Duy-Thanh/ps2sdk",
+          "master",
+          "iop/hdd/pfs"
+        ]
+      },
+      {
         "name": "Dyes9/pcsx2@master — pcsx2-qt/Tools",
         "url": "https://github.com/Dyes9/pcsx2/tree/master/pcsx2-qt/Tools",
         "keywords": [
@@ -52217,6 +52832,51 @@
         ]
       },
       {
+        "name": "Erick194/ps2sdk@master — ee/rpc/hdd",
+        "url": "https://github.com/Erick194/ps2sdk/tree/master/ee/rpc/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Erick194/ps2sdk",
+          "master",
+          "ee/rpc/hdd"
+        ]
+      },
+      {
+        "name": "Erick194/ps2sdk@revert-203-master — iop/dev9/atad",
+        "url": "https://github.com/Erick194/ps2sdk/tree/revert-203-master/iop/dev9/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Erick194/ps2sdk",
+          "revert-203-master",
+          "iop/dev9/atad"
+        ]
+      },
+      {
+        "name": "Erick194/ps2sdk@revert-215-dev9_improvements_hdd — iop/hdd/pfs-osd",
+        "url": "https://github.com/Erick194/ps2sdk/tree/revert-215-dev9_improvements_hdd/iop/hdd/pfs-osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Erick194/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "iop/hdd/pfs-osd"
+        ]
+      },
+      {
         "name": "ericornelas424/pcsx2-kzfix@master — 3rdparty/libzip",
         "url": "https://github.com/ericornelas424/pcsx2-kzfix/tree/master/3rdparty/libzip",
         "keywords": [
@@ -52709,6 +53369,351 @@
           "F0bes/ps2gl",
           "master",
           "vu1"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-binflag — iop/hdd/apa-xosd",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-binflag/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-binflag",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-binflag — iop/hdd/fssk",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-binflag/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-binflag",
+          "iop/hdd/fssk"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-compat — iop/dev9/pvrdrv",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-compat/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-compat",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-opts — iop/dev9/atad",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-opts/iop/dev9/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-opts",
+          "iop/dev9/atad"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-opts — iop/hdd/hdsk",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-opts/iop/hdd/hdsk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-opts",
+          "iop/hdd/hdsk"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-warning-fix — ee/rpc/audsrv/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-warning-fix/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-warning-fix",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@bin2c-warning-fix — ee/rpc/camera/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/bin2c-warning-fix/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "bin2c-warning-fix",
+          "ee/rpc/camera/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@cop0-defs — ee/debug/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/cop0-defs/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "cop0-defs",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@cop0-defs — iop/hdd/apa",
+        "url": "https://github.com/F0bes/ps2sdk/tree/cop0-defs/iop/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "cop0-defs",
+          "iop/hdd/apa"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@cop0-defs — iop/hdd/apa-gpt",
+        "url": "https://github.com/F0bes/ps2sdk/tree/cop0-defs/iop/hdd/apa-gpt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "cop0-defs",
+          "iop/hdd/apa-gpt"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@cop0-defs — iop/hdd/hdck",
+        "url": "https://github.com/F0bes/ps2sdk/tree/cop0-defs/iop/hdd/hdck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "cop0-defs",
+          "iop/hdd/hdck"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@crt-bss-init — ee/network/tcpip/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/crt-bss-init/ee/network/tcpip/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "crt-bss-init",
+          "ee/network/tcpip/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@crt-bss-init — iop/dev9/hdpro_atad",
+        "url": "https://github.com/F0bes/ps2sdk/tree/crt-bss-init/iop/dev9/hdpro_atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "crt-bss-init",
+          "iop/dev9/hdpro_atad"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@crt-bss-init — iop/hdd/apa-bdm",
+        "url": "https://github.com/F0bes/ps2sdk/tree/crt-bss-init/iop/hdd/apa-bdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "crt-bss-init",
+          "iop/hdd/apa-bdm"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@graph-align — tools/ps2-irxgen",
+        "url": "https://github.com/F0bes/ps2sdk/tree/graph-align/tools/ps2-irxgen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "graph-align",
+          "tools/ps2-irxgen"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@netinit/tcp — ee/debug/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/netinit/tcp/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "netinit/tcp",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@netinit/tcp — iop/hdd/apa",
+        "url": "https://github.com/F0bes/ps2sdk/tree/netinit/tcp/iop/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "netinit/tcp",
+          "iop/hdd/apa"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@netinit/tcp — iop/hdd/apa-gpt",
+        "url": "https://github.com/F0bes/ps2sdk/tree/netinit/tcp/iop/hdd/apa-gpt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "netinit/tcp",
+          "iop/hdd/apa-gpt"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@netinit/tcp — iop/hdd/hdck",
+        "url": "https://github.com/F0bes/ps2sdk/tree/netinit/tcp/iop/hdd/hdck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "netinit/tcp",
+          "iop/hdd/hdck"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@revert-215-dev9_improvements_hdd — ee",
+        "url": "https://github.com/F0bes/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@revert-215-dev9_improvements_hdd — ee/debug",
+        "url": "https://github.com/F0bes/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/debug"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@revert-215-dev9_improvements_hdd — ee/rpc/audsrv/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "F0bes/ps2sdk@revert-215-dev9_improvements_hdd — ee/rpc/camera/samples",
+        "url": "https://github.com/F0bes/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "F0bes/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/rpc/camera/samples"
         ]
       },
       {
