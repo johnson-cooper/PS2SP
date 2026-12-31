@@ -1,0 +1,16 @@
+{
+  "repository": "nojcc/chain-yanker",
+  "repositoryId": "1509713194",
+  "url": "https://github.com/nojcc/chain-yanker",
+  "description": "A WIP port of God Hand (PlayStation 2) to modern systems, built on the god-hand-decomp matching decompilation.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-31T15:46:20.367Z",
+  "checkedAt": "2026-12-31T15:46:20.367Z"
+}

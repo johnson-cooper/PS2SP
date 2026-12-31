@@ -560,20 +560,21 @@
           "1504086809",
           "1504703727",
           "1408504999",
-          "1518587539"
+          "1518587539",
+          "1285131501"
         ],
-        "lastScannedAt": "2026-12-31T07:23:51.430Z"
+        "lastScannedAt": "2026-12-31T15:46:20.367Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-31T07:23:51.430Z",
-    "finishedAt": "2026-12-31T07:26:00.571Z",
+    "startedAt": "2026-12-31T15:46:20.367Z",
+    "finishedAt": "2026-12-31T15:48:27.636Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 6,
-    "queued": 6,
-    "ignored": 129,
+    "published": 10,
+    "queued": 7,
+    "ignored": 124,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9647,7 +9648,20 @@
       "celophi/so3-appreciation-mod",
       "byrgenwerth-labs/super-bust-a-move-europe-decomp",
       "byrgenwerth-labs/super-bust-a-move-usa-decomp",
-      "vektorstudio/vektor-engine-ps1-ps2"
+      "vektorstudio/vektor-engine-ps1-ps2",
+      "joyrider3774/checkers_embedded",
+      "joyrider3774/dynamate_embedded",
+      "port-em-all/gta-sa-ps2-linux-portmaster",
+      "telvin7632/hotline-miami-ps2",
+      "horraizer/nfsu_3ds",
+      "horraizer/nfsu_switch",
+      "horraizer/nfsu_vita",
+      "kevin8082/ps2-game-bench",
+      "trevor792221/ps2-mds-remote",
+      "ironsniper1/ps2-emulator-riptopl",
+      "retro-trans/srw-sc",
+      "sol-vin/tabstationtoo",
+      "byrgenwerth-labs/xmen-next-dimension-europe-decomp"
     ]
   }
 }

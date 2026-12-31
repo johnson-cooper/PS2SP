@@ -1,0 +1,16 @@
+{
+  "repository": "ps2max32/showcase",
+  "repositoryId": "1519549668",
+  "url": "https://github.com/ps2max32/showcase",
+  "description": "Demos for the PS2: Vespers, Fur, Swarm; VU1 programs in HLSL, built with maxsdk",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-31T15:46:20.367Z",
+  "checkedAt": "2026-12-31T15:46:20.367Z"
+}

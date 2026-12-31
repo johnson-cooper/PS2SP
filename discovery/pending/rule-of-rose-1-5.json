@@ -1,0 +1,15 @@
+{
+  "repository": "Retr0Plus95/Rule-of-Rose-1.5",
+  "repositoryId": "1511698676",
+  "url": "https://github.com/Retr0Plus95/Rule-of-Rose-1.5",
+  "description": "Rule of Rose (2006) as a native PC build, no emulator: based on the RosePan decomp by wagrenier, and modded even further. Better movement, fights and doors, new puzzles. You need your own US disc.",
+  "score": 75,
+  "evidence": [
+    "PS2-specific topic"
+  ],
+  "origin": "incremental:topic:ps2",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-31T15:46:20.367Z",
+  "checkedAt": "2026-12-31T15:46:20.367Z"
+}
