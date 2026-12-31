@@ -562,18 +562,18 @@
           "1408504999",
           "1518587539"
         ],
-        "lastScannedAt": "2026-12-31T00:03:56.985Z"
+        "lastScannedAt": "2026-12-31T07:23:51.430Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-31T00:03:56.985Z",
-    "finishedAt": "2026-12-31T00:05:57.602Z",
+    "startedAt": "2026-12-31T07:23:51.430Z",
+    "finishedAt": "2026-12-31T07:26:00.571Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 11,
+    "published": 6,
     "queued": 6,
-    "ignored": 121,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9631,7 +9631,23 @@
       "dhverso/xenosaga-1-ps2-ptbr",
       "dhverso/xenosaga-2-ps2-ptbr",
       "robin994/zatchbell-vita-recomp",
-      "nathanneurotic/mcfs-analyser"
+      "nathanneurotic/mcfs-analyser",
+      "ios15ports/armsx2-ios15",
+      "justeeno13/dotr-recomp",
+      "sirtobygirl/ico-dual-screen",
+      "maizon/mgeps2",
+      "makedodo/minecraft-pe-psp",
+      "mtlgames/nuga-cel-en",
+      "sorfwe/openfrontier",
+      "lvovan/pcsx2-wiimote",
+      "rafaelgmmachado/portablejustice",
+      "terenceblyth/ps2-games-network-loader",
+      "matpinsdorf/psbbn-manager",
+      "joyrider3774/retrotime_embedded",
+      "celophi/so3-appreciation-mod",
+      "byrgenwerth-labs/super-bust-a-move-europe-decomp",
+      "byrgenwerth-labs/super-bust-a-move-usa-decomp",
+      "vektorstudio/vektor-engine-ps1-ps2"
     ]
   }
 }
