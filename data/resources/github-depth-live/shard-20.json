@@ -10404,6 +10404,71 @@
         ]
       },
       {
+        "name": "uyjulian/ps2sdk — branch: apa_pfs_opt_custom",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/apa_pfs_opt_custom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2sdk",
+          "apa_pfs_opt_custom"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk — branch: cleanup",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2sdk",
+          "cleanup"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk — branch: elf_loading_on_ee_20250128",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/elf_loading_on_ee_20250128",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2sdk",
+          "elf_loading_on_ee_20250128"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk — branch: fix_build_interdependency",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/fix_build_interdependency",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2sdk",
+          "fix_build_interdependency"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk — branch: ioman_improvements_20240313",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ioman_improvements_20240313",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2sdk",
+          "ioman_improvements_20240313"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-iop — branch: binutils_gcc_update_20250918",
         "url": "https://github.com/uyjulian/ps2toolchain-iop/tree/binutils_gcc_update_20250918",
         "keywords": [
@@ -123470,6 +123535,36 @@
         ]
       },
       {
+        "name": "scuriumk/ps2sdk@master — ee/draw/samples/cube",
+        "url": "https://github.com/scuriumk/ps2sdk/tree/master/ee/draw/samples/cube",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scuriumk/ps2sdk",
+          "master",
+          "ee/draw/samples/cube"
+        ]
+      },
+      {
+        "name": "scuriumk/ps2sdk@master — ee/erl/samples/hello",
+        "url": "https://github.com/scuriumk/ps2sdk/tree/master/ee/erl/samples/hello",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scuriumk/ps2sdk",
+          "master",
+          "ee/erl/samples/hello"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@cleanup/after-1.2.1 — ext/fnv",
         "url": "https://github.com/sd2psXtd/firmware/tree/cleanup/after-1.2.1/ext/fnv",
         "keywords": [
@@ -126936,6 +127031,21 @@
         ]
       },
       {
+        "name": "SofianeBenziane/ps2sdk@master — ee/draw/samples/cube",
+        "url": "https://github.com/SofianeBenziane/ps2sdk/tree/master/ee/draw/samples/cube",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SofianeBenziane/ps2sdk",
+          "master",
+          "ee/draw/samples/cube"
+        ]
+      },
+      {
         "name": "SoftVidigal/pcsx2@master — 3rdparty/fmt",
         "url": "https://github.com/SoftVidigal/pcsx2/tree/master/3rdparty/fmt",
         "keywords": [
@@ -129275,6 +129385,21 @@
           "SpiceDev/binutils-gdb",
           "gdb_6_4-branch",
           "sim/arm"
+        ]
+      },
+      {
+        "name": "SpiceDev/ps2sdk@master — iop/hdd/pfs",
+        "url": "https://github.com/SpiceDev/ps2sdk/tree/master/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SpiceDev/ps2sdk",
+          "master",
+          "iop/hdd/pfs"
         ]
       },
       {
@@ -131635,6 +131760,21 @@
           "talafhas/ARMSX2",
           "retroid-development",
           "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "tallero/ps2sdk@master — iop/dev9",
+        "url": "https://github.com/tallero/ps2sdk/tree/master/iop/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "tallero/ps2sdk",
+          "master",
+          "iop/dev9"
         ]
       },
       {
@@ -138192,6 +138332,21 @@
         ]
       },
       {
+        "name": "tmator/ps2sdk@master — ee/dma",
+        "url": "https://github.com/tmator/ps2sdk/tree/master/ee/dma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "tmator/ps2sdk",
+          "master",
+          "ee/dma"
+        ]
+      },
+      {
         "name": "tmess/sly1@main — include/sdk",
         "url": "https://github.com/tmess/sly1/tree/main/include/sdk",
         "keywords": [
@@ -138324,6 +138479,36 @@
           "tonghuaroot/libsmb2",
           "smb311",
           "examples"
+        ]
+      },
+      {
+        "name": "toomuchzelda/ps2sdk@revert-203-master — iop/dev9/hdpro_atad",
+        "url": "https://github.com/toomuchzelda/ps2sdk/tree/revert-203-master/iop/dev9/hdpro_atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "toomuchzelda/ps2sdk",
+          "revert-203-master",
+          "iop/dev9/hdpro_atad"
+        ]
+      },
+      {
+        "name": "toomuchzelda/ps2sdk@revert-215-dev9_improvements_hdd — ee/mpeg/samples",
+        "url": "https://github.com/toomuchzelda/ps2sdk/tree/revert-215-dev9_improvements_hdd/ee/mpeg/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "toomuchzelda/ps2sdk",
+          "revert-215-dev9_improvements_hdd",
+          "ee/mpeg/samples"
         ]
       },
       {
@@ -139861,6 +140046,21 @@
         ]
       },
       {
+        "name": "TyrfingMjolnir/ps2sdk@master — iop/dev9/poweroff",
+        "url": "https://github.com/TyrfingMjolnir/ps2sdk/tree/master/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TyrfingMjolnir/ps2sdk",
+          "master",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
         "name": "ufodriverr/pcsx2@master — 3rdparty/rcheevos",
         "url": "https://github.com/ufodriverr/pcsx2/tree/master/3rdparty/rcheevos",
         "keywords": [
@@ -140473,6 +140673,21 @@
           "UltimateBatDave/pcsx2",
           "rc_0.9.6",
           "plugins/CDVDiso/src/3rdparty/bzip2"
+        ]
+      },
+      {
+        "name": "UncleMozambique/ps2sdk@master — ee/rpc/multitap/samples",
+        "url": "https://github.com/UncleMozambique/ps2sdk/tree/master/ee/rpc/multitap/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "UncleMozambique/ps2sdk",
+          "master",
+          "ee/rpc/multitap/samples"
         ]
       },
       {
@@ -141313,6 +141528,1626 @@
           "uyjulian/ps2sdk-ports",
           "zlib_pkgconfig_path",
           "ode/ode/test"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@acata_fix_mmio — iop/hdd/apa-gpt",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/acata_fix_mmio/iop/hdd/apa-gpt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "acata_fix_mmio",
+          "iop/hdd/apa-gpt"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@acata_fix_mmio — iop/hdd/pfs-xosd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/acata_fix_mmio/iop/hdd/pfs-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "acata_fix_mmio",
+          "iop/hdd/pfs-xosd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@acatashim — ee/libcglue/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/acatashim/ee/libcglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "acatashim",
+          "ee/libcglue/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@acatashim — ee/network/tcpip/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/acatashim/ee/network/tcpip/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "acatashim",
+          "ee/network/tcpip/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_debuginfo_ee — ee/rpc/multitap/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_debuginfo_ee/ee/rpc/multitap/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_debuginfo_ee",
+          "ee/rpc/multitap/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_debuginfo_ee — iop/hdd/apa-iomanx",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_debuginfo_ee/iop/hdd/apa-iomanx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_debuginfo_ee",
+          "iop/hdd/apa-iomanx"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_names_to_callbacks — iop/dev9/aifatad",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_names_to_callbacks/iop/dev9/aifatad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_names_to_callbacks",
+          "iop/dev9/aifatad"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_names_to_callbacks — iop/hdd/pfs-osd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_names_to_callbacks/iop/hdd/pfs-osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_names_to_callbacks",
+          "iop/hdd/pfs-osd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_scmd_sceCdNoticeGameStart — ee/debug/samples/callstacktest",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_scmd_sceCdNoticeGameStart/ee/debug/samples/callstacktest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_scmd_sceCdNoticeGameStart",
+          "ee/debug/samples/callstacktest"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_scmd_sceCdNoticeGameStart — ee/libc/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_scmd_sceCdNoticeGameStart/ee/libc/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_scmd_sceCdNoticeGameStart",
+          "ee/libc/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_xfromserv — ee/rpc/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_xfromserv/ee/rpc/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_xfromserv",
+          "ee/rpc/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_xfromserv — iop/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_xfromserv/iop/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_xfromserv",
+          "iop/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@add_xfromserv — iop/hdd/apa-xosd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/add_xfromserv/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "add_xfromserv",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@align_uncached_sifwritebackdcache — ee/graph/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/align_uncached_sifwritebackdcache/ee/graph/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "align_uncached_sifwritebackdcache",
+          "ee/graph/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@an986 — iop/dev9/extflash",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/an986/iop/dev9/extflash",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "an986",
+          "iop/dev9/extflash"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@apa_gpt_conditional — iop/dev9/dev9",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/apa_gpt_conditional/iop/dev9/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "apa_gpt_conditional",
+          "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@apa_pfs_opt_custom — iop/dev9/ata_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/apa_pfs_opt_custom/iop/dev9/ata_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "apa_pfs_opt_custom",
+          "iop/dev9/ata_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@apa_xosd_fixes — ee/erl/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/apa_xosd_fixes/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "apa_xosd_fixes",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@apa_xosd_fixes — ee/libprofglue/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/apa_xosd_fixes/ee/libprofglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "apa_xosd_fixes",
+          "ee/libprofglue/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_alt_c — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_alt_c/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_alt_c",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_alt_c — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_alt_c/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_alt_c",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_better_option_management — iop/hdd/apa-osd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_better_option_management/iop/hdd/apa-osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_better_option_management",
+          "iop/hdd/apa-osd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_better_option_management — iop/hdd/fsck",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_better_option_management/iop/hdd/fsck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_better_option_management",
+          "iop/hdd/fsck"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_better_option_management — tools/ps2-irxgen",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_better_option_management/tools/ps2-irxgen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_better_option_management",
+          "tools/ps2-irxgen"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_decl_consistent — ee/libcglue/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_decl_consistent/ee/libcglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_decl_consistent",
+          "ee/libcglue/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_decl_consistent — ee/network/tcpip/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_decl_consistent/ee/network/tcpip/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_decl_consistent",
+          "ee/network/tcpip/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_mmio_cleanup — iop/dev9/aifdev9",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_mmio_cleanup/iop/dev9/aifdev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_mmio_cleanup",
+          "iop/dev9/aifdev9"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@asm_mmio_cleanup — iop/dev9/dev9",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/asm_mmio_cleanup/iop/dev9/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "asm_mmio_cleanup",
+          "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_bd — iop/dev9/atad",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_bd/iop/dev9/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_bd",
+          "iop/dev9/atad"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_bd — iop/hdd/apa",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_bd/iop/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_bd",
+          "iop/hdd/apa"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_bd — iop/sio/mx4sio_bd_mini",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_bd/iop/sio/mx4sio_bd_mini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_bd",
+          "iop/sio/mx4sio_bd_mini"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_vendor_specific — ee/rpc/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_vendor_specific/ee/rpc/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_vendor_specific",
+          "ee/rpc/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_vendor_specific — iop/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_vendor_specific/iop/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_vendor_specific",
+          "iop/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ata_vendor_specific — iop/hdd/apa-xosd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ata_vendor_specific/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ata_vendor_specific",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_imporvements_desr — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_imporvements_desr/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_imporvements_desr",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_imporvements_desr — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_imporvements_desr/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_imporvements_desr",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_more_commands — iop/dev9/pvrdrv",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_more_commands/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_more_commands",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_same_register_write — ee/mpeg/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_same_register_write/ee/mpeg/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_same_register_write",
+          "ee/mpeg/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_same_register_write — iop/hdd/hdck",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_same_register_write/iop/hdd/hdck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_same_register_write",
+          "iop/hdd/hdck"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_syms — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_syms/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_syms",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@atad_syms — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/atad_syms/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "atad_syms",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@audio_spu2_usb_slim — ee/draw/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/audio_spu2_usb_slim/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "audio_spu2_usb_slim",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@bc_fixes2 — iop/dev9/pvrdrv",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/bc_fixes2/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "bc_fixes2",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@bdm_fatfs_static_alloc — iop/dev9/hdpro_atad",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/bdm_fatfs_static_alloc/iop/dev9/hdpro_atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "bdm_fatfs_static_alloc",
+          "iop/dev9/hdpro_atad"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@bin2c_mode_fix — iop/hdd/apa-osd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/bin2c_mode_fix/iop/hdd/apa-osd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "bin2c_mode_fix",
+          "iop/hdd/apa-osd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@bin2c_mode_fix — iop/hdd/fsck",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/bin2c_mode_fix/iop/hdd/fsck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "bin2c_mode_fix",
+          "iop/hdd/fsck"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@bin2c_mode_fix — tools/ps2-irxgen",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/bin2c_mode_fix/tools/ps2-irxgen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "bin2c_mode_fix",
+          "tools/ps2-irxgen"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@blkio_definitions — ee/draw/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/blkio_definitions/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "blkio_definitions",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@break_replace — iop/hdd/pfs",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/break_replace/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "break_replace",
+          "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@buildsystem_improvements_240116 — ee/draw/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/buildsystem_improvements_240116/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "buildsystem_improvements_240116",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@buildsystem_improvements_240117 — ee/debug/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/buildsystem_improvements_240117/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "buildsystem_improvements_240117",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@buildsystem_improvements_240117 — ee/kernel/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/buildsystem_improvements_240117/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "buildsystem_improvements_240117",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@buildsystem_multijob_workaround_20241006 — ee/libgs/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/buildsystem_multijob_workaround_20241006/ee/libgs/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "buildsystem_multijob_workaround_20241006",
+          "ee/libgs/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@buildsystem_multijob_workaround_20241006 — ee/rpc/audsrv/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/buildsystem_multijob_workaround_20241006/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "buildsystem_multijob_workaround_20241006",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cd_apply_n_cmd_does_not_have_outbuf — ee/font/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cd_apply_n_cmd_does_not_have_outbuf/ee/font/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cd_apply_n_cmd_does_not_have_outbuf",
+          "ee/font/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cd_apply_n_cmd_does_not_have_outbuf — ee/rpc/memorycard/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cd_apply_n_cmd_does_not_have_outbuf/ee/rpc/memorycard/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cd_apply_n_cmd_does_not_have_outbuf",
+          "ee/rpc/memorycard/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdfs_dvdv_support — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdfs_dvdv_support/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdfs_dvdv_support",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdfs_dvdv_support_allowdvdv — ee/libgs/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdfs_dvdv_support_allowdvdv/ee/libgs/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdfs_dvdv_support_allowdvdv",
+          "ee/libgs/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdfs_dvdv_support_allowdvdv — ee/rpc/audsrv/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdfs_dvdv_support_allowdvdv/ee/rpc/audsrv/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdfs_dvdv_support_allowdvdv",
+          "ee/rpc/audsrv/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdfs_fixes — ee/debug/samples/callstacktest",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdfs_fixes/ee/debug/samples/callstacktest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdfs_fixes",
+          "ee/debug/samples/callstacktest"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdfs_fixes — ee/libc/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdfs_fixes/ee/libc/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdfs_fixes",
+          "ee/libc/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_definition_no_long — iop/hdd/apa-iomanx",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_definition_no_long/iop/hdd/apa-iomanx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_definition_no_long",
+          "iop/hdd/apa-iomanx"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_definitions_20240616 — ee/rpc/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_definitions_20240616/ee/rpc/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_definitions_20240616",
+          "ee/rpc/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_definitions_20240616 — iop/hdd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_definitions_20240616/iop/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_definitions_20240616",
+          "iop/hdd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_definitions_20240616 — iop/hdd/apa-xosd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_definitions_20240616/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_definitions_20240616",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_definitions_20240913 — ee/draw/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_definitions_20240913/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_definitions_20240913",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_ioctl — iop/dev9/atad",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_ioctl/iop/dev9/atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_ioctl",
+          "iop/dev9/atad"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_ioctl — iop/hdd/apa",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_ioctl/iop/hdd/apa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_ioctl",
+          "iop/hdd/apa"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_modules_refresh_30052025 — iop/dev9/pvrdrv",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_modules_refresh_30052025/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_modules_refresh_30052025",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_modules_refresh_30052025 — iop/hdd/apa-bdm",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_modules_refresh_30052025/iop/hdd/apa-bdm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_modules_refresh_30052025",
+          "iop/hdd/apa-bdm"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_modules_u — ee/erl/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_modules_u/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_modules_u",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvd_modules_u — ee/libprofglue/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvd_modules_u/ee/libprofglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvd_modules_u",
+          "ee/libprofglue/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvdman_extra_defs — ee/erl/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvdman_extra_defs/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvdman_extra_defs",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvdman_extra_defs — ee/rpc/camera/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvdman_extra_defs/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvdman_extra_defs",
+          "ee/rpc/camera/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvdman_extra_defs — ee/rpc/pad/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvdman_extra_defs/ee/rpc/pad/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvdman_extra_defs",
+          "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cdvdman_extra_defs — ee/rpc/tcpips/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cdvdman_extra_defs/ee/rpc/tcpips/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cdvdman_extra_defs",
+          "ee/rpc/tcpips/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@checkout9_old — ee",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/checkout9_old/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "checkout9_old",
+          "ee"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@chksyscall_getgsdxdyoffset — iop/hdd/fssk",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/chksyscall_getgsdxdyoffset/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "chksyscall_getgsdxdyoffset",
+          "iop/hdd/fssk"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@ci_improvements_20250918 — iop/hdd/fssk",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/ci_improvements_20250918/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "ci_improvements_20250918",
+          "iop/hdd/fssk"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@clang_format — ee/font/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/clang_format/ee/font/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "clang_format",
+          "ee/font/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@clang_format — ee/rpc/memorycard/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/clang_format/ee/rpc/memorycard/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "clang_format",
+          "ee/rpc/memorycard/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup10 — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup10/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup10",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup10 — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup10/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup10",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup2 — ee/erl/samples/cpp-hello",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup2/ee/erl/samples/cpp-hello",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup2",
+          "ee/erl/samples/cpp-hello"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup3 — ee/debug",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup3/ee/debug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup3",
+          "ee/debug"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup3 — iop/dev9/dev9",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup3/iop/dev9/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup3",
+          "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup4 — iop/hdd/pfs",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup4/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup4",
+          "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup5 — ee/eedebug",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup5/ee/eedebug",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup5",
+          "ee/eedebug"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup5 — ee/erl/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup5/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup5",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup5 — ee/rpc/camera/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup5/ee/rpc/camera/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup5",
+          "ee/rpc/camera/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup5 — ee/rpc/pad/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup5/ee/rpc/pad/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup5",
+          "ee/rpc/pad/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup5 — ee/rpc/tcpips/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup5/ee/rpc/tcpips/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup5",
+          "ee/rpc/tcpips/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup6 — ee/draw/samples/teapot",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup6/ee/draw/samples/teapot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup6",
+          "ee/draw/samples/teapot"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleanup8 — ee/graph/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleanup8/ee/graph/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleanup8",
+          "ee/graph/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cleaup_iop_kernel_s — ee/libgs/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cleaup_iop_kernel_s/ee/libgs/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cleaup_iop_kernel_s",
+          "ee/libgs/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cmake_portability_echo — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cmake_portability_echo/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cmake_portability_echo",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cmake_portability_echo — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cmake_portability_echo/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cmake_portability_echo",
+          "iop/sio/mx4sio_bd"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cmakemaxvercompat — iop/hdd/apa-iomanx",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cmakemaxvercompat/iop/hdd/apa-iomanx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cmakemaxvercompat",
+          "iop/hdd/apa-iomanx"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@correct_modload_illegal_boot — ee",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/correct_modload_illegal_boot/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "correct_modload_illegal_boot",
+          "ee"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cstd_explicit — ee/erl/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cstd_explicit/ee/erl/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cstd_explicit",
+          "ee/erl/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cstd_explicit — ee/libprofglue/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cstd_explicit/ee/libprofglue/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cstd_explicit",
+          "ee/libprofglue/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cwd_handling_cleanup — ee/debug/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cwd_handling_cleanup/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cwd_handling_cleanup",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cwd_handling_cleanup — ee/kernel/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cwd_handling_cleanup/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cwd_handling_cleanup",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@cwd_nullpo_check — iop/hdd/fssk",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/cwd_nullpo_check/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "cwd_nullpo_check",
+          "iop/hdd/fssk"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@deasm — ee/draw/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/deasm/ee/draw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "deasm",
+          "ee/draw/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@definitions_fix_iop — ee/debug/samples",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/definitions_fix_iop/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "definitions_fix_iop",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@dev9_improvements_hdd — iop/dev9/poweroff",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/dev9_improvements_hdd/iop/dev9/poweroff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "dev9_improvements_hdd",
+          "iop/dev9/poweroff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2sdk@dev9_improvements_hdd — iop/sio/mx4sio_bd",
+        "url": "https://github.com/uyjulian/ps2sdk/tree/dev9_improvements_hdd/iop/sio/mx4sio_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uyjulian/ps2sdk",
+          "dev9_improvements_hdd",
+          "iop/sio/mx4sio_bd"
         ]
       },
       {
