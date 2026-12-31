@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
+  stars: 11
   forks: 2
-  lastCommit: '2026-12-22T18:57:50Z'
+  lastCommit: '2026-12-29T17:09:46Z'
 latestRelease:
-  tag: v0.41-beta
-  name: 'Primera BETA :)'
-  publishedAt: '2026-12-22T14:43:38Z'
-  url: 'https://github.com/ViZoRRetrogames/FBAPS2/releases/tag/v0.41-beta'
+  tag: v0.46Beta
+  name: FBA-PS2-v0.46-beta
+  publishedAt: '2026-12-29T17:09:46Z'
+  url: 'https://github.com/ViZoRRetrogames/FBAPS2/releases/tag/v0.46Beta'
 activity:
-  lastSynchronized: '2026-12-25T10:33:07.063Z'
+  lastSynchronized: '2026-12-31T10:56:16.240Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e155977511ede7ae94fb89d527d7279cae4c33662efb9adcd2c6ffe6984dc0f9"
-    releasesEtag: W/"c3bb86ffd04ccccedf4ffce000070e8726074c725e07ab52888da06eb07be954"
+    repoEtag: W/"51ea60b5f836fc958cfcb4608099795fc4b0a44d60c508959006191a96a49948"
+    releasesEtag: W/"f0aa1fd6d0fa995d590907e0dd865a7823015fa8bcb188f38d6bf35b6ee4e96f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -21,22 +21,22 @@ source:
   repositoryId: '1412353752'
 repository:
   archived: false
-  defaultBranch: feature/jak1-local-splitscreen
+  defaultBranch: jak1-coop
   stars: 0
   forks: 0
-  lastCommit: '2026-10-18T17:26:52Z'
+  lastCommit: '2026-12-31T10:50:17Z'
 latestRelease:
-  tag: v0.1.1
-  name: v0.1.1 – fixes from the first test round
-  publishedAt: '2026-10-11T12:31:04Z'
-  url: 'https://github.com/Clodmony/opengoal-coop/releases/tag/v0.1.1'
+  tag: v0.2.0
+  name: v0.2.0 beta – Jak 1 local co-op
+  publishedAt: '2026-12-30T14:48:21Z'
+  url: 'https://github.com/Clodmony/opengoal-coop/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-12-25T10:34:01.758Z'
+  lastSynchronized: '2026-12-31T10:57:17.555Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0bea733fd52bf4840516e469b1649c9e480f56d941b655814952cf75f6d9df72"
-    releasesEtag: W/"8cd7eb09136e65e584e2686dda77c546a6d36d1ae38d5811ab234d1ede46c65d"
+    repoEtag: W/"98c21926ec400995f3af5a7bb4ab5b57f5f45146c5173f22dcdef4e65be0f272"
+    releasesEtag: W/"050e25ac54dea711a7a4dd6d83b5f3f572edfdc0e637d333b0b694654829a6e4"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

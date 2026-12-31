@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-29T17:37:20Z'
   url: 'https://github.com/yarlleyzin/Mamodo-Battles-Recompiled/releases/tag/v0.0.10'
 activity:
-  lastSynchronized: '2026-12-30T09:54:45.343Z'
+  lastSynchronized: '2026-12-31T10:56:55.059Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"347cde74593a5da70855d347f84659177b302248b39daa409699215678dae5a2"
+    releasesEtag: W/"94a657a3de973f2ce994fb93c7420f894ba0f664e21c73ef4757fb769faa7669"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

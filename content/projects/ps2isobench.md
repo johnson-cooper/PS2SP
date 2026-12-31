@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-19T15:50:17Z'
   url: 'https://github.com/ps2bench/ps2isobench/releases/tag/v0.2.5-debug-beta'
 activity:
-  lastSynchronized: '2026-12-25T10:35:00.594Z'
+  lastSynchronized: '2026-12-31T10:58:23.097Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"87a187fe053501734cc894f5ff11458ea4521e206b7fe4e18d84cc1699d162ee"
-    releasesEtag: W/"655092612c78aaffde28b9a2c5c344a7ec64fadd2045917bfdd4831fdd50f790"
+    repoEtag: W/"9b0ab724ca5edc915908f09bd6805ce74a66c86b7eb986eb0382eb2993f1d5bf"
+    releasesEtag: W/"1b3037d1b6b548e9bf0a2a4820dda0653005f732fce0a9cf4cc88d940b4b358e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:33:42.813Z'
+  lastSynchronized: '2026-12-31T10:56:56.849Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9afafe1a77425d440091e07a1af8c63756a88a5f0bebe2428c53e1f2105367d7"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"1ec5ab41eb02837594c2aa6d8e389e277993689352c4e5232c175cc36e5b4892"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:DanielSant0s/melonDS-PS2'
   confidence: 100

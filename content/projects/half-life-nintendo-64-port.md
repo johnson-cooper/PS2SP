@@ -24,7 +24,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 149
+  stars: 152
   forks: 7
   lastCommit: '2026-12-22T05:43:47Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
   url: 'https://github.com/ToxyCola/Half-Life-Nintendo-64-Port/releases/tag/v1.5.3'
 activity:
   lastChecked: '2026-11-13T03:36:03.837Z'
-  lastSynchronized: '2026-12-25T10:33:22.959Z'
+  lastSynchronized: '2026-12-31T10:56:35.210Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"db7df0b61be657e37203ccaeac0f471fad2c8a3e6912033e3a3002d2217864a5"
-    releasesEtag: W/"8cd39ef9548fd9e817ab6255e5cf3beb7525af4f7edd000988154a1459126ddc"
+    repoEtag: W/"10b82b588493b1c2c15a258fd81c8f26d3fa69a2e3b1af3f238558913148302b"
+    releasesEtag: W/"982f391927ccc9f1e9b605977d526ffd554e86f5bd7426fc9c8f70eb9f0f3b65"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

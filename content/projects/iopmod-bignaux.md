@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-03-28T15:12:44Z'
   url: 'https://github.com/bignaux/iopmod/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T10:33:27.270Z'
+  lastSynchronized: '2026-12-31T10:56:39.663Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"907f3c0cc19346e1ed2310f146166feb17d98e6dfb389f24341b866fac00a92f"
-    releasesEtag: W/"aa376d07a6ccae47bc906f19f2f78da0241e1f5d20f6b9047f2a646a83be9d5d"
+    repoEtag: W/"c1e5d91f3b3255677a7c3cad69a30d0ab50e6ecbe79058e304f6be2964de0512"
+    releasesEtag: W/"e86d37c03556a42520fbc76e7e15092c37477b7af58c3f9433d5f9ab1d455bdf"
 discovery:
   method: 'fork-network:frno7/iopmod'
   confidence: 100

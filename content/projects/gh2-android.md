@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-26T17:43:52Z'
+  lastCommit: '2026-12-31T01:28:50Z'
 latestRelease:
-  tag: v0.1.0
-  name: Guitar Hero 2 v0.1.0
-  publishedAt: '2026-12-26T17:43:52Z'
-  url: 'https://github.com/p4z8n1vr/gh2-android/releases/tag/v0.1.0'
+  tag: v0.3.0
+  name: Guitar Hero 2 v0.3.0
+  publishedAt: '2026-12-30T00:49:40Z'
+  url: 'https://github.com/p4z8n1vr/gh2-android/releases/tag/v0.3.0'
 activity:
-  lastSynchronized: '2026-12-26T20:28:54.017Z'
+  lastSynchronized: '2026-12-31T10:56:28.007Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"17829bb343c0a8acfadd3ebb42c9519085596490d9fce45048b360cf614bde24"
+    releasesEtag: W/"0a70ba15dd4d9896437d386bafc98dfea45f0cbda8db3764984026a29f170a6f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

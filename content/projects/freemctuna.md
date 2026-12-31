@@ -32,12 +32,12 @@ latestRelease:
   url: >-
     https://github.com/NathanNeurotic/FreeMcTuna/releases/tag/UMCS-OPENTUNA-4eddc244
 activity:
-  lastSynchronized: '2026-12-25T10:33:16.956Z'
+  lastSynchronized: '2026-12-31T10:56:27.449Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0593d2c6712fa9a9f40259d5e2ac4675b866c3aa1a1306b3df054a8815d62bf9"
-    releasesEtag: W/"af38d1c40fd78d1829368de590d8c97964ae9ade1911b92b32d5c454f6309bcf"
+    repoEtag: W/"2fa5a4c782531bcb5b358845aa66586bd8773fcf80325a3acc00261ca0b5ee49"
+    releasesEtag: W/"2fff1c9c2c7bfaca956f4995c00bccc58271819a48c0d748d1a152d3f8a5326d"
 discovery:
   method: curated-owner
   confidence: 100

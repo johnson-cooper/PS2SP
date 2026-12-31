@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: MIT
 homepage: null
 source:
   provider: github
@@ -21,19 +21,23 @@ source:
   url: 'https://github.com/WillSamp/maximo-xbox360'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-29T15:08:28Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0.1
+  name: Version 1.0.1
+  publishedAt: '2026-12-29T15:08:28Z'
+  url: 'https://github.com/WillSamp/maximo-xbox360/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-12-29T21:35:24.100Z'
+  lastSynchronized: '2026-12-31T10:56:56.267Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a88570ab8c6112c72ff29007a360243804b8241ed8a5536778e1c9e69506dffa"
+    releasesEtag: W/"6f5fc50bc24d5e7f0a3733dfc6f7b8975e2b4f5bfe019a21b839800fa70bc151"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -46,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

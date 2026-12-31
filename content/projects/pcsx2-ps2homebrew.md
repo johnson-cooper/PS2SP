@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-07-27T20:13:40Z'
   url: 'https://github.com/ps2homebrew/pcsx2/releases/tag/v1.7.0-magicgate'
 activity:
-  lastSynchronized: '2026-12-25T10:34:22.822Z'
+  lastSynchronized: '2026-12-31T10:57:40.419Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8ac81b61a748d50a20c24939b4fce9ddcaee9ca2feb6f7b07fc0e61d33c10e79"
-    releasesEtag: W/"ec90daf9ad45d81e539aa2cca5b982b8cca257b48e0263a84a35003b4a886b82"
+    repoEtag: W/"45d9f3d06db09c0456dc5265fdb732d88c20d74b5da97524a7ef891bf7d4fde6"
+    releasesEtag: W/"bcb8e627bc74fa0babdd301c07ef0d33b044da84bd7914f939a8b6edc546dd6f"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

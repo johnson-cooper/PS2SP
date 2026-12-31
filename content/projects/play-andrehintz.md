@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:34:29.890Z'
+  lastSynchronized: '2026-12-31T10:57:48.133Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d514a348451e38fabe2e3d8888341b0b9f22fe40d4130f1e204d641712d23917"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"f70e35a73842b96ef6723f2e11f9d0f957c8f95687d4a399674e79de5db66ace"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:libretro-mirrors/Play-'
   confidence: 100

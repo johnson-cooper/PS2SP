@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:35:43.852Z'
+  lastSynchronized: '2026-12-31T10:59:10.171Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"90c73fac7ff03477a8e370eb5391163e2c1dfc4b54e6f4a64814c7946262cb8c"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"ff9ebcebcbcc72f3a018af66690c264ec5c1c1925b21de840af0e6a59425d671"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:bquenin/ventris'
   confidence: 95

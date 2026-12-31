@@ -36,12 +36,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:33:20.111Z'
+  lastSynchronized: '2026-12-31T10:56:32.069Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ca444c64e03924037c8558eb95ee178036aa8b419adbefb3838aa60fd5751f3e"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"6a8bb3521084703c6397a171842e1f303dd9d838080ff3cb591fe4e934284715"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:danielalves96/gow-pc-port'
   confidence: 100

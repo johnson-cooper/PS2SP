@@ -39,12 +39,12 @@ latestRelease:
   url: 'https://github.com/oMrRexD/wLaunchELF_R3Z_FTP/releases/tag/r14'
 activity:
   lastChecked: '2026-09-29T00:33:03.832Z'
-  lastSynchronized: '2026-12-25T10:35:45.135Z'
+  lastSynchronized: '2026-12-31T10:59:11.520Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"60a672da79790776316325fbbf24e088695d7700fbac820466d409d419185192"
-    releasesEtag: W/"ab2a1420ea46591890116926abb9207d5abc47846e6e3b4b3d2c97cc3bc6b819"
+    repoEtag: W/"9637ebf586d1a531ef378a1b2a21cf776e8a98bff50b7928d2a2ff7ae8280f5c"
+    releasesEtag: W/"b1def37adf101315c4c7828c1e94c3b3587f778383878984fc0f3735d39da853"
 discovery:
   method: github-maintained-fork
   confidence: 100

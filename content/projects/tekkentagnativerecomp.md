@@ -20,8 +20,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
-  forks: 0
+  stars: 9
+  forks: 1
   lastCommit: '2026-12-24T13:37:04Z'
 latestRelease:
   tag: v0.3.2
@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-24T13:37:22Z'
   url: 'https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/tag/v0.3.2'
 activity:
-  lastSynchronized: '2026-12-25T10:35:39.573Z'
+  lastSynchronized: '2026-12-31T10:59:05.198Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"986339e4cd848a8ee7a80b18892b97b6b1faf88753f8772b98d6cce77951d553"
-    releasesEtag: W/"4a380571d0938c20a5980b6be81fc5606de88d01aefecfd0d716686e3ec6ac20"
+    repoEtag: W/"b17c6ce331cbe843ad52cd0b0784fae88b3329d212adba689874c82f9ff74242"
+    releasesEtag: W/"52c7783b60f2d4b4d24265269a74b6dfe3df3dea9ae4a2919550da9008cfd6c0"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

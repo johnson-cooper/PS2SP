@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Killertamagotchi/sd2psXtd-firmware/releases/tag/nightly-dba7a54
 activity:
-  lastSynchronized: '2026-12-25T10:35:28.897Z'
+  lastSynchronized: '2026-12-31T10:58:53.422Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0138e4b47037f3a506eb601923d7733f6c4b46a40152071c866d37ce85e7ff43"
-    releasesEtag: W/"cf9d35edcabc4b7b911d9133a0b54fc455987411d8e5f69af85f8490a612d5b1"
+    repoEtag: W/"1666ee4695d826fe5d266573e26b2ec3c9a5afccd1eb3c0b93a6c95cde71fa68"
+    releasesEtag: W/"4bc68131c3e9340ddd466cbd7beee973ec1f1722d5afc7d242f9032a9b9930a4"
 discovery:
   method: 'fork-network:sd2psXtd/firmware'
   confidence: 95

@@ -23,8 +23,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 13
-  forks: 1
+  stars: 16
+  forks: 2
   lastCommit: '2026-12-13T01:28:15Z'
 latestRelease:
   tag: v2026.12.12
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/iamchuck504/SOTC-Recomps2/releases/tag/v2026.12.12'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
-  lastSynchronized: '2026-12-25T10:35:35.450Z'
+  lastSynchronized: '2026-12-31T10:59:00.831Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6c41b2532a1ac2d333dab328eb5961e4b846f590e3c973a640da2421a3caf0e8"
-    releasesEtag: W/"fd053399d56e0e247053fcefc0d620fa00a5de7b657a5d88e5c2da331f517a0f"
+    repoEtag: W/"63d760559ff231915db82659a59afd0502bbbce1ada90d31663997d15941bad1"
+    releasesEtag: W/"9788c0ef7bd87c90fe782f9dee2d96413d5b9f58a3426f6b568ec8a8d0dfdade"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

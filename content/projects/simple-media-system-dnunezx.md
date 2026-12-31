@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:35:32.954Z'
+  lastSynchronized: '2026-12-31T10:58:57.734Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5754c4d9a69f4a4f8baae8eb7737027e24eea59f4c58deb0e1448c1150690811"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"298d8c90e9253ae524ac33c34986be54363b01b8866e3b29528c273ebfd6e9d8"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:NathanNeurotic/Simple-Media-System'
   confidence: 100

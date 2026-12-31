@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/Astolfothetrapgod/DDS1-Randomizer/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-09-29T00:28:35.582Z'
-  lastSynchronized: '2026-12-25T10:32:57.480Z'
+  lastSynchronized: '2026-12-31T10:56:04.639Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7849dc7eacdc6fe03ac22cf0e91d0980b1cca3a6b3b8cfc92452f30e7f6fa23c"
-    releasesEtag: W/"346f40d387eac52928bfa71595b089741e0f05c8efcfabb4cc45317c95e80e15"
+    repoEtag: W/"c9ce21e9a83be3828d1f27eae6df0b3cca3fb13b98d9d6dc88db0b0461be3417"
+    releasesEtag: W/"ffcae9bce85894578b8536fa77b608d9df6c0551691d307c783ad1de20f75cfe"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-25T10:35:31.131Z'
+  lastSynchronized: '2026-12-31T10:58:55.804Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df89fb606bf3ebcd7434ccd9c2340f46987d509c90eb14070decbc818dd65a6f"
-    releasesEtag: '"5a0a1b86b19bf8909b01c5b3bfa74311d5e4edcf2394f27754dddb4ee5029f28"'
+    repoEtag: W/"303853f0782ed983336da590e253c66fd43c2ba4e1357ae86c2f85b285b0f3d3"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'fork-network:robvagin/shar-psp-engine'
   confidence: 95

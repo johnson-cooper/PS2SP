@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-18T00:45:01Z'
   url: 'https://github.com/snozcorp/ps2-kinhank-bridge/releases/tag/v11'
 activity:
-  lastSynchronized: '2026-12-25T10:34:44.075Z'
+  lastSynchronized: '2026-12-31T10:58:04.090Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c4f32c77cb836c3770a34fd5ecae8551d046985518697a9f1d26504ffefe455d"
-    releasesEtag: W/"1af826fb988dcee6b236d37c2c322607de5bdbd31a208c71c856737819b5f146"
+    repoEtag: W/"192edd7cf14b2a640c32d3086fa739c41522d35b5e9cdd6690ee4b568e785f0b"
+    releasesEtag: W/"875ac369aa8aee10045afce6724d63a3365b5802225e34da67b7ec083e28b38c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

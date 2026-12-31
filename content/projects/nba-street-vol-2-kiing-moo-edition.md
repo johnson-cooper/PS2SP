@@ -35,12 +35,12 @@ latestRelease:
     https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/tag/v3.5
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
-  lastSynchronized: '2026-12-25T10:33:46.865Z'
+  lastSynchronized: '2026-12-31T10:57:01.486Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7793b48c240d0cde5a4110b882146f74a06ce10c28e65840e2082c09e7b96143"
-    releasesEtag: W/"181b060ef7a510a3765a291435eea412728e5358a70fb83dfaf7fe5234645091"
+    repoEtag: W/"7a267e05a845e7f471e7b12d2b048da4d2283164773c7534c02adf71a539a987"
+    releasesEtag: W/"21fad1b526778892dfbc336d171cb2d825ece2af7e664db09afd984e139e38d5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-23T07:38:02Z'
+  lastCommit: '2026-12-26T21:53:21Z'
 latestRelease:
-  tag: v1.3.0
-  name: ps2mcp v1.3.0
-  publishedAt: '2026-12-19T03:39:37Z'
-  url: 'https://github.com/ooPo/ps2mcp/releases/tag/v1.3.0'
+  tag: v2.0.0
+  name: ps2mcp v2.0.0
+  publishedAt: '2026-12-26T21:55:56Z'
+  url: 'https://github.com/ooPo/ps2mcp/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-25T10:35:01.801Z'
+  lastSynchronized: '2026-12-31T10:58:24.341Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"801ab408a2044f644e524a6495f5b6c0208f562b92ea2e23ef9d02c87275d09f"
-    releasesEtag: W/"f05e9ec4a720d06f3e70a1534c6426e3bde2a8f256fc20ab02e53ffc3c579499"
+    repoEtag: W/"9a1d2b50bd8da24caf03148c7e94079faa8a338523668b9664162540b718db92"
+    releasesEtag: W/"df75e7a49ee3d70494ed7314f7fc5382ee64f26929ea2dc0413ebfed22907e6b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

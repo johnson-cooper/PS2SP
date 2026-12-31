@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/xRiseless/Half-Life-PSP/releases/tag/v1.0.1'
 activity:
   lastChecked: '2026-12-23T23:32:11.071Z'
-  lastSynchronized: '2026-12-25T10:33:23.535Z'
+  lastSynchronized: '2026-12-31T10:56:35.782Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"914356ba8233393a80183917969f0af007554b19b5b5c2cb9968d3efa543faf8"
-    releasesEtag: W/"7da60cf9a665c6e4b50b91c05bacf743802dab695f0728cced198350ae3a7de2"
+    repoEtag: W/"8561194e73d1f91ee1b161e80742d744ed25159c953f7c5c562d438721380a83"
+    releasesEtag: W/"fc6ddedc2349de0527b2d2e98e7bfec114bc7324e9b847cec718baab6ac29e08"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

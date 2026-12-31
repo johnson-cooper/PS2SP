@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-08-05T08:55:24Z'
   url: 'https://github.com/Tanner716/HDLGameInstaller/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T10:33:26.010Z'
+  lastSynchronized: '2026-12-31T10:56:38.324Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"78e4a15082132873fa1d9a777fd069ed517f4db61762bbba461f61824baa3d00"
-    releasesEtag: W/"70b1b2117abcb70221c127e615f539c883180892c118e1d9ba746f199559572f"
+    repoEtag: W/"8951680d646dd70e85909c1037f0d33b8694554b9714495bca302f8a33b881f9"
+    releasesEtag: W/"eb672f251a8a640b79e21606f575be7e19102a2c4cd3deaa28862b68bd623152"
 discovery:
   method: 'fork-network:ps2homebrew/HDLGameInstaller'
   confidence: 100

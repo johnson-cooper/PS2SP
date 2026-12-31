@@ -14,8 +14,8 @@ tags:
   - fork
 features: []
 authors: []
-license: null
-homepage: null
+license: MIT
+homepage: 'https://novitckii.com/resources/animation-skills/'
 source:
   provider: github
   repository: havaianasdestruido/claude-animation-skills-pt-br
@@ -23,10 +23,10 @@ source:
   url: 'https://github.com/havaianasdestruido/claude-animation-skills-pt-br'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-26T15:00:55Z'
 latestRelease:
   tag: null
   name: null
@@ -34,8 +34,12 @@ latestRelease:
   url: null
 activity:
   lastChecked: '2026-12-26T16:40:27.115Z'
+  lastSynchronized: '2026-12-31T10:55:58.923Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"88c50af7fe603f6a06698945cf05dd7ff459e00ebe30b449c11123ad27502976"
+    releasesEtag: '"94b62263485dc68469d480208897f5f8f6aa9ffd30e2459ca6daa9fdcfcc92ae"'
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -51,5 +55,4 @@ relationships:
   forkOf: artemnovitckii/claude-animation-skills
   source: artemnovitckii/claude-animation-skills
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

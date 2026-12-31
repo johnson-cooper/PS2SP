@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-25T05:39:48Z'
+  lastCommit: '2026-12-30T04:49:40Z'
 latestRelease:
-  tag: v0.9.1
-  name: v0.9.1
-  publishedAt: '2026-12-25T05:40:08Z'
+  tag: v1.1
+  name: 'Saint Seiya: The Sanctuary Recomp v1.1'
+  publishedAt: '2026-12-30T04:50:05Z'
   url: >-
-    https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp/releases/tag/v0.9.1
+    https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp/releases/tag/v1.1
 activity:
-  lastSynchronized: '2026-12-26T20:56:54.462Z'
+  lastSynchronized: '2026-12-31T10:58:50.962Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3c66e171f310e1211bd6ba421d866332d05f62498f054a57401159f47cd4234c"
-    releasesEtag: W/"34479b5d5a6888e275b8d9aa6d802431dd37a4eee4260702f06d9b95f3906075"
+    repoEtag: W/"d0d82cf48054e41ddd259518b25a87085d4164c1143c6ad5b316401585012199"
+    releasesEtag: W/"ed1f7f7df11cceed23c35d1955229d9d0237889d864a4467ea5c4bb4f0fd9347"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

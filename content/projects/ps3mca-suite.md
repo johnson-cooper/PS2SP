@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 4
   forks: 0
-  lastCommit: '2026-12-15T22:48:53Z'
+  lastCommit: '2026-12-28T18:37:32Z'
 latestRelease:
-  tag: v0.9.3
-  name: PS3MCA Suite 0.9.3
-  publishedAt: '2026-12-15T22:48:53Z'
-  url: 'https://github.com/3xHelix/ps3mca-suite/releases/tag/v0.9.3'
+  tag: v0.9.4
+  name: PS3MCA Suite 0.9.4
+  publishedAt: '2026-12-26T18:46:05Z'
+  url: 'https://github.com/3xHelix/ps3mca-suite/releases/tag/v0.9.4'
 activity:
   lastChecked: '2026-12-02T22:03:09.053Z'
-  lastSynchronized: '2026-12-25T10:35:15.701Z'
+  lastSynchronized: '2026-12-31T10:58:38.497Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b3477c186e9345f3966f4df6c51f734840b67cefe32f05019b1315dbafbecf6f"
-    releasesEtag: W/"208e2f093a622b6b23046ff826a3d7bf8a4df894be289c49d722cf22ae90b84f"
+    repoEtag: W/"6704d3dae0a136f701c3f1a88cbe7227b602db3a4b0b3976ef1e8a83e73e0717"
+    releasesEtag: W/"a9507b45ce3d2df80af23608ae0bd8a864d56f8e8cffc7ae5f5ed244bc3121e9"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-03-14T01:23:28Z'
   url: 'https://github.com/F0bes/pcsx2_patches/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-25T10:34:19.875Z'
+  lastSynchronized: '2026-12-31T10:57:36.993Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fbcafa6a1b51e685eb7fc5e39600f1f8774df103f7708f97de90c3768d6ca0c1"
-    releasesEtag: W/"a90c4c4fddd50bc714b1703128fd313e6a771552881eb227a71b17cbc0b21c29"
+    repoEtag: W/"13879bd8b2b08e4c52209886de1d7d4b84dff173eef0b71f6441f84139636abf"
+    releasesEtag: W/"ac6f85eb6cbecba1c15b9ace8cf2568ab705b87598772a3edf6f759ce9e3590b"
 discovery:
   method: 'fork-network:PCSX2/pcsx2_patches'
   confidence: 95

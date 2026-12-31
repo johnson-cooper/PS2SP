@@ -32,12 +32,12 @@ latestRelease:
     https://github.com/p44818862-byte/Mario-Kart-for-the-PlayStation-2-/releases/tag/v1.0.0
 activity:
   lastChecked: '2026-10-29T17:05:16.992Z'
-  lastSynchronized: '2026-12-25T10:33:42.221Z'
+  lastSynchronized: '2026-12-31T10:56:55.705Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"bc3d93f09cd436fb145bc314148a7c80041e3eff191e2ec9554a606dca043570"
-    releasesEtag: W/"f66fdebf25a39f672e39e40b65d8e95bfc1571cb867ff6573e3b754b7e795e27"
+    repoEtag: W/"cb35d4932e96179441dfdc7329c946464ab1c5a790a273bf8e86ccc7a59f5076"
+    releasesEtag: W/"adaf81cf9ff65badb26c9070f3a4d913123bdc6d3830e325635e5377c466847b"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75
