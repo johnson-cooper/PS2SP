@@ -11327,6 +11327,19 @@
         ]
       },
       {
+        "name": "Ziemas/ps2sdk — branch: deci2-tty",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2-tty",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Ziemas/ps2sdk",
+          "deci2-tty"
+        ]
+      },
+      {
         "name": "Ziemas/sfiii-decomp — branch: perf",
         "url": "https://github.com/Ziemas/sfiii-decomp/tree/perf",
         "keywords": [
@@ -124695,6 +124708,396 @@
         ]
       },
       {
+        "name": "saildot4k/POPSLoader@codex/fix-mx4sio-two-press-behavior — modules/pademu",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/fix-mx4sio-two-press-behavior/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/fix-mx4sio-two-press-behavior",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/implement-centralized-routing-function — modules/ds34usb/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/implement-centralized-routing-function/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/implement-centralized-routing-function",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/increase-transparency-on-menu-icons — modules/pademu",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/increase-transparency-on-menu-icons/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/increase-transparency-on-menu-icons",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/locate-and-update-system.loadelf — samples",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/locate-and-update-system.loadelf/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/locate-and-update-system.loadelf",
+          "samples"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/no-op-unmount-for-c-only-exec — modules/ds34usb/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/no-op-unmount-for-c-only-exec/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/no-op-unmount-for-c-only-exec",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/produce-perf_map_report.md-content-g1df26 — modules/pademu",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/produce-perf_map_report.md-content-g1df26/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/produce-perf_map_report.md-content-g1df26",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/produce-perf_map_report.md-content-h3v88k — modules/ds34usb",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/produce-perf_map_report.md-content-h3v88k/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/produce-perf_map_report.md-content-h3v88k",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/rebuild-settings-screen-layout — modules/ds34bt/iop",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/rebuild-settings-screen-layout/modules/ds34bt/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/rebuild-settings-screen-layout",
+          "modules/ds34bt/iop"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/refactor-system.lua-for-bounded-mx4sio-behavior — iop",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/refactor-system.lua-for-bounded-mx4sio-behavior/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/refactor-system.lua-for-bounded-mx4sio-behavior",
+          "iop"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/refactor-system.lua-for-bounded-mx4sio-behavior — src/elf_loader",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/refactor-system.lua-for-bounded-mx4sio-behavior/src/elf_loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/refactor-system.lua-for-bounded-mx4sio-behavior",
+          "src/elf_loader"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/remove-xx.-prefix-for-hdd-launches — iop/bdm_query",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/remove-xx.-prefix-for-hdd-launches/iop/bdm_query",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/remove-xx.-prefix-for-hdd-launches",
+          "iop/bdm_query"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/replace-clock-with-ps2sdk-timing-functions — modules",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/replace-clock-with-ps2sdk-timing-functions/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/replace-clock-with-ps2sdk-timing-functions",
+          "modules"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/replace-clock-with-ps2sdk-timing-functions — modules/ds34bt/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/replace-clock-with-ps2sdk-timing-functions/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/replace-clock-with-ps2sdk-timing-functions",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/replace-clock-with-ps2sdk-timing-functions — modules/ds34usb/iop",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/replace-clock-with-ps2sdk-timing-functions/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/replace-clock-with-ps2sdk-timing-functions",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/rework-pops-profiles-to-settings-page — modules/ds34usb",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/rework-pops-profiles-to-settings-page/modules/ds34usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/rework-pops-profiles-to-settings-page",
+          "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@codex/update-multiline-hint-in-modal — src/elf_loader/src/loader",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/codex/update-multiline-hint-in-modal/src/elf_loader/src/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "codex/update-multiline-hint-in-modal",
+          "src/elf_loader/src/loader"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/allow-hdd-cwd-to-find-popstarter — iop/bdm_query",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/allow-hdd-cwd-to-find-popstarter/iop/bdm_query",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/allow-hdd-cwd-to-find-popstarter",
+          "iop/bdm_query"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/fix-black-screen-hdd-launch — modules/pademu",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/fix-black-screen-hdd-launch/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/fix-black-screen-hdd-launch",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/fix-hdd-popstarter-launch-issue — modules/pademu",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/fix-hdd-popstarter-launch-issue/modules/pademu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/fix-hdd-popstarter-launch-issue",
+          "modules/pademu"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/fix-popsloader-launch-issue — iop",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/fix-popsloader-launch-issue/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/fix-popsloader-launch-issue",
+          "iop"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/fix-popsloader-launch-issue — src/elf_loader",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/fix-popsloader-launch-issue/src/elf_loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/fix-popsloader-launch-issue",
+          "src/elf_loader"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/investigate-hdd-popstarter-black-screen — modules",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/investigate-hdd-popstarter-black-screen/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/investigate-hdd-popstarter-black-screen",
+          "modules"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/investigate-hdd-popstarter-black-screen — modules/ds34bt/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/investigate-hdd-popstarter-black-screen/modules/ds34bt/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/investigate-hdd-popstarter-black-screen",
+          "modules/ds34bt/ee"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@copilot/investigate-hdd-popstarter-black-screen — modules/ds34usb/iop",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/copilot/investigate-hdd-popstarter-black-screen/modules/ds34usb/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "copilot/investigate-hdd-popstarter-black-screen",
+          "modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@fix-d10-hdd-black-screen-17665086929909009582 — modules/ds34usb/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/fix-d10-hdd-black-screen-17665086929909009582/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "fix-d10-hdd-black-screen-17665086929909009582",
+          "modules/ds34usb/ee"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@fix-hdd-popstarter-launch-6507548737391334413 — iop/bdm_query",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/fix-hdd-popstarter-launch-6507548737391334413/iop/bdm_query",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "fix-hdd-popstarter-launch-6507548737391334413",
+          "iop/bdm_query"
+        ]
+      },
+      {
         "name": "saildot4k/POPSLoader@FUNCTIONALY-READY-UGLY — iop/embed/BDMASSAULT_MX4SIO",
         "url": "https://github.com/saildot4k/POPSLoader/tree/FUNCTIONALY-READY-UGLY/iop/embed/BDMASSAULT_MX4SIO",
         "keywords": [
@@ -124707,6 +125110,21 @@
           "saildot4k/POPSLoader",
           "FUNCTIONALY-READY-UGLY",
           "iop/embed/BDMASSAULT_MX4SIO"
+        ]
+      },
+      {
+        "name": "saildot4k/POPSLoader@io-trunc — modules/ds34usb/ee",
+        "url": "https://github.com/saildot4k/POPSLoader/tree/io-trunc/modules/ds34usb/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "saildot4k/POPSLoader",
+          "io-trunc",
+          "modules/ds34usb/ee"
         ]
       },
       {
@@ -151790,6 +152208,21 @@
         ]
       },
       {
+        "name": "zentasumu/ps2sdk@master — ee/draw/samples/teapot",
+        "url": "https://github.com/zentasumu/ps2sdk/tree/master/ee/draw/samples/teapot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "zentasumu/ps2sdk",
+          "master",
+          "ee/draw/samples/teapot"
+        ]
+      },
+      {
         "name": "zeyadamr198-sudo/Open-PS2-Loader@master — Open-PS2-Loader-latest/pc/genvmc",
         "url": "https://github.com/zeyadamr198-sudo/Open-PS2-Loader/tree/master/Open-PS2-Loader-latest/pc/genvmc",
         "keywords": [
@@ -152327,6 +152760,366 @@
           "Ziemas/ps2sdk-ports",
           "master",
           "sdlgfx/Test"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@cache — ee/network/tcpip/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/cache/ee/network/tcpip/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "cache",
+          "ee/network/tcpip/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@cache — iop/hdd/hdck",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/cache/iop/hdd/hdck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "cache",
+          "iop/hdd/hdck"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@cmake — iop/hdd/apa-xosd",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/cmake/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "cmake",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@deci2 — iop/hdd/apa-xosd",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2/iop/hdd/apa-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "deci2",
+          "iop/hdd/apa-xosd"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@deci2-tty — iop/dev9",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2-tty/iop/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "deci2-tty",
+          "iop/dev9"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@deci2-tty — iop/dev9/ata_bd",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2-tty/iop/dev9/ata_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "deci2-tty",
+          "iop/dev9/ata_bd"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@deci2-tty — iop/hdd",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2-tty/iop/hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "deci2-tty",
+          "iop/hdd"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@deci2-tty — iop/hdd/pfs",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/deci2-tty/iop/hdd/pfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "deci2-tty",
+          "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@gcc15-graph — iop/dev9/dev9",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/gcc15-graph/iop/dev9/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "gcc15-graph",
+          "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@input-err-fix — ee/font/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/input-err-fix/ee/font/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "input-err-fix",
+          "ee/font/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@irx — samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/irx/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "irx",
+          "samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@master — ee/debug/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/master/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "master",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@master — iop/dev9/hdpro_atad",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/master/iop/dev9/hdpro_atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "master",
+          "iop/dev9/hdpro_atad"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@master — iop/dev9/pvrdrv",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/master/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "master",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@mpeg-fixup — iop/dev9/aifdev9",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/mpeg-fixup/iop/dev9/aifdev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "mpeg-fixup",
+          "iop/dev9/aifdev9"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@samples — iop/hdd/fssk",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/samples/iop/hdd/fssk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "samples",
+          "iop/hdd/fssk"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman — ee/kernel/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman — ee/mpeg/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman/ee/mpeg/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman",
+          "ee/mpeg/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman-fix-gp — ee/debug/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman-fix-gp/ee/debug/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman-fix-gp",
+          "ee/debug/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman-fix-gp — iop/dev9/hdpro_atad",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman-fix-gp/iop/dev9/hdpro_atad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman-fix-gp",
+          "iop/dev9/hdpro_atad"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman-fix-gp — iop/dev9/pvrdrv",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman-fix-gp/iop/dev9/pvrdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman-fix-gp",
+          "iop/dev9/pvrdrv"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman-fixes2 — ee/kernel/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman-fixes2/ee/kernel/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman-fixes2",
+          "ee/kernel/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@threadman-fixes2 — ee/mpeg/samples",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/threadman-fixes2/ee/mpeg/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "threadman-fixes2",
+          "ee/mpeg/samples"
+        ]
+      },
+      {
+        "name": "Ziemas/ps2sdk@zmaster — iop/hdd/pfs-xosd",
+        "url": "https://github.com/Ziemas/ps2sdk/tree/zmaster/iop/hdd/pfs-xosd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Ziemas/ps2sdk",
+          "zmaster",
+          "iop/hdd/pfs-xosd"
         ]
       },
       {
