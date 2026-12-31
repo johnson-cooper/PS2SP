@@ -28,9 +28,12 @@ latestRelease:
   url: >-
     https://github.com/Testing-Apps477/better-pcsx2/releases/tag/better-pcsx2-8ee1b5aeef
 activity:
-  lastSynchronized: '2026-12-30T02:15:39.362Z'
+  lastSynchronized: '2026-12-31T02:43:15.449Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"51ae83d100a03a9f94b4aaa2124b14fa740e90e940b4dc0a101af412e754aaa1"
+    releasesEtag: W/"6ceba52001a329e08db30c7c4f9fc84b0c63abd69fdc81e49335c3fe778935d4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -48,5 +51,4 @@ relationships:
   forkOf: PCSX2/pcsx2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

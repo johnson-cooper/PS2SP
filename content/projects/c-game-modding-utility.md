@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-08-14T17:15:03Z'
   url: 'https://github.com/C0mposer/C-Game-Modding-Utility/releases/tag/1.2'
 activity:
-  lastSynchronized: '2026-12-24T02:39:45.495Z'
+  lastSynchronized: '2026-12-31T02:43:18.820Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"898321bae16fd6d7664a8c9f0232aec807e3ce83e8d759b606bf4030f5b3232d"
-    releasesEtag: W/"0731bcd1db64062c2a49a31e82b66ed3a203868403aeaa7883f923ed7c00505d"
+    repoEtag: W/"0c39eba670a3fc0d02e8129adc5032a0b111593f9b642ec0dc6cf4b72732ca2a"
+    releasesEtag: W/"15448b6ff346ca4cfbad483c05d70f334c4195a6b97dca9888d263b12555c6aa"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 72
+  stars: 75
   forks: 7
   lastCommit: '2026-12-24T02:00:52Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.13'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-12-24T02:40:07.964Z'
+  lastSynchronized: '2026-12-31T02:43:38.501Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fcead82d264e2aa88bad1f6be45610f3291a8475c8bb4a447f6221ae85428877"
-    releasesEtag: W/"535ce7653508aa1cd04fc71938b72f29702a22c0c7d39545e58335914f0972fb"
+    repoEtag: W/"7517f2cb87c3080bb4b975dabedb6237288013b171256b2134d17a474d3b2781"
+    releasesEtag: W/"e782f5ff2104f9562a7593f9dace89e77a6d09921eaab8270844d718b5f5a9ca"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

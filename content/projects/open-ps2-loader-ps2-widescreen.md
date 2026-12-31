@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-11-02T19:02:55Z'
   url: 'https://github.com/PS2-Widescreen/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-24T02:40:55.315Z'
+  lastSynchronized: '2026-12-31T02:44:17.348Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"873edc5218f833ed5011612d01688276592c3300ab5082a1a0175fdbf619551d"
-    releasesEtag: W/"fbbd8b21eca9012c9e73956a0a33877a295f2500a4396b6e7fea2d29e9d1f6a8"
+    repoEtag: W/"a4b938dc03dfe91a7ff3ba5f48edcf7274c76fff7f604642ea78a5f8f2cffe9d"
+    releasesEtag: W/"c84aff38b72bdfbb426e2c933cebee656062872a5bb69caa1601bd6aad4cea5c"
 discovery:
   method: 'fork-network:israpps/Open-PS2-Loader'
   confidence: 100

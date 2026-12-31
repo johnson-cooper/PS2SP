@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-07-19T16:18:02Z'
   url: 'https://github.com/slimpuggamer/ROMVersionChecker/releases/tag/RC3'
 activity:
-  lastSynchronized: '2026-12-24T02:42:39.377Z'
+  lastSynchronized: '2026-12-31T02:45:42.910Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7ea0a554d444c47490792dd37953e5cf04323ee4696350f941b4b038f9c7b1b4"
-    releasesEtag: W/"5f64e7205feedcd9ae9153540bca6a8b63cecafd311b320885249d241c0c245f"
+    repoEtag: W/"dcd833be1792eb872096c2545066324f683fd901a3e17cc4ece94008f2b68fd4"
+    releasesEtag: W/"69281d112e170d396b4b0a232b6c3bfc3728e068e3a38a9c6b34b29d574b9883"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

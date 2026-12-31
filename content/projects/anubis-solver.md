@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 1
-  lastCommit: '2026-12-22T16:01:31Z'
+  lastCommit: '2026-12-28T12:34:25Z'
 latestRelease:
   tag: v2.115
   name: 2.115 "loliconStandsForLolipopAsInAndroid5andConAsInConsole"
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/celikfana-lab/anubis-solver/releases/tag/v2.115'
 activity:
   lastChecked: '2026-12-05T19:30:23.867Z'
-  lastSynchronized: '2026-12-24T02:39:28.838Z'
+  lastSynchronized: '2026-12-31T02:43:03.489Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8acd27b7fdd0e39163804c300a71127d5e038d220760383e5127c3e0fd5bcbd4"
-    releasesEtag: W/"728d9159533a9c76ef8a28758da08e9a410f969dc71b8b3e5aa822f2d713084a"
+    repoEtag: W/"41ad72bacbbdee67fa762981f060db5a5d4a29629401d69b5f77ddb386761f0c"
+    releasesEtag: W/"dbee90545450485c06b30d914c9f8f627f1e8c11d07132dcb1e53474c7e0248d"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

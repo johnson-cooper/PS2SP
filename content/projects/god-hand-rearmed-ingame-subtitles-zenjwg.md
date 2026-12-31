@@ -35,9 +35,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T03:43:19.738Z'
+  lastSynchronized: '2026-12-31T02:43:37.968Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0722926ecd70d7769950a533737e9d9c8d4d88d142430251c0fcb1379407d656"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -54,5 +57,4 @@ relationships:
   forkOf: God-Hand-Rearmed/God-Hand-Rearmed
   source: LasVola/godhand-recomp
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

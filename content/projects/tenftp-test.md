@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T02:42:51.448Z'
+  lastSynchronized: '2026-12-31T02:45:55.995Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"94dd469325d6494f61eabfc6cec34565b132cb4bc5ace96a0b01d08d64e9b68d"
-    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
+    repoEtag: W/"5dfe0a7c4f6a9e51e47cd40ab9baa4e957d9acd03ff1979b435a0824c2212281"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 95

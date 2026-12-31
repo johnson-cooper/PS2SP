@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/Justeeno13/dotr-recomp'
 repository:
   archived: false
-  defaultBranch: null
+  defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-30T21:59:44Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v1.0
+  name: dotr-recomp v1.0
+  publishedAt: '2026-12-30T21:59:45Z'
+  url: 'https://github.com/Justeeno13/dotr-recomp/releases/tag/v1.0'
 activity:
   lastChecked: '2026-12-31T00:03:56.985Z'
+  lastSynchronized: '2026-12-31T02:43:29.554Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"a936f949db3b55f55b1bdcad7150c8cdcc3da1d6adf1924b0502d0d04339658c"
+    releasesEtag: W/"5dc047d8cfeca6026158565bb9cb0f270a3d63e67d57576c571638afd0ad9667"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

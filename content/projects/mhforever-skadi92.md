@@ -24,19 +24,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 1
-  lastCommit: '2026-12-24T00:26:17Z'
+  lastCommit: '2026-12-31T01:19:38Z'
 latestRelease:
   tag: 0.2.5
   name: MHForever Multi 0.2.5
   publishedAt: '2026-12-20T19:30:13Z'
   url: 'https://github.com/Skadi92/MHForever/releases/tag/0.2.5'
 activity:
-  lastSynchronized: '2026-12-24T02:40:29.232Z'
+  lastSynchronized: '2026-12-31T02:43:56.846Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"512c27db3162f1eab54ccca0c1007e3c6082063fa5ccb029bbeb610adb1d490a"
-    releasesEtag: W/"d7b51f946ae2d71a39a7cec8ea6cecd345b5c439af51928f2ea9c3979d235138"
+    repoEtag: W/"d61b8f55cc1d27cbaee50d9210301c0b17067120c1fbc8c2e13aaccc0805b827"
+    releasesEtag: W/"0d53c1e4a90185b857c4952b9bf816d6bcc26e37b2b4abfdada89b1fefc049dd"
 discovery:
   method: 'fork-network:Mango77x/MHForever'
   confidence: 95

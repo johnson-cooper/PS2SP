@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-17T16:51:38Z'
+  lastCommit: '2026-12-30T16:32:14Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T02:39:55.997Z'
+  lastSynchronized: '2026-12-31T02:43:28.091Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6d524675760681dc8910c4e3fe3c0cc3494fecec946783b615260aaca8f94971"
-    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
+    repoEtag: W/"d75eb59a7b8bf55d45a0dd8c61f4ceb1fa68466ac05fd90e4183b87aaddcd626"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'fork-network:n-delic/decomp.wtf'
   confidence: 100

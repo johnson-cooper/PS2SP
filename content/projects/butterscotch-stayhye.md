@@ -23,19 +23,19 @@ repository:
   defaultBranch: ps2-only
   stars: 0
   forks: 0
-  lastCommit: '2026-12-10T02:37:17Z'
+  lastCommit: '2026-12-30T02:26:13Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T02:39:44.818Z'
+  lastSynchronized: '2026-12-31T02:43:18.313Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0f12f83a136a980a5c2266976f2912840f9a6258a1c4591e2aa5758d80773173"
-    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
+    repoEtag: W/"ff7117778e77b7f53b4050c0094d497cea4c4e763b556487f85c3ef037146c1b"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'fork-network:ButterscotchRunner/Butterscotch'
   confidence: 95

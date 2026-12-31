@@ -37,12 +37,12 @@ latestRelease:
   publishedAt: '2021-07-22T12:28:02Z'
   url: 'https://github.com/Jay-Jay-OPL/uLaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-24T02:43:00.952Z'
+  lastSynchronized: '2026-12-31T02:46:03.996Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cef652ffc6af423a6ee6178a62bbd8c4303bea21d5435fbcdaf49aa0dc852f5a"
-    releasesEtag: W/"450ca3c1b6c1172c3ffe75c01935a01f722b00b89e4306707b333955ca55dfea"
+    repoEtag: W/"ed0cf9046fd899fec09383b12d230fb5df6b6cd953672088a60a30f48f4add87"
+    releasesEtag: W/"d15054c1e1244c787b822b58188006be5c98fd1c65c02b7ea44ec40b384d4ab6"
 discovery:
   method: 'fork-network:ps2homebrew/wLaunchELF'
   confidence: 100

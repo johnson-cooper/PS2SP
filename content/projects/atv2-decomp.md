@@ -20,16 +20,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-24T22:21:19Z'
+  lastCommit: '2026-12-26T14:26:20Z'
 latestRelease:
-  tag: v1.0
-  name: '1.0: byte-identical'
-  publishedAt: '2026-12-24T22:21:19Z'
-  url: 'https://github.com/xaskasdf/atv2-decomp/releases/tag/v1.0'
+  tag: v1.0.0
+  name: v1.0.0
+  publishedAt: '2026-12-26T14:29:28Z'
+  url: 'https://github.com/xaskasdf/atv2-decomp/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-24T23:16:00.121Z'
+  lastSynchronized: '2026-12-31T02:43:13.270Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"be923557b2351c263c899722bb71d275bb37abb618db1d0f6fa940c3d5e14c71"
+    releasesEtag: W/"50b7dd5c02c38c637414c9bce1632fd8e36a0cc477852b2c7b679c626c9a4352"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

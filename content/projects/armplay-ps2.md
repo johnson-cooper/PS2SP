@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-09T01:09:00Z'
   url: 'https://github.com/holmwy123/armplay-ps2/releases/tag/ps2-latest'
 activity:
-  lastSynchronized: '2026-12-24T02:39:30.285Z'
+  lastSynchronized: '2026-12-31T02:43:04.644Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"34e31aec1d80bc8a89de13cc1a6fd16fe49efbcd2b54c3936af0b6e2fb3b8a56"
-    releasesEtag: W/"65a056c774a5198fc6585e6ac8bf00c7a734ba0e312e9213696eedd6d044a893"
+    repoEtag: W/"680d58df834a100a1f4a1cbfce7d00c08fc0a59adda70cb7c5f5d986f90bf8b7"
+    releasesEtag: W/"7b6144d21027a62dfb03c9645e9defca940d9ca343a3145ceb49d6c5768917b2"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

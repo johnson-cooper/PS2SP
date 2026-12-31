@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T02:39:29.576Z'
+  lastSynchronized: '2026-12-31T02:43:04.074Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c98a8394468ebbeab929c54fd3e7b55815b24cd486e156a81656e2e0f6bdd541"
-    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
+    repoEtag: W/"701022c8462e6ee68b31a05d4d22a161ee6ab9b8f382a12da3ddc39e1ca41fd3"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'fork-network:Taoshix/Archipelago-RaC3'
   confidence: 95

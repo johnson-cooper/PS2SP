@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-26T20:28:54.017Z'
+  lastSynchronized: '2026-12-31T02:44:21.998Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"21b557ea1662e64e42d1844753e688b5bda4e64e47d1338eb447614027c17729"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'fork-network:TremxNeo/openspades-ps2'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: TremxNeo/openspades-ps2
   source: TremxNeo/openspades-ps2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

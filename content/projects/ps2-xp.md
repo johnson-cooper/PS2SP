@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-22T06:40:36Z'
   url: 'https://github.com/AndreicoderHacks/ps2-xp/releases/tag/Ps2Xp'
 activity:
-  lastSynchronized: '2026-12-24T02:42:04.872Z'
+  lastSynchronized: '2026-12-31T02:45:14.807Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"752da6bf3691ae4cf01ef08ede0d99172b1b39888fed5836dc6cd1839f834036"
-    releasesEtag: W/"22b918b1f302702a4f201ea9743ce983a6c4253bdbba4362992f78b2a7df440b"
+    repoEtag: W/"d7fcf72c2f27622078c71e2977e0f45198214081fd08504b846c1a26c5c2e80a"
+    releasesEtag: W/"7e6025d8b0fb706a89b776d1fc17523aaab6e18f0fb14afaa5f5f145d2832ae7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

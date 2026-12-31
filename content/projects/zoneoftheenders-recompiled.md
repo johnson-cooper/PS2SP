@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 4
+  stars: 5
   forks: 1
   lastCommit: '2026-12-21T00:39:58Z'
 latestRelease:
@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled/releases/tag/v0.9.0
 activity:
   lastChecked: '2026-11-22T02:39:39.199Z'
-  lastSynchronized: '2026-12-24T02:43:07.863Z'
+  lastSynchronized: '2026-12-31T02:46:09.700Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a004f32920f55f833beac20470d86e14c1173c5ad2e275384ad79ef7c2c77dc1"
-    releasesEtag: W/"37507451613ffd8906d54a894199b61094384991c090f9a333beb6c252aa481d"
+    repoEtag: W/"38b53a3a8ea9c17da445f0cace05a932ca942c3c80ac32c924bf2c10a437997c"
+    releasesEtag: W/"0b0bdb8879cd9fd597ba535abbb55f25f01546ff1d5867fcf4ce45f52e8a3327"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

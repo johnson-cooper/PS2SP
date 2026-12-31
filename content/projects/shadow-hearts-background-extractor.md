@@ -12,7 +12,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -21,19 +21,24 @@ source:
   url: 'https://github.com/SonicBlue555/shadow-hearts-background-extractor'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-29T23:01:07Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.0
+  name: v0.1.0
+  publishedAt: '2026-12-29T23:01:11Z'
+  url: >-
+    https://github.com/SonicBlue555/shadow-hearts-background-extractor/releases/tag/v0.1.0
 activity:
   lastChecked: '2026-12-30T02:15:39.362Z'
+  lastSynchronized: '2026-12-31T02:45:46.996Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5964898597e1390693f37d45d60af60e841a8772d4f0bf94caa0233007f93a46"
+    releasesEtag: W/"b5807efc6ee0f9cdba7af188d8ae34e3503be557fb56002ec5a5925be540d427"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80
@@ -46,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

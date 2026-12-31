@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-19T10:31:44Z'
   url: 'https://github.com/Darksideno1/PS2-Game-Catalog/releases/tag/v0.1.0-beta'
 activity:
-  lastSynchronized: '2026-12-24T02:41:57.091Z'
+  lastSynchronized: '2026-12-31T02:45:07.585Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b11f427fbc9e9b9a878fe416a817b64012422ea784fae79a1039bf47e61e5bf0"
-    releasesEtag: W/"0d868161b5298984c8e3cc5cc3ee34c53f701c1bdd36bb87873c8f8150683795"
+    repoEtag: W/"c74b6c34a2236e93dec5e7291fb95910ec6a345f3e7e80d30b7b250a70fab0b0"
+    releasesEtag: W/"f3a38c79c4c0f2c324b0b015ab7bc551a44ce4883b3401c75ae4afc4695b0df3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

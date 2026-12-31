@@ -13,7 +13,7 @@ tags:
   - released-active
 features: []
 authors: []
-license: null
+license: GPL-3.0
 homepage: null
 source:
   provider: github
@@ -22,19 +22,24 @@ source:
   url: 'https://github.com/DonaldBuck-stuck/Naruto-Uzumaki-Chronicles-2-PC-Port'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 1
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-30T21:44:34Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.6.3
+  name: '0.6.3 – frame generation, cleaner picture while turning'
+  publishedAt: '2026-12-30T21:44:34Z'
+  url: >-
+    https://github.com/DonaldBuck-stuck/Naruto-Uzumaki-Chronicles-2-PC-Port/releases/tag/v0.6.3
 activity:
   lastChecked: '2026-12-27T14:00:09.342Z'
+  lastSynchronized: '2026-12-31T02:43:57.864Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"915e3a0314ece55b05df60ddfb4df12cd65f16763cd927c0dd499c2e75238502"
+    releasesEtag: W/"dceebbcc95d8b3d1f1557d92092a18d9af3619415d8ba957ebe1b83f29aa25f1"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
@@ -47,5 +52,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

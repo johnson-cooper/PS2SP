@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: star-ocean-3
-  stars: 2
+  stars: 3
   forks: 0
   lastCommit: '2026-12-15T05:46:39Z'
 latestRelease:
@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T02:42:47.880Z'
+  lastSynchronized: '2026-12-31T02:45:51.677Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"260b2408218771c7483b84d6f32a4c469b3ee0e66b5ea7a7bac5de58105db6f7"
-    releasesEtag: '"fc7a26adc9818d6dcd7e60fcc2f7aba4b8763ce6bd8870519e2fd2cd5deb3da8"'
+    repoEtag: W/"a5e2c2d8c561ed7b3022d1a8caac41b072bb18ce0b776c977272d0df1e6cfef1"
+    releasesEtag: '"a7c3f78c4e102c743592e0344d4ce140eb9b587e79442f93a7ca7674a70a387a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
