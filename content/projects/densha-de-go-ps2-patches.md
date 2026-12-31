@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/mogami19984-beep/Densha-de-GO-PS2-Patches/releases/tag/v1.0
 activity:
-  lastSynchronized: '2026-12-29T18:01:44.184Z'
+  lastSynchronized: '2026-12-31T18:46:49.254Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"20ae1b16157e1e4c6607199a66c31df1e95021a7f800a5bffa00a5b90046d9a8"
-    releasesEtag: W/"e6dc6bb2ba43c741bd8300ef392171f227fcb2065e6340f28e515bbc052db604"
+    repoEtag: W/"a2e438f5a985c29123e88b6c0a8bef0f9434eb0fe0ab265b3b4e0f0b7ad32934"
+    releasesEtag: W/"be28f3b6d233ac549b5b1c7fc2fbd223fc348779643007773ebd57991c3952ee"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

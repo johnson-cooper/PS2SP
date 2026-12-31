@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T18:02:37.990Z'
+  lastSynchronized: '2026-12-31T18:47:46.651Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"57becc62384129eee5348328761f8366aa335922e0a926b4fb6d338cb97c79e2"
-    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
+    repoEtag: W/"a772079c7fb9edeaf06715172eebd4314c1a4f8908696d685c94619ad9c9aaba"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'fork-network:TamaribaEmu/OpenPS2BIOS'
   confidence: 100

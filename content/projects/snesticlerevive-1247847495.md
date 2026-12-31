@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-09-01T05:01:44Z'
   url: 'https://github.com/1247847495/SNESticleRevive/releases/tag/v1.0.7-anyi'
 activity:
-  lastSynchronized: '2026-12-29T18:04:20.142Z'
+  lastSynchronized: '2026-12-31T18:49:28.960Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"452288b5c467439c408ebec7b60dd7775558ca4e37661f11f4c81aa736774716"
-    releasesEtag: W/"73d7b0df5dbcadb5caab8930879ee2045da0cf261a84f81933a8070f08c2e464"
+    repoEtag: W/"13217333e9f17e364e8c9093375a995193ff44028e0c4d4e2ecab7d697236114"
+    releasesEtag: W/"d9a88af9a9846bbd751457ae60e0e0043502908d19aa9762724cbd4e224e7f80"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

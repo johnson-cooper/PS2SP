@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/blindadventurer/ThirdAgeAccess/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-22T22:28:05.463Z'
-  lastSynchronized: '2026-12-29T18:04:23.592Z'
+  lastSynchronized: '2026-12-31T18:49:34.042Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c678b6de486b1e4102cae126a157f3eff9e13bd83204713a317a7b4b636d9a8c"
-    releasesEtag: W/"90e04e493cfd154ecf2807db296b9e864cbca7193685b9037022e042e9a80b43"
+    repoEtag: W/"349248efc1fbd4b803fecd0f9f6836d258580da887c8de8793ebcd6b0d811c94"
+    releasesEtag: W/"9d152b4ae2a9a57661c2fb630e607ff0ed142208067555e0f3b80061574a1e3d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

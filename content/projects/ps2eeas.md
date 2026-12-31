@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-20T16:25:43Z'
   url: 'https://github.com/Joseph-DiGiovanni/ps2eeas/releases/tag/v1.9.25.758-loop5'
 activity:
-  lastSynchronized: '2026-12-29T18:03:45.572Z'
+  lastSynchronized: '2026-12-31T18:48:53.963Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7b61b29b195f9db13f7a932d921081937ae01ca854da25477b94a3e025ad65cb"
-    releasesEtag: W/"cec8324c0cf3a3d5b622bc0c26a305c08dd3d454ae3246c8cc3fb9a2b97e21e2"
+    repoEtag: W/"5649917fb1437293ebc5324a0536f6d018036d4d8e9263ba2badd5ec26bab755"
+    releasesEtag: W/"9980777a9b5c3ebe64d5f66002a8ceeebe18345d8edd563976545ec7e1a70f75"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

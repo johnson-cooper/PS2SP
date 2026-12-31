@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T18:01:29.838Z'
+  lastSynchronized: '2026-12-31T18:46:33.737Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"dc628efbbbd2f6c3a7b0985128b32559b0f32ee512c02ba90e437bdb3367c588"
-    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
+    repoEtag: W/"31cf54c124cb096c994c9671c1a149618d025606802d75abee2bf02fc0751816"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'fork-network:israpps/BDMAssault'
   confidence: 100

@@ -16,23 +16,23 @@ source:
   repository: Byrgenwerth-Labs/hard-hitter-tennis-decomp
   repositoryId: '1509245106'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-29T16:16:35Z'
+  lastCommit: '2026-12-30T09:37:03Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T18:01:59.956Z'
+  lastSynchronized: '2026-12-31T18:47:06.893Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9ed35f020ea896c5afcbc2501b8e53cd1f1ab9917b3f9f716bca009d332a79ed"
-    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
+    repoEtag: W/"0b5324f0f2ed2b4485ad5739fca8dd108c03a706237754d6a99b4320564a6459"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

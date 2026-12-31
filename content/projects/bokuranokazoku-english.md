@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-07T14:26:23Z'
   url: 'https://github.com/itsbalanse/BokuraNoKazoku-English/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-29T18:01:32.566Z'
+  lastSynchronized: '2026-12-31T18:46:36.781Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"10f18c0255872797ee0648ce9f73a37810e8ef2242ef4e0a14e287c8a6984389"
-    releasesEtag: W/"245365404abe806bee1e22494e3d9794a5ff4cd99baf5f30bec3f495ee31db2b"
+    repoEtag: W/"f303f2af24e2c2209eb70caad2d32f663217c5c5320dc8bd2913d1e8fe4a741b"
+    releasesEtag: W/"c0b417a3fe72c482ffabdbc2cb33db3701fa42637d5698f2857f2625e04006e5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

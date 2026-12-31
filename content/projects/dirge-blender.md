@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Tzeentchnet/Dirge_Blender/releases/tag/v1.1.0'
 activity:
   lastChecked: '2026-12-29T13:59:06.072Z'
-  lastSynchronized: '2026-12-29T18:01:44.776Z'
+  lastSynchronized: '2026-12-31T18:46:49.863Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6fa506ca02c1b68f322100d65cf84f85278867075a807fb3a82cef771ad603c7"
-    releasesEtag: W/"5ca59cd5f1b7ff9fb2c0c45f61f0c474814cf3cb7e00befa93a46743384cfdfe"
+    repoEtag: W/"cb2893ace095a98a2b26f50010853876b087e760442de3197e9f8dbc74231983"
+    releasesEtag: W/"038872424457d0c007295ebf2982e6b6ffb23100de10da7e888ac2cd7ea9030d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

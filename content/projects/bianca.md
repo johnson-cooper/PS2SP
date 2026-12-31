@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 16
-  forks: 0
-  lastCommit: '2026-12-29T10:50:17Z'
+  stars: 18
+  forks: 1
+  lastCommit: '2026-12-31T17:07:53Z'
 latestRelease:
-  tag: v0.4.1
-  name: Bianca v0.4.1
-  publishedAt: '2026-12-29T10:50:18Z'
-  url: 'https://github.com/K1ngst0m/Bianca/releases/tag/v0.4.1'
+  tag: v0.4.4
+  name: Bianca v0.4.4
+  publishedAt: '2026-12-31T17:07:54Z'
+  url: 'https://github.com/K1ngst0m/Bianca/releases/tag/v0.4.4'
 activity:
-  lastSynchronized: '2026-12-29T18:01:30.739Z'
+  lastSynchronized: '2026-12-31T18:46:34.777Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5a033ebc41ae641b67b16beed899400e8b43b4c60795bde17700be9c5184d841"
-    releasesEtag: W/"b1431d617bf4da4d6eb2942b709cf615ae3019d90f3554bb1ed7de96673b7d5d"
+    repoEtag: W/"a41c294960a8f4e030823b0f33a0159cc28db3a6491d272fc64db8c75c90d1f2"
+    releasesEtag: W/"43ac5210925e931958f2d7bbf00dfb541ff901856aa62335188f6e22d6ccc99b"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

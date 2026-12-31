@@ -22,9 +22,9 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 57
+  stars: 58
   forks: 6
-  lastCommit: '2026-12-29T16:22:04Z'
+  lastCommit: '2026-12-30T21:26:31Z'
 latestRelease:
   tag: v1.3.0
   name: v1.3.0
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/mszula/wacki/releases/tag/v1.3.0'
 activity:
   lastChecked: '2026-09-29T00:28:55.301Z'
-  lastSynchronized: '2026-12-29T18:04:27.863Z'
+  lastSynchronized: '2026-12-31T18:49:38.281Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"38d68b0deb49c98adebd33280706529aa84a34a40578e95bc72a92b96168724c"
-    releasesEtag: W/"3871f6b9d5becde32268427549479834563ea2ba30185e680f7e09ba7e428633"
+    repoEtag: W/"0a19de538a0e228bf13173b1e87164b52efe7bd4fb028b1c0fcb2d433c6b5a69"
+    releasesEtag: W/"cb7482a27f77c40917f1b0eb5004464239794f1c677eaf681f2e440ebc5eeaec"
 discovery:
   method: github-search
   confidence: 100

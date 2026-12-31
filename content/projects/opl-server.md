@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2022-08-24T06:19:55Z'
   url: 'https://github.com/elmariolo/OPL-Server/releases/tag/v2.0'
 activity:
-  lastSynchronized: '2026-12-29T18:02:41.971Z'
+  lastSynchronized: '2026-12-31T18:47:49.217Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"312560ace191d4cb41ab945b41cc807a93e34c67e6e39ae80a2123fa404be702"
-    releasesEtag: W/"01baed9c051acfa44e67e51d49e3767cc5cda20a228f8a71bbff9280a1a309c3"
+    repoEtag: W/"6b76680faea6d8f8ee3ab5bea4e63d9c96925f750dbc68df190af71e7f89c984"
+    releasesEtag: W/"0c249929f7e23ac5e30b712767f27b7069edf6d1ac8045967f3151fe3adb3eab"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

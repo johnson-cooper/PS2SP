@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-24T06:45:39Z'
   url: 'https://github.com/saildot4k/R3LaunchELF/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-29T18:02:12.422Z'
+  lastSynchronized: '2026-12-31T18:47:19.978Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0628a7150f24dbde6c6ecfcb63e8d84826bae0c8e3275fe9b4a9c917b8dc71e7"
-    releasesEtag: W/"eeca3288cefba3dfd33815b3d555c5cb60e48a2e1fff0a312423a8aab83979e9"
+    repoEtag: W/"acf98627219e9151b4a55d2230aec438d090fdb7c23a7cf75775481254c1931e"
+    releasesEtag: W/"989ef5c76c85414f1a269e45b08185e4f4d49627313981c86197b0d6b025ac1e"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

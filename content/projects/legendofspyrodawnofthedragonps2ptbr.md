@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/refresh50/LegendOfSpyroDawnOfTheDragonPTBR/releases/tag/1.0
 activity:
-  lastSynchronized: '2026-12-29T18:02:13.685Z'
+  lastSynchronized: '2026-12-31T18:47:21.221Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"79c49dc3cef2e75862ff586af38a29855faf98678373b45ec107348482dd35d3"
-    releasesEtag: W/"c773669ad0a793b36ac474e07a2a4cc35c026382be96be90713c558ed4b30e3c"
+    repoEtag: W/"afdfdeabacf3648f350def40f3daaf51e8e41d2e08e295713891f3160ff09a91"
+    releasesEtag: W/"a766723c0e0988f091d95095f09fbc45546932b5d4f68db9ed8c08da2c4e5f50"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

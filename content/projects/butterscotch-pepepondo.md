@@ -23,19 +23,19 @@ repository:
   defaultBranch: porthub
   stars: 0
   forks: 0
-  lastCommit: '2026-12-24T17:36:23Z'
+  lastCommit: '2026-12-30T04:50:21Z'
 latestRelease:
-  tag: porthub-6
-  name: Butterscotch for PortHub (build 6)
-  publishedAt: '2026-12-24T17:36:24Z'
-  url: 'https://github.com/PepePondo/Butterscotch/releases/tag/porthub-6'
+  tag: porthub-7
+  name: Butterscotch for PortHub (build 7)
+  publishedAt: '2026-12-30T04:50:21Z'
+  url: 'https://github.com/PepePondo/Butterscotch/releases/tag/porthub-7'
 activity:
-  lastSynchronized: '2026-12-29T18:01:35.787Z'
+  lastSynchronized: '2026-12-31T18:46:40.041Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"098ba65937a19305a1221400f7457ca952cb34ea9781b6c81f44e649f7a65d77"
-    releasesEtag: W/"7a3d2446ed106ec9bff4a373648f2a0aed8ff9e1ea512a9e255799197fd3f308"
+    repoEtag: W/"29c6b56910fa46d3d7429ff071e17778831b94b17a619b1cd22ebabce94ac8ea"
+    releasesEtag: W/"04e6c96be3984cb764c38c086747eb21bbf7cc5a86ef46bbcd6ee19eb0641757"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/FreeDVDBoot/releases/tag/1.0'
 activity:
   lastChecked: '2026-09-29T00:27:01.903Z'
-  lastSynchronized: '2026-12-29T18:01:54.137Z'
+  lastSynchronized: '2026-12-31T18:47:00.201Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"349b74ada6a7fce3f7042384d639635243939e03649e5a6579de8655bab5fd89"
-    releasesEtag: W/"adf63c2d31253044e031b57dec4c44690c78dd0c017818e38c0db3556e3381de"
+    repoEtag: W/"c1d984efd7a7c12d9ce5db1f2da0b0311c3fa07cf8b8b2c8ffa1c141a7e15434"
+    releasesEtag: W/"256477bd91eeca9b02c465a6d15ab893f9a92d5bb8d6e78b9c6924341b30a12d"
 discovery:
   method: curated
   confidence: 100

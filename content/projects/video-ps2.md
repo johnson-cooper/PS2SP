@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-28T13:33:49Z'
   url: 'https://github.com/Hacktvis/video-ps2/releases/tag/v1.1.0'
 activity:
-  lastSynchronized: '2026-12-29T18:04:27.179Z'
+  lastSynchronized: '2026-12-31T18:49:37.634Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2c9bbda5d4dfb66f8efe87a77de07b363871bf07087927bf8cda3830eca46f93"
-    releasesEtag: W/"e5d3cdb34fa322afd97cca7f57f10947537570f4a2471184cb252105e821088e"
+    repoEtag: W/"ec58b98019d42029b1ccecd4c8574f48dd1576ea134185a11c2b82c703c4ab0d"
+    releasesEtag: W/"e2869ee70ad4fbccc7605a8e48819b6929af2865cd7161e4f238454df1c37fed"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

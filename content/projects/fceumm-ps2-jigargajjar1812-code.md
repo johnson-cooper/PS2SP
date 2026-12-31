@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/jigargajjar1812-code/Fceumm-PS2/releases/tag/v0.4.8_box_art_search_vibration
 activity:
-  lastSynchronized: '2026-12-29T18:01:49.654Z'
+  lastSynchronized: '2026-12-31T18:46:55.028Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d6f0b24b471b1b1f0626cd37c6969c4b718fbbc28b99b02308424ecf744e3a44"
-    releasesEtag: W/"fa435130b1eab1f09abedbb988e2a3ea8c8b0993bb10830e2650ae8e3fa794db"
+    repoEtag: W/"14b69ff68d66d0166dedcd19da18557f94e502f1c6f3e602daa8deb0fe96fd18"
+    releasesEtag: W/"ea27bdaaa886a6fbf02dba6aae7722249f8e2a34d8345e420d5e738dcbf928a2"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

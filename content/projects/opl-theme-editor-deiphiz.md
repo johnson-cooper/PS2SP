@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T18:02:42.611Z'
+  lastSynchronized: '2026-12-31T18:47:49.832Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"83e8a516145b93f310543ec2d63319b38d58e6ae817ff26f7a317f1505176a9b"
-    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
+    repoEtag: W/"738c4a68a24166d8b6fc028983d4ecc8c7ce675231bcaf9d648a828a56264d55"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'fork-network:IcySon55/OPL-Theme-Editor'
   confidence: 95

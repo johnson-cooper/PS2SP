@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T18:04:16.394Z'
+  lastSynchronized: '2026-12-31T18:49:25.167Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3cf9ae50c601cda2bd2d24e344efd9d64c9f1bead321b62903d542b99a93ffe7"
-    releasesEtag: '"57008ed315365fd2a38355687ec300a670500316b0b6dc3af1bce4861ae15581"'
+    repoEtag: W/"61a7d5dc0e2c97f53e847fc95a360b7c0b9dc658dba5bc0d7e769d7d18414a26"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'fork-network:PSRewired/Memdusa'
   confidence: 95

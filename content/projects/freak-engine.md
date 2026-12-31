@@ -20,18 +20,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-29T22:31:48Z'
+  lastCommit: '2026-12-30T17:30:17Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T02:15:39.362Z'
+  lastSynchronized: '2026-12-31T18:46:56.380Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"abe2c3cc3c4a82661acc1fae8a3b2f2f70a49764ffcb091f7b23f9ffb4f832b4"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/damon-daemon/nobunaga-ranseiki-puk-english/releases/tag/v0.9.4
 activity:
   lastChecked: '2026-11-08T02:43:01.487Z'
-  lastSynchronized: '2026-12-29T18:02:23.141Z'
+  lastSynchronized: '2026-12-31T18:47:31.610Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"39079478dc9b35fc55724456fec49648796ad66021bbe0125f1739f10b938ca5"
-    releasesEtag: W/"f81060857826a73041ba54f479c89026cb641d5f5204a864a174aca5bfcff095"
+    repoEtag: W/"d287aa0d7a4f0de743a81cd3900f54dbcf50cdb6ab919ecc11d4c0fa2ba1ae01"
+    releasesEtag: W/"67402d7ab4d9446e6c5a8abf93ac3555b7d517a49bdf564fe4231c755b943de0"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85
