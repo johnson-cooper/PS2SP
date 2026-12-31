@@ -563,18 +563,18 @@
           "1518587539",
           "1285131501"
         ],
-        "lastScannedAt": "2026-12-31T15:46:20.367Z"
+        "lastScannedAt": "2026-12-31T21:34:20.952Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-31T15:46:20.367Z",
-    "finishedAt": "2026-12-31T15:48:27.636Z",
+    "startedAt": "2026-12-31T21:34:20.952Z",
+    "finishedAt": "2026-12-31T21:36:08.892Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 10,
-    "queued": 7,
-    "ignored": 124,
+    "published": 13,
+    "queued": 3,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9661,7 +9661,22 @@
       "ironsniper1/ps2-emulator-riptopl",
       "retro-trans/srw-sc",
       "sol-vin/tabstationtoo",
-      "byrgenwerth-labs/xmen-next-dimension-europe-decomp"
+      "byrgenwerth-labs/xmen-next-dimension-europe-decomp",
+      "voiden079-crypto/black-souls-ps2-port",
+      "veyvern/boku2-recomp",
+      "mrshiruba/dream-mix-tv-world-fighters-extract",
+      "rula-commits/fatal-frame-ii-3ds",
+      "scriptedsnark/hlgearbox",
+      "mrshiruba/kanokon-esuii-ps2-extract",
+      "electroports/openfayth",
+      "ranndall0/opl-studio",
+      "pig115942-hue/ps2",
+      "joao-rab/ps2recomp-plus",
+      "retro-trans/srw-sc2",
+      "mrshiruba/super-dragon-ball-z-ps2-extract",
+      "maliquem/tantei-jinguji-saburo-ps2-english-translation",
+      "retro-trans/zoids-tactics",
+      "piper742/halflife-ps2"
     ]
   }
 }

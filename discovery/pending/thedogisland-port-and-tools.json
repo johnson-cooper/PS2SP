@@ -1,0 +1,16 @@
+{
+  "repository": "stellthefox/TheDogIsland-Port-and-Tools",
+  "repositoryId": "1507602390",
+  "url": "https://github.com/stellthefox/TheDogIsland-Port-and-Tools",
+  "description": "Unofficial native Windows port of THE DOG Island (PS2), with modding tools. Requires your own copy of the game (SLUS-21551). No game files included.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-31T21:34:20.952Z",
+  "checkedAt": "2026-12-31T21:34:20.952Z"
+}

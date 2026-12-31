@@ -1,0 +1,16 @@
+{
+  "repository": "AJahueyM/sotc-decomp",
+  "repositoryId": "1519887453",
+  "url": "https://github.com/AJahueyM/sotc-decomp",
+  "description": "Shadow of the Colossus (PS2, NTSC-U SCUS-97472) 100% byte-exact decompilation & C++26 native Windows SDL3/D3D12 + PS2 modernization",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2026-12-31T21:34:20.952Z",
+  "checkedAt": "2026-12-31T21:34:20.952Z"
+}
