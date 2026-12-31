@@ -559,20 +559,21 @@
           "1495664159",
           "1504086809",
           "1504703727",
-          "1408504999"
+          "1408504999",
+          "1518587539"
         ],
-        "lastScannedAt": "2026-12-30T18:04:17.464Z"
+        "lastScannedAt": "2026-12-31T00:03:56.985Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-30T18:04:17.464Z",
-    "finishedAt": "2026-12-30T18:06:25.781Z",
+    "startedAt": "2026-12-31T00:03:56.985Z",
+    "finishedAt": "2026-12-31T00:05:57.602Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 22,
-    "queued": 3,
-    "ignored": 117,
+    "published": 11,
+    "queued": 6,
+    "ignored": 121,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9606,7 +9607,31 @@
       "cualquiercosa327/half-life-nds-port",
       "radicalten/half-life-nds-port-crowbards",
       "teiwazik/half-life-nds-port",
-      "newgbaxl/half-life-nds-port"
+      "newgbaxl/half-life-nds-port",
+      "guhclemente/baldurs-gate-dark-alliance-2-ps2-ptbr",
+      "gabr13l-sr/champions-return-to-arms-ptbr-ps2",
+      "byrgenwerth-labs/crazy-taxi-usa-retail-decomp",
+      "luizdan017-alt/dbziw-android",
+      "guhclemente/dirge-of-cerberus-ps2-ptbr",
+      "byrgenwerth-labs/endonesia-demo-decomp",
+      "claitonllemes/gran-turismo-mac",
+      "byrgenwerth-labs/maillon-faible-france-decomp",
+      "vadimvf2312/manta",
+      "techx1320/nfshp2-modsuite",
+      "zloikiller/nfshp2-port-android",
+      "kanade333/primaport",
+      "jacckop1/ps2",
+      "abelajrv-stack/ps2droid",
+      "guhclemente/radiata-stories-ps2-ptbr",
+      "smok8/saintseiya-hades-android",
+      "sonicblue555/shadow-hearts-map-importer",
+      "guhclemente/star-ocean-3-ps2-ptbr",
+      "thewishin/tekken5rollback",
+      "thewishin/tekkentagrollback",
+      "dhverso/xenosaga-1-ps2-ptbr",
+      "dhverso/xenosaga-2-ps2-ptbr",
+      "robin994/zatchbell-vita-recomp",
+      "nathanneurotic/mcfs-analyser"
     ]
   }
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "nathanialf/kuon",
+  "repositoryId": "1518730326",
+  "url": "https://github.com/nathanialf/kuon",
+  "description": "Decompilation of Kuon (PS2)",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2026-12-31T00:03:56.985Z",
+  "checkedAt": "2026-12-31T00:03:56.985Z"
+}

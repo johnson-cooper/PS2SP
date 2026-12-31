@@ -1,0 +1,17 @@
+{
+  "repository": "Lawliet1516/Crash-Twinsanity-PSP",
+  "repositoryId": "1517004359",
+  "url": "https://github.com/Lawliet1516/Crash-Twinsanity-PSP",
+  "description": "Crash Twinsanity Pocket: port de fã para PSP. Precisa da ISO do seu disco.",
+  "score": 75,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "prerelease-only",
+  "fork": null,
+  "discoveredAt": "2026-12-31T00:03:56.985Z",
+  "checkedAt": "2026-12-31T00:03:56.985Z"
+}
