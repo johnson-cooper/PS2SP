@@ -1,0 +1,16 @@
+{
+  "repository": "Spadira/radiata-godot",
+  "repositoryId": "1515321520",
+  "url": "https://github.com/Spadira/radiata-godot",
+  "description": "Rad Godot Stories - Radiata Stories (PS2) in the Godot engine, and tools for mods.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-wip",
+  "fork": null,
+  "discoveredAt": "2027-01-01T02:09:54.346Z",
+  "checkedAt": "2027-01-01T02:09:54.346Z"
+}

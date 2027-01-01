@@ -563,18 +563,18 @@
           "1518587539",
           "1285131501"
         ],
-        "lastScannedAt": "2026-12-31T21:34:20.952Z"
+        "lastScannedAt": "2027-01-01T02:09:54.346Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-31T21:34:20.952Z",
-    "finishedAt": "2026-12-31T21:36:08.892Z",
+    "startedAt": "2027-01-01T02:09:54.346Z",
+    "finishedAt": "2027-01-01T02:12:01.211Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 13,
-    "queued": 3,
-    "ignored": 129,
+    "published": 11,
+    "queued": 5,
+    "ignored": 122,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9676,7 +9676,26 @@
       "mrshiruba/super-dragon-ball-z-ps2-extract",
       "maliquem/tantei-jinguji-saburo-ps2-english-translation",
       "retro-trans/zoids-tactics",
-      "piper742/halflife-ps2"
+      "piper742/halflife-ps2",
+      "nrlemo/after-ps2-english-patch",
+      "axelei/fjones",
+      "byrgenwerth-labs/funkmaster-flex-usa-decomp",
+      "wakabayashy/guilty-gear-x-plus-ps2-english",
+      "savesincero/la-rush-traducao-ptbr",
+      "thjabba/lifeline",
+      "glhj2814/markofkrirecomp",
+      "wakabayashy/melty-blood-act-cadenza-ps2-english",
+      "wakabayashy/melty-blood-actress-again-ps2-english",
+      "erluza/och-ex-ps2",
+      "luhaouyu/silenthillcollection-android",
+      "klubalo/skill-ps2-remote",
+      "galopiepoli/super-tux-ps2-0.7-edition",
+      "hypnomalice/vitaee",
+      "hypnomalice/vitavu",
+      "byrgenwerth-labs/weakest-link-europe-decomp",
+      "ramide1/och-ex-ps2",
+      "andresdev859674/och-ex-trucho",
+      "chapeupimenta-byte/silenthillcollection-android"
     ]
   }
 }
