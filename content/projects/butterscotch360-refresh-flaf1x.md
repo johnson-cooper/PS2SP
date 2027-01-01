@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-06-12T18:06:40Z'
   url: 'https://github.com/flaf1x/Butterscotch360-Refresh/releases/tag/v0.2'
 activity:
-  lastSynchronized: '2026-12-22T08:54:39.127Z'
+  lastSynchronized: '2027-01-01T08:20:17.204Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"29ae83030c2874fff2115e98e652cccaef968fb4d9c28ce403609fed5b3e0a1e"
-    releasesEtag: W/"964e2370376c9deef8b98d3f4c79bd25014dbf97e081ac84e051c85c00690b8b"
+    repoEtag: W/"399d42135af5c57f83605883741a0ad5ab11591e5c644a11c403646457e95378"
+    releasesEtag: W/"2b63d6bb11c5d721930e519ffb9569f35e52bbcbe70e5827bfee042dc2cd8c66"
 discovery:
   method: 'fork-network:ceilingtilefan/Butterscotch-360'
   confidence: 95

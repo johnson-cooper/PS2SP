@@ -19,21 +19,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
+  stars: 8
   forks: 1
-  lastCommit: '2026-12-21T04:03:39Z'
+  lastCommit: '2026-12-30T04:12:55Z'
 latestRelease:
-  tag: v1.4
-  name: PS2 CRT Test Suite v1.4
-  publishedAt: '2026-12-21T04:03:40Z'
-  url: 'https://github.com/alekszverr-jpg/ps2-crt-test-suite/releases/tag/v1.4'
+  tag: v1.5
+  name: PS2 CRT Test Suite v1.5
+  publishedAt: '2026-12-30T04:12:55Z'
+  url: 'https://github.com/alekszverr-jpg/ps2-crt-test-suite/releases/tag/v1.5'
 activity:
-  lastSynchronized: '2026-12-22T08:56:44.767Z'
+  lastSynchronized: '2027-01-01T08:22:24.393Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7c157075a564f7774c27b7221948f0c36831a9dabedd5c7bb2b7332c9ddf8ce4"
-    releasesEtag: W/"1872107b97cce9769c8ffd673d7e951a56fda0acbb96cc83b94b15f3ce45e7fc"
+    repoEtag: W/"ee2dc3202804f877bf7a90ddefbf8318dc00fd4f3eeb3cb7aae26a2329f69d1c"
+    releasesEtag: W/"97e71e1929658237fcc00f563e165187502055b1c05139fbc1d54bd4a97ca086"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

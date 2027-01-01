@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/davifernandobastosdeassiss-coder/DaviDevPS/releases/tag/v1.0
 activity:
   lastChecked: '2026-09-29T00:27:00.988Z'
-  lastSynchronized: '2026-12-22T08:54:42.274Z'
+  lastSynchronized: '2027-01-01T08:20:20.189Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"673d3dae21440a679ae5b3bd86ac9a8f6dba7188cced0413c0ed5eb30fd40a13"
-    releasesEtag: W/"45de9bc561aa63785f90296eb4f3a3bd17ed3176b2546e8ef9c693ad249a82c8"
+    repoEtag: W/"c116a18545cfaafb866e9339514f2fb314614c4553b7a08213a6993e3f61280f"
+    releasesEtag: W/"31341527c95c15a15e60b3550b69096634b3c71e9d97e5477cc310fc3508969c"
 discovery:
   method: github-search
   confidence: 100

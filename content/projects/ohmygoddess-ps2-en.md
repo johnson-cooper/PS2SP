@@ -17,21 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-21T05:30:26Z'
+  lastCommit: '2026-12-30T00:49:47Z'
 latestRelease:
   tag: v1.0
   name: Aa Megami-sama (Ah! My Goddess) English v1.0
   publishedAt: '2026-12-21T05:30:16Z'
   url: 'https://github.com/shadwolf-labs/ohmygoddess-ps2-en/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-22T08:55:31.076Z'
+  lastSynchronized: '2027-01-01T08:21:09.402Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"466a13f6e96b39bb33fd874eeca4b91aac64fc7623e87e976057bd7f9c0fb135"
-    releasesEtag: W/"87928d8fb14c4dfdd56baf068accb2af895aafbe4749ad377c672eaef90aceae"
+    repoEtag: W/"817b53270b4790a518de539ea99fe314e2b74a2dcd8922374967e36706d7ace2"
+    releasesEtag: W/"5cbccda80759705cf69e5896c127c9ea1449fc9f4f18a35a6a1255b3f7cc824e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

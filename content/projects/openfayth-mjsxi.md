@@ -32,9 +32,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T13:59:06.072Z'
+  lastSynchronized: '2027-01-01T08:21:26.701Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"5faed619e0f3185bf20ffed6153be7e14c7f3aabc52f6dc2cdb71bde4deaf88a"
+    releasesEtag: '"56fef8ecc9c81799b406818f6d3e7a927d8c6cd8f6c8ccd61756a821c632322d"'
 discovery:
   method: 'fork-network:mugigi/OpenFayth'
   confidence: 100
@@ -51,5 +54,4 @@ relationships:
   forkOf: mugigi/OpenFayth
   source: mugigi/OpenFayth
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

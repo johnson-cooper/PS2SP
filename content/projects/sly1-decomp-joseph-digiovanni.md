@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-21T05:32:35Z'
+  lastCommit: '2027-01-01T02:21:01Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: kiiplo-v1.0
+  name: Kiiplo patch (US and EU)
+  publishedAt: '2026-12-24T15:09:41Z'
+  url: 'https://github.com/Joseph-DiGiovanni/sly1-decomp/releases/tag/kiiplo-v1.0'
 activity:
   lastChecked: '2026-12-06T01:15:11.752Z'
-  lastSynchronized: '2026-12-22T08:57:32.652Z'
+  lastSynchronized: '2027-01-01T08:23:12.676Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5cbd9c7561c3b83d3d3f578c504ec8e315d9ae483d223fb108a150fcb93c3234"
-    releasesEtag: '"826494ab4ce7809da7e361b99728a9f74ce2d259c1045d811a2ce72fe92b0795"'
+    repoEtag: W/"6c0afa3e24e74bddd437e72e1ed6dd85180f6573470f8f862bf954569cff586b"
+    releasesEtag: W/"333e633d2454cbbae83b5ad76c97451e181d01ba20c95e1812504633d4a3e24c"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

@@ -18,7 +18,7 @@ repository:
   archived: false
   defaultBranch: nuld-av
   stars: 4
-  forks: 0
+  forks: 1
   lastCommit: '2026-11-16T17:45:40Z'
 latestRelease:
   tag: v2.0.0
@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-16T17:24:25Z'
   url: 'https://github.com/danielnuld/nuld-link/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-22T08:55:30.484Z'
+  lastSynchronized: '2027-01-01T08:21:08.822Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"df475dabfd24f04b19ab310c8237eee56c81a75b89f90520b206a0bd92928b06"
-    releasesEtag: W/"0b56fa2b62f6477a09263e0e112ff6d5210bfa64fcdf1b2a120c75014f2fd083"
+    repoEtag: W/"6442ebd1eac9f3807afe05c7e0f63d4238161c31c618768ee7ca8b01222f48a3"
+    releasesEtag: W/"61ccfdb8ff50132e66fa76f7fa34d2540bef6c16c07142e05a9d40d5552ee8dc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -21,9 +21,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
+  stars: 4
   forks: 0
-  lastCommit: '2026-12-19T02:35:14Z'
+  lastCommit: '2026-12-22T20:36:43Z'
 latestRelease:
   tag: Recomp
   name: Bulletproof PC v0.9.2
@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/villain2991/50-Cent-Bulletproof-PC-PS2-Recomp/releases/tag/Recomp
 activity:
-  lastSynchronized: '2026-12-22T08:54:22.991Z'
+  lastSynchronized: '2027-01-01T08:19:59.503Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"38c36526c63b5af6dacc0ce0e81b0688600c87b26f89b6c603a4ef38dac70846"
-    releasesEtag: W/"9d09fdba32a4996cf5466b9177bf4ddf9576cd6c8e1e72ac0880348cf3d99994"
+    repoEtag: W/"2b60a73411aff76d727f86d6af59ea9e19695a6b7d34bcc9abe9aec60dae903b"
+    releasesEtag: W/"6ccccf512ffc4f5adf6fe1254050725e18214be7d8b675bcb79a1aee5df9fa53"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

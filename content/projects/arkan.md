@@ -22,22 +22,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-21T00:04:08Z'
+  lastCommit: '2026-12-28T02:43:12Z'
 latestRelease:
-  tag: v0.1.1
-  name: Arkan v0.1.1 (beta)
-  publishedAt: '2026-12-20T20:54:22Z'
-  url: 'https://github.com/Aleffelisberto/arkan/releases/tag/v0.1.1'
+  tag: v0.1.2
+  name: Arkan v0.1.2 (beta)
+  publishedAt: '2026-12-28T02:54:16Z'
+  url: 'https://github.com/Aleffelisberto/arkan/releases/tag/v0.1.2'
 activity:
   lastChecked: '2026-12-20T22:51:14.420Z'
-  lastSynchronized: '2026-12-22T08:54:23.644Z'
+  lastSynchronized: '2027-01-01T08:20:00.162Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0ee0bcb8346767cff769d9baa6026eeb8f1ed0059ce6598abd12a88e451cfcb"
-    releasesEtag: W/"a726918f4ad04f691845625448d30e6f4ed7243b0edd5cb6f3522f628d539137"
+    repoEtag: W/"156685b991b8888109d462c5044afc6a54b02dc554a680b3fbb5eb93fa46d59c"
+    releasesEtag: W/"cfcd205d2e297a8b5c29ce50a8bc722bc9b978429db9c81904cb4e423a9f8c31"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

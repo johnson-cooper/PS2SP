@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.6
 activity:
   lastChecked: '2026-12-17T10:34:34.474Z'
-  lastSynchronized: '2026-12-22T08:55:01.307Z'
+  lastSynchronized: '2027-01-01T08:20:40.767Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c2fd842f5d729a77ed06cc51abc8553fa8ccd5073400c35f08879a8d71fc0fe7"
-    releasesEtag: W/"b7a86dbb0aae1f2dca55f76a39d9bf4e19b3eb1cdfa05369db3be0ce102ee6e8"
+    repoEtag: W/"0bd887a4cdfd3da9764f81588d2a453b3f8eced22c5b716c034a39ba5a449ce8"
+    releasesEtag: W/"e6999a2a08e7f8a430c8c9b1c08c750f563fb99ae64101a8e02539a2c0a4b5ce"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

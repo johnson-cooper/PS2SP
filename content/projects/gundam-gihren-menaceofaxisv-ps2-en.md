@@ -21,21 +21,24 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 3
   forks: 0
-  lastCommit: '2026-12-25T20:27:33Z'
+  lastCommit: '2027-01-01T04:11:21Z'
 latestRelease:
-  tag: v1.0
+  tag: v1.3
   name: >-
     Mobile Suit Gundam: Gihren's Ambition – The Menace of Axis V (PS2) English
-    v1.0
-  publishedAt: '2026-12-25T20:27:34Z'
+    v1.3
+  publishedAt: '2027-01-01T04:11:21Z'
   url: >-
-    https://github.com/shadwolf-labs/gundam-gihren-menaceofaxisv-ps2-en/releases/tag/v1.0
+    https://github.com/shadwolf-labs/gundam-gihren-menaceofaxisv-ps2-en/releases/tag/v1.3
 activity:
-  lastSynchronized: '2026-12-25T23:12:52.396Z'
+  lastSynchronized: '2027-01-01T08:20:40.162Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"0c1e4ffcb2ae448275bd3e5c10da9ae02a415dd563e81dc9e13c85a11b072767"
+    releasesEtag: W/"e99f1dff161ad4c00cacdfe45b3c9660a1fb1094dc12b807ed94797359f80740"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

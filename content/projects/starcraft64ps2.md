@@ -21,18 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 5
   forks: 0
-  lastCommit: '2026-12-28T21:39:02Z'
+  lastCommit: '2026-12-28T23:40:00Z'
 latestRelease:
-  tag: v0.3.0
-  name: StarCraft 64 PS2 v0.3.0 | Stage 3 Preview
-  publishedAt: '2026-12-28T21:40:02Z'
-  url: 'https://github.com/Santolege/StarCraft64PS2/releases/tag/v0.3.0'
+  tag: v0.4.0
+  name: StarCraft 64 PS2 v0.4.0 | Stage 4 Preview
+  publishedAt: '2026-12-28T23:40:35Z'
+  url: 'https://github.com/Santolege/StarCraft64PS2/releases/tag/v0.4.0'
 activity:
-  lastSynchronized: '2026-12-28T23:00:26.965Z'
+  lastSynchronized: '2027-01-01T08:23:15.445Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"2ddc944b39cb36ac4be2e7b6b42822447d90bb84ca18ac49ccbd2acefd84e099"
+    releasesEtag: W/"e3359cdcebc0ac469fb95427836d31770dcdeb8a495837a32aff24505a4bb377"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

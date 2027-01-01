@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T08:55:28.882Z'
+  lastSynchronized: '2027-01-01T08:21:07.029Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0e2213570a1660c45a77132de7ecf3157919d1be5bf4adabc8ec49cc33a1b140"
-    releasesEtag: '"826494ab4ce7809da7e361b99728a9f74ce2d259c1045d811a2ce72fe92b0795"'
+    repoEtag: W/"df245f26f0983f0527e422274cd597d7a813ead52037e8c46a8cb24a596d172a"
+    releasesEtag: '"56fef8ecc9c81799b406818f6d3e7a927d8c6cd8f6c8ccd61756a821c632322d"'
 discovery:
   method: 'fork-network:pcm720/nhddl-psu'
   confidence: 95

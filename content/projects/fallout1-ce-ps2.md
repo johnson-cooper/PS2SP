@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: ps2
-  stars: 3
+  stars: 4
   forks: 1
   lastCommit: '2026-10-22T16:32:03Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-22T15:48:24Z'
   url: 'https://github.com/Nicolasalucin/fallout1-ce-ps2/releases/tag/v1.0.2-ps2'
 activity:
-  lastSynchronized: '2026-12-22T08:54:49.230Z'
+  lastSynchronized: '2027-01-01T08:20:27.441Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ffaf5772106ffd002e035f36ace61d4dab59969a03484cdd23798818486f9aeb"
-    releasesEtag: W/"e528ab295821b0f6cd31f89b637c7dfc9f4e3fc2fdcbf0ca537c5c46e4b8e9f3"
+    repoEtag: W/"3a477a22ed85cfb7433a1b58517f599f76450f25903edde21cf4c843672666fd"
+    releasesEtag: W/"a62c0a4ea50e8a0712e3e8c508004f7593343ace4f4a9e09544b431cde00d2a3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-07T20:06:29Z'
   url: 'https://github.com/DJE98/ARMSX2/releases/tag/2.6.8'
 activity:
-  lastSynchronized: '2026-12-22T08:54:25.720Z'
+  lastSynchronized: '2027-01-01T08:20:02.814Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8a3151b58f62dd01e663227e9ff8862a16bc1acbe1f2df22ac492d4b61cd414c"
-    releasesEtag: W/"baff05978a9849d3479a247541518bfa7facc7fc41278bda3314eda9f64a6742"
+    repoEtag: W/"aa9b638fa1a3e790d6722b34d32b6eb5434b5ef535b279f1d5b18391481cbfb4"
+    releasesEtag: W/"68bf85bc8ccc9326da7d6a7e63314cdfa07eda1c23fbf65aa9bf1e2a2c6f3475"
 discovery:
   method: 'fork-network:ARMSX2/ARMSX2'
   confidence: 100

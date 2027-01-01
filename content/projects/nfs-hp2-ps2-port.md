@@ -18,20 +18,20 @@ repository:
   archived: false
   defaultBranch: master
   stars: 2
-  forks: 0
-  lastCommit: '2026-12-09T12:36:53Z'
+  forks: 1
+  lastCommit: '2026-12-27T21:07:05Z'
 latestRelease:
-  tag: v0.2.0
-  name: NFS Hot Pursuit 2 for Mac 0.2.0
-  publishedAt: '2026-11-19T16:21:13Z'
-  url: 'https://github.com/sanyokkua/nfs-hp2-ps2-port/releases/tag/v0.2.0'
+  tag: v0.3.1
+  name: 'Need for Speed: Hot Pursuit 2 for Mac 0.3.1'
+  publishedAt: '2026-12-27T18:13:15Z'
+  url: 'https://github.com/sanyokkua/nfs-hp2-ps2-port/releases/tag/v0.3.1'
 activity:
-  lastSynchronized: '2026-12-22T08:55:26.293Z'
+  lastSynchronized: '2027-01-01T08:21:04.441Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4bb1bf0c550a02a6bf9ec8d77e4a29d74b3a519bbc919f6642bb284e16bdda9b"
-    releasesEtag: W/"f7be36a11b607f04f045ce3e5ff72fa9c4a6c9886e1a6e45b99f2d57e765d182"
+    repoEtag: W/"ea254a6f5d6190755f7574ca011ae51751dd9aa24739bfaccce72d900fccf721"
+    releasesEtag: W/"8339a3f56bd09a5fb18a19bba41c08cfd20ff35547f5d2357114459ea03eff34"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 95

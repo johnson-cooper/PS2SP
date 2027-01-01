@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 21
+  stars: 25
   forks: 5
   lastCommit: '2026-12-07T16:49:40Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/doctorspider42/tyraX/releases/tag/v2.16.0'
 activity:
   lastChecked: '2026-09-29T00:27:52.254Z'
-  lastSynchronized: '2026-12-22T08:57:38.237Z'
+  lastSynchronized: '2027-01-01T08:23:19.861Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1c58964a0eb515a66fe28eb8ff8afd62489d85c51dc88eb2f7d84265d734a28c"
-    releasesEtag: W/"ce09e1831c693651219dbf3d026a45d1909d24ded2998e85848bf15bc1270e73"
+    repoEtag: W/"7b093d14c08fc6df066fa362b5eed2ddcce59a160ce4996f285b5a28b67f72d1"
+    releasesEtag: W/"562073c3984f89751afe5350f898dd8aaf83472c93cc6c30150c314bef0e7306"
 discovery:
   method: github-search
   confidence: 100

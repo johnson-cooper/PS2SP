@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-12-06T19:30:33Z'
   url: 'https://github.com/RazielSpectro887/PS2Recomp-hub/releases/tag/v0.1.3'
 activity:
-  lastSynchronized: '2026-12-22T08:57:03.901Z'
+  lastSynchronized: '2027-01-01T08:22:43.974Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8b803ccdcbab9956d2b358cc2a469814dea12ce2d0d0377f878a1d5c98392176"
-    releasesEtag: W/"f7aed2539cc4028c13e1cc16f2fa116fc844fae70ad92a12734216e1b4340787"
+    repoEtag: W/"3e7a43a3d09f72adbad6eb36aabcd132cff545fcef5aea1e47dfb65a93f53d10"
+    releasesEtag: W/"32d6f2828c56fc32672e5bc88179c877a5653101dbad25172304140bb0c32540"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

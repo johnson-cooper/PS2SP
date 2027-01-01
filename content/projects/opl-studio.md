@@ -28,9 +28,12 @@ latestRelease:
   publishedAt: '2026-12-31T12:48:49Z'
   url: 'https://github.com/RanndaLL0/opl-studio/releases/tag/v1.4.0-beta.1'
 activity:
-  lastSynchronized: '2026-12-31T15:46:20.367Z'
+  lastSynchronized: '2027-01-01T08:21:31.529Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"49ac73a2c6b8c70d5b82af9dc25391d6444a3ecbbb0a1468797f9e62282769e0"
+    releasesEtag: W/"421123fd334fbcb1eb0dac73a2b8f4863ddfee25242e54d0bea051d12239f25d"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

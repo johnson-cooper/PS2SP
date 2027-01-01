@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/ps2homebrew/wOPL/releases/tag/v1.1-351-20260514-082037-786-8742426
 activity:
   lastChecked: '2026-09-29T00:27:16.252Z'
-  lastSynchronized: '2026-12-22T08:57:45.034Z'
+  lastSynchronized: '2027-01-01T08:23:26.258Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51e61c5530d95cf96578d8972ebb5216592b3f7cbcb5e3a32b4f3eee167c4724"
-    releasesEtag: W/"9e28b83103566237c7c6ad06e871717d8e596d554fab3feb5784a165791c7d9b"
+    repoEtag: W/"e59c02641793022e46828ccdbf0f1624b62f28d33a8746f84709acad56d5b323"
+    releasesEtag: W/"ca6c534e01ecb0d6806a48ac523e35c96d7590921a033d899b6e1cca76e11fa4"
 discovery:
   method: curated
   confidence: 100

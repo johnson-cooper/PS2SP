@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-22T08:56:37.577Z'
+  lastSynchronized: '2027-01-01T08:22:17.191Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"60cfabc587dd39ca616192eddfe7c67f33d0c05f1056ffc7aa72e0c2ae5738b6"
-    releasesEtag: '"826494ab4ce7809da7e361b99728a9f74ce2d259c1045d811a2ce72fe92b0795"'
+    repoEtag: W/"a0989b491ee7404f317ae4c478df1dabc5b5ab9753d4c243a9eab68d13618195"
+    releasesEtag: '"56fef8ecc9c81799b406818f6d3e7a927d8c6cd8f6c8ccd61756a821c632322d"'
 discovery:
   method: 'fork-network:ps2homebrew/PS1VModeNeg'
   confidence: 95

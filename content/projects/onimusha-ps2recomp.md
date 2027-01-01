@@ -23,7 +23,7 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-02T14:57:28Z'
+  lastCommit: '2026-12-23T00:01:16Z'
 latestRelease:
   tag: latest
   name: Onimusha PC (latest build)
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/FaresAl-jaar/onimusha-ps2recomp/releases/tag/latest'
 activity:
   lastChecked: '2026-11-25T01:05:51.309Z'
-  lastSynchronized: '2026-12-22T08:55:33.410Z'
+  lastSynchronized: '2027-01-01T08:21:11.786Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"69f6ce47b854c430127380ce93b1cd1cacbf2214068ac605399840388c76be0c"
-    releasesEtag: W/"66fd9530896f387cd77f388fc3dec44ea311be19f0914e5ad631865c5917f4b2"
+    repoEtag: W/"6ee387af219fb24298d9c6ec228e58b2cef5ebe050b2970ec418ca2ae6954b9a"
+    releasesEtag: W/"b97cfafc3ff8bb6cde74279630d9ba91b0804f5b8a0dcb5e814312856529a1e5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

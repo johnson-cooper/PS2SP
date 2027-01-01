@@ -21,22 +21,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 248
-  forks: 26
-  lastCommit: '2026-12-18T14:10:48Z'
+  stars: 253
+  forks: 30
+  lastCommit: '2026-12-31T06:48:47Z'
 latestRelease:
-  tag: 2.0.0-rc5
-  name: 2.0.0-rc5
-  publishedAt: '2026-12-18T13:50:17Z'
-  url: 'https://github.com/sd2psXtd/firmware/releases/tag/2.0.0-rc5'
+  tag: nightly-c073554
+  name: nightly-c073554
+  publishedAt: '2026-12-31T06:48:48Z'
+  url: 'https://github.com/sd2psXtd/firmware/releases/tag/nightly-c073554'
 activity:
   lastChecked: '2026-10-01T03:27:44.437Z'
-  lastSynchronized: '2026-12-22T08:54:51.197Z'
+  lastSynchronized: '2027-01-01T08:20:29.314Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8223c1fef57f005b9b077c2aa9de8c6e31ea3eeb96e74cca93a970cc90a527b4"
-    releasesEtag: W/"4c6b764db52988225231b9b6af65c640471527be54bb9ceaff400882b24745dd"
+    repoEtag: W/"288957c7c9d73137108c409ed95f4359608bfcb25ef4450c78d7341ec97acb2d"
+    releasesEtag: W/"2104156e7cdd85455d68a56c3e0749aed64fcd0ac1f4a74db616cf0d12200e9b"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 80

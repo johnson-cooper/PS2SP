@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2017-10-03T17:02:22Z'
   url: 'https://github.com/Memorix101/space_invaders_project/releases/tag/release'
 activity:
-  lastSynchronized: '2026-12-29T21:35:24.100Z'
+  lastSynchronized: '2027-01-01T08:23:14.760Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"1ab059c9d16fd4d284d8a748ddf17bc7e9bec3b32829b7410ab76dd0568f484e"
+    releasesEtag: W/"fb4c18383a4c6f3fba25a73bf4ec5a2a75cc534fbfc1ba7a9fb5bd4c663f7f71"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.
