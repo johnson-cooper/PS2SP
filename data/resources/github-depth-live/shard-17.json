@@ -30,6 +30,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain-iop — branch: test-ci-windows",
+        "url": "https://github.com/1247847495/ps2toolchain-iop/tree/test-ci-windows",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain-iop",
+          "test-ci-windows"
+        ]
+      },
+      {
         "name": "362053534/Fceumm-PS2 — branch: test_new_gcc_errors",
         "url": "https://github.com/362053534/Fceumm-PS2/tree/test_new_gcc_errors",
         "keywords": [
@@ -59734,6 +59747,21 @@
           "Gabriel-TwoBits/Crash-Twinsanity-Windows",
           "main",
           "native/movie-tests"
+        ]
+      },
+      {
+        "name": "Gabriel-TwoBits/spark-infinite-runner-ps2@main — tools",
+        "url": "https://github.com/Gabriel-TwoBits/spark-infinite-runner-ps2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Gabriel-TwoBits/spark-infinite-runner-ps2",
+          "main",
+          "tools"
         ]
       },
       {
@@ -127882,6 +127910,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/libchdr",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/libchdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/libchdr"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/plutosvg",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/plutosvg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/plutosvg"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — 3rdparty/plutovg/examples",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/quest-vr-stereo/3rdparty/plutovg/examples",
         "keywords": [
@@ -128449,6 +128507,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1966/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — libcdvd/iop",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/libcdvd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "libcdvd/iop"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "cmake/Modules"
         ]
       },
       {

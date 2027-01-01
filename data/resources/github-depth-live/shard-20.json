@@ -125594,6 +125594,51 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/libretro",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/vixl",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — common",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "common"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/fmt",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/fmt",
         "keywords": [
@@ -126116,6 +126161,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1965/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@smb311 — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/smb311/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "smb311",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@super-small — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/super-small/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "super-small",
+          "cmake/Modules"
         ]
       },
       {

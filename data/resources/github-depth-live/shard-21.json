@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain-ee — branch: main",
+        "url": "https://github.com/1247847495/ps2toolchain-ee/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain-ee",
+          "main"
+        ]
+      },
+      {
         "name": "2Crazy4Nick/PMAP — branch: backup/before-cleanup-2026-10-02",
         "url": "https://github.com/2Crazy4Nick/PMAP/tree/backup/before-cleanup-2026-10-02",
         "keywords": [
@@ -7840,6 +7853,19 @@
           "repository",
           "psxdev/newlib",
           "unlabeled-1.27.12"
+        ]
+      },
+      {
+        "name": "psxdev/ps2toolchain-iopold — branch: iop-test",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/iop-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "iop-test"
         ]
       },
       {
@@ -126097,6 +126123,21 @@
           "sfurtaw/Open-PS2-Loader",
           "master",
           "modules/iopcore/patches/cleareffects"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/freesurround",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/freesurround"
         ]
       },
       {

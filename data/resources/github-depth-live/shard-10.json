@@ -129741,6 +129741,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — pcsx2-gsrunner",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/cubeb",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/cubeb",
         "keywords": [
@@ -130323,6 +130353,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "master",
           "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1966",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1966",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1966"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — libcdvd/example",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "libcdvd/example"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "include/picow"
         ]
       },
       {
@@ -156221,26 +156296,7 @@
         ]
       },
       {
-        "name": "stiantoften/wrench@tfrag_parse — submodule: thirdparty/better-enums",
-        "url": "https://github.com/aantron/better-enums",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "hashsploit/wrench",
-          "master",
-          "thirdparty/better-enums",
-          "https://github.com/aantron/better-enums",
-          "stiantoften/wrench",
-          "matrix-fix",
-          "matrix-parse",
-          "tfrag_parse"
-        ]
-      },
-      {
-        "name": "StockParrot/ARMSX2@master — submodule: plutovg",
+        "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — submodule: plutovg",
         "url": "https://github.com/sammycage/plutovg",
         "keywords": [
           "PS2",
@@ -156352,7 +156408,27 @@
           "orionsx/stage1-base",
           "orionsx/stage1-preview",
           "rote66/ARMSX2_IOS14",
-          "StockParrot/ARMSX2"
+          "StockParrot/ARMSX2",
+          "dependabot/github_actions/ci-deps-64b0b4c75e"
+        ]
+      },
+      {
+        "name": "stiantoften/wrench@tfrag_parse — submodule: thirdparty/better-enums",
+        "url": "https://github.com/aantron/better-enums",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "hashsploit/wrench",
+          "master",
+          "thirdparty/better-enums",
+          "https://github.com/aantron/better-enums",
+          "stiantoften/wrench",
+          "matrix-fix",
+          "matrix-parse",
+          "tfrag_parse"
         ]
       },
       {

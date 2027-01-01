@@ -127996,6 +127996,51 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/plutovg",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/plutovg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/plutovg"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/rapidyaml",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/rapidyaml",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/rapidyaml"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/vulkan",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — pcsx2-eerunner",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/pcsx2-eerunner",
         "keywords": [
@@ -128503,6 +128548,156 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "1966/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@builtin-ntlmssp — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/builtin-ntlmssp/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "builtin-ntlmssp",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@guest-session-signing — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/guest-session-signing/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "guest-session-signing",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ioctl — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ioctl/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ioctl",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@small — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/small/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "small",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@sp2 — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/sp2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "sp2",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@usmb2 — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/usmb2/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "usmb2",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "lib"
         ]
       },
       {

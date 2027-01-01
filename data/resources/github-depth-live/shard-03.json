@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain-iop — branch: main",
+        "url": "https://github.com/1247847495/ps2toolchain-iop/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain-iop",
+          "main"
+        ]
+      },
+      {
         "name": "362053534/cue2pops — branch: israpps-patch-1",
         "url": "https://github.com/362053534/cue2pops/tree/israpps-patch-1",
         "keywords": [
@@ -2328,6 +2341,19 @@
           "repository",
           "dorkulon/sd2psxtd-firmware",
           "feat/ps2/history_tracking"
+        ]
+      },
+      {
+        "name": "dragoonant/srw-impact-translation — branch: main",
+        "url": "https://github.com/dragoonant/srw-impact-translation/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "dragoonant/srw-impact-translation",
+          "main"
         ]
       },
       {
@@ -127767,6 +127793,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/soundtouch",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — common",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/quest-vr-stereo/common",
         "keywords": [
@@ -128184,6 +128225,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "latest-sdk",
           "1966/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1965/__Package/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1965/__Package/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1965/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "lib"
         ]
       },
       {

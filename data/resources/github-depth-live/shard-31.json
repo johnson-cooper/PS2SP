@@ -7960,6 +7960,19 @@
         ]
       },
       {
+        "name": "psxdev/ps2toolchain-iopold — branch: improve-scripts",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/improve-scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "improve-scripts"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: fix/native-rebootstrap-dev5",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/fix/native-rebootstrap-dev5",
         "keywords": [
@@ -128537,6 +128550,51 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/rapidjson",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/simpleini",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — pcsx2",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "pcsx2"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/soundtouch",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/soundtouch",
         "keywords": [
@@ -128999,6 +129057,96 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "shared/ps2link"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — MASS/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/MASS/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "MASS/APPS"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@master — SMSUTILS",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/master/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "master",
+          "SMSUTILS"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@master — src/fir",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/master/src/fir",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "master",
+          "src/fir"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@fix/remove-smpq-amiga — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/fix/remove-smpq-amiga/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "fix/remove-smpq-amiga",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@guest-session-signing — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/guest-session-signing/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "guest-session-signing",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2tmp — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2tmp/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2tmp",
+          "examples"
         ]
       },
       {

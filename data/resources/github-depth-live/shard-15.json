@@ -127034,6 +127034,21 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — Decrypted_FreeMcBoot",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/Decrypted_FreeMcBoot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
         "name": "shewbrian2/FreeMcBoot-Installer@UI2 — 1953/irx/source/secrsif",
         "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/UI2/1953/irx/source/secrsif",
         "keywords": [
@@ -127046,6 +127061,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1953/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer_res/1953/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer_res/1953/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer_res/1953/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@server-socket-test — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/server-socket-test/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "server-socket-test",
+          "lib"
         ]
       },
       {

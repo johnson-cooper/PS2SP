@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain — branch: official",
+        "url": "https://github.com/1247847495/ps2toolchain/tree/official",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain",
+          "official"
+        ]
+      },
+      {
         "name": "2025gilbertinho-source/Open-PS2-Loader — branch: master",
         "url": "https://github.com/2025gilbertinho-source/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -127909,6 +127922,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/fast_float",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/googletest",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/googletest",
         "keywords": [
@@ -128389,6 +128417,21 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1966/irx/source/secrsif",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1966/irx/source/secrsif",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1966/irx/source/secrsif"
+        ]
+      },
+      {
         "name": "shewbrian2/FreeMcBoot-Installer@UI2 — 1965/__Package/INSTALL/APPS",
         "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/UI2/1965/__Package/INSTALL/APPS",
         "keywords": [
@@ -128401,6 +128444,96 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1965/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — libcdvd/ee",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "libcdvd/ee"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — SMSUTILS",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "SMSUTILS"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@smb311 — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/smb311/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "smb311",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test-merge — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test-merge/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test-merge",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@usmb2 — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/usmb2/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "usmb2",
+          "tests"
         ]
       },
       {

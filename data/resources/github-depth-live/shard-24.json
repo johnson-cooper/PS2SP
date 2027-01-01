@@ -129223,6 +129223,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/rcheevos",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/zydis",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/zydis"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/libretro",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/libretro",
         "keywords": [
@@ -129610,6 +129640,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "1953/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1966/__Package/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1966/__Package/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1966/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer/irx/source/secrman",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer/irx/source/secrman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — libcdvd/iop",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/libcdvd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "libcdvd/iop"
         ]
       },
       {

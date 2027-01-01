@@ -126823,6 +126823,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/rainterface",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/winwil",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/winwil"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/libzip/lib",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/libzip/lib",
         "keywords": [
@@ -127360,6 +127390,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "master",
           "installer_res/1963/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1965/irx/source/secrman",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1965/irx/source/secrman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1965/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@endianness-tests — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/endianness-tests/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "endianness-tests",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@usmb2 — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/usmb2/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "usmb2",
+          "examples/picow"
         ]
       },
       {
@@ -153945,7 +154020,7 @@
         ]
       },
       {
-        "name": "StockParrot/ARMSX2@master — submodule: subprojects/dlg",
+        "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — submodule: subprojects/dlg",
         "url": "https://github.com/nyorain/dlg",
         "keywords": [
           "PS2",
@@ -154078,7 +154153,8 @@
           "orionsx/stage1-base",
           "orionsx/stage1-preview",
           "rote66/ARMSX2_IOS14",
-          "StockParrot/ARMSX2"
+          "StockParrot/ARMSX2",
+          "dependabot/github_actions/ci-deps-64b0b4c75e"
         ]
       },
       {

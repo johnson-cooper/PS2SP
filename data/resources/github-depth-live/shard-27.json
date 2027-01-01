@@ -127553,6 +127553,96 @@
         ]
       },
       {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — libcdvd/example",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "libcdvd/example"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test-merge — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test-merge/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test-merge",
+          "examples/picow"
+        ]
+      },
+      {
         "name": "Shizkamin/Open-PS2-Loader@master — modules/debug/udptty-ingame",
         "url": "https://github.com/Shizkamin/Open-PS2-Loader/tree/master/modules/debug/udptty-ingame",
         "keywords": [

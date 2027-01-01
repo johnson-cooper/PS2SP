@@ -128623,6 +128623,36 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1953/__Package/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1953/__Package/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1953/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1966/irx/source/secrman",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1966/irx/source/secrman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1966/irx/source/secrman"
+        ]
+      },
+      {
         "name": "shewbrian2/FreeMcBoot-Installer@UI2 — 1965",
         "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/UI2/1965",
         "keywords": [
@@ -128635,6 +128665,111 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1965"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer/irx/source/mctools",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer/irx/source/mctools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — mbr/EELOAD",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/mbr/EELOAD",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "mbr/EELOAD"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@master — libcdvd/example",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/master/libcdvd/example",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "master",
+          "libcdvd/example"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@dcerpc — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/dcerpc/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "dcerpc",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@guest-session-signing — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/guest-session-signing/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "guest-session-signing",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — libdcerpc",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/libdcerpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "libdcerpc"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2ips — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2ips/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2ips",
+          "lib"
         ]
       },
       {

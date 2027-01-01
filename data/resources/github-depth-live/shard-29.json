@@ -127562,6 +127562,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/discord-rpc",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — tests/ctest/core/gs",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/tests/ctest/core/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "tests/ctest/core/gs"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/libchdr",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/libchdr",
         "keywords": [
@@ -128147,6 +128177,21 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1965/irx/source/secrsif",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1965/irx/source/secrsif",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1965/irx/source/secrsif"
+        ]
+      },
+      {
         "name": "shewbrian2/FreeMcBoot-Installer@UI2 — 1953/irx/source/mctools",
         "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/UI2/1953/irx/source/mctools",
         "keywords": [
@@ -128174,6 +128219,126 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1966"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — src/fir",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/src/fir",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "src/fir"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@fix/remove-smpq-amiga — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/fix/remove-smpq-amiga/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "fix/remove-smpq-amiga",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2tmp — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2tmp/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2tmp",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@server-socket-test — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/server-socket-test/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "server-socket-test",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@server-socket-test — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/server-socket-test/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "server-socket-test",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test",
+          "lib"
         ]
       },
       {

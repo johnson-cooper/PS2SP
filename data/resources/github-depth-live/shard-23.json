@@ -8259,6 +8259,19 @@
         ]
       },
       {
+        "name": "psxdev/ps2toolchain-iopold — branch: main",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "main"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-dev4-save-transfer-picker3",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-dev4-save-transfer-picker3",
         "keywords": [
@@ -48869,6 +48882,21 @@
           "Doom-modding-and-etc/quake2-for-ps2",
           "master",
           "src/tools"
+        ]
+      },
+      {
+        "name": "dragoonant/srw-impact-translation@main — tools",
+        "url": "https://github.com/dragoonant/srw-impact-translation/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dragoonant/srw-impact-translation",
+          "main",
+          "tools"
         ]
       },
       {
@@ -127728,6 +127756,81 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1965",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1965",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1965"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1965/irx/source/mctools",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1965/irx/source/mctools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1965/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@fix/remove-smpq-amiga — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/fix/remove-smpq-amiga/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "fix/remove-smpq-amiga",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2tmp — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2tmp/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2tmp",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@server-socket-test — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/server-socket-test/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "server-socket-test",
+          "examples"
         ]
       },
       {

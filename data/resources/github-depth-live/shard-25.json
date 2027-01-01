@@ -128052,6 +128052,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/lzma",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/lzma"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — 3rdparty/demangler",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/quest-vr-stereo/3rdparty/demangler",
         "keywords": [
@@ -128619,6 +128649,81 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1966/irx/source/secrman"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — Decrypted_FreeMcBoot",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/Decrypted_FreeMcBoot",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@dce-unfragment-ioctl — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/dce-unfragment-ioctl/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "dce-unfragment-ioctl",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "tests"
         ]
       },
       {

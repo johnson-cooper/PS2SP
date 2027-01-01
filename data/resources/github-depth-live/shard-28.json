@@ -126763,6 +126763,81 @@
         ]
       },
       {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — src/fir",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/src/fir",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "src/fir"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@builtin-ntlmssp — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/builtin-ntlmssp/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "builtin-ntlmssp",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@usmb2 — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/usmb2/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "usmb2",
+          "lib"
+        ]
+      },
+      {
         "name": "Shizkamin/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
         "url": "https://github.com/Shizkamin/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
         "keywords": [

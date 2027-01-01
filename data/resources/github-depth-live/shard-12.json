@@ -127969,6 +127969,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/plutovg/examples",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — platforms/android/app/src/main/cpp",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/platforms/android/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "platforms/android/app/src/main/cpp"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@quest-vr-stereo — 3rdparty/lzma",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/quest-vr-stereo/3rdparty/lzma",
         "keywords": [
@@ -128536,6 +128566,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "latest-sdk",
           "1965/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1953/irx/source/mctools",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1953/irx/source/mctools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1953/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@dcerpc — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/dcerpc/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "dcerpc",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@super-small — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/super-small/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "super-small",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "tests"
         ]
       },
       {

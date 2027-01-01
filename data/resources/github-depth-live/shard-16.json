@@ -127349,6 +127349,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/fmt",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/fmt"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — platforms/android/app/src/main/cpp",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/platforms/android/app/src/main/cpp",
         "keywords": [
@@ -127721,6 +127736,96 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "1966/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1966/irx/source/mctools",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1966/irx/source/mctools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1966/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ioctl — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ioctl/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ioctl",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@small — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/small/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "small",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@sp2 — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/sp2/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "sp2",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "examples"
         ]
       },
       {

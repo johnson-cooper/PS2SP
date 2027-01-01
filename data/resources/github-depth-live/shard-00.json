@@ -7973,6 +7973,19 @@
         ]
       },
       {
+        "name": "psxdev/ps2toolchain-iopold — branch: iop-apple-m1",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/iop-apple-m1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "iop-apple-m1"
+        ]
+      },
+      {
         "name": "PunishedSnake/fhdb-bootstrap-manager — branch: main",
         "url": "https://github.com/PunishedSnake/fhdb-bootstrap-manager/tree/main",
         "keywords": [
@@ -129273,6 +129286,21 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1953/irx/source/secrman",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1953/irx/source/secrman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1953/irx/source/secrman"
+        ]
+      },
+      {
         "name": "shewbrian2/FreeMcBoot-Installer@UI2 — Decrypted_FreeMcBoot",
         "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/UI2/Decrypted_FreeMcBoot",
         "keywords": [
@@ -129300,6 +129328,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "MASS/APPS"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer_res/1965/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer_res/1965/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer_res/1965/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "include/picow"
         ]
       },
       {

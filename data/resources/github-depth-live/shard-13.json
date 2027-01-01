@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain — branch: master",
+        "url": "https://github.com/1247847495/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "362053534/Open-PS2-Loader — branch: APA+OPL-POPS-TEST",
         "url": "https://github.com/362053534/Open-PS2-Loader/tree/APA%2BOPL-POPS-TEST",
         "keywords": [
@@ -127998,6 +128011,36 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "MASS/APPS"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — libcdvd/ee",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "libcdvd/ee"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@dce-unfragment-ioctl — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/dce-unfragment-ioctl/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "dce-unfragment-ioctl",
+          "lib"
         ]
       },
       {

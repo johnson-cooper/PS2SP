@@ -17,6 +17,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain-ee — branch: official",
+        "url": "https://github.com/1247847495/ps2toolchain-ee/tree/official",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain-ee",
+          "official"
+        ]
+      },
+      {
         "name": "2025gilbertinho-source/Open-PS2-Loader — branch: main",
         "url": "https://github.com/2025gilbertinho-source/Open-PS2-Loader/tree/main",
         "keywords": [
@@ -128281,6 +128294,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "IOPRebuild",
           "Decrypted_FreeMcBoot"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — mbr",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/mbr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "mbr"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@master — libcdvd",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/master/libcdvd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "master",
+          "libcdvd"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "examples/picow"
         ]
       },
       {

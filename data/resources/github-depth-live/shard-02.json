@@ -126772,6 +126772,66 @@
         ]
       },
       {
+        "name": "shgohh/Fceumm-PS2@test_new_gcc_errors — src/drivers",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/test_new_gcc_errors/src/drivers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "test_new_gcc_errors",
+          "src/drivers"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@guest-session-signing — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/guest-session-signing/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "guest-session-signing",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2ips — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2ips/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2ips",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test-merge — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test-merge/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test-merge",
+          "include/picow"
+        ]
+      },
+      {
         "name": "Shizkamin/Open-PS2-Loader@master — labs/opltestiso",
         "url": "https://github.com/Shizkamin/Open-PS2-Loader/tree/master/labs/opltestiso",
         "keywords": [

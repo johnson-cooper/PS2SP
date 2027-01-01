@@ -9442,6 +9442,19 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D — branch: dependabot/github_actions/ci-deps-64b0b4c75e",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e"
+        ]
+      },
+      {
         "name": "shalvenlaw/libsmb2 — branch: dce-unfragment-ioctl",
         "url": "https://github.com/shalvenlaw/libsmb2/tree/dce-unfragment-ioctl",
         "keywords": [
@@ -128567,6 +128580,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/ccc",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/ccc"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/vixl",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/vixl",
         "keywords": [
@@ -128969,6 +128997,81 @@
           "shewbrian2/FreeMcBoot-Installer",
           "ps2link",
           "1966/irx/source/mctools"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@master — libcdvd/ee",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/master/libcdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "master",
+          "libcdvd/ee"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ioctl — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ioctl/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ioctl",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test-merge — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test-merge/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test-merge",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@yaml — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/yaml/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "yaml",
+          "cmake/Modules"
         ]
       },
       {

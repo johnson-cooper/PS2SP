@@ -7700,6 +7700,19 @@
         ]
       },
       {
+        "name": "psxdev/ps2toolchain-iopold — branch: iop-split",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/iop-split",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "iop-split"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/fmcb-cross-region-binding",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/fmcb-cross-region-binding",
         "keywords": [
@@ -127479,6 +127492,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/glad",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/glad"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/rapidjson",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/rapidjson",
         "keywords": [
@@ -127866,6 +127894,66 @@
           "shewbrian2/FreeMcBoot-Installer",
           "latest-sdk",
           "1966"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer_res",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer_res",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer_res"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@unified-installer — installer_res/1966/INSTALL/APPS",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/unified-installer/installer_res/1966/INSTALL/APPS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "unified-installer",
+          "installer_res/1966/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — libcdvd",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/libcdvd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "libcdvd"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "examples/picow"
         ]
       },
       {

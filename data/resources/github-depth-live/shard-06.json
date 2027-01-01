@@ -126507,6 +126507,111 @@
         ]
       },
       {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1953",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1953",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1953"
+        ]
+      },
+      {
+        "name": "shewbrian2/FreeMcBoot-Installer@region-specific-install — 1953/irx/source/secrsif",
+        "url": "https://github.com/shewbrian2/FreeMcBoot-Installer/tree/region-specific-install/1953/irx/source/secrsif",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shewbrian2/FreeMcBoot-Installer",
+          "region-specific-install",
+          "1953/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@builtin-ntlmssp — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/builtin-ntlmssp/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "builtin-ntlmssp",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@fix/remove-smpq-amiga — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/fix/remove-smpq-amiga/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "fix/remove-smpq-amiga",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2tmp — examples/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2tmp/examples/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2tmp",
+          "examples/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@usmb2 — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/usmb2/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "usmb2",
+          "examples"
+        ]
+      },
+      {
         "name": "Shizkamin/Open-PS2-Loader@patch-1 — modules/ds34usb/iop",
         "url": "https://github.com/Shizkamin/Open-PS2-Loader/tree/patch-1/modules/ds34usb/iop",
         "keywords": [

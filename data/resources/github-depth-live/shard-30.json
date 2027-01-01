@@ -8285,6 +8285,19 @@
         ]
       },
       {
+        "name": "psxdev/ps2toolchain-iopold — branch: iop-v2-15",
+        "url": "https://github.com/psxdev/ps2toolchain-iopold/tree/iop-v2-15",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/ps2toolchain-iopold",
+          "iop-v2-15"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.3.0",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.3.0",
         "keywords": [
@@ -128834,6 +128847,96 @@
           "shewbrian2/FreeMcBoot-Installer",
           "FIX-CI",
           "1965/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2 — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@small — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/small/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "small",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@smb311 — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/smb311/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "smb311",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@sp2 — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/sp2/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "sp2",
+          "cmake/Modules"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test-merge — tests",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test-merge/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test-merge",
+          "tests"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@tst — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/tst/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "tst",
+          "cmake/Modules"
         ]
       },
       {

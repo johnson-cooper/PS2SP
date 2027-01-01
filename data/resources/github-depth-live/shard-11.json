@@ -30,6 +30,19 @@
         ]
       },
       {
+        "name": "1247847495/ps2toolchain-iop — branch: official",
+        "url": "https://github.com/1247847495/ps2toolchain-iop/tree/official",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "1247847495/ps2toolchain-iop",
+          "official"
+        ]
+      },
+      {
         "name": "362053534/libsmb2 — branch: super-small",
         "url": "https://github.com/362053534/libsmb2/tree/super-small",
         "keywords": [
@@ -127624,6 +127637,36 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/libzip",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/libzip/lib",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/simpleini",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/simpleini",
         "keywords": [
@@ -128296,6 +128339,51 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1966/irx/source/secrsif"
+        ]
+      },
+      {
+        "name": "shgohh/Fceumm-PS2@move-libc-to-newlib — src/drivers",
+        "url": "https://github.com/shgohh/Fceumm-PS2/tree/move-libc-to-newlib/src/drivers",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shgohh/Fceumm-PS2",
+          "move-libc-to-newlib",
+          "src/drivers"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@cmake-is-broken — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/cmake-is-broken/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "cmake-is-broken",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@dce-unfragment-ioctl — cmake/Modules",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/dce-unfragment-ioctl/cmake/Modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "dce-unfragment-ioctl",
+          "cmake/Modules"
         ]
       },
       {

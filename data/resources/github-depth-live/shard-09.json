@@ -128716,6 +128716,21 @@
         ]
       },
       {
+        "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-64b0b4c75e — 3rdparty/cpuinfo",
+        "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-64b0b4c75e/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SgtBilko76/ARMSX2-3D",
+          "dependabot/github_actions/ci-deps-64b0b4c75e",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
         "name": "SgtBilko76/ARMSX2-3D@dependabot/github_actions/ci-deps-854f0839bc — 3rdparty/discord-rpc",
         "url": "https://github.com/SgtBilko76/ARMSX2-3D/tree/dependabot/github_actions/ci-deps-854f0839bc/3rdparty/discord-rpc",
         "keywords": [
@@ -129208,6 +129223,81 @@
           "shewbrian2/FreeMcBoot-Installer",
           "UI2",
           "1966/__Package/INSTALL/APPS"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@endianness-tests — lib",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/endianness-tests/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "endianness-tests",
+          "lib"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@master — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/master/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "master",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps2-neutrino — include/picow",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps2-neutrino/include/picow",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps2-neutrino",
+          "include/picow"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@ps3 — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/ps3/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "ps3",
+          "examples"
+        ]
+      },
+      {
+        "name": "Shiba0731/libsmb2@test — examples",
+        "url": "https://github.com/Shiba0731/libsmb2/tree/test/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Shiba0731/libsmb2",
+          "test",
+          "examples"
         ]
       },
       {
