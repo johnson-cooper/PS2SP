@@ -19,22 +19,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 6
+  stars: 5
   forks: 2
-  lastCommit: '2026-12-29T20:49:36Z'
+  lastCommit: '2027-01-01T01:08:46Z'
 latestRelease:
-  tag: nightly-2026-12-29-dbbecac
-  name: Amberlith nightly 2026-12-29 (dbbecac)
-  publishedAt: '2026-12-29T06:38:22Z'
+  tag: nightly-2026-12-31-bf2f42a
+  name: Amberlith nightly 2026-12-31 (bf2f42a)
+  publishedAt: '2027-01-01T00:56:39Z'
   url: >-
-    https://github.com/scarletnx/amberlith/releases/tag/nightly-2026-12-29-dbbecac
+    https://github.com/scarletnx/amberlith/releases/tag/nightly-2026-12-31-bf2f42a
 activity:
-  lastSynchronized: '2026-12-29T23:38:57.944Z'
+  lastSynchronized: '2027-01-01T23:38:37.949Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"53fb8d9a1a691a8dc2b0a76cd6b6fafd14e59f2cc7c25e5013b91af1802066ec"
-    releasesEtag: W/"7b0e692bd337ebd246f40d2dde863ed141c04b541264de49d88453103d8e2e91"
+    repoEtag: W/"4672dc39ace0655022a7e78f79697188dd58f6c02d659d11ceff9c468bdbf279"
+    releasesEtag: W/"e024994a076a7f223b0feea295bd2943944d08e0dc6b5fe6647ef2e1598e0f14"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

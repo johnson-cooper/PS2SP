@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-05-26T01:12:48Z'
   url: 'https://github.com/israpps/PAKerUtility/releases/tag/v1.01'
 activity:
-  lastSynchronized: '2026-12-29T23:41:05.298Z'
+  lastSynchronized: '2027-01-01T23:40:30.710Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8bbab4342f902ee4e89fc3e480ea99fa171e75c5c798e70906c106779003f408"
-    releasesEtag: W/"6b0dc4346e1fa3f6402e6ca6c56a8c918125c3d19555dc321b9df834af99bcf5"
+    repoEtag: W/"5ac54b0f15bdad4f60a24f3258bb5a953b191e0e0986525e00c3c0207ff33e52"
+    releasesEtag: W/"3542df563e9f94220f8b7620dc9d74d66ac1dda8dc8a7745146b396905b3f452"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

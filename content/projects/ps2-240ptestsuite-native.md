@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/jimmyBizMobile/ps2-240ptestsuite-native/releases/tag/v2.0'
 activity:
   lastChecked: '2026-09-29T00:29:08.414Z'
-  lastSynchronized: '2026-12-29T23:41:45.401Z'
+  lastSynchronized: '2027-01-01T23:41:08.902Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ab0db5469fdf8455075483a6714b0474b1c3607f8466da4c7bdc72fd2cb729d8"
-    releasesEtag: W/"875c039845a6655f8c19d6dad1fb02c4e225c3b6172c8863feeb31a8d3d89a6e"
+    repoEtag: W/"89618b5bd3dc7b5ab8b735052fe9f27858c63c85c6516fe4dfbabc897a467956"
+    releasesEtag: W/"4093afa56960cd353adfdbd6196ba821d51458903e9a824671a8bcf1d9e2ced2"
 discovery:
   method: github-search
   confidence: 100

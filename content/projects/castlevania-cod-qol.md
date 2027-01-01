@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-11-17T04:31:34Z'
   url: 'https://github.com/fasipe/Castlevania-COD-QOL/releases/tag/v1.6.1'
 activity:
-  lastSynchronized: '2026-12-29T23:39:15.625Z'
+  lastSynchronized: '2027-01-01T23:38:52.885Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e5d4b84e13d6edb1547fe41f1fa890b2011b030599ae710452bcd598c9b9ea86"
-    releasesEtag: W/"4dbb56cf30346c238d72763bfbb4073233cef53a904362c071cd7833b3ae2a66"
+    repoEtag: W/"a606394e4e145721dc116f4552c3fcb609fa815b3e0aded565006143bc239425"
+    releasesEtag: W/"9506133dd2f5645bd73b33792ef1e8838b023bfd705a6c7994b7ddd5572a2ee6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

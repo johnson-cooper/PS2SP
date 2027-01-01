@@ -21,19 +21,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-29T11:19:01Z'
+  lastCommit: '2026-12-30T22:06:01Z'
 latestRelease:
   tag: v0.5.0
   name: v0.5.0
   publishedAt: '2026-12-28T10:22:28Z'
   url: 'https://github.com/duck503/nexus-sonda/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-12-29T23:40:33.818Z'
+  lastSynchronized: '2027-01-01T23:40:01.596Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9cdbbf11db61799172b86784e4c0fca66c1bfb8623739e4f07352f36d7035804"
-    releasesEtag: W/"7e53fd55275a33319e74ddb90ed9f0b45ce290458789379f3a14197d10de4116"
+    repoEtag: W/"5d1e521a2160baa02385aa961024f19d1150ee93841ff86acd90a58c9fcb7c7b"
+    releasesEtag: W/"913908269b6b5f1be680ffdfd4a718b0a8587c80a05f0cc01dd91b5f361e11eb"
 discovery:
   method: 'incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 100

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2022-09-16T10:58:58Z'
   url: 'https://github.com/ps2homebrew/OPL-Launcher/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-29T23:40:57.957Z'
+  lastSynchronized: '2027-01-01T23:40:24.152Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"27b9bafe01f7f6525c7210d16a77ebbf887fe00cd9a676272aca667b9892dccf"
-    releasesEtag: W/"8d2668819765f978ccde2e8a470924011c973891e18636ed1d99b32ec4a585ea"
+    repoEtag: W/"bd2aa0e22fc6bca357ddae10c0e3c2dd3cf5cb4afadcaf7a4e1fa46f316f900e"
+    releasesEtag: W/"c1f2f97ed5b61b81c42fe6920367f64d817ada435c92c9f5edb3f6e38e8b6dbe"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

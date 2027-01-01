@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 6
   forks: 0
-  lastCommit: '2026-12-07T21:08:56Z'
+  lastCommit: '2026-12-30T23:04:16Z'
 latestRelease:
-  tag: v0.1.1
-  name: JC2_Recomp 0.1.1
-  publishedAt: '2026-12-07T22:27:52Z'
-  url: 'https://github.com/TheBozos/JC2_Recomp/releases/tag/v0.1.1'
+  tag: v0.2.0
+  name: JC2_Recomp 0.2.0
+  publishedAt: '2026-12-30T23:05:40Z'
+  url: 'https://github.com/TheBozos/JC2_Recomp/releases/tag/v0.2.0'
 activity:
-  lastSynchronized: '2026-12-29T23:40:11.950Z'
+  lastSynchronized: '2027-01-01T23:39:41.534Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5650ab68fd9a3ae75215dfc292edb0ff58191d48edda03e68822e3597deb1734"
-    releasesEtag: W/"64bf00048866c020ac06baa5832037c3412be0f25c33802484e60479428e2eea"
+    repoEtag: W/"6588a36950f770323837326589b709b6e672388229cc32679a56a7037e39447e"
+    releasesEtag: W/"c15e833bfe43679bc36c4329f18adc0300dbc53d43bd4867baa0ce32bc8001fa"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

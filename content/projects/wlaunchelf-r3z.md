@@ -24,22 +24,22 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 84
+  stars: 85
   forks: 12
-  lastCommit: '2026-11-06T07:08:55Z'
+  lastCommit: '2027-01-01T07:41:32Z'
 latestRelease:
-  tag: '4.80'
-  name: v4.80
-  publishedAt: '2026-10-18T01:18:03Z'
-  url: 'https://github.com/saildot4k/wLaunchELF_R3Z/releases/tag/4.80'
+  tag: v4.90
+  name: v4.90
+  publishedAt: '2027-01-01T07:41:33Z'
+  url: 'https://github.com/saildot4k/wLaunchELF_R3Z/releases/tag/v4.90'
 activity:
   lastChecked: '2026-09-29T00:27:15.652Z'
-  lastSynchronized: '2026-12-29T23:43:16.021Z'
+  lastSynchronized: '2027-01-01T23:42:29.619Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fb7f78ef45dde4916771f9d3b718d1be83e18a06157d7ae75ab3a82b5cdbf3f9"
-    releasesEtag: W/"cb0010d46d105b398693f797d6fd08b11bd37295cd4d0b176ad476f66a638851"
+    repoEtag: W/"606828dd198e30ee2084e8451d826f586b2ea5d55889861130e9aa439868a9ca"
+    releasesEtag: W/"35dd45b47299327affc2d179362406fa9741633da4eb0bf487de3b3a5e5119c5"
 discovery:
   method: curated
   confidence: 100

@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-05-19T01:34:11Z'
   url: 'https://github.com/saildot4k/udpfsd/releases/tag/nightly'
 activity:
-  lastSynchronized: '2026-12-29T23:43:12.911Z'
+  lastSynchronized: '2027-01-01T23:42:26.571Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5b4e19050c6cd8652b320c8d6a42dc8b41ccf90cb794d8408fc03d60e594f56d"
-    releasesEtag: W/"a850abd1d5333bb9b92374a60e0d9ed5ffb70131b04e4d30cb28c93bb0ffadbe"
+    repoEtag: W/"1531540d02f1c92dc2ca0a025d2b14e8d55d7c992cd5f856d6bdf1323ecac271"
+    releasesEtag: W/"7c9b447e21635e23b70e2093d66e4d0a3acf4cc147d1e0b7e84a75d9097cd4e6"
 discovery:
   method: 'fork-network:pcm720/udpfsd'
   confidence: 95

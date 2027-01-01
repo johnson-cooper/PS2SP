@@ -23,9 +23,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 42
-  forks: 3
-  lastCommit: '2026-12-29T19:36:00Z'
+  stars: 53
+  forks: 6
+  lastCommit: '2026-12-30T10:09:01Z'
 latestRelease:
   tag: v1.8.2
   name: v1.8.2
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/haritos90/gta-sa-3ds/releases/tag/v1.8.2'
 activity:
   lastChecked: '2026-12-24T17:56:33.565Z'
-  lastSynchronized: '2026-12-29T23:39:53.283Z'
+  lastSynchronized: '2027-01-01T23:39:26.370Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5fd0a7930dc691b24f691409f8bab9bd215229929de6e18c4795e6ca0828f06a"
-    releasesEtag: W/"16a4c176872af5283b572ff78d07b7046d1a3bf64334e403941ed87bd8a389c0"
+    repoEtag: W/"6d72322d2737e6274ed9e962e872ab769ddd0d44e30604d9d0f237137635fe1e"
+    releasesEtag: W/"8cfc80ae1ea2672a9bae92d7453362a553a9de26408940ab7b1b11cadf020596"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

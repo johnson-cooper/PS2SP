@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/saucestar/shinigami/releases/tag/v1.0.4'
 activity:
   lastChecked: '2026-12-09T06:10:07.582Z'
-  lastSynchronized: '2026-12-29T23:42:53.213Z'
+  lastSynchronized: '2027-01-01T23:42:08.016Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2b3d75f7e5a05e2de973e9e9ca344db837ab1a9751707a726128c0a89b947bf"
-    releasesEtag: W/"1436e4853e8c6f2d18cc4baa0a4a0b7988ae9153b2e3c2063a21f79f770d6d0a"
+    repoEtag: W/"0bff565cd371be75787bcb7357e7efbca91cdf5a9aa95606cc87da2a9a85632b"
+    releasesEtag: W/"a5d639ce8c52d872bfd63542f957bd657744a34e9bd07c58305f8a830c28d3f5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

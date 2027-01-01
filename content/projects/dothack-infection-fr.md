@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-10-08T16:18:30Z'
   url: 'https://github.com/absassist/dothack-infection-fr/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-29T23:39:27.674Z'
+  lastSynchronized: '2027-01-01T23:39:04.127Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4efe01449b194b738597cd2be76cfbe42f8c7b6f39775529fe40d853ce2f84d4"
-    releasesEtag: W/"4d9b617c5d38a5b84ab5d1e1a9b9ee94491695840401307bcde28674602ffc57"
+    repoEtag: W/"e0d01be4c2c5b78c90c9ce02e8f2dd53944561e03b133ebe069bfe4f75b57f64"
+    releasesEtag: W/"ee4d007d3fde246fca971696fca8c7564b0925f81df43bef642eb48f166a508f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

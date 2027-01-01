@@ -36,12 +36,12 @@ latestRelease:
   publishedAt: '2026-11-17T15:39:24Z'
   url: 'https://github.com/Drummas/gow-native-pc/releases/tag/v0.7.2'
 activity:
-  lastSynchronized: '2026-12-29T23:39:51.284Z'
+  lastSynchronized: '2027-01-01T23:39:24.552Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a0eff25e1e758f39719c4fdc436c3f7ec36a5939fd1f3526ddfb5eacf5d90dab"
-    releasesEtag: W/"f6c23fbd1b9c0f6e30c63fc23cc27a59d8108db87ba1d4fc1c63cfc746871b81"
+    repoEtag: W/"720d710b592a91fcaf96e40214e909220b97c263fe44dd5f972f947f50785cfb"
+    releasesEtag: W/"c0b731b19e512e9c6b5c751ec7b27db7653f4746786ef4a0b096af8b9b488854"
 discovery:
   method: 'fork-network:Vnnc1/gow-native-pc'
   confidence: 95

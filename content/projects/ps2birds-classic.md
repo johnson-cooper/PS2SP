@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/thieffran88/PS2Birds_Classic/releases/tag/0.94.7'
 activity:
   lastChecked: '2026-11-17T13:53:37.544Z'
-  lastSynchronized: '2026-12-29T23:42:01.218Z'
+  lastSynchronized: '2027-01-01T23:41:23.700Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6f87aa6e6f612226c198b7f96cb72a0c0ba2b79cb289b0d049b9c404eea46572"
-    releasesEtag: W/"0b069e88911bd528c13cb7c0e9535ac39751ded26fa3dc0e7917c476c5c35e13"
+    repoEtag: W/"d4bec83695c8b168e7a9090a51bc28a41a819d0be2e92d57406148d251d3c584"
+    releasesEtag: W/"365ceddc9b796d7e328d850732cecd6dbd1c039582f16a0c64b1b617a221e261"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 75

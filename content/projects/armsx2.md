@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/ilyalissoboi/ARMSX2/releases/tag/2.9.7-fork.1'
 activity:
   lastChecked: '2026-10-20T05:18:56.651Z'
-  lastSynchronized: '2026-12-29T23:39:08.745Z'
+  lastSynchronized: '2027-01-01T23:38:46.865Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a1c6e226d9b5573c68afe069646ee50fda9080c2c5d1360386bb33c42cece71"
-    releasesEtag: W/"05a9975b0cdcf11d9bca15d444dd81f3cd31dd1c7255bc5f8c469ff9b675cef9"
+    repoEtag: W/"26db8d3942b7504ef00b127004f8a27aced17806e195d68b435d632468dc3c35"
+    releasesEtag: W/"2214be612ddbe70a98af422214b6351cd2a4c78f62bec2c2a735f6a1be5a10b4"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

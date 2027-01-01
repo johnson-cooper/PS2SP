@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-24T09:05:35Z'
+  lastCommit: '2026-12-30T00:49:44Z'
 latestRelease:
   tag: v1.2
   name: Gatchaman Pachi-Slot King! English v1.2
   publishedAt: '2026-12-24T07:45:05Z'
   url: 'https://github.com/shadwolf-labs/gatchamanpachinko-ps2-en/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-29T23:39:46.479Z'
+  lastSynchronized: '2027-01-01T23:39:20.301Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"de167156bf795ee594bbba7b2c0dd0f5bdd6e7b8664f4caf59701f029ba3dc9a"
-    releasesEtag: W/"342adeb2e92c02fa4e89d31d37161ab5f68bb5bf35065c2f9320bc7bcf2829b5"
+    repoEtag: W/"cd594275ccd046a0b9c94686d0a53700ee4d8c2ec2c9cfdc059b16ad41107e7a"
+    releasesEtag: W/"5312585223a34446a373d1bc547f7f4fa5d856e09dc7b603031f952a0938dfbd"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

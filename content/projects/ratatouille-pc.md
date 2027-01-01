@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Miguel0827/Ratatouille-PC/releases/tag/v1.1.1'
 activity:
   lastChecked: '2026-11-13T03:36:03.837Z'
-  lastSynchronized: '2026-12-29T23:42:46.563Z'
+  lastSynchronized: '2027-01-01T23:42:01.813Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"93eec2d4e375ad1ed1f37e124b788772d77107cd93a406b38063a5e686dcb561"
-    releasesEtag: W/"1971296e120b831bb19fb33037b18d538fa88ea2de4ac1ce25d696404ba2493f"
+    repoEtag: W/"3d4c879dbf5a7c77e2e31a9090921ae33d994aababd82762f140187ca065a16b"
+    releasesEtag: W/"f5fc9417be1239044ceb8e157344dc95009bcedb2479b86a16b4d76261b852c7"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

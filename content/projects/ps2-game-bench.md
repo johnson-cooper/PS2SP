@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-31T05:14:01Z'
   url: 'https://github.com/kevin8082/PS2-Game-Bench/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-31T07:23:51.430Z'
+  lastSynchronized: '2027-01-01T23:41:15.366Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"be80aeb3dba0f99e713eb94b66ec59df9d0988579becbb390a45a6a4f99856c9"
+    releasesEtag: W/"29469ea251ff07749c4168b0fbf24909af9b90a2048553e7efe4e27c8447f9e8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -47,5 +50,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

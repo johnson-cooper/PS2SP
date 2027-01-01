@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/Horizon-Private-Server/horizon-ps2-map-downloader/releases/tag/11/15/2025-r2
 activity:
-  lastSynchronized: '2026-12-29T23:40:00.038Z'
+  lastSynchronized: '2027-01-01T23:39:32.158Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a998f0a6437abe436d08fc28be01a91ccab5cc14bf78894a6586f6a8bf3feee8"
-    releasesEtag: W/"b5d9545d47ced924171af0f351a3a473eb871087a83f19bafe1cf780e7b2abea"
+    repoEtag: W/"35d1aa35e3a39d3a1ca6a0990ac844daa4fb014eeec300a8de0b337e1dd6c2b2"
+    releasesEtag: W/"59866573e7cdc375b2283e26d4d77450e8720604f6250a4e0dc943b7b323d29f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

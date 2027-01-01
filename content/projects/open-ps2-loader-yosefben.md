@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-06-24T21:12:59Z'
   url: 'https://github.com/yosefben/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-29T23:40:51.696Z'
+  lastSynchronized: '2027-01-01T23:40:18.131Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b68c72abf2e3fffd9a3069bdac70b8d16cf8bb1c5e473252263349bc5d59b691"
-    releasesEtag: W/"da37b967da35b6738e1715d41034e3633fa439a04e2a9c7c72d48b67ee4a984b"
+    repoEtag: W/"f49e17606819aa57b7772e146eb682d8c289508c572be1247304e8a5e1fa0ccf"
+    releasesEtag: W/"70651e54fc7610c24103807d259b0ee8544436b22f5d3f4dd805a7b9bcc4f4e9"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

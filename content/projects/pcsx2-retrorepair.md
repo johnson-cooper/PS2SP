@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-10-13T16:11:26Z'
   url: 'https://github.com/retrorepair/pcsx2/releases/tag/v2026.10.13'
 activity:
-  lastSynchronized: '2026-12-29T23:41:18.593Z'
+  lastSynchronized: '2027-01-01T23:40:42.243Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"26cede723ac030c052913939f35f961fd01cb3727f859497e6963f03f826324c"
-    releasesEtag: W/"f670fc40b5762b606537fc4331a52e142f834940bc32c6ac24c0da087c5a0e42"
+    repoEtag: W/"2b36e800a086b039f04a5a550fc108e61ff173d577eec957f90f7617369e24ed"
+    releasesEtag: W/"f613992e075283838c4b3ef3ec5bd169c16f3fb5aa745d9eadf660810d4dfc7c"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

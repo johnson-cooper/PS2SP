@@ -31,12 +31,12 @@ latestRelease:
   url: >-
     https://github.com/code-tsao/NetherSX2-network-patched/releases/tag/v2.2n-4248-mhsrv.1
 activity:
-  lastSynchronized: '2026-12-29T23:40:28.811Z'
+  lastSynchronized: '2027-01-01T23:39:57.415Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f875af998e8c00a0a52c66f736c1e293cd66ee2e5ef410ba5ce979c9da687eca"
-    releasesEtag: W/"0267263fefa6711ed5517b7727d67b42d309c923d4ada39b2ed4a9d024b8582d"
+    repoEtag: W/"352f5c129f01a04ed8350e8ed03dab736c17bc0fa46d5339a7d480a7a431f2cf"
+    releasesEtag: W/"49ea367eab9bed9391ba72790f100211263d7db5d4d4e608b54f673d42640b79"
 discovery:
   method: 'fork-network:Trixarian/NetherSX2-patch'
   confidence: 95

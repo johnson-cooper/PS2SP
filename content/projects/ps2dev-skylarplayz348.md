@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2025-07-11T23:15:06Z'
   url: 'https://github.com/fuzzyghosty/ps2dev/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-29T23:42:07.632Z'
+  lastSynchronized: '2027-01-01T23:41:30.834Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"38d2aa5c16606ba2307ae7dd4122e64251255fa2c365a11fdae9308aadf6d5a7"
-    releasesEtag: W/"b49875575a6d47b08d43fd265a849ae013f41c510f801a57edce3503f1249ef6"
+    repoEtag: W/"6103f9bf37fd9a56599ea22cfaba750b5224b6fab27a7cd8e6a98512e44fd910"
+    releasesEtag: W/"75f98fdf94e6ebbfae479355169071a0acec099df081f91bc75602e63f152a36"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

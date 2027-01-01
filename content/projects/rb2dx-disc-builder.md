@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/PhayMo/rb2dx-disc-builder/releases/tag/v1.0'
 activity:
   lastChecked: '2026-09-29T00:28:57.326Z'
-  lastSynchronized: '2026-12-29T23:42:47.110Z'
+  lastSynchronized: '2027-01-01T23:42:02.424Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f2c55a5703ce40bac684fcd75fb0c86491c1d17d652eb84e84bffadf7b17e19a"
-    releasesEtag: W/"d3c6dfd435e968823f811008e95b42f113384c0cb8539c4c69a531882237a56e"
+    repoEtag: W/"6e7325af729c8efa9a35f2deb1082e5b2222c377395abd08be90c9e1c4f4c218"
+    releasesEtag: W/"3232c704cdf6b5e1d17b316f9c158cb47147e1ba0b1984c2993b643e3692935e"
 discovery:
   method: github-search
   confidence: 100

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/TeKComps/TeKComps-Punisher/releases/tag/v1.0.12'
 activity:
   lastChecked: '2026-12-09T21:44:11.350Z'
-  lastSynchronized: '2026-12-29T23:42:58.015Z'
+  lastSynchronized: '2027-01-01T23:42:12.843Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7f86989c981c16acd6ab3f22636b03c3e9192f7d1f076ac6c37a58af5c37c157"
-    releasesEtag: W/"540d6cdce88513f32f0d76d3711c5d4b76a2978823399834187a29c21442f940"
+    repoEtag: W/"0a1db928ac3cc83b2a005a311a43f34b76ccae266934e1a1eafb2f8d804eafaf"
+    releasesEtag: W/"d83990bdff1c69b4746a4334892199a76114ff302e9f95b15fdff2f00a13a2fa"
 discovery:
   method: 'pending-promotion:incremental:"ps2 port" in:name,description,readme'
   confidence: 85

@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 2
   forks: 0
-  lastCommit: '2026-12-29T23:36:46Z'
+  lastCommit: '2027-01-01T19:25:59Z'
 latestRelease:
-  tag: v0.1.103
-  name: Citrine PS2 Toolkit v0.1.103
-  publishedAt: '2026-12-28T23:03:50Z'
-  url: 'https://github.com/sol-vin/citrine/releases/tag/v0.1.103'
+  tag: v0.1.114
+  name: Citrine PS2 Toolkit v0.1.114
+  publishedAt: '2027-01-01T19:26:00Z'
+  url: 'https://github.com/sol-vin/citrine/releases/tag/v0.1.114'
 activity:
-  lastSynchronized: '2026-12-29T23:39:20.531Z'
+  lastSynchronized: '2027-01-01T23:38:57.175Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"7cba5c4fadbe48c077436fa60e5559825699e1c5519037b2077287add3892c1c"
-    releasesEtag: W/"44c21937fc53c4fce11223e430a15acb335362b56e6a0f23b11a8eca61e39456"
+    repoEtag: W/"ef94292f7e943394de3802ad2f098a16e76b9f51e939641a60879e9868a48006"
+    releasesEtag: W/"2118e8abff81e498e5151f6d30cdd881a40c2cb637874ed975ad16d0b33668d5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

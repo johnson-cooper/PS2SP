@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T23:41:42.685Z'
+  lastSynchronized: '2027-01-01T23:41:06.236Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"20e47b62dd990d4908d36c10ea141d2bdeedbadd085f4d824da910381d3b261d"
-    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
+    repoEtag: W/"8bea5053635ebcf20fd74d1467da42f54b24105d484c4ce8f6c583eb79abfe38"
+    releasesEtag: '"0fbf73d0acae4ea63b3d4c5389cd4cbb9424c0a28e4b8a754e5f64b7a5c00ead"'
 discovery:
   method: 'fork-network:SvenGDK/PS-Multi-Tools'
   confidence: 95

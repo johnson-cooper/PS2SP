@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 54
-  forks: 1
-  lastCommit: '2026-12-29T21:46:08Z'
+  stars: 80
+  forks: 5
+  lastCommit: '2027-01-01T16:27:24Z'
 latestRelease:
-  tag: setup-v1.2.5
-  name: OpenFayth Setup 1.2.5
-  publishedAt: '2026-12-29T20:21:04Z'
-  url: 'https://github.com/mugigi/OpenFayth/releases/tag/setup-v1.2.5'
+  tag: setup-v1.3.9
+  name: OpenFayth Setup 1.3.9
+  publishedAt: '2027-01-01T16:26:58Z'
+  url: 'https://github.com/mugigi/OpenFayth/releases/tag/setup-v1.3.9'
 activity:
   lastChecked: '2026-12-29T04:58:17.081Z'
-  lastSynchronized: '2026-12-29T23:40:53.124Z'
+  lastSynchronized: '2027-01-01T23:40:19.743Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8065c03c6fb0689eb2a07f6af309cc95f2f339edad023bcbd5c72e262df67563"
-    releasesEtag: W/"d86e995a763574b7ccf39307e78187c9493a1d75d95dbf92cad5d22796439c96"
+    repoEtag: W/"aba99d9a3bc954c50a9f33df4d62100df379ee86a826ab73494e2dc1a0727074"
+    releasesEtag: W/"c9d9b8580d7bd79cea13582c9a476faf66af44b7075278a29fac047db628fff4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

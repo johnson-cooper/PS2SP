@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/ToolAssisted-run/chimera-core-pcsx2/releases/tag/nightly-2026-12-28
 activity:
   lastChecked: '2026-09-29T00:28:45.721Z'
-  lastSynchronized: '2026-12-29T23:39:18.308Z'
+  lastSynchronized: '2027-01-01T23:38:55.360Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"67013be6a0f794ebd021cab41f7dc4741a109c5386576c83e9f34d65638556dd"
-    releasesEtag: W/"6ca957a93d73af78f3ac6f15673a39d90688c5a8431647f7f38187db5d295db0"
+    repoEtag: W/"39e8a725dd8f960939e88afbeaffa4fa01321da63d5e3fd29b439b6cd7d7560f"
+    releasesEtag: W/"2cc82ceb305e7053f5970fc41ca4013c93dcc573a4a225baa1a4713d575f50f6"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

@@ -21,7 +21,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 362
+  stars: 366
   forks: 49
   lastCommit: '2026-12-22T00:59:19Z'
 latestRelease:
@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: '2026-12-22T00:59:49Z'
   url: 'https://github.com/skuza-oss/downhill-revived/releases/tag/v0.9.0'
 activity:
-  lastSynchronized: '2026-12-29T23:39:30.142Z'
+  lastSynchronized: '2027-01-01T23:39:06.000Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e2b3fada5508d639ff2444edd84d862d4ccc8e7ab71aebe5ee980098eb6f0b17"
-    releasesEtag: W/"70433f4afa7dfe0e79cca2a412778c4c0baa1c036a21237e423e3a21074d7fff"
+    repoEtag: W/"b4ff8e627ddb9a6448ed0734aa9d3e4b427d7ffa4383fb40753b114ba45d711d"
+    releasesEtag: W/"74c1816a211d2a5acc3d669cb02d5104cf82b3901cf3b02dfd1ba6b1f2a23d3c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

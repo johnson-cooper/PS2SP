@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/srikanthamsa/urban-reign-macos/releases/tag/v1.4.1-macos'
 activity:
   lastChecked: '2026-11-13T11:35:27.480Z'
-  lastSynchronized: '2026-12-29T23:43:14.726Z'
+  lastSynchronized: '2027-01-01T23:42:28.243Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"310b1b3b9416d137cdfe5a1677101656daf58051b16cebb17ffba1e811948ae6"
-    releasesEtag: W/"c4e18ef0861cf1ac5713f5eee2a8b1e333cdbeba161bba7d84a95fed2e47b4fd"
+    repoEtag: W/"57fa08d5108f619254c1db1d68ad30302e04b46fbbcccc26e84fe017f1b38bcd"
+    releasesEtag: W/"925ffdb1784672b19dc7790e87e47026e70eaa5b440be25ecf6f1510fcb27635"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

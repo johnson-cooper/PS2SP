@@ -27,12 +27,12 @@ latestRelease:
   url: >-
     https://github.com/WhatAboutGaming/Twitch-Plays-Stuff/releases/tag/v1.9.14-alpha
 activity:
-  lastSynchronized: '2026-12-29T23:43:04.617Z'
+  lastSynchronized: '2027-01-01T23:42:19.020Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e30c22ce725a3a7087c82e2fcfaa23e0bb915dc428befe4cc2b75101528acaa"
-    releasesEtag: W/"fcb323a37437ecc724d875453f59984ba5f9091241999378510f76c1e721ccec"
+    repoEtag: W/"de6c8883f307bad0b8b9f00961e1d5676667386016def03b561f080d06dcf919"
+    releasesEtag: W/"95d442317e515c370b8213ffc5f9e7d765e3c05ce2a1227944e64d900e88f36e"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

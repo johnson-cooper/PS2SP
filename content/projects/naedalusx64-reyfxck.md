@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-29T23:40:28.124Z'
+  lastSynchronized: '2027-01-01T23:39:56.805Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"59ef698adb71c0206ee8c6c142ab2fe78ba9b0c2b7a7d481ab462cda4612fbd4"
-    releasesEtag: '"2cbea31fcb641219b8d2cd4c96892fd38dc632888f42611ee24852efed114299"'
+    repoEtag: W/"fbc3fd5797c6beab0f1d622bfb7b1ddf474ded0bb35cf944193c073738341464"
+    releasesEtag: '"0fbf73d0acae4ea63b3d4c5389cd4cbb9424c0a28e4b8a754e5f64b7a5c00ead"'
 discovery:
   method: 'fork-network:eclipsebladestudioficial/NaedalusX64'
   confidence: 100

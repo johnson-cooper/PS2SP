@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/PS2Ident/releases/tag/stable'
 activity:
   lastChecked: '2026-09-29T00:27:11.951Z'
-  lastSynchronized: '2026-12-29T23:42:12.797Z'
+  lastSynchronized: '2027-01-01T23:41:34.947Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b5206b5289070fb918c70b03d364737fbf351d8bf0603cde883e0e29ece9a621"
-    releasesEtag: W/"3c7ae2ba1432a21cb51a77a82c86556aebab7d188245d7f163917086bf19edeb"
+    repoEtag: W/"00e554b84ad088df6184d1f7b2a66002e97a1b78cd804b2a06588ecc5cc9d674"
+    releasesEtag: W/"8ea7c1992c95472478c95331620914639ce502065674170b7d9e0f40d77ff099"
 discovery:
   method: curated
   confidence: 100
