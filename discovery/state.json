@@ -563,18 +563,18 @@
           "1518587539",
           "1285131501"
         ],
-        "lastScannedAt": "2027-01-01T02:09:54.346Z"
+        "lastScannedAt": "2027-01-01T10:15:03.011Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2027-01-01T02:09:54.346Z",
-    "finishedAt": "2027-01-01T02:12:01.211Z",
+    "startedAt": "2027-01-01T10:15:03.011Z",
+    "finishedAt": "2027-01-01T10:17:03.496Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 11,
-    "queued": 5,
-    "ignored": 122,
+    "published": 8,
+    "queued": 9,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9695,7 +9695,19 @@
       "byrgenwerth-labs/weakest-link-europe-decomp",
       "ramide1/och-ex-ps2",
       "andresdev859674/och-ex-trucho",
-      "chapeupimenta-byte/silenthillcollection-android"
+      "chapeupimenta-byte/silenthillcollection-android",
+      "aftonstjarna/armored-core-2-decomp",
+      "eliasricardoreis/armsx2",
+      "schryzon/basara-2-heroes-boss-mod",
+      "alphaxxpet/dangerous-hunts-recomp",
+      "mtlgames/elvandia-story-en",
+      "oisinhick/mhforever",
+      "hugoboss6421/oldgencraft-by-pencea-flavius",
+      "kriperboom/ps2-bus",
+      "difgkldfg/ps2-usbhdl-v2.5",
+      "jksherk/riptoplcc",
+      "byrgenwerth-labs/super-puzzle-bobble-korea-decomp",
+      "ldaponte08-sys/wlaunchelf_isr"
     ]
   }
 }

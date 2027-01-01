@@ -1,0 +1,16 @@
+{
+  "repository": "cetestrophic/ai-video-prompt-library",
+  "repositoryId": "1520275161",
+  "url": "https://github.com/cetestrophic/ai-video-prompt-library",
+  "description": "Copy-paste prompts behind @cetestrophic — PS2 character sheets, anime cat fights, and viral reel formats. 22M+ views.",
+  "score": 70,
+  "evidence": [
+    "PS2-specific topic",
+    "repository description explicitly identifies PS2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2027-01-01T10:15:03.011Z",
+  "checkedAt": "2027-01-01T10:15:03.011Z"
+}

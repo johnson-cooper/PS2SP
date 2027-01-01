@@ -1,0 +1,17 @@
+{
+  "repository": "afifcaranks-rgb/Gts-beta-",
+  "repositoryId": "1520195858",
+  "url": "https://github.com/afifcaranks-rgb/Gts-beta-",
+  "description": "Is beta bro",
+  "score": 75,
+  "evidence": [
+    "README explicitly mentions PlayStation 2",
+    "README contains PS2 development/toolchain evidence",
+    "published GitHub release present"
+  ],
+  "origin": "incremental:ps2sdk in:name,description,readme",
+  "maturity": "prerelease-only",
+  "fork": null,
+  "discoveredAt": "2027-01-01T10:15:03.011Z",
+  "checkedAt": "2027-01-01T10:15:03.011Z"
+}
