@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T17:50:50.141Z'
+  lastSynchronized: '2027-01-01T17:26:44.243Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"57644d6a11a428c14210f7fe31bb4957c4bd5b6612886d9503118e7a25b3d2e3"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"83a312159d7ae92b6d12408d5c4d3f58ebf2bc3b5b51a940d50e3a6ba002835c"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'fork-network:ps2dev/mymc'
   confidence: 100

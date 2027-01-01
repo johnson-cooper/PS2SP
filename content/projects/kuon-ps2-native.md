@@ -32,12 +32,12 @@ latestRelease:
   publishedAt: '2026-12-26T04:55:30Z'
   url: 'https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.2-dev'
 activity:
-  lastSynchronized: '2026-12-28T17:50:38.200Z'
+  lastSynchronized: '2027-01-01T17:26:32.338Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e68db05ff3e89f2c8d8ca2a4470dc3ae393bafd9771329eddee0d6da91826216"
-    releasesEtag: W/"4208e00af1fabe73003705d68c187466f2bd3ca120fa6e762e04d0a8deb627f1"
+    repoEtag: W/"663317c1c968e2bcf46dae6d835ee8f7c68167daa90f58312037f1d565afa3b4"
+    releasesEtag: W/"e5b70e2687d364f808979b700ebfad446ac012905a985a9eeabb2d089a4ce3e2"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

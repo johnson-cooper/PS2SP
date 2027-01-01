@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/ShyavanS/NTPS2/releases/tag/v1.2.1'
 activity:
   lastChecked: '2026-09-29T00:27:35.011Z'
-  lastSynchronized: '2026-12-28T17:50:56.337Z'
+  lastSynchronized: '2027-01-01T17:26:51.123Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"625f6dad16880d7c51e05b531ab79dbe6162a194e544a163e6689da25de1155a"
-    releasesEtag: W/"74d5f6d32bb988a9415d648e91f7d2cc4f2ca04f3a1486fc7298c2fa2ea8d95d"
+    repoEtag: W/"93bdddd834f18e56396ac388ba4ebab554a21a2b83461bc84701833deff72217"
+    releasesEtag: W/"ba64dabfe09adc2550c20fa709f4e051a1c6998d76e190bd57512393728c057e"
 discovery:
   method: github-search
   confidence: 100

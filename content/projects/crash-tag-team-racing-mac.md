@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-10-20T11:57:04Z'
   url: 'https://github.com/HAB3X/Crash-Tag-Team-Racing-Mac/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-28T17:49:54.357Z'
+  lastSynchronized: '2027-01-01T17:25:49.803Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5dcee3778f690037fd7eaa4af6bd8dccfbcf26501952324ef9dd20906f43d194"
-    releasesEtag: W/"e683729a3e93896920df9f0da9109731a9b111e574b3a01c91661904d8bf6821"
+    repoEtag: W/"93da3acc197f6f0da3f07042929e76c3238ff4731e1a8aa5e452261054359c9f"
+    releasesEtag: W/"245de5ba6dbe5f10a87fa176aff63712a3531724ad3cc13cd304cf45b8fe2cf5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

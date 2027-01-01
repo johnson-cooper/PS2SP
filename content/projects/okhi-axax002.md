@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T17:50:57.288Z'
+  lastSynchronized: '2027-01-01T17:26:52.886Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4e2a9f620b7360d4013e59a62486b5511bc3b8a129ee3ad80552704daec9862e"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"7504b3e562f20d54c781a7f9b4ac29a5d5d9eae689497ac7ea2d053145c0e571"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'fork-network:therealdreg/okhi'
   confidence: 95

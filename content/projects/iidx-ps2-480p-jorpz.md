@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T17:50:24.736Z'
+  lastSynchronized: '2027-01-01T17:26:19.961Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"82907db5ea4eaf5f282d1ae08d17693ea03a4d106c5ca2f838add830c16dc273"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"4931e03297f6af60a2924687742fb1c00ed17b73e86fd30dd4ebadb86ecc6e87"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'fork-network:blurtic2/iidx-ps2-480p'
   confidence: 100

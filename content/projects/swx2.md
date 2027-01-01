@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Swairovsk-dev/SWX2/releases/tag/v1.0.8'
 activity:
   lastChecked: '2026-11-05T18:58:40.172Z'
-  lastSynchronized: '2026-12-28T17:52:54.529Z'
+  lastSynchronized: '2027-01-01T17:28:51.298Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f804951833f2dbdae28910645aa8c01347e21de95dd4264ea5b7bf04bcbb296"
-    releasesEtag: W/"44b9942328f3f196362e18ee9e82136d68edac7a2f8b785195b2e3412682fe4a"
+    repoEtag: W/"9f384ed5d2f69b5134b2b7802b6610b1e5e409922caff3885d3826ae170b8cf0"
+    releasesEtag: W/"5cd3c5953f767acc580ead2e2636c79d6b7b8f6948695fbb638a8d4bb8e95ae7"
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85

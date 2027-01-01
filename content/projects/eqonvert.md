@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/tunaria/eqonvert/releases/tag/v0.0.1'
 activity:
   lastChecked: '2026-11-13T03:36:03.837Z'
-  lastSynchronized: '2026-12-28T17:50:04.263Z'
+  lastSynchronized: '2027-01-01T17:25:59.768Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8ca094dfa67896ad8d4a1acfb21a9e943f02a9b99882281331c1206277daa604"
-    releasesEtag: W/"952008bf21aac28021030ceabef1e9747c33c774a0290a945f429fc85edf6b95"
+    repoEtag: W/"681c67a1ec864a53a6c48b04646f8835cecddcbc246e68821a65b933c36cc2bc"
+    releasesEtag: W/"a3b2c00d7c6af1b87b0961253a53b020f9b917fab64d99e4edc6f6b5f85d0f14"
 discovery:
   method: 'pending-promotion:incremental:"PS2 homebrew" in:name,description,readme'
   confidence: 75

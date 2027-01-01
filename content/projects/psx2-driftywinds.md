@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2025-10-08T04:30:37Z'
   url: 'https://github.com/driftywinds/PSX2/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-12-28T17:52:36.012Z'
+  lastSynchronized: '2027-01-01T17:28:30.712Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9cdd5f6ae51645a50f7faa892e5817dd3f0638b67d8e36da2725e527aed41db7"
-    releasesEtag: W/"d46e43d6c49da77277990cd0f6069d31364567b63396ec3d80deaaecb715b3f3"
+    repoEtag: W/"3eb484086164e1269e03875c7f1b4eff18b56b6346a39342764655deb9612a1d"
+    releasesEtag: W/"a07d62a799af687525e8dd154faf8e4231f98ad8ca6f6e2cc06218ee1f00362d"
 discovery:
   method: 'fork-network:izzy2lost/PSX2'
   confidence: 100

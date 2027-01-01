@@ -29,12 +29,12 @@ latestRelease:
   url: >-
     https://github.com/L10N37/Open-PS2-Loader-Extended-APA/releases/tag/v1.2.0-Beta-2273-Extended-APA-1
 activity:
-  lastSynchronized: '2026-12-28T17:51:01.825Z'
+  lastSynchronized: '2027-01-01T17:26:57.646Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9fddaa8877f6ac88d9378412019a8e0be07bbe6b8d07e8923f45acf9de15e4db"
-    releasesEtag: W/"0b48182ad5877f41ceae6fabb75c4a25482c48039f1e2472c0cd144d26f3bdb7"
+    repoEtag: W/"35d0d792e3bd5412ac72ceed6bfd851e794b8b17f1c45fed27069db1531f455b"
+    releasesEtag: W/"2f6647a6589187d64675f84759d02d67972e40390cfb5b1b7ad3e97b09ac1ffb"
 discovery:
   method: 'starred:NathanNeurotic'
   confidence: 100

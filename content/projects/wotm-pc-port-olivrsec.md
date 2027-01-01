@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T17:53:07.841Z'
+  lastSynchronized: '2027-01-01T17:29:06.487Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f900a204bf67e57159e0d9d0073b47661a11c0ffb99613754dd419ff037c0dd5"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"f14b1b7054e914dad422b5aec7c48e5b019dcec3bc94003d38a4f97f3a66d57c"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'fork-network:yanm1103/War_of_the_Monsters_recomp'
   confidence: 95

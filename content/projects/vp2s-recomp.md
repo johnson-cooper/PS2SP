@@ -21,21 +21,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 72
+  stars: 74
   forks: 3
-  lastCommit: '2026-12-28T17:41:29Z'
+  lastCommit: '2027-01-01T15:17:43Z'
 latestRelease:
-  tag: v0.1.20
-  name: VP2S_Recomp 0.1.20
-  publishedAt: '2026-12-28T11:32:41Z'
-  url: 'https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.20'
+  tag: v0.1.25
+  name: VP2S_Recomp 0.1.25
+  publishedAt: '2027-01-01T14:27:15Z'
+  url: 'https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.25'
 activity:
-  lastSynchronized: '2026-12-28T17:53:01.931Z'
+  lastSynchronized: '2027-01-01T17:28:59.873Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"20e96644df3afa92e775638a7864cc77383af836d88775b6628d1fc30efcb4ab"
-    releasesEtag: W/"9fc734693161c658ed487fb791605421663c82c61c56c56238569cd385cbc9b5"
+    repoEtag: W/"49a18cff042fe69b6380389d6fa7431a536f8a8f6fe190a8376cd8f39ed84f2b"
+    releasesEtag: W/"f1dbc2a09379e8cc898be38cd0b9176783a52437e98b5ec4b6ca66743581314d"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

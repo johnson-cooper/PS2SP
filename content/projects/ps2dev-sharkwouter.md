@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: '2025-07-02T11:25:02Z'
   url: 'https://github.com/sharkwouter/ps2dev/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-28T17:52:10.819Z'
+  lastSynchronized: '2027-01-01T17:28:05.130Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a1abeeeac2aac98a6c7483d645cfa7384ddcc968f53efac5664c34aa2171c7a2"
-    releasesEtag: W/"00a135d415fd3d9d489a2dcc8d7c31702a3e1473b4d64f9c88768658cb149dc1"
+    repoEtag: W/"b760f089c2734368dae2207effb5e2e6da3a4b25ee173a88f46f323b71aea4ed"
+    releasesEtag: W/"65841d79bae0cc1ca5400fc0c0d25d5e3a11eef6673c77957a010f877840b747"
 discovery:
   method: 'fork-network:ps2dev/ps2dev'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-25T03:37:13Z'
   url: 'https://github.com/iHernux/god-of-war-1-ps2-turkce-yama/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-28T17:50:12.921Z'
+  lastSynchronized: '2027-01-01T17:26:08.481Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b5143a82fb9f76ac73d2316821c7a7c679154086143c809389cff68092f068f2"
-    releasesEtag: W/"22a0ea52aed129afddb663b9c60bd6b6227571408627cdf777cb5b1ed81a2804"
+    repoEtag: W/"151bf008b6681bbed4e0275f13ebe62c75f5a1e5c49626989c48a12c0c06166a"
+    releasesEtag: W/"4044b70008c6b311b1e0a53175f291e0eed99f05b8f3a26c13f8d20c72fbbbbc"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

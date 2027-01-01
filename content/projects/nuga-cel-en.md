@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: '2026-12-30T23:05:33Z'
   url: 'https://github.com/mtlgames/nuga-cel-en/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-31T00:03:56.985Z'
+  lastSynchronized: '2027-01-01T17:26:51.779Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"f6861e11591f2f8a2625855f17b42396529de5b17c5f0a25aabd29166f54fcf0"
+    releasesEtag: W/"ea3714b0aecb0ce5d5c98db91d34cc77130c6cde9cda5b59d1ed86268b54cfbf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -43,5 +46,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

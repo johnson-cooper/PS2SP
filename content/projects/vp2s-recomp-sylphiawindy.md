@@ -24,19 +24,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-28T17:18:31Z'
+  lastCommit: '2027-01-01T13:34:52Z'
 latestRelease:
-  tag: v0.1.20-chs.5
-  name: VP2S_Recomp 0.1.20-chs.5
-  publishedAt: '2026-12-28T17:18:31Z'
-  url: 'https://github.com/SylphiaWindy/VP2S_Recomp/releases/tag/v0.1.20-chs.5'
+  tag: v0.1.24-chs.2
+  name: VP2S_Recomp 0.1.24-chs.2
+  publishedAt: '2027-01-01T10:53:39Z'
+  url: 'https://github.com/SylphiaWindy/VP2S_Recomp/releases/tag/v0.1.24-chs.2'
 activity:
-  lastSynchronized: '2026-12-28T17:53:01.372Z'
+  lastSynchronized: '2027-01-01T17:28:59.267Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a3f3289660ad5bcf06b45ea22af7a3336ea1c28e70c853cb7af1cfc828f6adca"
-    releasesEtag: W/"951363077c645ec4fcfc8c322788f2331bf5b12568dd6c6d76a44205727baa5e"
+    repoEtag: W/"503ba2aba7a06d60d5bbf16bb86bfe9eba759d81bc552466fe587c38afda8ad6"
+    releasesEtag: W/"74f972428aef9118a1f8f88b33caf0fa19384c2eda82a6b6040258354f5815ac"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

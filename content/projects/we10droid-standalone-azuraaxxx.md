@@ -27,9 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2027-01-01T10:15:03.011Z'
+  lastSynchronized: '2027-01-01T17:29:00.931Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"b699f4576dcc34b9b32cb5748c12e1f8cd468513cded5733ddf42fc0de8f6d35"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
@@ -46,5 +49,4 @@ relationships:
   forkOf: ARMSX2/ARMSX2
   source: PCSX2/pcsx2
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

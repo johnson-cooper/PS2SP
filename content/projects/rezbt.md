@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2025-01-16T19:49:04Z'
   url: 'https://github.com/seg71/RezBt/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-28T17:52:41.923Z'
+  lastSynchronized: '2027-01-01T17:28:38.284Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a55eafc5ff8968c5eb31ef44cda0d692acd7ddc09ad178ae0da50da91ce4e1cf"
-    releasesEtag: W/"791f72d9cc6f7488a1fa355704e15e4206e06dc02a6d83c21f5c916baa0eaa21"
+    repoEtag: W/"3d806e21a21ab685dae4242a04783dff8dcec809a0a8aad82a5368b1524fd80c"
+    releasesEtag: W/"305802cad15eb5f2f42ecf047276dd98a54b05f1985e338ad7c6d817a9984ae5"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

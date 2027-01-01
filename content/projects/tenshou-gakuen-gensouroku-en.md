@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
   lastCommit: '2026-12-28T05:55:37Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-12-28T04:48:25Z'
   url: 'https://github.com/mtlgames/tenshou-gakuen-gensouroku-en/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-28T17:52:55.232Z'
+  lastSynchronized: '2027-01-01T17:28:51.955Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0ee3c1167cb74a43bb5d2e3240422a037e1298ccd52aa2172f5f5e608d5cde80"
-    releasesEtag: W/"b03e96e7f0b14c6a506e729453b7c4f986c799cb0e7fec8c6addf56724462536"
+    repoEtag: W/"2a11dee44531d3665b54db2ff0328241b773d58de67304025ea4dda4f70b8993"
+    releasesEtag: W/"fe537e91e7fb2808860372a257d3bb2b51ae0119d0e75d395245df9f86f99083"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

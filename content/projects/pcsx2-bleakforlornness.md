@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-28T17:51:15.173Z'
+  lastSynchronized: '2027-01-01T17:27:10.778Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c5ac3d2673a58e12c271510ecd575fba643cfc2b141dbf8a45a27ab3c24d190e"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"047e3e3213891b56a170b1580390aab4b265c5be17f5f8ba1287b7297acf0293"
+    releasesEtag: '"1c8531d8e45b051e50290f98ddd56ae52554643653f16dd88bebe9849a459607"'
 discovery:
   method: 'fork-network:lightningterror/pcsx2'
   confidence: 100

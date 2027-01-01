@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-26T19:25:21Z'
   url: 'https://github.com/pSangali/SlyCooperDefinitive/releases/tag/v1.1'
 activity:
-  lastSynchronized: '2026-12-28T17:52:48.821Z'
+  lastSynchronized: '2027-01-01T17:28:45.124Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c07344eda4f594983da8518029597d3508b78d8fcb97b2a81a92e648b7102dce"
-    releasesEtag: W/"0df84436c0b04de4ae83e9de43cba3bc755e22169b59cfddab7e9c11977d07b4"
+    repoEtag: W/"aa881fc99c33d2b1ad6669aeb636757cfe6981059dae06c553bb404c7c94fce1"
+    releasesEtag: W/"ed5125897c7f7897534eb9bff979f141f2d46a5844f8bef51f324cce8065a3c6"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

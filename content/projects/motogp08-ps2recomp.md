@@ -23,7 +23,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 5
+  stars: 7
   forks: 0
   lastCommit: '2026-12-28T11:53:06Z'
 latestRelease:
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/PotatoRecomp/MotoGP08-PS2Recomp/releases/tag/v0.1.1'
 activity:
   lastChecked: '2026-12-24T10:57:03.582Z'
-  lastSynchronized: '2026-12-28T17:50:48.731Z'
+  lastSynchronized: '2027-01-01T17:26:42.706Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"caf0599db3b68337c6d6024f23c57b8a60acaa246d65f524235392027fa237b8"
-    releasesEtag: W/"eed7c84260a653ecc8ce87a04e2b0e4da2c6f30c537f430d6ed7e47707bd3843"
+    repoEtag: W/"1cdf1569ff3103912989131032656cb315b5a5436a9c95a24665045110495f6c"
+    releasesEtag: W/"651bf0d08a6a1266fd57e34fb5689307693e079b9a55f320c8efdd014d1874b5"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

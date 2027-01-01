@@ -23,22 +23,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 17
+  stars: 18
   forks: 0
-  lastCommit: '2026-12-28T16:24:37Z'
+  lastCommit: '2027-01-01T17:27:29Z'
 latestRelease:
-  tag: v1.0.1
-  name: 'WRC: Rally Evolved Recomp v1.0.1'
-  publishedAt: '2026-12-28T14:17:22Z'
-  url: 'https://github.com/PipeKnight/wrc-rally-evolved/releases/tag/v1.0.1'
+  tag: v1.0.4
+  name: 'WRC: Rally Evolved Recomp v1.0.4'
+  publishedAt: '2027-01-01T03:55:38Z'
+  url: 'https://github.com/PipeKnight/wrc-rally-evolved/releases/tag/v1.0.4'
 activity:
   lastChecked: '2026-12-06T01:15:11.752Z'
-  lastSynchronized: '2026-12-28T17:53:08.419Z'
+  lastSynchronized: '2027-01-01T17:29:07.123Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"aac8a5e78049bdbc8fe5b037f22f92c0c8aefeeda44d941a7fe16e6fcdbe7e8d"
-    releasesEtag: W/"e0b07e97884c55736da33be80f1f0fe3f248a706fd1f16204d02a3714c96778d"
+    repoEtag: W/"5c742a780646438b9527ecf205e02040bf81f50e4e2e61582646e39a7763de22"
+    releasesEtag: W/"1cc7d5d269ccb4a54293215b32df700c50891b61e5aa870e1a0fed766e55f52f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

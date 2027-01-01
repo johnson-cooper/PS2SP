@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/CardamaS99/paistation/releases/tag/v0.7'
 activity:
   lastChecked: '2026-12-20T22:51:14.420Z'
-  lastSynchronized: '2026-12-28T17:51:12.461Z'
+  lastSynchronized: '2027-01-01T17:27:08.018Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c18f5da15695fdc40777d07a43a63cc179a2219dce933b1874539a6bb5a9b64f"
-    releasesEtag: W/"69f21706c95359c5fa141df30fc91d42fbebab104912763ce9c26654962b6226"
+    repoEtag: W/"2ef293fff805bd7ec44ff131b9706cdba719c49091696610e524e2b189bdbe9c"
+    releasesEtag: W/"74e20a2126b6ae0e87fe4b922874977589c78e1cbf24e13c2b611b35e4b66e2d"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

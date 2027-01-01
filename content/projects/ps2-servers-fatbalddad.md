@@ -25,19 +25,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-28T03:27:22Z'
+  lastCommit: '2027-01-01T04:20:36Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: main-2-045d6f4
+  name: PS2 Servers main-2-045d6f4
+  publishedAt: '2027-01-01T04:20:36Z'
+  url: 'https://github.com/FatBaldDad/PS2-Servers/releases/tag/main-2-045d6f4'
 activity:
-  lastSynchronized: '2026-12-28T17:52:06.955Z'
+  lastSynchronized: '2027-01-01T17:28:01.394Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"afd2e84cc9527403fa153cc7e0bdefa7b782beb864e360ee6c1a3cb4a7bcc930"
-    releasesEtag: '"b4f2166474be8a6a54e3dc2a08cbb99c0ee02efa4411839adcaef8aeecf23849"'
+    repoEtag: W/"da1e19f386361196a11122ff362b626722f151eab1dede3b4e33599dde1b57f4"
+    releasesEtag: W/"e1f7bb2dc32f90d4bad9520d84cd6a3eb810430e4b34c76d3fb51e0649e3855a"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100

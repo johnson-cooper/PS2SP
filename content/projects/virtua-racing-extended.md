@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/ppeltriaux/virtua-racing-extended/releases/tag/v0.7.4'
 activity:
   lastChecked: '2026-12-06T01:15:11.752Z'
-  lastSynchronized: '2026-12-28T17:53:00.711Z'
+  lastSynchronized: '2027-01-01T17:28:57.660Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d9be6f85a073f447db923d986e3eb43f996ef649c4915a39f419c8d62da2fd00"
-    releasesEtag: W/"14026c7fd52e63eab74de1218f30944eec28a19ebab46b2cfb2935e20e47981e"
+    repoEtag: W/"926809ab5765b03bcda2df2dbbe9c0cdc6364a369573fb5abece42d6722c8f2e"
+    releasesEtag: W/"aa3493d67279ca0277f9cc55b9e85b4862ea568d2a79f8cafb44f88a496a757a"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-15T17:30:15Z'
   url: 'https://github.com/desmou/MMX8Recomp/releases/tag/v0.5.1'
 activity:
-  lastSynchronized: '2026-12-28T17:50:48.168Z'
+  lastSynchronized: '2027-01-01T17:26:42.126Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"280713c3bf42987bf87c9bba603e778ec3d4bcb5a870fecaf5d170a41a194b83"
-    releasesEtag: W/"d05fd804562cb0b8b38896d0bf9fa16e4144eae412182e44e371cebe33773df2"
+    repoEtag: W/"56b0d5c365c7fc157c14b52d03012f47f773ee086bb2f3ad54e5e51a1463a75f"
+    releasesEtag: W/"7846844296c1d9003c611266d91e72eb617578dc788f237ad6bd803e51f1d763"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100
