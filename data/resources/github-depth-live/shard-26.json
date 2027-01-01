@@ -126428,6 +126428,36 @@
         ]
       },
       {
+        "name": "scorpioh2002-star/neutrino@master — ee/ee_core",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/ee/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "ee/ee_core"
+        ]
+      },
+      {
+        "name": "scorpioh2002-star/neutrino@master — iop/cdvdfsv",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/iop/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "iop/cdvdfsv"
+        ]
+      },
+      {
         "name": "ScriptedSnark/ps2gl@openvcl — examples",
         "url": "https://github.com/ScriptedSnark/ps2gl/tree/openvcl/examples",
         "keywords": [
@@ -126518,6 +126548,36 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@develop — src/usb",
+        "url": "https://github.com/sd2psXtd/firmware/tree/develop/src/usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "develop",
+          "src/usb"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@doc/betterReadme — ext/mcfat",
+        "url": "https://github.com/sd2psXtd/firmware/tree/doc/betterReadme/ext/mcfat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "doc/betterReadme",
+          "ext/mcfat"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/dynamic_flash — ext/mcfat",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/dynamic_flash/ext/mcfat",
         "keywords": [
@@ -126562,6 +126622,21 @@
           "sd2psXtd/firmware",
           "feat/gpt_support",
           "ext/fnv"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/GUI_v2 — ext",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI_v2/ext",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/GUI_v2",
+          "ext"
         ]
       },
       {
@@ -126687,6 +126762,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/ps3_mca_v2 — src/led",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/ps3_mca_v2/src/led",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/ps3_mca_v2",
+          "src/led"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/usb_device — ext/inih",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/usb_device/ext/inih",
         "keywords": [
@@ -126702,6 +126792,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feature/v2 — ext",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feature/v2/ext",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feature/v2",
+          "ext"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@fix/max_channel — src/ps2/history_tracker",
         "url": "https://github.com/sd2psXtd/firmware/tree/fix/max_channel/src/ps2/history_tracker",
         "keywords": [
@@ -126713,6 +126818,21 @@
           "repository internals",
           "sd2psXtd/firmware",
           "fix/max_channel",
+          "src/ps2/history_tracker"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/mca-pipe-reset — src/ps2/history_tracker",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/mca-pipe-reset/src/ps2/history_tracker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/mca-pipe-reset",
           "src/ps2/history_tracker"
         ]
       },
@@ -126761,6 +126881,21 @@
           "sd2psXtd/firmware",
           "keychange-accurate-param",
           "src/led"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@ref/card_backends — src/psram",
+        "url": "https://github.com/sd2psXtd/firmware/tree/ref/card_backends/src/psram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "ref/card_backends",
+          "src/psram"
         ]
       },
       {
@@ -134596,6 +134731,231 @@
           "t3chy3d/Open-PS2-Loader",
           "master",
           "modules/network/SMSUTILS"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — updater",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "updater"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — tests/ctest",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/demangler",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/googletest",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — pcsx2-wasm",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/pcsx2-wasm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "pcsx2-wasm"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/demangler",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/googletest",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — pcsx2-wasm",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/pcsx2-wasm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "pcsx2-wasm"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/audio — pcsx2",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/audio/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/audio",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/vu1-jit — pcsx2",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/vu1-jit/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/vu1-jit",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — 3rdparty/cpuinfo",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — 3rdparty/libzip/lib",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/demangler",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/googletest",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/googletest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — pcsx2-wasm",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/pcsx2-wasm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "pcsx2-wasm"
         ]
       },
       {

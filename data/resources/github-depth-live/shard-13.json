@@ -9234,6 +9234,19 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware — branch: feat/mce-common",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sd2psXtd/firmware",
+          "feat/mce-common"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware — branch: feat/ps1_refactor",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/ps1_refactor",
         "keywords": [
@@ -37477,6 +37490,36 @@
           "CyberSys/ps2sdk",
           "revert-215-dev9_improvements_hdd",
           "iop/dev9/dev9"
+        ]
+      },
+      {
+        "name": "Cyphco/decompdecomp@gba-1.0.9 — projects/demo-fork/tools",
+        "url": "https://github.com/Cyphco/decompdecomp/tree/gba-1.0.9/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Cyphco/decompdecomp",
+          "gba-1.0.9",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "Cyphco/decompdecomp@gba-1.0.9 — site",
+        "url": "https://github.com/Cyphco/decompdecomp/tree/gba-1.0.9/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Cyphco/decompdecomp",
+          "gba-1.0.9",
+          "site"
         ]
       },
       {
@@ -125953,6 +125996,66 @@
         ]
       },
       {
+        "name": "scarletquasar/Open-PS2-Loader@master — modules/iopcore/imgdrv",
+        "url": "https://github.com/scarletquasar/Open-PS2-Loader/tree/master/modules/iopcore/imgdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scarletquasar/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/imgdrv"
+        ]
+      },
+      {
+        "name": "scarletquasar/Open-PS2-Loader@master — modules/iopcore/patches/iremsndpatch",
+        "url": "https://github.com/scarletquasar/Open-PS2-Loader/tree/master/modules/iopcore/patches/iremsndpatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scarletquasar/Open-PS2-Loader",
+          "master",
+          "modules/iopcore/patches/iremsndpatch"
+        ]
+      },
+      {
+        "name": "scarletquasar/Open-PS2-Loader@master — modules/network/smbinit",
+        "url": "https://github.com/scarletquasar/Open-PS2-Loader/tree/master/modules/network/smbinit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scarletquasar/Open-PS2-Loader",
+          "master",
+          "modules/network/smbinit"
+        ]
+      },
+      {
+        "name": "scarletquasar/Open-PS2-Loader@master — modules/network/SMSUTILS",
+        "url": "https://github.com/scarletquasar/Open-PS2-Loader/tree/master/modules/network/SMSUTILS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scarletquasar/Open-PS2-Loader",
+          "master",
+          "modules/network/SMSUTILS"
+        ]
+      },
+      {
         "name": "scheeloong/pcsx2@master — 3rdparty/vixl",
         "url": "https://github.com/scheeloong/pcsx2/tree/master/3rdparty/vixl",
         "keywords": [
@@ -126010,6 +126113,36 @@
           "sd2psXtd/firmware",
           "cleanup/after-1.2.1",
           "ext"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@develop — tests/mx4sio",
+        "url": "https://github.com/sd2psXtd/firmware/tree/develop/tests/mx4sio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "develop",
+          "tests/mx4sio"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@doc/betterReadme — src/led",
+        "url": "https://github.com/sd2psXtd/firmware/tree/doc/betterReadme/src/led",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "doc/betterReadme",
+          "src/led"
         ]
       },
       {
@@ -126073,6 +126206,23 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/GUI_v2 — ext/unidecode",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI_v2/ext/unidecode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/GUI_v2",
+          "ext/unidecode",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/GUI-refactoring — src/ps2",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI-refactoring/src/ps2",
         "keywords": [
@@ -126099,6 +126249,21 @@
           "repository internals",
           "sd2psXtd/firmware",
           "feat/mca_support",
+          "ext/mcfat"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/mce-common — ext/mcfat",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common/ext/mcfat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mce-common",
           "ext/mcfat"
         ]
       },
@@ -126225,6 +126390,23 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/template_cards — ext/ESP8266SdFat",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/template_cards/ext/ESP8266SdFat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/template_cards",
+          "ext/ESP8266SdFat",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/usb_device — database",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/usb_device/database",
         "keywords": [
@@ -126237,6 +126419,23 @@
           "sd2psXtd/firmware",
           "feat/usb_device",
           "database"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feature/v2 — ext/unidecode",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feature/v2/ext/unidecode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feature/v2",
+          "ext/unidecode",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -126270,6 +126469,36 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@fix/sd-read-boundary — ext/inih",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/sd-read-boundary/ext/inih",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/sd-read-boundary",
+          "ext/inih"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/sd-read-boundary — src/ps2/history_tracker",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/sd-read-boundary/src/ps2/history_tracker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/sd-read-boundary",
+          "src/ps2/history_tracker"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@merge/awaken1ing — src/ps2",
         "url": "https://github.com/sd2psXtd/firmware/tree/merge/awaken1ing/src/ps2",
         "keywords": [
@@ -126282,6 +126511,23 @@
           "sd2psXtd/firmware",
           "merge/awaken1ing",
           "src/ps2"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@ref/card_backends — ext/lvgl",
+        "url": "https://github.com/sd2psXtd/firmware/tree/ref/card_backends/ext/lvgl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "ref/card_backends",
+          "ext/lvgl",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -132927,6 +133173,51 @@
         ]
       },
       {
+        "name": "StockParrot/ARMSX2@master — 3rdparty/cubeb",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "StockParrot/ARMSX2@master — 3rdparty/imgui",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "StockParrot/ARMSX2@master — pcsx2-eerunner",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
         "name": "Stoppedwumm/pcsx2@1.0 — fps2bios/loader",
         "url": "https://github.com/Stoppedwumm/pcsx2/tree/1.0/fps2bios/loader",
         "keywords": [
@@ -134550,6 +134841,111 @@
           "t3chy3d/Open-PS2-Loader",
           "master",
           "pc/genvmc"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — 3rdparty/soundtouch",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/glad",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — 3rdparty/vixl",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — pcsx2-gsrunner",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/d3d12memalloc"
         ]
       },
       {

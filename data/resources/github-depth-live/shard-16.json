@@ -52599,6 +52599,21 @@
         ]
       },
       {
+        "name": "ensapra/champions-of-norrath@fix/restore-shared-header — unlisted",
+        "url": "https://github.com/ensapra/champions-of-norrath/tree/fix/restore-shared-header/unlisted",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ensapra/champions-of-norrath",
+          "fix/restore-shared-header",
+          "unlisted"
+        ]
+      },
+      {
         "name": "EpistemicPolymath/GOAL-Tempo@master — lsp",
         "url": "https://github.com/EpistemicPolymath/GOAL-Tempo/tree/master/lsp",
         "keywords": [
@@ -125734,6 +125749,21 @@
         ]
       },
       {
+        "name": "scorpioh2002-star/neutrino@master — iop/usbd_null",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/iop/usbd_null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "iop/usbd_null"
+        ]
+      },
+      {
         "name": "ScriptedSnark/ps2gl@openvcl — examples/box",
         "url": "https://github.com/ScriptedSnark/ps2gl/tree/openvcl/examples/box",
         "keywords": [
@@ -125809,6 +125839,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@dev — database",
+        "url": "https://github.com/sd2psXtd/firmware/tree/dev/database",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "dev",
+          "database"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@develop — src/ps1",
         "url": "https://github.com/sd2psXtd/firmware/tree/develop/src/ps1",
         "keywords": [
@@ -125839,6 +125884,36 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/GUI_v2 — src/version",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI_v2/src/version",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/GUI_v2",
+          "src/version"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/mass_storage — database",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mass_storage/database",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mass_storage",
+          "database"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/mca_support — ext/inih",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/mca_support/ext/inih",
         "keywords": [
@@ -125866,6 +125941,21 @@
           "sd2psXtd/firmware",
           "feat/mca_support",
           "src/psram"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/mce-common — ext/inih",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common/ext/inih",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mce-common",
+          "ext/inih"
         ]
       },
       {
@@ -125978,6 +126068,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feature/v2 — src/version",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feature/v2/src/version",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feature/v2",
+          "src/version"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@fix/fix_idx_0 — ext/unidecode",
         "url": "https://github.com/sd2psXtd/firmware/tree/fix/fix_idx_0/ext/unidecode",
         "keywords": [
@@ -126006,6 +126111,38 @@
           "repository internals",
           "sd2psXtd/firmware",
           "fix/fix_idx_0",
+          "src/led"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/ps1-backend-lifecycle — ext/unidecode",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1-backend-lifecycle/ext/unidecode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/ps1-backend-lifecycle",
+          "ext/unidecode",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/ps1-backend-lifecycle — src/led",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1-backend-lifecycle/src/led",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/ps1-backend-lifecycle",
           "src/led"
         ]
       },
@@ -126052,6 +126189,21 @@
           "sd2psXtd/firmware",
           "fix/PS2/historyFingerprint",
           "src/ps2"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@mmce_readsectr_hdd — database",
+        "url": "https://github.com/sd2psXtd/firmware/tree/mmce_readsectr_hdd/database",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "mmce_readsectr_hdd",
+          "database"
         ]
       },
       {
@@ -128743,6 +128895,21 @@
           "skitzellez/XBSX2-GameVault",
           "master",
           "pcsx2"
+        ]
+      },
+      {
+        "name": "skuza-oss/downhill-revived@main — port",
+        "url": "https://github.com/skuza-oss/downhill-revived/tree/main/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "skuza-oss/downhill-revived",
+          "main",
+          "port"
         ]
       },
       {
@@ -133859,6 +134026,126 @@
           "t895/sly1",
           "more-find-funcs",
           "reference"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — tests/ctest",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/tests/ctest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "tests/ctest"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "3rdparty/googletest/googlemock"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — pcsx2-gsrunner",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/vixl",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/vixl",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/audio — 3rdparty/rainterface",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/audio/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/audio",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/vu1-jit — 3rdparty/rainterface",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/vu1-jit/3rdparty/rainterface",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/vu1-jit",
+          "3rdparty/rainterface"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/vixl",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/vixl"
         ]
       },
       {

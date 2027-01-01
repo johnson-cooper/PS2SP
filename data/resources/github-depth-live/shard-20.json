@@ -9975,6 +9975,45 @@
         ]
       },
       {
+        "name": "TabStationToo/TabStationToo — branch: wasm",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TabStationToo/TabStationToo",
+          "wasm"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo — branch: webgpu-step1",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo — branch: Yousri-v2",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2"
+        ]
+      },
+      {
         "name": "Tainy98mx/ps2-covers — branch: main",
         "url": "https://github.com/Tainy98mx/ps2-covers/tree/main",
         "keywords": [
@@ -36535,6 +36574,21 @@
           "CyberSys/ps2sdk",
           "revert-215-dev9_improvements_hdd",
           "iop/hdd/apa-osd"
+        ]
+      },
+      {
+        "name": "Cyphco/decompdecomp@gba-1.0.9 — src/decompnet/app",
+        "url": "https://github.com/Cyphco/decompdecomp/tree/gba-1.0.9/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Cyphco/decompdecomp",
+          "gba-1.0.9",
+          "src/decompnet/app"
         ]
       },
       {
@@ -124137,6 +124191,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@fix/mca-pipe-reset — ext/inih",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/mca-pipe-reset/ext/inih",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/mca-pipe-reset",
+          "ext/inih"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@fix/ps1_cardswitch — src/ps1",
         "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1_cardswitch/src/ps1",
         "keywords": [
@@ -124149,6 +124218,23 @@
           "sd2psXtd/firmware",
           "fix/ps1_cardswitch",
           "src/ps1"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/ps1-backend-lifecycle — ext/pico-sdk",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1-backend-lifecycle/ext/pico-sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/ps1-backend-lifecycle",
+          "ext/pico-sdk",
+          "gitlink",
+          "submodule"
         ]
       },
       {
@@ -130628,6 +130714,36 @@
         ]
       },
       {
+        "name": "StockParrot/ARMSX2@master — 3rdparty/freesurround",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "StockParrot/ARMSX2@master — 3rdparty/lzma",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
         "name": "Stoppedwumm/pcsx2@0.9.8 — pcsx2/ps2/Iop",
         "url": "https://github.com/Stoppedwumm/pcsx2/tree/0.9.8/pcsx2/ps2/Iop",
         "keywords": [
@@ -132039,6 +132155,201 @@
           "t895/sly1",
           "more-find-funcs",
           "tools/codematcher"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — pcsx2/GS",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — tests/ctest/core",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "tests/ctest/core"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/cubeb",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/fast_float",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/imgui",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/imgui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/imgui"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/rcheevos",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — 3rdparty/zydis",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/rcheevos",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — 3rdparty/zydis",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — 3rdparty/rapidjson",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — pcsx2-qt/Tools",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/rcheevos",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — 3rdparty/zydis",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "3rdparty/zydis"
         ]
       },
       {
@@ -147574,6 +147885,21 @@
         ]
       },
       {
+        "name": "Wolf3s/quake-ps2@main — src/tools/host",
+        "url": "https://github.com/Wolf3s/quake-ps2/tree/main/src/tools/host",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wolf3s/quake-ps2",
+          "main",
+          "src/tools/host"
+        ]
+      },
+      {
         "name": "Wolf3s/quake2-ps2@CMake — src/game",
         "url": "https://github.com/Wolf3s/quake2-ps2/tree/CMake/src/game",
         "keywords": [
@@ -153676,7 +154002,7 @@
         ]
       },
       {
-        "name": "Wolf3s/quake2-ps2@main — submodule: src/tools/miniz",
+        "name": "Wolf3s/quake-ps2@main — submodule: src/tools/miniz",
         "url": "https://github.com/richgel999/miniz",
         "keywords": [
           "PS2",
@@ -153699,7 +154025,9 @@
           "master",
           "Wolf3s/quake2-ps2",
           "CMake",
-          "Fix-compiling"
+          "Fix-compiling",
+          "Wolf3s/quake-ps2",
+          "Fix-compilation"
         ]
       },
       {

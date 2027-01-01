@@ -10599,6 +10599,19 @@
         ]
       },
       {
+        "name": "Wolf3s/quake-ps2 — branch: main",
+        "url": "https://github.com/Wolf3s/quake-ps2/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Wolf3s/quake-ps2",
+          "main"
+        ]
+      },
+      {
         "name": "Wolf3s/tyra — branch: CI/docs",
         "url": "https://github.com/Wolf3s/tyra/tree/CI/docs",
         "keywords": [
@@ -124658,6 +124671,21 @@
         ]
       },
       {
+        "name": "scarletquasar/Open-PS2-Loader@master — modules/network/smap-ingame",
+        "url": "https://github.com/scarletquasar/Open-PS2-Loader/tree/master/modules/network/smap-ingame",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scarletquasar/Open-PS2-Loader",
+          "master",
+          "modules/network/smap-ingame"
+        ]
+      },
+      {
         "name": "scheeloong/pcsx2@master — 3rdparty/simpleini",
         "url": "https://github.com/scheeloong/pcsx2/tree/master/3rdparty/simpleini",
         "keywords": [
@@ -124703,6 +124731,21 @@
         ]
       },
       {
+        "name": "scorpioh2002-star/neutrino@master — iop/mc_emu",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/iop/mc_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "iop/mc_emu"
+        ]
+      },
+      {
         "name": "ScriptedSnark/ps2gl@openvcl — examples/tricked_out",
         "url": "https://github.com/ScriptedSnark/ps2gl/tree/openvcl/examples/tricked_out",
         "keywords": [
@@ -124715,6 +124758,21 @@
           "ScriptedSnark/ps2gl",
           "openvcl",
           "examples/tricked_out"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@develop — tests/mca",
+        "url": "https://github.com/sd2psXtd/firmware/tree/develop/tests/mca",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "develop",
+          "tests/mca"
         ]
       },
       {
@@ -124891,6 +124949,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/mce-common — src/gui",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common/src/gui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mce-common",
+          "src/gui"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/mode_switching — src/ps1",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/mode_switching/src/ps1",
         "keywords": [
@@ -125015,6 +125088,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/ps3_mca_v2 — src/psram",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/ps3_mca_v2/src/psram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/ps3_mca_v2",
+          "src/psram"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@fix/bigCardCorruption — src/version",
         "url": "https://github.com/sd2psXtd/firmware/tree/fix/bigCardCorruption/src/version",
         "keywords": [
@@ -125027,6 +125115,21 @@
           "sd2psXtd/firmware",
           "fix/bigCardCorruption",
           "src/version"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/mca-pipe-reset — tests/ps1",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/mca-pipe-reset/tests/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/mca-pipe-reset",
+          "tests/ps1"
         ]
       },
       {
@@ -125044,6 +125147,21 @@
           "ext/lvgl",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/sd-read-boundary — src/ps1",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/sd-read-boundary/src/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/sd-read-boundary",
+          "src/ps1"
         ]
       },
       {
@@ -125121,6 +125239,38 @@
           "sd2psXtd/firmware",
           "main",
           "ext/lvgl",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@main — src/usb",
+        "url": "https://github.com/sd2psXtd/firmware/tree/main/src/usb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "main",
+          "src/usb"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@ref/card_backends — ext/pico-sdk",
+        "url": "https://github.com/sd2psXtd/firmware/tree/ref/card_backends/ext/pico-sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "ref/card_backends",
+          "ext/pico-sdk",
           "gitlink",
           "submodule"
         ]
@@ -132061,6 +132211,231 @@
           "t895/sly1",
           "wipe",
           "tools/codematcher"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — common",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "common"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — tools/wasm/audio",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/tools/wasm/audio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "tools/wasm/audio"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — 3rdparty/demangler",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/vulkan",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — pcsx2-wasm",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/pcsx2-wasm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "pcsx2-wasm"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@vu1-jit — updater",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/vu1-jit/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "vu1-jit",
+          "updater"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wasm — tools/wasm/bench",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wasm/tools/wasm/bench",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wasm",
+          "tools/wasm/bench"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/audio — 3rdparty/freesurround",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/audio/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/audio",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/audio — 3rdparty/rapidjson",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/audio/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/audio",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/vu1-jit — 3rdparty/freesurround",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/vu1-jit/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/vu1-jit",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/vu1-jit — 3rdparty/rapidjson",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/vu1-jit/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/vu1-jit",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — 3rdparty/simpleini",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri-v2 — tools/wasm/bench",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri-v2/tools/wasm/bench",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri-v2",
+          "tools/wasm/bench"
         ]
       },
       {

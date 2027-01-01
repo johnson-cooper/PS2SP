@@ -8532,6 +8532,32 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware — branch: dev",
+        "url": "https://github.com/sd2psXtd/firmware/tree/dev",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sd2psXtd/firmware",
+          "dev"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware — branch: feat/mass_storage",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mass_storage",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sd2psXtd/firmware",
+          "feat/mass_storage"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware — branch: feat/ps2/game_id_plus_history",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/ps2/game_id_plus_history",
         "keywords": [
@@ -8542,6 +8568,19 @@
           "repository",
           "sd2psXtd/firmware",
           "feat/ps2/game_id_plus_history"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware — branch: mmce_readsectr_hdd",
+        "url": "https://github.com/sd2psXtd/firmware/tree/mmce_readsectr_hdd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sd2psXtd/firmware",
+          "mmce_readsectr_hdd"
         ]
       },
       {
@@ -9231,6 +9270,19 @@
           "repository",
           "SynapticDreams/decomp.wtf",
           "sms/06a-export-verification"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo — branch: ee-jit",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "TabStationToo/TabStationToo",
+          "ee-jit"
         ]
       },
       {
@@ -126959,6 +127011,21 @@
         ]
       },
       {
+        "name": "scorpioh2002-star/neutrino@master — iop/patch_freemem",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/iop/patch_freemem",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "iop/patch_freemem"
+        ]
+      },
+      {
         "name": "ScriptedSnark/ps2gl@ImproveGlutIdleFuncUsage — examples/nehe/lesson04",
         "url": "https://github.com/ScriptedSnark/ps2gl/tree/ImproveGlutIdleFuncUsage/examples/nehe/lesson04",
         "keywords": [
@@ -127016,6 +127083,21 @@
           "ScriptedSnark/ps2gl",
           "stdint",
           "glut"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@doc/betterReadme — src/ps1",
+        "url": "https://github.com/sd2psXtd/firmware/tree/doc/betterReadme/src/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "doc/betterReadme",
+          "src/ps1"
         ]
       },
       {
@@ -127108,6 +127190,21 @@
           "sd2psXtd/firmware",
           "feat/img_view",
           "src/ps2/history_tracker"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/mce-common — tests/ps1",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common/tests/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mce-common",
+          "tests/ps1"
         ]
       },
       {
@@ -127267,6 +127364,38 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@fix/ps1-backend-lifecycle — ext/ESP8266SdFat",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1-backend-lifecycle/ext/ESP8266SdFat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/ps1-backend-lifecycle",
+          "ext/ESP8266SdFat",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/ps1-backend-lifecycle — ext/ssd1306",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/ps1-backend-lifecycle/ext/ssd1306",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/ps1-backend-lifecycle",
+          "ext/ssd1306"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@fix/PS1/better_ACK — ext",
         "url": "https://github.com/sd2psXtd/firmware/tree/fix/PS1/better_ACK/ext",
         "keywords": [
@@ -127294,6 +127423,21 @@
           "sd2psXtd/firmware",
           "fix/PS1/better_ACK",
           "ext/mcfat"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@fix/sd-read-boundary — src/version",
+        "url": "https://github.com/sd2psXtd/firmware/tree/fix/sd-read-boundary/src/version",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "fix/sd-read-boundary",
+          "src/version"
         ]
       },
       {
@@ -127339,6 +127483,21 @@
           "sd2psXtd/firmware",
           "main",
           "ext/mcfat"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@ref/card_backends — src/ps2",
+        "url": "https://github.com/sd2psXtd/firmware/tree/ref/card_backends/src/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "ref/card_backends",
+          "src/ps2"
         ]
       },
       {
@@ -130148,6 +130307,21 @@
           "skitzellez/XBSX2-GameVault",
           "pr/xbox-disc-drive",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "skuza-oss/downhill-revived@main — port/android/app",
+        "url": "https://github.com/skuza-oss/downhill-revived/tree/main/port/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "skuza-oss/downhill-revived",
+          "main",
+          "port/android/app"
         ]
       },
       {
@@ -135438,6 +135612,81 @@
           "t3chy3d/Open-PS2-Loader",
           "master",
           "modules/vmc/genvmc"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — 3rdparty/ccc",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — 3rdparty/rcheevos",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/3rdparty/rcheevos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "3rdparty/rcheevos"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — 3rdparty/zydis",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/3rdparty/zydis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "3rdparty/zydis"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@master — pcsx2-gsrunner",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/master/pcsx2-gsrunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "master",
+          "pcsx2-gsrunner"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — pcsx2-qt",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "pcsx2-qt"
         ]
       },
       {

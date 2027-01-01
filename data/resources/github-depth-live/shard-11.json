@@ -125978,6 +125978,21 @@
         ]
       },
       {
+        "name": "scorpioh2002-star/neutrino@master — iop/smap",
+        "url": "https://github.com/scorpioh2002-star/neutrino/tree/master/iop/smap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "scorpioh2002-star/neutrino",
+          "master",
+          "iop/smap"
+        ]
+      },
+      {
         "name": "ScriptedSnark/ps2gl@openvcl — examples/nehe/lesson03",
         "url": "https://github.com/ScriptedSnark/ps2gl/tree/openvcl/examples/nehe/lesson03",
         "keywords": [
@@ -126053,6 +126068,40 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@doc/betterReadme — ext/ESP8266SdFat",
+        "url": "https://github.com/sd2psXtd/firmware/tree/doc/betterReadme/ext/ESP8266SdFat",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "doc/betterReadme",
+          "ext/ESP8266SdFat",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@doc/betterReadme — ext/pico-sdk",
+        "url": "https://github.com/sd2psXtd/firmware/tree/doc/betterReadme/ext/pico-sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "doc/betterReadme",
+          "ext/pico-sdk",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/ComboActivation — src/ps2/history_tracker",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/ComboActivation/src/ps2/history_tracker",
         "keywords": [
@@ -126119,6 +126168,21 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/GUI_v2 — ext/fnv",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI_v2/ext/fnv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/GUI_v2",
+          "ext/fnv"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/GUI-refactoring — src/psram",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/GUI-refactoring/src/psram",
         "keywords": [
@@ -126163,6 +126227,21 @@
           "ext/lvgl",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feat/mce-common — database",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/mce-common/database",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/mce-common",
+          "database"
         ]
       },
       {
@@ -126296,6 +126375,23 @@
         ]
       },
       {
+        "name": "sd2psXtd/firmware@feat/template_cards — ext/unidecode",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feat/template_cards/ext/unidecode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feat/template_cards",
+          "ext/unidecode",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "sd2psXtd/firmware@feat/updatePicoSDK2-1-1 — ext/inih",
         "url": "https://github.com/sd2psXtd/firmware/tree/feat/updatePicoSDK2-1-1/ext/inih",
         "keywords": [
@@ -126308,6 +126404,21 @@
           "sd2psXtd/firmware",
           "feat/updatePicoSDK2-1-1",
           "ext/inih"
+        ]
+      },
+      {
+        "name": "sd2psXtd/firmware@feature/v2 — ext/fnv",
+        "url": "https://github.com/sd2psXtd/firmware/tree/feature/v2/ext/fnv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sd2psXtd/firmware",
+          "feature/v2",
+          "ext/fnv"
         ]
       },
       {
@@ -129252,6 +129363,21 @@
           "skitzellez/XBSX2-GameVault",
           "master",
           "tools"
+        ]
+      },
+      {
+        "name": "skuza-oss/downhill-revived@main — port/render/settings",
+        "url": "https://github.com/skuza-oss/downhill-revived/tree/main/port/render/settings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "skuza-oss/downhill-revived",
+          "main",
+          "port/render/settings"
         ]
       },
       {
@@ -133276,6 +133402,21 @@
         ]
       },
       {
+        "name": "StockParrot/ARMSX2@master — pcsx2/ps2/Iop",
+        "url": "https://github.com/StockParrot/ARMSX2/tree/master/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "StockParrot/ARMSX2",
+          "master",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
         "name": "Stoppedwumm/pcsx2@1.2.x — 3rdparty/SoundTouch",
         "url": "https://github.com/Stoppedwumm/pcsx2/tree/1.2.x/3rdparty/SoundTouch",
         "keywords": [
@@ -134494,6 +134635,111 @@
           "t0mg/PS2-OPL-CFG-Database",
           "master",
           "scripts"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — 3rdparty/glad",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/3rdparty/glad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "3rdparty/glad"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@ee-jit — 3rdparty/soundtouch",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/ee-jit/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "ee-jit",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@webgpu-step1 — pcsx2-qt/Tools",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/webgpu-step1/pcsx2-qt/Tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "webgpu-step1",
+          "pcsx2-qt/Tools"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/audio — 3rdparty/fmt",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/audio/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/audio",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@wip/vu1-jit — 3rdparty/fmt",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/wip/vu1-jit/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "wip/vu1-jit",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — common",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "common"
+        ]
+      },
+      {
+        "name": "TabStationToo/TabStationToo@Yousri — pcsx2-wasm/assets",
+        "url": "https://github.com/TabStationToo/TabStationToo/tree/Yousri/pcsx2-wasm/assets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TabStationToo/TabStationToo",
+          "Yousri",
+          "pcsx2-wasm/assets"
         ]
       },
       {
@@ -148187,6 +148433,23 @@
         ]
       },
       {
+        "name": "Wolf3s/quake-ps2@Fix-compilation — src/tools/vu-checker",
+        "url": "https://github.com/Wolf3s/quake-ps2/tree/Fix-compilation/src/tools/vu-checker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Wolf3s/quake-ps2",
+          "Fix-compilation",
+          "src/tools/vu-checker",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "Wolf3s/quake2-ps2@main — src/tools/vclpp",
         "url": "https://github.com/Wolf3s/quake2-ps2/tree/main/src/tools/vclpp",
         "keywords": [
@@ -153437,7 +153700,7 @@
         ]
       },
       {
-        "name": "Wolf3s/quake2-ps2@main — submodule: src/tools/vu-checker",
+        "name": "Wolf3s/quake-ps2@main — submodule: src/tools/vu-checker",
         "url": "https://github.com/glampert/vu-checker",
         "keywords": [
           "PS2",
@@ -153453,7 +153716,9 @@
           "master",
           "Wolf3s/quake2-ps2",
           "CMake",
-          "Fix-compiling"
+          "Fix-compiling",
+          "Wolf3s/quake-ps2",
+          "Fix-compilation"
         ]
       }
     ]
