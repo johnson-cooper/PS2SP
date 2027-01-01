@@ -1,0 +1,16 @@
+{
+  "repository": "denjhang/Denjhang-VGMRips-Media",
+  "repositoryId": "1520578994",
+  "url": "https://github.com/denjhang/Denjhang-VGMRips-Media",
+  "description": "Denjhang's VGMRips playback library for Mega Drive, 32X, PlayStation and PlayStation 2",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:\"PlayStation 2\" in:name,description,readme",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2027-01-01T18:33:25.724Z",
+  "checkedAt": "2027-01-01T18:33:25.724Z"
+}

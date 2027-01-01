@@ -563,18 +563,18 @@
           "1518587539",
           "1285131501"
         ],
-        "lastScannedAt": "2027-01-01T10:15:03.011Z"
+        "lastScannedAt": "2027-01-01T18:33:25.724Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2027-01-01T10:15:03.011Z",
-    "finishedAt": "2027-01-01T10:17:03.496Z",
+    "startedAt": "2027-01-01T18:33:25.724Z",
+    "finishedAt": "2027-01-01T18:35:15.983Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 8,
-    "queued": 9,
-    "ignored": 129,
+    "published": 11,
+    "queued": 7,
+    "ignored": 126,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9707,7 +9707,21 @@
       "difgkldfg/ps2-usbhdl-v2.5",
       "jksherk/riptoplcc",
       "byrgenwerth-labs/super-puzzle-bobble-korea-decomp",
-      "ldaponte08-sys/wlaunchelf_isr"
+      "ldaponte08-sys/wlaunchelf_isr",
+      "bobo8614/armsx2",
+      "thecathasagun/classicube-psp-edition",
+      "techlovin/decomp.anything",
+      "soyjxck/fma-broken-angel-undub",
+      "soyjxck/fma-crimson-elixir-undub",
+      "soyjxck/magna-carta-tears-of-blood-undub",
+      "king0878artin-byte/minecraft-ps2-dream",
+      "byrgenwerth-labs/nba-hoopz-usa-decomp",
+      "mtlgames/onmyou-taisenki-byakko-enbu-en",
+      "etiechar/ps2-manager",
+      "mtlgames/suzumiya-haruhi-no-tomadoi-en",
+      "mtlgames/twinkle-star-sprites-la-petite-princesse-en",
+      "croma-crlt/volei-3d",
+      "azuraaxxx/we10droid-standalone"
     ]
   }
 }

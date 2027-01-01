@@ -1,0 +1,16 @@
+{
+  "repository": "137-F/RetroHubEmu",
+  "repositoryId": "1520674583",
+  "url": "https://github.com/137-F/RetroHubEmu",
+  "description": "Emulador universal personalizado (SNES, GBA, PS2, 3DS) para Vida Tranquila - Libretro, rcheevos (RetroAchievements) e tema Obsidiana & Ouro.",
+  "score": 75,
+  "evidence": [
+    "repository description explicitly identifies PS2",
+    "README explicitly mentions PlayStation 2"
+  ],
+  "origin": "incremental:ps2 in:name,description",
+  "maturity": "active-unreleased",
+  "fork": null,
+  "discoveredAt": "2027-01-01T18:33:25.724Z",
+  "checkedAt": "2027-01-01T18:33:25.724Z"
+}
