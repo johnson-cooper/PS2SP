@@ -9312,6 +9312,45 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io — branch: ccr-507e178a-1anu61",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-507e178a-1anu61",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "shmupX/shmupX.github.io",
+          "ccr-507e178a-1anu61"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io — branch: claude/fix-stale-site-tests",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/fix-stale-site-tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "shmupX/shmupX.github.io",
+          "claude/fix-stale-site-tests"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io — branch: claude/readme-contest-where",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/readme-contest-where",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "shmupX/shmupX.github.io",
+          "claude/readme-contest-where"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io — branch: touch-controller-second-screen",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/touch-controller-second-screen",
         "keywords": [
@@ -9933,6 +9972,19 @@
           "repository",
           "SynapticDreams/decomp.wtf",
           "sms/07b-project-symbol-imports"
+        ]
+      },
+      {
+        "name": "talentoscope/decomp.wtf — branch: merge-synaptic-fork",
+        "url": "https://github.com/talentoscope/decomp.wtf/tree/merge-synaptic-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "talentoscope/decomp.wtf",
+          "merge-synaptic-fork"
         ]
       },
       {
@@ -127393,6 +127445,216 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io@add-boxart — tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/add-boxart/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "add-boxart",
+          "tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@add-boxart — tools/shmupx-watch",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/add-boxart/tools/shmupx-watch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "add-boxart",
+          "tools/shmupx-watch"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@app-update-screen — packages/shmup-harbor/tools/sav-profiler",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/app-update-screen/packages/shmup-harbor/tools/sav-profiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "app-update-screen",
+          "packages/shmup-harbor/tools/sav-profiler"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@app-update-screen — static/tilemap-editor/demo",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/app-update-screen/static/tilemap-editor/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "app-update-screen",
+          "static/tilemap-editor/demo"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-03e5ea85-wf8bho — tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-03e5ea85-wf8bho/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-03e5ea85-wf8bho",
+          "tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-03e5ea85-wf8bho — tools/shmupx-watch",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-03e5ea85-wf8bho/tools/shmupx-watch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-03e5ea85-wf8bho",
+          "tools/shmupx-watch"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-08907543-nblhfy — packages/shmup-engine",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-08907543-nblhfy/packages/shmup-engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-08907543-nblhfy",
+          "packages/shmup-engine"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-08907543-nblhfy — static/pixel-composer",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-08907543-nblhfy/static/pixel-composer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-08907543-nblhfy",
+          "static/pixel-composer"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-16b78cd7-7bki7b — tools/watchamp/app",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-16b78cd7-7bki7b/tools/watchamp/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-16b78cd7-7bki7b",
+          "tools/watchamp/app"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-3a759d33-od506z — dev-fixtures/debug-tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-3a759d33-od506z/dev-fixtures/debug-tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-3a759d33-od506z",
+          "dev-fixtures/debug-tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-3a759d33-od506z — tools/super-mario-sp/upstream/audio/driver",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-3a759d33-od506z/tools/super-mario-sp/upstream/audio/driver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-3a759d33-od506z",
+          "tools/super-mario-sp/upstream/audio/driver"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-3b9a511d-r6hzr4 — packages/shmup-harbor/tools/sav-profiler",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-3b9a511d-r6hzr4/packages/shmup-harbor/tools/sav-profiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-3b9a511d-r6hzr4",
+          "packages/shmup-harbor/tools/sav-profiler"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-3b9a511d-r6hzr4 — static/tilemap-editor/demo",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-3b9a511d-r6hzr4/static/tilemap-editor/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-3b9a511d-r6hzr4",
+          "static/tilemap-editor/demo"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-507e178a-1anu61 — tools/super-mario-sp/upstream/audio/samples",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-507e178a-1anu61/tools/super-mario-sp/upstream/audio/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-507e178a-1anu61",
+          "tools/super-mario-sp/upstream/audio/samples"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io@ccr-55274489-a1yy5t — routes/games",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-55274489-a1yy5t/routes/games",
         "keywords": [
@@ -127453,6 +127715,51 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io@ccr-5d019516-2mphnd — tools/sfc-sav",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-5d019516-2mphnd/tools/sfc-sav",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-5d019516-2mphnd",
+          "tools/sfc-sav"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-8358b70c-disuj5 — packages/shmup-engine/data",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-8358b70c-disuj5/packages/shmup-engine/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-8358b70c-disuj5",
+          "packages/shmup-engine/data"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-8358b70c-disuj5 — static/games/squad",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-8358b70c-disuj5/static/games/squad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-8358b70c-disuj5",
+          "static/games/squad"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io@ccr-8de5475d-7793a9 — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-8de5475d-7793a9/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
         "keywords": [
@@ -127464,6 +127771,276 @@
           "repository internals",
           "shmupX/shmupX.github.io",
           "ccr-8de5475d-7793a9",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-95-demo-shots-and-bosses — routes/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-95-demo-shots-and-bosses/routes/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-95-demo-shots-and-bosses",
+          "routes/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-95-demo-shots-and-bosses — spacetimedb/module",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-95-demo-shots-and-bosses/spacetimedb/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-95-demo-shots-and-bosses",
+          "spacetimedb/module"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-95-demo-shots-and-bosses — static/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-95-demo-shots-and-bosses/static/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-95-demo-shots-and-bosses",
+          "static/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-95-demo-shots-and-bosses — tools/deza-disc",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-95-demo-shots-and-bosses/tools/deza-disc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-95-demo-shots-and-bosses",
+          "tools/deza-disc"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-ad1e872b-ckxddm — routes/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-ad1e872b-ckxddm/routes/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-ad1e872b-ckxddm",
+          "routes/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-ad1e872b-ckxddm — spacetimedb/module",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-ad1e872b-ckxddm/spacetimedb/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-ad1e872b-ckxddm",
+          "spacetimedb/module"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-ad1e872b-ckxddm — static/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-ad1e872b-ckxddm/static/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-ad1e872b-ckxddm",
+          "static/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-ad1e872b-ckxddm — tools/deza-disc",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-ad1e872b-ckxddm/tools/deza-disc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-ad1e872b-ckxddm",
+          "tools/deza-disc"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-c6d0793f-m5hx0z — packages/shmup-harbor/tools/sav-profiler",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-c6d0793f-m5hx0z/packages/shmup-harbor/tools/sav-profiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-c6d0793f-m5hx0z",
+          "packages/shmup-harbor/tools/sav-profiler"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-c6d0793f-m5hx0z — static/tilemap-editor/demo",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-c6d0793f-m5hx0z/static/tilemap-editor/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-c6d0793f-m5hx0z",
+          "static/tilemap-editor/demo"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-eff857f3-2m01fa — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-eff857f3-2m01fa/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-eff857f3-2m01fa",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-f7f0293f-mfbbv7 — tools/psx-sav",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-f7f0293f-mfbbv7/tools/psx-sav",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-f7f0293f-mfbbv7",
+          "tools/psx-sav"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@ccr-f7f0293f-mfbbv7 — tools/super-mario-sp",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/ccr-f7f0293f-mfbbv7/tools/super-mario-sp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "ccr-f7f0293f-mfbbv7",
+          "tools/super-mario-sp"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/2028-ps2-apk — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/2028-ps2-apk/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/2028-ps2-apk",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/daltonius-death-precinct-njscfa — static/mv/demos",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/daltonius-death-precinct-njscfa/static/mv/demos",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/daltonius-death-precinct-njscfa",
+          "static/mv/demos"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/daltonius-death-precinct-njscfa — tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/daltonius-death-precinct-njscfa/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/daltonius-death-precinct-njscfa",
+          "tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/daltonius-death-precinct-njscfa — tools/shmupx-watch",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/daltonius-death-precinct-njscfa/tools/shmupx-watch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/daltonius-death-precinct-njscfa",
+          "tools/shmupx-watch"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/dough-audible-beat — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/dough-audible-beat/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/dough-audible-beat",
           "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen"
         ]
       },
@@ -127498,6 +128075,141 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io@claude/firebase-scores-backup-1217 — packages/shmup-harbor",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/firebase-scores-backup-1217/packages/shmup-harbor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/firebase-scores-backup-1217",
+          "packages/shmup-harbor"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/firebase-scores-backup-1217 — packages/shmup-harbor/tools/build-level",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/firebase-scores-backup-1217/packages/shmup-harbor/tools/build-level",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/firebase-scores-backup-1217",
+          "packages/shmup-harbor/tools/build-level"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/firebase-scores-backup-1217 — tools/super-mario-sp/upstream/tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/firebase-scores-backup-1217/tools/super-mario-sp/upstream/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/firebase-scores-backup-1217",
+          "tools/super-mario-sp/upstream/tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/fix-stale-site-tests — tools/super-mario-sp/upstream/audio/samples",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/fix-stale-site-tests/tools/super-mario-sp/upstream/audio/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/fix-stale-site-tests",
+          "tools/super-mario-sp/upstream/audio/samples"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/fix-stale-site-tests — tools/watchamp",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/fix-stale-site-tests/tools/watchamp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/fix-stale-site-tests",
+          "tools/watchamp"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/foo-bonus-backdrop — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/foo-bonus-backdrop/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/foo-bonus-backdrop",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-sprite-share"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/foo-contest-window — static/gamemakers/sprints",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/foo-contest-window/static/gamemakers/sprints",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/foo-contest-window",
+          "static/gamemakers/sprints"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/foo-rc0-play-candidate — packages/shmup-engine/data",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/foo-rc0-play-candidate/packages/shmup-engine/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/foo-rc0-play-candidate",
+          "packages/shmup-engine/data"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/foo-rc0-play-candidate — static/games/squad",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/foo-rc0-play-candidate/static/games/squad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/foo-rc0-play-candidate",
+          "static/games/squad"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io@claude/heuristic-hugle-01e5c1 — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/heuristic-hugle-01e5c1/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
         "keywords": [
@@ -127510,6 +128222,141 @@
           "shmupX/shmupX.github.io",
           "claude/heuristic-hugle-01e5c1",
           "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-atlas-readout — dev-fixtures/debug-tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-atlas-readout/dev-fixtures/debug-tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-atlas-readout",
+          "dev-fixtures/debug-tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-atlas-readout — tools/super-mario-sp/upstream/audio/driver",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-atlas-readout/tools/super-mario-sp/upstream/audio/driver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-atlas-readout",
+          "tools/super-mario-sp/upstream/audio/driver"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-editor-blank-atlas — packages/shmup-engine",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-editor-blank-atlas/packages/shmup-engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-editor-blank-atlas",
+          "packages/shmup-engine"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-editor-blank-atlas — static/pixel-composer",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-editor-blank-atlas/static/pixel-composer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-editor-blank-atlas",
+          "static/pixel-composer"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-gpu-reset — tools/sprite-picker-extension",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-gpu-reset/tools/sprite-picker-extension",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-gpu-reset",
+          "tools/sprite-picker-extension"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-handoff-pixels — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-apk-forge",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-handoff-pixels/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-apk-forge",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-handoff-pixels",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-apk-forge"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-handoff-pixels — tools/romm-legion",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-handoff-pixels/tools/romm-legion",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-handoff-pixels",
+          "tools/romm-legion"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/image-seal-texture-limit — tools/watchamp/app",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/image-seal-texture-limit/tools/watchamp/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/image-seal-texture-limit",
+          "tools/watchamp/app"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/lighter-boss-visualizer — archive/contest-2026",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/lighter-boss-visualizer/archive/contest-2026",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/lighter-boss-visualizer",
+          "archive/contest-2026"
         ]
       },
       {
@@ -127528,6 +128375,36 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io@claude/new-session-a3z4g6 — packages/shmup-engine/data",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/new-session-a3z4g6/packages/shmup-engine/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/new-session-a3z4g6",
+          "packages/shmup-engine/data"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/new-session-a3z4g6 — static/games/squad",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/new-session-a3z4g6/static/games/squad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/new-session-a3z4g6",
+          "static/games/squad"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io@claude/per-channel-change-triggers-5c4ee2 — packages/shmup-engine/data",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/per-channel-change-triggers-5c4ee2/packages/shmup-engine/data",
         "keywords": [
@@ -127543,6 +128420,81 @@
         ]
       },
       {
+        "name": "shmupX/shmupX.github.io@claude/project-thread-nghxmh — packages/shmup-engine/data",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/project-thread-nghxmh/packages/shmup-engine/data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/project-thread-nghxmh",
+          "packages/shmup-engine/data"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/project-thread-nghxmh — static/games/squad",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/project-thread-nghxmh/static/games/squad",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/project-thread-nghxmh",
+          "static/games/squad"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/rc0-play-button-cannon-sound — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/rc0-play-button-cannon-sound/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/rc0-play-button-cannon-sound",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-second-screen"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/readme-contest-where — tools/super-mario-sp/upstream/audio/samples",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/readme-contest-where/tools/super-mario-sp/upstream/audio/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/readme-contest-where",
+          "tools/super-mario-sp/upstream/audio/samples"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/readme-contest-where — tools/watchamp",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/readme-contest-where/tools/watchamp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/readme-contest-where",
+          "tools/watchamp"
+        ]
+      },
+      {
         "name": "shmupX/shmupX.github.io@claude/readme-dezaemon-runtime-e75ad6 — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
         "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/readme-dezaemon-runtime-e75ad6/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
         "keywords": [
@@ -127555,6 +128507,231 @@
           "shmupX/shmupX.github.io",
           "claude/readme-dezaemon-runtime-e75ad6",
           "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/sfex2-bios — static/music-player",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/sfex2-bios/static/music-player",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/sfex2-bios",
+          "static/music-player"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/shmupx-guide-video — tools/psx-sav",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/shmupx-guide-video/tools/psx-sav",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/shmupx-guide-video",
+          "tools/psx-sav"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/shmupx-guide-video — tools/super-mario-sp",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/shmupx-guide-video/tools/super-mario-sp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/shmupx-guide-video",
+          "tools/super-mario-sp"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/squad-freedvdboot-download — routes/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/squad-freedvdboot-download/routes/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/squad-freedvdboot-download",
+          "routes/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/squad-freedvdboot-download — spacetimedb/module",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/squad-freedvdboot-download/spacetimedb/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/squad-freedvdboot-download",
+          "spacetimedb/module"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/squad-freedvdboot-download — static/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/squad-freedvdboot-download/static/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/squad-freedvdboot-download",
+          "static/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/squad-freedvdboot-download — tools/deza-disc",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/squad-freedvdboot-download/tools/deza-disc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/squad-freedvdboot-download",
+          "tools/deza-disc"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/squad-trace-download — tools/watchamp/app",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/squad-trace-download/tools/watchamp/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/squad-trace-download",
+          "tools/watchamp/app"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/touch-pad-arcade-buttons — routes/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/touch-pad-arcade-buttons/routes/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/touch-pad-arcade-buttons",
+          "routes/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/touch-pad-arcade-buttons — spacetimedb/module",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/touch-pad-arcade-buttons/spacetimedb/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/touch-pad-arcade-buttons",
+          "spacetimedb/module"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/touch-pad-arcade-buttons — static/games",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/touch-pad-arcade-buttons/static/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/touch-pad-arcade-buttons",
+          "static/games"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/touch-pad-arcade-buttons — tools/deza-disc",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/touch-pad-arcade-buttons/tools/deza-disc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/touch-pad-arcade-buttons",
+          "tools/deza-disc"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@claude/upbeat-allen-tp3i78 — packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/claude/upbeat-allen-tp3i78/packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "claude/upbeat-allen-tp3i78",
+          "packages/shmup-harbor/tools/build-level/scaffold/plugins/cordova-plugin-ios-haptics"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@contest-meta-removed — dev-fixtures/debug-tools",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/contest-meta-removed/dev-fixtures/debug-tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "contest-meta-removed",
+          "dev-fixtures/debug-tools"
+        ]
+      },
+      {
+        "name": "shmupX/shmupX.github.io@contest-meta-removed — tools/super-mario-sp/upstream/audio/driver",
+        "url": "https://github.com/shmupX/shmupX.github.io/tree/contest-meta-removed/tools/super-mario-sp/upstream/audio/driver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "shmupX/shmupX.github.io",
+          "contest-meta-removed",
+          "tools/super-mario-sp/upstream/audio/driver"
         ]
       },
       {
