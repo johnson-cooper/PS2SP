@@ -22,19 +22,23 @@ source:
   url: 'https://github.com/RafaelGMMachado/PortableJustice'
 repository:
   archived: false
-  defaultBranch: null
-  stars: 0
+  defaultBranch: main
+  stars: 2
   forks: 0
-  lastCommit: null
+  lastCommit: '2026-12-31T17:22:19Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.9.2
+  name: Portable Justice v0.9.2
+  publishedAt: '2026-12-31T17:21:44Z'
+  url: 'https://github.com/RafaelGMMachado/PortableJustice/releases/tag/v0.9.2'
 activity:
   lastChecked: '2026-12-31T00:03:56.985Z'
+  lastSynchronized: '2027-01-01T00:38:30.271Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"d43185ac552cbe6de7c1dcd346bc438f0a5ccad6b2114c41a5f046b5b3fa51aa"
+    releasesEtag: W/"8efe2a29775ce632b7ee3124b105015460491db54c2e1f34110a0609d09ce69f"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85
@@ -47,5 +51,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically promoted from PS2SP's discovery review queue because it met the public catalog threshold. This entry is not yet human-verified; upstream repository and release metadata will continue to synchronize automatically.

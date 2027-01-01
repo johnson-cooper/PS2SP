@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/SirTobyGirl/Thaw-Super-DX/releases/tag/v0.1.0'
 activity:
   lastChecked: '2026-11-12T00:59:54.175Z'
-  lastSynchronized: '2026-12-27T00:52:15.637Z'
+  lastSynchronized: '2027-01-01T00:39:38.420Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b8b42bfd64b9ad7d5e384350548fd725637388b4dca8962b43a276922130ef03"
-    releasesEtag: W/"fff3ecb3924ec697da862826baa30406c3600213de815b210107dd05724fa0e1"
+    repoEtag: W/"4561c2dd8b07fab3bb3f36017368128c9aaa7e35e10bc50760211605865e6635"
+    releasesEtag: W/"eecbc89ee62053fa3fee5ed5e57b2968217c992aa1f13c2c343abb54a537b00e"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 80

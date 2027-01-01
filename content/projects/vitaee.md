@@ -30,9 +30,12 @@ latestRelease:
   publishedAt: '2026-12-31T20:23:53Z'
   url: 'https://github.com/hypnomalice/VitaEE/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-31T21:34:20.952Z'
+  lastSynchronized: '2027-01-01T00:39:46.881Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"49a75a5a9fcc07e4740bfc00a8c7b1eb5e8448557974b70b773aa565d6213f05"
+    releasesEtag: W/"e42c9ae6d95a1a89a25c7afe575478008cc71985c734a2803e032fd1379de8bf"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -46,5 +49,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

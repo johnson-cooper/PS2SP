@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/lecutis7of9/MKD-Deception-VR/releases/tag/v0.2.7'
 activity:
   lastChecked: '2026-11-17T22:40:05.664Z'
-  lastSynchronized: '2026-12-27T00:50:25.903Z'
+  lastSynchronized: '2027-01-01T00:37:33.932Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e4d748a1feb99b267aee2d125c6cc958a191eaeba6c09b80e41b1736704df523"
-    releasesEtag: W/"15c3a7bac572ee9392f157ccec65613a8581e9c4b4a11809c141242214c52e80"
+    repoEtag: W/"a770b71b7ae22c7f302698642c7fc268b63f093135159fb9384ee5d343dc8b0a"
+    releasesEtag: W/"9e99daf5710d3c72ede81c24972294f109bc5b1d34150bdfaec988fd9119abe6"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -13,26 +13,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: lemiur/funkmaster-flex-usa-decomp
+  repository: Byrgenwerth-Labs/funkmaster-flex-usa-decomp
   repositoryId: '1511330535'
 repository:
   archived: false
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-25T17:19:45Z'
+  lastCommit: '2026-12-30T09:37:00Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T00:49:57.539Z'
+  lastSynchronized: '2027-01-01T00:37:01.170Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cb6caeabaf0816399cbd568a175d457ce6b88ca0565942978b69cd2527d20ea2"
-    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
+    repoEtag: W/"f358f34d834f7b2397e07a0489db685e42c6da168df31d2571aced1286b247dd"
+    releasesEtag: '"012fc428d44a0f39fdb1931ce7d4f3887c35455781d9fcaf3f56bfed616a413a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

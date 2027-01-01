@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-12-22T09:49:17Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-22T09:49:17Z'
   url: 'https://github.com/osirisnasbre/ps2-slim-90000-case/releases/tag/v0.5.0'
 activity:
-  lastSynchronized: '2026-12-27T00:51:28.879Z'
+  lastSynchronized: '2027-01-01T00:38:45.558Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6568ad19a436643bb8ef8b9f38461f19290bbd1425cc90fd75d90441c4bdf187"
-    releasesEtag: W/"e59f34659d54c6fa597cf56c45d12c71b31a16413c924979ff2e0b432b5b825a"
+    repoEtag: W/"fc4c6064e795a40d31e3a360c2f6224476d8510e89044c22d9300d914ba409c5"
+    releasesEtag: W/"2b6ff1447492f51f87c6f6b7d86a0b4982d2e8ef2778654d9755cfcfaaadbda8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

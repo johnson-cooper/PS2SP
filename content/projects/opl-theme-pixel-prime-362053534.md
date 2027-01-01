@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T00:50:44.543Z'
+  lastSynchronized: '2027-01-01T00:37:54.827Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ddf4c0c869bc6c0d7df8c985f340bb0ee4adcdf10f6515baa548b58e95e973e7"
-    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
+    repoEtag: W/"c11beb3e90fdeb3da65bdf75a90d2a07bd3dcae7c86047431948b3058d5829e3"
+    releasesEtag: '"012fc428d44a0f39fdb1931ce7d4f3887c35455781d9fcaf3f56bfed616a413a"'
 discovery:
   method: 'fork-network:PixeliGer/OPL-Theme-Pixel-Prime'
   confidence: 95

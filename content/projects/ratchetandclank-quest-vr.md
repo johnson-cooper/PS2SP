@@ -33,12 +33,12 @@ latestRelease:
     https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR/releases/tag/v0.1.26
 activity:
   lastChecked: '2026-11-02T06:50:33.516Z'
-  lastSynchronized: '2026-12-27T00:52:03.827Z'
+  lastSynchronized: '2027-01-01T00:39:23.944Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fe6158c3153fcce29bf3c1a31d3ed22290fcd641dba38b6972ba88fe009dcd92"
-    releasesEtag: W/"13b77635386f089a24a7bcdbbba98324c609fa820fbdb5b3a713d6ac38903bcf"
+    repoEtag: W/"97941179c8e4d8d231774e9abae669ee4656ddd2d7d3d90e6143afb3985c8dd6"
+    releasesEtag: W/"680795dd1fd227373ab7aa7ac1e51fc3d57ec6448d62aca668aebb7d68a72f32"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-07T07:06:11Z'
   url: 'https://github.com/andruxaster/ps2-linux/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-27T00:51:23.588Z'
+  lastSynchronized: '2027-01-01T00:38:39.473Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8bcca9f895a7ea0ea857d4d49f578d77ebd3fcf1a199eaa26d48e373cb82b643"
-    releasesEtag: W/"473423b0b7a93d189ecff0ab1934d2b580d7979e0b685bda303089b636dd759e"
+    repoEtag: W/"613c7e633541ed7a197dd1bbc1d88c81b58db76a60b80ef04e054bb6f8a232e4"
+    releasesEtag: W/"8dbe16ce4840bd5716666a6c7ad87f82d91e960cc71566bfcdcbf341da7d7bce"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

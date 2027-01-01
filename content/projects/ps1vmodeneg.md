@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2022-02-02T08:08:54Z'
   url: 'https://github.com/ps2homebrew/PS1VModeNeg/releases/tag/1.10'
 activity:
-  lastSynchronized: '2026-12-27T00:51:16.890Z'
+  lastSynchronized: '2027-01-01T00:38:32.021Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"711df2a6512f2a4368f4e28aa2f37add6c8e5d166fb1d1bb05c8423b945e276a"
-    releasesEtag: W/"c053faf105a4e307730f59412560d8819175157929883fab3f8f852bd7ca3153"
+    repoEtag: W/"ab0390e3664f3b1b39abe37c9295d9d6ab8dbf274007d2373446e95497253bca"
+    releasesEtag: W/"6eb19baa5c10fb2ec80d35acd546ddc5066114970bd07f248d84ee5cb3c15f97"
 discovery:
   method: 'trusted-owner:ps2homebrew'
   confidence: 100

@@ -22,20 +22,20 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-12-23T18:38:05Z'
+  lastCommit: '2026-12-31T15:24:27Z'
 latestRelease:
-  tag: 0.9.0
-  name: Disney's Extreme Skate Adventure 0.9.0 para Windows
-  publishedAt: '2026-12-23T05:20:25Z'
+  tag: 0.10.3
+  name: Disney's Extreme Skate Adventure 0.10.3 para Windows e Mac
+  publishedAt: '2026-12-31T15:19:22Z'
   url: >-
-    https://github.com/vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure/releases/tag/0.9.0
+    https://github.com/vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure/releases/tag/0.10.3
 activity:
-  lastSynchronized: '2026-12-27T00:52:04.979Z'
+  lastSynchronized: '2027-01-01T00:39:25.155Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4f43d128d88096c71947f8b52aac8c1f2c3d3774be293e7038796f5e4646fe32"
-    releasesEtag: W/"c0ff091494dca4b34ef4df099452a5642b53008f98bceafdc88133abf7301426"
+    repoEtag: W/"59e61339efc9f61eaffd696d1470d498949feca51b42a6b9c1c327e43805b33c"
+    releasesEtag: W/"f0ff72f9aff864c69d99cd3a40538b8d17d2638c5af828aa1778a5d149fd6982"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

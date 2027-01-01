@@ -17,28 +17,28 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: luhaouyu/SilentHillCollection
+  repository: luhaouyu/SilentHillCollection-Android
   repositoryId: '1511662966'
   url: 'https://github.com/luhaouyu/SilentHillCollection'
 repository:
   archived: false
   defaultBranch: main
-  stars: 1
-  forks: 0
-  lastCommit: '2026-12-26T17:58:31Z'
+  stars: 8
+  forks: 1
+  lastCommit: '2026-12-31T16:36:13Z'
 latestRelease:
-  tag: v1.3.8-early
-  name: Silent Hill Collection Android v1.3.8-early
-  publishedAt: '2026-12-26T17:58:31Z'
-  url: 'https://github.com/luhaouyu/SilentHillCollection/releases/tag/v1.3.8-early'
+  tag: v1.6.0
+  name: Silent Hill Collection Android v1.6.0
+  publishedAt: '2026-12-30T20:24:29Z'
+  url: 'https://github.com/luhaouyu/SilentHillCollection-Android/releases/tag/v1.6.0'
 activity:
   lastChecked: '2026-12-26T10:38:21.377Z'
-  lastSynchronized: '2026-12-27T00:52:13.107Z'
+  lastSynchronized: '2027-01-01T00:39:34.946Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a28923bcf230feb17fee6f058a86ce8010a7badf61621c391a2974492ced4ced"
-    releasesEtag: W/"4e564ed2d1de9e52e03c84bbc312a03fddb46ced8c718bd7a3da1307cba78b27"
+    repoEtag: W/"a0229f7001ca7bae0ec782760dc4c91a4befcf5b74006f99f5c6745dbc9f7ab1"
+    releasesEtag: W/"e65c5cf45065efda6478c7361d1437cbfc10a61a6984637885710e024cb72bd3"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 70

@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2026-12-04T02:36:13Z'
   url: 'https://github.com/tokyo76000-star/PS2/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-27T00:51:30.455Z'
+  lastSynchronized: '2027-01-01T00:38:47.235Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"8677c9799d6e7b5bbecfec1b23205073903714d5a38e2bf4fed35b54609cb818"
-    releasesEtag: W/"89c4b3ae852863f5cec0ee16641161fd8fd029cb3e86fab3a5e0439fd3e82a3c"
+    repoEtag: W/"c5cfe0e32a73ebfd25d390c443ddaafcf1f25f2fe33c8d32fdf86bed08dd3d32"
+    releasesEtag: W/"6f852b4fac8d82aa008b4602d45b13d07590fd7ee3388ef8ab9433ad56257d0f"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

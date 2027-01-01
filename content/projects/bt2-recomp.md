@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/oric212/BT2-Recomp/releases/tag/v1.0'
 activity:
   lastChecked: '2026-12-08T20:52:51.158Z'
-  lastSynchronized: '2026-12-27T00:49:38.762Z'
+  lastSynchronized: '2027-01-01T00:36:38.871Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e14b75c0559f1f6cc8f62027dbe4c9051a1278fbd6cb2f91258e667d1c05e33c"
-    releasesEtag: W/"a5b880972258424f96b3b946927b0457b6df66ef52829faecd086d2ff413ad08"
+    repoEtag: W/"acc0bc4fe9f50ba93adeb40c1aad3034ac6ee16353847c5add2ebd25a4caa784"
+    releasesEtag: W/"506e8b047f6216e2f15f57d74eca2988de7429cbdec760d47639770554f3fef7"
 discovery:
   method: 'pending-promotion:incremental:ps2sdk in:name,description,readme'
   confidence: 75

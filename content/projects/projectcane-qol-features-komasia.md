@@ -34,12 +34,12 @@ latestRelease:
   url: >-
     https://github.com/Komasia/ProjectCane-QOL-Features-/releases/tag/v0.5.0-beta
 activity:
-  lastSynchronized: '2026-12-27T00:51:16.325Z'
+  lastSynchronized: '2027-01-01T00:38:30.882Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"af44109cdbbfe0325f6dca569c4c9a6cafaf3eabebab7db3cfb53785b9c0aaad"
-    releasesEtag: W/"f39470d9030c9eef85a814e6bd4a93d2e9d746d9b59a9f649602055ecac83008"
+    repoEtag: W/"09eb00352d39c6306dbd2de2dfbccaf537ce491d747c7d5683942ce8d467195b"
+    releasesEtag: W/"e1a934a29d42a09964b13926857f15337e220d440df588bcadc8fece87534d2b"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

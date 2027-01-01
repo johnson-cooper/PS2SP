@@ -25,20 +25,20 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-26T21:04:46Z'
+  lastCommit: '2026-12-30T15:00:40Z'
 latestRelease:
-  tag: fork-1.0.11-alpha.4b
-  name: decompdecomp 1.0.11-alpha.4b (fork)
-  publishedAt: '2026-12-21T20:56:28Z'
+  tag: fork-1.0.13-alpha.3b
+  name: decompdecomp 1.0.13-alpha.3b (fork)
+  publishedAt: '2026-12-30T14:55:43Z'
   url: >-
-    https://github.com/419FFF/decompdecomp-419FFF/releases/tag/fork-1.0.11-alpha.4b
+    https://github.com/419FFF/decompdecomp-419FFF/releases/tag/fork-1.0.13-alpha.3b
 activity:
-  lastSynchronized: '2026-12-27T00:49:47.637Z'
+  lastSynchronized: '2027-01-01T00:36:48.969Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cbb07b0b0a2b4446149a494d5ea10a3b5292805840df26c1ada3c405d657f620"
-    releasesEtag: W/"576c90bb92acc8e4c4f375df373a96fca36233ca4387b0172294c5d4e165cc1e"
+    repoEtag: W/"0529776978d67a0dbc6c01a1c41d1bda9be7e2407a751517748f775fa2d98c44"
+    releasesEtag: W/"1b49676727a87959f8d60b607eb3115d4fa2f2169794c460dddc3363bfa0d0a2"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

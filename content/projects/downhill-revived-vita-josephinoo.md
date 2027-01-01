@@ -22,21 +22,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 5
   forks: 0
-  lastCommit: '2026-12-26T21:18:33Z'
+  lastCommit: '2026-12-31T21:47:44Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: v0.1.3
+  name: Downhill Revived for PS Vita 0.1.3
+  publishedAt: '2026-12-31T21:47:50Z'
+  url: 'https://github.com/josephinoo/downhill-revived-vita/releases/tag/v0.1.3'
 activity:
-  lastSynchronized: '2026-12-27T00:49:49.821Z'
+  lastSynchronized: '2027-01-01T00:36:51.682Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"31ff846c4c446ad40453dc3f3acd1197268840ebf032eb8604268e8c54f2fcec"
-    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
+    repoEtag: W/"dff9c8982b224708a194756670cae0a33579f6f35aa7cf455e4d8bf6a7736b31"
+    releasesEtag: W/"4d8e413eef59dc5a9e7d367fbd10de76e4827c85d67cb583aa40c7c22f4322b8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

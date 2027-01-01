@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-31T18:29:19Z'
   url: 'https://github.com/thjabba/lifeline/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-31T21:34:20.952Z'
+  lastSynchronized: '2027-01-01T00:37:30.233Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"31defc8ba88e6a8fafd65540ba9f373a9bdf32e695d10c0e7d8f056d99dfed89"
+    releasesEtag: W/"15bc8ab153470526e8a627d159582e214de215dafa05826fcefbcb6d7604d4c8"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -50,5 +53,4 @@ relationships:
   forkOf: S95Sedan/lifeline
   source: S95Sedan/lifeline
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

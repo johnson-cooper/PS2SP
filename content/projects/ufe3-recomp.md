@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-12-11T12:36:18Z'
   url: 'https://github.com/idiazraz/ufe3-recomp/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-27T00:52:21.994Z'
+  lastSynchronized: '2027-01-01T00:39:45.102Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9919a2d54a9b588945d594b9fd5f56d6d3ebfeac8cb88f462b447ca20f458373"
-    releasesEtag: W/"f09395880e0623078aa3d06ae9202d862ee8b3b60acbc399014539d1b7eaa436"
+    repoEtag: W/"db1e251b0bfbcae55d79d79958dd1cab1b414c651a1017d968708d0218b0d1a2"
+    releasesEtag: W/"47ac65a9a3af3784f394dc1e2fb0016b9c30f9e7adf0fc52b140e180e6df2763"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

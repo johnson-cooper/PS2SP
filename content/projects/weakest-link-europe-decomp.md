@@ -13,26 +13,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: lemiur/weakest-link-europe-decomp
+  repository: Byrgenwerth-Labs/weakest-link-europe-decomp
   repositoryId: '1511623600'
 repository:
-  archived: false
+  archived: true
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-25T17:16:15Z'
+  lastCommit: '2026-12-30T09:37:09Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-27T00:52:23.902Z'
+  lastSynchronized: '2027-01-01T00:39:48.972Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"3eb54851b1955754a722c9b52d373f71776d028d7907d33dca187bdc55000fcd"
-    releasesEtag: '"ef0ce2e2cc5b3814bf85127029fc7676e0146215587c4dbf410413b113f2be63"'
+    repoEtag: W/"c5cbb979967e98fe8cc39e263593d410b157abe46bd59b3330e2915c30c75f30"
+    releasesEtag: '"012fc428d44a0f39fdb1931ce7d4f3887c35455781d9fcaf3f56bfed616a413a"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

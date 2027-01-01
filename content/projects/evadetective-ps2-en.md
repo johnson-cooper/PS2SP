@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-24T09:05:13Z'
+  lastCommit: '2026-12-30T00:49:28Z'
 latestRelease:
   tag: v1.0
   name: Detective Evangelion English v1.0
   publishedAt: '2026-12-23T01:37:02Z'
   url: 'https://github.com/shadwolf-labs/evadetective-ps2-en/releases/tag/v1.0'
 activity:
-  lastSynchronized: '2026-12-27T00:49:51.322Z'
+  lastSynchronized: '2027-01-01T00:36:53.490Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1bba391bab2414a34df2e4824ba3bfd7ab9b844a272098e6e51a6d5505229eb"
-    releasesEtag: W/"f0cd3d62ed97b83ab81547fa2965f811833274845028b676d3b5a95a623d07da"
+    repoEtag: W/"3e52417744cc5ed13b5ae0f0924a4aa957857872927fc468c9fc55ead9d9fcd4"
+    releasesEtag: W/"7297b737cfad25a3add462e6dded99c5a5254ceb0d48d647cc2db80f6780f596"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

@@ -22,7 +22,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 88
+  stars: 89
   forks: 2
   lastCommit: '2026-10-31T09:59:35Z'
 latestRelease:
@@ -32,12 +32,12 @@ latestRelease:
   url: 'https://github.com/Venomalia/HDcube/releases/tag/4.0'
 activity:
   lastChecked: '2026-10-19T14:59:02.710Z'
-  lastSynchronized: '2026-12-27T00:50:03.072Z'
+  lastSynchronized: '2027-01-01T00:37:07.166Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"1f8ce3dd7d2a8200f0610a1d8ff729c8f783a2ece29dba206a8a705482d46fc2"
-    releasesEtag: W/"c155bd3712a5464e79a96727851d6ebf3b86e61324c41cc7d2cc166dc22a3c57"
+    repoEtag: W/"047ca4a39ed9efe25186c402b548a0123d10c4b09f767f1281732a273584e9b1"
+    releasesEtag: W/"d1e8613ac192c1e6c90b72a8881a5c50a6832e6e54443b5a6b67d231ae7c3c67"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 90
