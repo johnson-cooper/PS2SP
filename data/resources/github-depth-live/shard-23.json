@@ -173,6 +173,19 @@
         ]
       },
       {
+        "name": "3D-ICON/ps2toolchain — branch: master",
+        "url": "https://github.com/3D-ICON/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "3D-ICON/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "4rmanDC/pcsx2_patches — branch: patch-2",
         "url": "https://github.com/4rmanDC/pcsx2_patches/tree/patch-2",
         "keywords": [
@@ -1704,6 +1717,19 @@
           "repository",
           "CollectingW/jak-project",
           "w/fix-silly-merc-typo"
+        ]
+      },
+      {
+        "name": "CombiAssu/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/CombiAssu/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CombiAssu/ps2toolchain",
+          "add-license-1"
         ]
       },
       {

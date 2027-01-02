@@ -914,6 +914,32 @@
         ]
       },
       {
+        "name": "AzureWinter/ps2toolchain — branch: master",
+        "url": "https://github.com/AzureWinter/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AzureWinter/ps2toolchain",
+          "master"
+        ]
+      },
+      {
+        "name": "AzureWinter/ps2toolchain — branch: Notification-test",
+        "url": "https://github.com/AzureWinter/ps2toolchain/tree/Notification-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AzureWinter/ps2toolchain",
+          "Notification-test"
+        ]
+      },
+      {
         "name": "ballslober12/ButterscotchWebos — branch: main",
         "url": "https://github.com/ballslober12/ButterscotchWebos/tree/main",
         "keywords": [
@@ -1041,6 +1067,19 @@
           "repository",
           "bignaux/ps2link",
           "ee-toolchain-gcc10"
+        ]
+      },
+      {
+        "name": "bignaux/ps2toolchain — branch: master",
+        "url": "https://github.com/bignaux/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bignaux/ps2toolchain",
+          "master"
         ]
       },
       {

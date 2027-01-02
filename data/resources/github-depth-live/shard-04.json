@@ -693,6 +693,19 @@
         ]
       },
       {
+        "name": "AKuHAK/ps2toolchain — branch: new_gcc_travis_test",
+        "url": "https://github.com/AKuHAK/ps2toolchain/tree/new_gcc_travis_test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "AKuHAK/ps2toolchain",
+          "new_gcc_travis_test"
+        ]
+      },
+      {
         "name": "AKuHAK/ps2toolchain-iop — branch: patch-1",
         "url": "https://github.com/AKuHAK/ps2toolchain-iop/tree/patch-1",
         "keywords": [
@@ -2523,6 +2536,19 @@
           "repository",
           "Duy-Thanh/binutils-gdb",
           "users/simark/autoconf-warnings"
+        ]
+      },
+      {
+        "name": "Duy-Thanh/ps2toolchain — branch: master",
+        "url": "https://github.com/Duy-Thanh/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Duy-Thanh/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -131494,6 +131520,21 @@
           "SlyC00per/sly1",
           "match-p2-ub-and-p2-sb",
           "tools/codematcher"
+        ]
+      },
+      {
+        "name": "SlyCooperReloadCoded/esgc_ps2_hostfs_db@main — full_hostfs_patches/fur_fighters_viggos_revenge(SLUS-20088)",
+        "url": "https://github.com/SlyCooperReloadCoded/esgc_ps2_hostfs_db/tree/main/full_hostfs_patches/fur_fighters_viggos_revenge(SLUS-20088)",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SlyCooperReloadCoded/esgc_ps2_hostfs_db",
+          "main",
+          "full_hostfs_patches/fur_fighters_viggos_revenge(SLUS-20088)"
         ]
       },
       {

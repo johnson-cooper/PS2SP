@@ -186,6 +186,32 @@
         ]
       },
       {
+        "name": "7dog123/ps2toolchain — branch: makeinfo-patch1",
+        "url": "https://github.com/7dog123/ps2toolchain/tree/makeinfo-patch1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "7dog123/ps2toolchain",
+          "makeinfo-patch1"
+        ]
+      },
+      {
+        "name": "7dog123/ps2toolchain — branch: master",
+        "url": "https://github.com/7dog123/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "7dog123/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "7dog123/ps2toolchain-ee — branch: main",
         "url": "https://github.com/7dog123/ps2toolchain-ee/tree/main",
         "keywords": [
@@ -129806,6 +129832,21 @@
           "SlyC00per/sly1",
           "match-p2-ub-and-p2-sb",
           "src"
+        ]
+      },
+      {
+        "name": "SlyCooperReloadCoded/esgc_ps2_hostfs_db@main — full_hostfs_patches/free_running(SLES-54559)",
+        "url": "https://github.com/SlyCooperReloadCoded/esgc_ps2_hostfs_db/tree/main/full_hostfs_patches/free_running(SLES-54559)",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SlyCooperReloadCoded/esgc_ps2_hostfs_db",
+          "main",
+          "full_hostfs_patches/free_running(SLES-54559)"
         ]
       },
       {

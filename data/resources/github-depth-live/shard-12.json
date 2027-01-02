@@ -1096,6 +1096,19 @@
         ]
       },
       {
+        "name": "BoGanon/ps2toolchain — branch: master",
+        "url": "https://github.com/BoGanon/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BoGanon/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "Bonfims/pcsx2 — branch: master",
         "url": "https://github.com/Bonfims/pcsx2/tree/master",
         "keywords": [
@@ -131575,6 +131588,21 @@
           "SlyC00per/sly1",
           "main",
           "reference"
+        ]
+      },
+      {
+        "name": "SlyCooperReloadCoded/esgc_ps2_hostfs_db@main — partial_hostfs_patches/treasure_planet(SCES-51776-7)",
+        "url": "https://github.com/SlyCooperReloadCoded/esgc_ps2_hostfs_db/tree/main/partial_hostfs_patches/treasure_planet(SCES-51776-7)",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SlyCooperReloadCoded/esgc_ps2_hostfs_db",
+          "main",
+          "partial_hostfs_patches/treasure_planet(SCES-51776-7)"
         ]
       },
       {

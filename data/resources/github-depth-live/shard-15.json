@@ -1174,6 +1174,19 @@
         ]
       },
       {
+        "name": "BoGanon/ps2toolchain — branch: newlib-3.0.0",
+        "url": "https://github.com/BoGanon/ps2toolchain/tree/newlib-3.0.0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BoGanon/ps2toolchain",
+          "newlib-3.0.0"
+        ]
+      },
+      {
         "name": "BorisVanin/libsmb2 — branch: ps2",
         "url": "https://github.com/BorisVanin/libsmb2/tree/ps2",
         "keywords": [

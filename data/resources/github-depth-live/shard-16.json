@@ -238,6 +238,19 @@
         ]
       },
       {
+        "name": "7dog123/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/7dog123/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "7dog123/ps2toolchain",
+          "add-license-1"
+        ]
+      },
+      {
         "name": "aap/ee-gcc — branch: trunk",
         "url": "https://github.com/aap/ee-gcc/tree/trunk",
         "keywords": [
@@ -248,6 +261,19 @@
           "repository",
           "aap/ee-gcc",
           "trunk"
+        ]
+      },
+      {
+        "name": "aap/ps2toolchain — branch: master",
+        "url": "https://github.com/aap/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "aap/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -937,6 +963,19 @@
           "repository",
           "atlasbez-dot/rac2-gc-decomp",
           "codex/rc2-sync-e2fd139376b2"
+        ]
+      },
+      {
+        "name": "atupac/ps2toolchain — branch: master",
+        "url": "https://github.com/atupac/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "atupac/ps2toolchain",
+          "master"
         ]
       },
       {

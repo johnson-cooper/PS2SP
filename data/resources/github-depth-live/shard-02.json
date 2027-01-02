@@ -1122,6 +1122,19 @@
         ]
       },
       {
+        "name": "bignaux/ps2toolchain — branch: patch-1",
+        "url": "https://github.com/bignaux/ps2toolchain/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bignaux/ps2toolchain",
+          "patch-1"
+        ]
+      },
+      {
         "name": "BigQ517/libsmb2 — branch: ps2ips",
         "url": "https://github.com/BigQ517/libsmb2/tree/ps2ips",
         "keywords": [
@@ -1704,6 +1717,19 @@
           "repository",
           "CollectingW/jak-project",
           "w/better-glow-flush"
+        ]
+      },
+      {
+        "name": "CombiAssu/ps2toolchain — branch: master",
+        "url": "https://github.com/CombiAssu/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "CombiAssu/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -2822,6 +2848,19 @@
           "repository",
           "Duy-Thanh/ps2sdk",
           "revert-215-dev9_improvements_hdd"
+        ]
+      },
+      {
+        "name": "Duy-Thanh/ps2toolchain — branch: v1.y",
+        "url": "https://github.com/Duy-Thanh/ps2toolchain/tree/v1.y",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Duy-Thanh/ps2toolchain",
+          "v1.y"
         ]
       },
       {
