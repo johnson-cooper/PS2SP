@@ -564,18 +564,18 @@
           "1285131501",
           "1520438563"
         ],
-        "lastScannedAt": "2027-01-02T07:10:26.756Z"
+        "lastScannedAt": "2027-01-02T14:49:10.224Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2027-01-02T07:10:26.756Z",
-    "finishedAt": "2027-01-02T07:12:33.107Z",
+    "startedAt": "2027-01-02T14:49:10.224Z",
+    "finishedAt": "2027-01-02T14:51:03.226Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 9,
-    "queued": 5,
-    "ignored": 131,
+    "published": 20,
+    "queued": 0,
+    "ignored": 125,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9751,7 +9751,20 @@
       "florin9doi/pcsx2",
       "mrjsa/retro-game-converter",
       "talesofmaniac/tales-of-the-abyss-definitive-edition-pl",
-      "akuhak2/pcsx2"
+      "akuhak2/pcsx2",
+      "getchuman/ae2-port",
+      "rareskyfustik/ae3-decomp",
+      "jepjr/chronicletwo",
+      "sol-vin/doo-ci",
+      "harukaappscreate/esp32-ps2",
+      "byrgenwerth-labs/european-tennis-pro-decomp",
+      "byrgenwerth-labs/lsw-decomp",
+      "ecoaegis/openmiku",
+      "xxjsonderuloxx/openps2bios",
+      "orpheus-byte/prsl-nx",
+      "drahsid/sn-ps2",
+      "parkbc0309-png/spectral-souls-korean-patch",
+      "unixcision/unips2"
     ]
   }
 }
