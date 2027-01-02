@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T06:28:53.136Z'
+  lastSynchronized: '2027-01-02T06:17:36.789Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"319e186be0208a536a8b6646be2533da3ba1ba8efcd3eec42f4f92223c77071a"
-    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
+    repoEtag: W/"62935af25c05235a776fa9609e69dbc276daacf493dabfb7ef021f3c4e100e4e"
+    releasesEtag: '"071b843fc3367ac45ea1cf13fe1b2a7955a5d9754d3e2d1ba99c4ca91bbcc549"'
 discovery:
   method: 'fork-network:AndrewGDX/pcsx2-stereoscopic'
   confidence: 95

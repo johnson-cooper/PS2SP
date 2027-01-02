@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T06:27:42.159Z'
+  lastSynchronized: '2027-01-02T06:16:14.185Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"f4616f8ff8a4d43cf84b79d8bccbb860fb8459c0466f62a49374e82ca7f15632"
-    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
+    repoEtag: W/"28a61d29605d67f5b23bde5eb3533f28b0b7e9d2eef1aea81ddfb44d99eabb2f"
+    releasesEtag: '"071b843fc3367ac45ea1cf13fe1b2a7955a5d9754d3e2d1ba99c4ca91bbcc549"'
 discovery:
   method: 'fork-network:ps2homebrew/isjpcm'
   confidence: 95

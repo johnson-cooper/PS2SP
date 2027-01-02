@@ -30,12 +30,12 @@ latestRelease:
   url: 'https://github.com/Renan2010p/fnwf/releases/tag/v2.3.0'
 activity:
   lastChecked: '2026-09-29T00:27:45.068Z'
-  lastSynchronized: '2026-12-30T06:27:21.335Z'
+  lastSynchronized: '2027-01-02T06:15:50.167Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b351887b7c33e975d5f74dc25dad7b8b5b32b4b1cfdcb2fc8121f2d4977c40e"
-    releasesEtag: W/"c128e345dc4d4ef43d5118e8d29a6934e97d7a5666e4bb317265896453027981"
+    repoEtag: W/"f253e01f2ea36ca66cd1faa73ad1a2b92bbe80f4388b24e1e414304658478102"
+    releasesEtag: W/"187e2a6b024647f46cecf0e02da016bb982f6573bd8273045a8748084f4f7245"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 75

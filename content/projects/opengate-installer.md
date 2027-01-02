@@ -19,7 +19,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 11
+  stars: 12
   forks: 1
   lastCommit: '2026-12-10T10:43:08Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-10T10:43:09Z'
   url: 'https://github.com/amxcs/OpenGate-Installer/releases/tag/v0.3-beta'
 activity:
-  lastSynchronized: '2026-12-30T06:28:29.221Z'
+  lastSynchronized: '2027-01-02T06:17:08.936Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"45f38658b857c3f60c2e6040d43ca94f9a3bedd8aa76546f678a5ecf44a21b71"
-    releasesEtag: W/"41742baecd290f6c49c39e8b2fc42c44525fa6ffa1c462199ebfdc3f00f116dd"
+    repoEtag: W/"5ab5eefe3696749bb60de2748e2d816be1e8005685b4c2a4d01139aacc0f87fe"
+    releasesEtag: W/"93f1b0cdcd247537795f9b9d502a53cd300799648969a8965d33ee92bc687a60"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

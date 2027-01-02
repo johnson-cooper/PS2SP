@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-02-02T16:18:52Z'
   url: 'https://github.com/andyvand/PumpkinOS/releases/tag/1.0'
 activity:
-  lastSynchronized: '2026-12-30T06:30:11.918Z'
+  lastSynchronized: '2027-01-02T06:19:03.179Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c595c93933ef24ad0d20a40990abbaa85e7e0df526b5005335d2b992f15d08e4"
-    releasesEtag: W/"91ada6a8a3ec2289e1884a5eb1f65c641b956c9a6f9f7a88f4305ab7833ba7da"
+    repoEtag: W/"5751973e9ca99f0949b99dec9140d67de3fc5d725eab840a9c4d5d9a91340392"
+    releasesEtag: W/"20bb1b9d6e5ae7b26515318f04a8ee2f59fc6748edcb09198200258ce11d783e"
 discovery:
   method: 'incremental:ps2sdk in:name,description,readme'
   confidence: 100

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T06:29:41.157Z'
+  lastSynchronized: '2027-01-02T06:18:32.235Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b18f62747ffff6ca6690199697c9cfaac583c97f2e62bd90c064fe2d79a25e0b"
-    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
+    repoEtag: W/"eb106e03890dc17951ca8bde4733b37254c15546c75e887087d25660a3b8b348"
+    releasesEtag: '"071b843fc3367ac45ea1cf13fe1b2a7955a5d9754d3e2d1ba99c4ca91bbcc549"'
 discovery:
   method: 'fork-network:ran-j/PS2Recomp'
   confidence: 100

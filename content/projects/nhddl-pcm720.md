@@ -17,22 +17,22 @@ source:
   repositoryId: '851353246'
 repository:
   archived: false
-  defaultBranch: legacy
-  stars: 174
+  defaultBranch: main
+  stars: 175
   forks: 18
-  lastCommit: '2026-12-30T01:59:30Z'
+  lastCommit: '2026-12-31T20:26:33Z'
 latestRelease:
-  tag: v1.2.2
-  name: v1.2.2
-  publishedAt: '2026-04-05T15:50:56Z'
-  url: 'https://github.com/pcm720/nhddl/releases/tag/v1.2.2'
+  tag: v2.0.0-rc2
+  name: v2.0.0 RC2
+  publishedAt: '2026-12-31T15:06:35Z'
+  url: 'https://github.com/pcm720/nhddl/releases/tag/v2.0.0-rc2'
 activity:
-  lastSynchronized: '2026-12-30T06:28:15.522Z'
+  lastSynchronized: '2027-01-02T06:16:52.777Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5ac511fe8ea9de80d400c1124e27dcbf6f7270de8f3e39945f49ce3cc4370a81"
-    releasesEtag: W/"5751d87cc113be4b068c64bcd47867e1d679f5022083eeae9755d60b1f8a0d03"
+    repoEtag: W/"244939a10a30b8aba459e18e69d1d6b22bcc1b68b96276f03f9e1df8c10d6056"
+    releasesEtag: W/"ee8daa0a0e51261c9424126b34307c986d97ff5f5eb885b0a6f0a5fb5712ee12"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

@@ -19,7 +19,7 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: whokilledsen/nfsuserver
+  repository: sifsen/nfsuserver
   repositoryId: '1082517564'
 repository:
   archived: false
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T06:28:14.299Z'
+  lastSynchronized: '2027-01-02T06:16:51.584Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d4af37d0711b0413f4fe41bf141a3d3aa834bd5398399ea3ecbd7a68c57fa101"
-    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
+    repoEtag: W/"f4545877ed903c703fe66964885bbbfcaacb073dfa5171f002c2d73a3d61cd3d"
+    releasesEtag: '"071b843fc3367ac45ea1cf13fe1b2a7955a5d9754d3e2d1ba99c4ca91bbcc549"'
 discovery:
   method: 'fork-network:HarpyWar/nfsuserver'
   confidence: 95

@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-30T06:27:07.595Z'
+  lastSynchronized: '2027-01-02T06:15:33.693Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"2b664818eea3e24b6a8b0fcebd5fa1181d5034856dbaa08685814b04988026aa"
-    releasesEtag: '"13a2991fa86cbbcf56988d1fd7b701f8c3f2ad8fe87411e8480c92fac77a4bea"'
+    repoEtag: W/"d90ce7d870639f1976c10513ee3ca84f90daaf8a81d77779d12f145d4079657c"
+    releasesEtag: '"071b843fc3367ac45ea1cf13fe1b2a7955a5d9754d3e2d1ba99c4ca91bbcc549"'
 discovery:
   method: 'fork-network:projectedan/CrisisLauncher'
   confidence: 100

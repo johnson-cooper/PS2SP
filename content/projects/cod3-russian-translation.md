@@ -25,20 +25,21 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-10-22T18:12:08Z'
+  lastCommit: '2027-01-01T11:12:43Z'
 latestRelease:
-  tag: v1.0
-  name: Call of Duty 3 — русский перевод v1.0 · обновление от 22 октября
-  publishedAt: '2026-10-20T13:39:00Z'
-  url: 'https://github.com/alekszverr-jpg/cod3-russian-translation/releases/tag/v1.0'
+  tag: v1.0-portable-rc.2
+  name: 'Call of Duty 3 — русский перевод v1.0 · Linux, Steam Deck и macOS (RC 2)'
+  publishedAt: '2027-01-01T11:12:44Z'
+  url: >-
+    https://github.com/alekszverr-jpg/cod3-russian-translation/releases/tag/v1.0-portable-rc.2
 activity:
   lastChecked: '2026-10-20T15:22:35.905Z'
-  lastSynchronized: '2026-12-30T06:27:03.974Z'
+  lastSynchronized: '2027-01-02T06:15:29.787Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"efa456ea481694ee76554824ee77b2862bb9720908d3f91c6e854d3344ca0f4a"
-    releasesEtag: W/"0d64f0852c6bda1ccad095b2788b87e6980939bd18f6c1e8206c5aa58abbb28e"
+    repoEtag: W/"a316e011718a1a11e35a4c7338932c7e395fdbb9e39ae60054b3817eb7d50f7b"
+    releasesEtag: W/"00f24be8fc3a1527b0f7240626ce6ea21d8f50d7ced10a7da0b921d0b3cbe540"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

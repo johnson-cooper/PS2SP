@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: '2026-11-30T14:57:21Z'
   url: 'https://github.com/sozud/mwcc-decomp/releases/tag/mwccps2-v1.0.2'
 activity:
-  lastSynchronized: '2026-12-30T06:28:07.548Z'
+  lastSynchronized: '2027-01-02T06:16:43.576Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6a3d05c4099bc6883d154f2ec269e72c2084f6ebd4caff5693fb243fd622f76e"
-    releasesEtag: W/"93a53b216a9f557c3c004e1695c5091480b17f69d4e7e2065ce861097d2b9a72"
+    repoEtag: W/"c2e42dd6c238a7c8e0011cc0df4849476ba707619c8f037c181bda45646aebf9"
+    releasesEtag: W/"6e0faa1db470fa923edd448bed91d9df2e57b468e08d821094159357d5aaa006"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

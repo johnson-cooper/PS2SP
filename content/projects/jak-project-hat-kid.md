@@ -30,12 +30,12 @@ latestRelease:
   url: >-
     https://github.com/Hat-Kid/jak-project/releases/tag/v1.0.2-h-j1-orange-demon.1
 activity:
-  lastSynchronized: '2026-12-30T06:27:44.542Z'
+  lastSynchronized: '2027-01-02T06:16:17.129Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fc2dd9e11a811fd8ba7fff015d96f235d106c2f25362059590b562f849688514"
-    releasesEtag: W/"0cf14ce742f02939b14ebd5d76d3fc4bf05b177f4d2a54df759e32728f4cb091"
+    repoEtag: W/"a8caea045404d24cb3a6f09582d7f77eaeb03546fd62bb49e8d29812ec31999d"
+    releasesEtag: W/"c9f15a5c13490b184714d111e61d804157c4955b1731db0bfd44dc6bc3e386a3"
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

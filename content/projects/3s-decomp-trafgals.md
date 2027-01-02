@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-10-22T04:36:17Z'
   url: 'https://github.com/trafgals/3s-decomp/releases/tag/web-data-1'
 activity:
-  lastSynchronized: '2026-12-30T06:26:45.329Z'
+  lastSynchronized: '2027-01-02T06:15:09.352Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c56d623a8c666ebf6a37c90ff93130d5cb3b2805111dc4979dc1c6f571593d2f"
-    releasesEtag: W/"c494752d2406cdda4f538d2d545a1c47cf29be3c14911840d9149dec91b831b3"
+    repoEtag: W/"2312fb8cad501316370e8f58d3f54d737d916240c79e21d8c224716632040c4a"
+    releasesEtag: W/"b0772a5f11b35102aa83196b6b2821fcc46556cf26b924136e97bb4e37963606"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 100

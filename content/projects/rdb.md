@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2023-05-22T01:20:33Z'
   url: 'https://github.com/ps2dbg/RDB/releases/tag/v1.0.0'
 activity:
-  lastSynchronized: '2026-12-30T06:30:15.445Z'
+  lastSynchronized: '2027-01-02T06:19:07.204Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"900678ea17d5d256a9f2364afc15e16e64ad1e61df1297d022e2721b1584f788"
-    releasesEtag: W/"af2f05b9cad8951a821326d5a18a1cf765fa8aa040308593f45017d7baf21a35"
+    repoEtag: W/"e9db02117b28eb638ef75e7b6595273d1b4de3e62e000efefe6463d8e330891e"
+    releasesEtag: W/"a427f5322a1573c03178a3372ec50bfd97a5831a1b0fa05ff37f3698c3b0ea94"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

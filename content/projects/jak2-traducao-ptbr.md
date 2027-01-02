@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: '2026-12-26T14:34:33Z'
   url: 'https://github.com/SaveSincero/jak2-traducao-ptbr/releases/tag/v1.2'
 activity:
-  lastSynchronized: '2026-12-30T06:27:47.749Z'
+  lastSynchronized: '2027-01-02T06:16:20.559Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"942d00c247e9dc8a468e6601c1214e2f838bc0aa5daffc78f69ad989c822679a"
-    releasesEtag: W/"0616a56b8f67249cd33341f9fc92af7f46c657701358760e54012fa0be383333"
+    repoEtag: W/"25894f7c410868eba6e8090d7ce390a151b0569aa4ea046c321f404e209d0561"
+    releasesEtag: W/"56fc564fff884ac07c05466e8dac36e119f32a96b49f6c243a0557f3fa3ad68c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

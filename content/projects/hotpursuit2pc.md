@@ -22,19 +22,19 @@ repository:
   defaultBranch: main
   stars: 3
   forks: 0
-  lastCommit: '2026-12-30T03:12:37Z'
+  lastCommit: '2026-12-30T17:48:07Z'
 latestRelease:
   tag: v0.6.1
   name: Hot Pursuit 2 PC v0.6.1
   publishedAt: '2026-12-30T01:06:11Z'
   url: 'https://github.com/awtomi/HotPursuit2PC/releases/tag/v0.6.1'
 activity:
-  lastSynchronized: '2026-12-30T06:27:37.613Z'
+  lastSynchronized: '2027-01-02T06:16:08.968Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6e4f91bd36ac5b9b517967591203fa4ad39c10a07baaebe27725a041cb56d798"
-    releasesEtag: W/"f7ad9567009a45bd49fba547106b136ec611adbd54dd41a88c39b1e27b794d25"
+    repoEtag: W/"0d8cc4f67f05abe72061541f5b8916724bfd9abe8d0621bbf868dc528ce95c0a"
+    releasesEtag: W/"6b5ddd65283d2f7ae10f206d61ab6b77369bc0bbbff853934668da600123c220"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
