@@ -131612,6 +131612,21 @@
         ]
       },
       {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/patch_freemem",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/patch_freemem",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/patch_freemem"
+        ]
+      },
+      {
         "name": "sobecapaklebs-dev/project-titan-magenta-edition@main — kernel/iop/titan_ar9271",
         "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/main/kernel/iop/titan_ar9271",
         "keywords": [

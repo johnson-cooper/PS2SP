@@ -8714,6 +8714,19 @@
         ]
       },
       {
+        "name": "SashaNullptr/ps2toolchain — branch: Notification-test",
+        "url": "https://github.com/SashaNullptr/ps2toolchain/tree/Notification-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SashaNullptr/ps2toolchain",
+          "Notification-test"
+        ]
+      },
+      {
         "name": "Saupernova13/pcsx2-bt3-60fps — branch: fix/167-sonic-sway-window",
         "url": "https://github.com/Saupernova13/pcsx2-bt3-60fps/tree/fix/167-sonic-sway-window",
         "keywords": [
@@ -10648,6 +10661,19 @@
           "repository",
           "XxRagulxX/pcsx2",
           "2.0.x"
+        ]
+      },
+      {
+        "name": "xythobuz/ps2toolchain — branch: master",
+        "url": "https://github.com/xythobuz/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "xythobuz/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -132167,6 +132193,36 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/basic_elf_loader"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/fakemod",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/fakemod",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/fakemod"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/lab/cdvd/ee",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/lab/cdvd/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/lab/cdvd/ee"
         ]
       },
       {

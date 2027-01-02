@@ -7167,6 +7167,19 @@
         ]
       },
       {
+        "name": "Phoenixx1202/ps2toolchain — branch: master",
+        "url": "https://github.com/Phoenixx1202/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Phoenixx1202/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "pingumen96/pcsx2 — branch: 2.6.x",
         "url": "https://github.com/pingumen96/pcsx2/tree/2.6.x",
         "keywords": [
@@ -10128,6 +10141,32 @@
           "repository",
           "uyjulian/ps2sdk-ports",
           "ps2_libcurl"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: cleanup1",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/cleanup1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "cleanup1"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: uyjworking",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/uyjworking",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "uyjworking"
         ]
       },
       {

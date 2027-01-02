@@ -9533,6 +9533,19 @@
         ]
       },
       {
+        "name": "SpiceDev/ps2toolchain — branch: master",
+        "url": "https://github.com/SpiceDev/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SpiceDev/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "spsforks/sahlberg-libsmb2 — branch: cmake-is-broken",
         "url": "https://github.com/spsforks/sahlberg-libsmb2/tree/cmake-is-broken",
         "keywords": [
@@ -131432,6 +131445,21 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/network_ee_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/memcheck",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/memcheck",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/memcheck"
         ]
       },
       {

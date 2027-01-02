@@ -9832,6 +9832,19 @@
         ]
       },
       {
+        "name": "uyjulian/ps2toolchain — branch: update_gcc_binutils_versions",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/update_gcc_binutils_versions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "update_gcc_binutils_versions"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-ee — branch: improve_docs_20240804",
         "url": "https://github.com/uyjulian/ps2toolchain-ee/tree/improve_docs_20240804",
         "keywords": [
@@ -130652,6 +130665,51 @@
           "soaresden/ps2_drivers",
           "ata-bd",
           "samples/basic_elf_loader"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/hdlfs",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/hdlfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/hdlfs"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/patch_membo",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/patch_membo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/patch_membo"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/lab/cdvd/iop",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/lab/cdvd/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/lab/cdvd/iop"
         ]
       },
       {

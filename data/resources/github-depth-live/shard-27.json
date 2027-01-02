@@ -6933,6 +6933,19 @@
         ]
       },
       {
+        "name": "ooPo/ps2toolchain — branch: Notification-test",
+        "url": "https://github.com/ooPo/ps2toolchain/tree/Notification-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ooPo/ps2toolchain",
+          "Notification-test"
+        ]
+      },
+      {
         "name": "open-goal/jak-project — branch: w/tfrag-investigation",
         "url": "https://github.com/open-goal/jak-project/tree/w/tfrag-investigation",
         "keywords": [
@@ -10583,6 +10596,45 @@
           "repository",
           "uyjulian/ps2sdk-ports",
           "cmakelibs_def_to_relwithdebinfo"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: del_extra_cmake_modules",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/del_extra_cmake_modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "del_extra_cmake_modules"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: revert-6-update_newlib_to_2_2_0",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/revert-6-update_newlib_to_2_2_0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "revert-6-update_newlib_to_2_2_0"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: uyjworking_gcc9",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/uyjworking_gcc9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "uyjworking_gcc9"
         ]
       },
       {
@@ -130570,6 +130622,21 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/showiopinfo_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-ul-engine/labs/lwnbdsvr",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-ul-engine/labs/lwnbdsvr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-ul-engine/labs/lwnbdsvr"
         ]
       },
       {

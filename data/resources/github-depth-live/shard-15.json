@@ -9338,6 +9338,19 @@
         ]
       },
       {
+        "name": "sssss38438/ps2toolchain — branch: master",
+        "url": "https://github.com/sssss38438/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sssss38438/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "stangelandcl-archive/libsmb2 — branch: chaining",
         "url": "https://github.com/stangelandcl-archive/libsmb2/tree/chaining",
         "keywords": [
@@ -9972,6 +9985,32 @@
           "repository",
           "uyjulian/ps2sdk",
           "libapa_otherinterface"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: ci_improvements_20250918",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/ci_improvements_20250918",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "ci_improvements_20250918"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: uyjworking_gcc5",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/uyjworking_gcc5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "uyjworking_gcc5"
         ]
       },
       {
@@ -109267,6 +109306,21 @@
         ]
       },
       {
+        "name": "Phoenixx1202/psbbn-art-database@main — apps",
+        "url": "https://github.com/Phoenixx1202/psbbn-art-database/tree/main/apps",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Phoenixx1202/psbbn-art-database",
+          "main",
+          "apps"
+        ]
+      },
+      {
         "name": "phoonsz/PSBBN-Definitive-Project@main — games",
         "url": "https://github.com/phoonsz/PSBBN-Definitive-Project/tree/main/games",
         "keywords": [
@@ -130340,6 +130394,36 @@
           "modules/mmceman",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — docs/examples/hello_titan",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/docs/examples/hello_titan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "docs/examples/hello_titan"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/ee/loader",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/ee/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/ee/loader"
         ]
       },
       {

@@ -10690,6 +10690,19 @@
         ]
       },
       {
+        "name": "uyjulian/ps2toolchain — branch: gcc6.x",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/gcc6.x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "gcc6.x"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-ee — branch: del_extra_cmake_modules",
         "url": "https://github.com/uyjulian/ps2toolchain-ee/tree/del_extra_cmake_modules",
         "keywords": [
@@ -132938,6 +132951,21 @@
           "Snupru/Open-PS2-Loader",
           "master",
           "pc/iso2opl"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — kernel/iop/titan_ar9271",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/kernel/iop/titan_ar9271",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "kernel/iop/titan_ar9271"
         ]
       },
       {

@@ -9364,6 +9364,19 @@
         ]
       },
       {
+        "name": "SashaNullptr/ps2toolchain — branch: master",
+        "url": "https://github.com/SashaNullptr/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SashaNullptr/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "satashi2009/libsmb2 — branch: dce-unfragment-ioctl",
         "url": "https://github.com/satashi2009/libsmb2/tree/dce-unfragment-ioctl",
         "keywords": [
@@ -10687,6 +10700,19 @@
           "repository",
           "uyjulian/ps2sdk",
           "hdd_check_modules"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: master",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -132599,6 +132625,51 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/udp_echo_server_ee"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/ministack",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/ministack"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-ul-engine",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-ul-engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-ul-engine"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-ul-engine/labs/opltestiso",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-ul-engine/labs/opltestiso",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-ul-engine/labs/opltestiso"
         ]
       },
       {

@@ -9377,6 +9377,19 @@
         ]
       },
       {
+        "name": "SashaNullptr/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/SashaNullptr/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SashaNullptr/ps2toolchain",
+          "add-license-1"
+        ]
+      },
+      {
         "name": "scamdisk/Butterscotch — branch: native-scripts-test",
         "url": "https://github.com/scamdisk/Butterscotch/tree/native-scripts-test",
         "keywords": [
@@ -131046,6 +131059,36 @@
           "Snupru/Open-PS2-Loader",
           "master",
           "modules/network/SMSTCPIP"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/dev9",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/dev9"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/usbd_null",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/usbd_null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/usbd_null"
         ]
       },
       {

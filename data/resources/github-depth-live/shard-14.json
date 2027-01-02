@@ -7401,6 +7401,19 @@
         ]
       },
       {
+        "name": "Phoenixx1202/psbbn-art-database — branch: main",
+        "url": "https://github.com/Phoenixx1202/psbbn-art-database/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Phoenixx1202/psbbn-art-database",
+          "main"
+        ]
+      },
+      {
         "name": "pingumen96/pcsx2 — branch: 2.8.x",
         "url": "https://github.com/pingumen96/pcsx2/tree/2.8.x",
         "keywords": [
@@ -9403,6 +9416,19 @@
         ]
       },
       {
+        "name": "sp193/ps2toolchain — branch: Newlib-libc",
+        "url": "https://github.com/sp193/ps2toolchain/tree/Newlib-libc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sp193/ps2toolchain",
+          "Newlib-libc"
+        ]
+      },
+      {
         "name": "SPD13/armsx2-steam-frame — branch: mvu-clamp-resident-bounds",
         "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds",
         "keywords": [
@@ -10430,6 +10456,19 @@
         ]
       },
       {
+        "name": "uyjulian/ps2toolchain — branch: darwinmultiprocess",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/darwinmultiprocess",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "darwinmultiprocess"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-dvp — branch: del_extra_cmake_modules",
         "url": "https://github.com/uyjulian/ps2toolchain-dvp/tree/del_extra_cmake_modules",
         "keywords": [
@@ -11089,6 +11128,19 @@
           "branch",
           "repository",
           "zappepappe/ps2eth",
+          "master"
+        ]
+      },
+      {
+        "name": "zappepappe/ps2toolchain — branch: master",
+        "url": "https://github.com/zappepappe/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "zappepappe/ps2toolchain",
           "master"
         ]
       },
@@ -129672,6 +129724,21 @@
           "soaresden/R3CONFIGURATOR",
           "v1.1.0",
           "modules"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/atad_emu",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/atad_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/atad_emu"
         ]
       },
       {

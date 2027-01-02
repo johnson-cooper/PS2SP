@@ -10417,6 +10417,19 @@
         ]
       },
       {
+        "name": "ushiiwaka/ps2toolchain — branch: master",
+        "url": "https://github.com/ushiiwaka/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ushiiwaka/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "uyjulian/helloWorldPS2 — branch: libmc_test",
         "url": "https://github.com/uyjulian/helloWorldPS2/tree/libmc_test",
         "keywords": [
@@ -11272,6 +11285,19 @@
           "repository",
           "yxmline/pcsx2",
           "masterx"
+        ]
+      },
+      {
+        "name": "zaenalarifin/ps2toolchain — branch: master",
+        "url": "https://github.com/zaenalarifin/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "zaenalarifin/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -131125,6 +131151,21 @@
           "soaresden/RETROLauncher",
           "main",
           "upstream/retroarch-exfat-ata"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/cdvdfsv",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/cdvdfsv"
         ]
       },
       {

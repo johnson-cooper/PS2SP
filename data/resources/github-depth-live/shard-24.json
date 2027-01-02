@@ -9325,6 +9325,19 @@
         ]
       },
       {
+        "name": "sp193/ps2toolchain — branch: master",
+        "url": "https://github.com/sp193/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "sp193/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "SpiceDev/binutils-gdb — branch: cagney_offbyone-20030303-branch",
         "url": "https://github.com/SpiceDev/binutils-gdb/tree/cagney_offbyone-20030303-branch",
         "keywords": [
@@ -132433,6 +132446,36 @@
           "smmathews/PS2Recomp",
           "wip/main-snapshot-before-dq8base",
           "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/cdvdman_esr2",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/cdvdman_esr2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/cdvdman_esr2"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/fhi_bd",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/fhi_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/fhi_bd"
         ]
       },
       {

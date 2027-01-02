@@ -10235,6 +10235,32 @@
         ]
       },
       {
+        "name": "uyjulian/ps2toolchain — branch: merge_stuff",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/merge_stuff",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "merge_stuff"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: ps2homebrew_old_master",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/ps2homebrew_old_master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "ps2homebrew_old_master"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-dvp — branch: ci_improvements_20250918",
         "url": "https://github.com/uyjulian/ps2toolchain-dvp/tree/ci_improvements_20250918",
         "keywords": [
@@ -10791,6 +10817,19 @@
           "repository",
           "XxRagulxX/pcsx2",
           "gs_dx11_ds_as_rt_less_copies"
+        ]
+      },
+      {
+        "name": "xythobuz/ps2toolchain — branch: mac",
+        "url": "https://github.com/xythobuz/ps2toolchain/tree/mac",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "xythobuz/ps2toolchain",
+          "mac"
         ]
       },
       {
@@ -130039,6 +130078,21 @@
           "soaresden/ps2_drivers",
           "ata-bd",
           "samples/wav_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine"
         ]
       },
       {

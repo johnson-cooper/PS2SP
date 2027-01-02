@@ -7557,6 +7557,19 @@
         ]
       },
       {
+        "name": "ooPo/ps2toolchain — branch: master",
+        "url": "https://github.com/ooPo/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ooPo/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "open-goal/jak-project — branch: d/korean-support",
         "url": "https://github.com/open-goal/jak-project/tree/d/korean-support",
         "keywords": [
@@ -11077,6 +11090,32 @@
           "repository",
           "uyjulian/ps2sdk-ports",
           "ci_improvements_20250918"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: cleanup",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/cleanup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "cleanup"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: update_newlib_to_2_2_0",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/update_newlib_to_2_2_0",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "update_newlib_to_2_2_0"
         ]
       },
       {
@@ -131520,6 +131559,36 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/select_test_ee"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/smap",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/smap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/smap"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/udpbd",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/udpbd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/udpbd"
         ]
       },
       {

@@ -7232,6 +7232,19 @@
         ]
       },
       {
+        "name": "Phoenixx1202/ps2toolchain — branch: v1.y",
+        "url": "https://github.com/Phoenixx1202/ps2toolchain/tree/v1.y",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Phoenixx1202/ps2toolchain",
+          "v1.y"
+        ]
+      },
+      {
         "name": "pingumen96/pcsx2 — branch: misc_auto_blend",
         "url": "https://github.com/pingumen96/pcsx2/tree/misc_auto_blend",
         "keywords": [
@@ -10011,6 +10024,19 @@
           "repository",
           "uyjulian/ps2sdk",
           "fix_werror_removed"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: uyjworking_gcc6",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/uyjworking_gcc6",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "uyjworking_gcc6"
         ]
       },
       {
@@ -129412,6 +129438,36 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/hdd_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/mc_emu",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/mc_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/mc_emu"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-ul-engine/labs/genvmclab",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-ul-engine/labs/genvmclab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-ul-engine/labs/genvmclab"
         ]
       },
       {

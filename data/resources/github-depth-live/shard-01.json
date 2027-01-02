@@ -131197,6 +131197,21 @@
         ]
       },
       {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-neutrino-engine/iop/cdvdman_emu",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-neutrino-engine/iop/cdvdman_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-neutrino-engine/iop/cdvdman_emu"
+        ]
+      },
+      {
         "name": "sobecapaklebs-dev/project-titan-magenta-edition@main — modules/titan-neutrino-engine/iop/bdfs",
         "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/main/modules/titan-neutrino-engine/iop/bdfs",
         "keywords": [

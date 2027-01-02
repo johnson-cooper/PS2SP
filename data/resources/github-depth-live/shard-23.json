@@ -9234,6 +9234,19 @@
         ]
       },
       {
+        "name": "SashaNullptr/ps2toolchain — branch: v1.y",
+        "url": "https://github.com/SashaNullptr/ps2toolchain/tree/v1.y",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SashaNullptr/ps2toolchain",
+          "v1.y"
+        ]
+      },
+      {
         "name": "Saupernova13/pcsx2-bt3-60fps — branch: fix/111-arc-effect-rate",
         "url": "https://github.com/Saupernova13/pcsx2-bt3-60fps/tree/fix/111-arc-effect-rate",
         "keywords": [
@@ -10596,6 +10609,19 @@
           "repository",
           "uyjulian/ps2sdk",
           "kpic_asm"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2toolchain — branch: macos_build_fix",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/macos_build_fix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "macos_build_fix"
         ]
       },
       {
@@ -130476,6 +130502,21 @@
           "soaresden/ps2_drivers",
           "ata-bd",
           "samples/showiopinfo_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — apps/project-nes",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/apps/project-nes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "apps/project-nes"
         ]
       },
       {

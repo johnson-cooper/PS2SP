@@ -10586,6 +10586,19 @@
         ]
       },
       {
+        "name": "uyjulian/ps2toolchain — branch: ci_fix_docker_tag",
+        "url": "https://github.com/uyjulian/ps2toolchain/tree/ci_fix_docker_tag",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2toolchain",
+          "ci_fix_docker_tag"
+        ]
+      },
+      {
         "name": "uyjulian/ps2toolchain-ee — branch: without_python",
         "url": "https://github.com/uyjulian/ps2toolchain-ee/tree/without_python",
         "keywords": [
@@ -11311,6 +11324,19 @@
           "repository",
           "z80rotom/FreeDVDBoot",
           "port/2.12U"
+        ]
+      },
+      {
+        "name": "zappepappe/ps2toolchain — branch: bsd-fix",
+        "url": "https://github.com/zappepappe/ps2toolchain/tree/bsd-fix",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "zappepappe/ps2toolchain",
+          "bsd-fix"
         ]
       },
       {

@@ -10183,6 +10183,19 @@
         ]
       },
       {
+        "name": "thenukebr/ps2toolchain — branch: master",
+        "url": "https://github.com/thenukebr/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "thenukebr/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "TheRealIndianBoi/jak-project — branch: w/jak3-boot2",
         "url": "https://github.com/TheRealIndianBoi/jak-project/tree/w/jak3-boot2",
         "keywords": [
@@ -129149,6 +129162,21 @@
           "soaresden/ps2_drivers",
           "ata-bd",
           "samples/tcp_burst_client_ee"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — apps/wlaunchelf",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/apps/wlaunchelf",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "apps/wlaunchelf"
         ]
       },
       {

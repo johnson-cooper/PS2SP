@@ -7154,6 +7154,19 @@
         ]
       },
       {
+        "name": "ooPo/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/ooPo/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ooPo/ps2toolchain",
+          "add-license-1"
+        ]
+      },
+      {
         "name": "open-goal/jak-project — branch: d/lang-pt",
         "url": "https://github.com/open-goal/jak-project/tree/d/lang-pt",
         "keywords": [
@@ -7697,6 +7710,19 @@
           "repository",
           "projectcrayon/newlib",
           "unlabeled-1.172.4"
+        ]
+      },
+      {
+        "name": "przemekh/ps2toolchain — branch: master",
+        "url": "https://github.com/przemekh/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "przemekh/ps2toolchain",
+          "master"
         ]
       },
       {
@@ -129674,6 +129700,21 @@
           "soaresden/ps2_drivers",
           "main",
           "samples/poweroff_sample"
+        ]
+      },
+      {
+        "name": "sobecapaklebs-dev/project-titan-magenta-edition@arena/23abda97-project-titan-magenta-edition — modules/titan-ul-engine/ee_core",
+        "url": "https://github.com/sobecapaklebs-dev/project-titan-magenta-edition/tree/arena/23abda97-project-titan-magenta-edition/modules/titan-ul-engine/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "sobecapaklebs-dev/project-titan-magenta-edition",
+          "arena/23abda97-project-titan-magenta-edition",
+          "modules/titan-ul-engine/ee_core"
         ]
       },
       {
