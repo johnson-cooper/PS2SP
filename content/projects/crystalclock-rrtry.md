@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2025-08-03T10:00:32Z'
   url: 'https://github.com/rrtry/CrystalClock/releases/tag/v1.0.4'
 activity:
-  lastSynchronized: '2026-12-20T13:20:31.310Z'
+  lastSynchronized: '2027-01-02T13:48:41.352Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b81cbd099fecafe7c312d95792c619d1f3f16b1aa1f9a7870cc465fe45493e12"
-    releasesEtag: W/"3046bcfb0bee1aaa1c36dead35ab62c15a9090de6a870c86096bba8f276c6ce2"
+    repoEtag: W/"8cd5ef6aba147562e3afb4dceda407f367a20d73bf32d455f896b72c0fcee0ef"
+    releasesEtag: W/"a0396f6cb320b9b2245b222918406e6a925f1e8c3aa190338df5f29115a4258a"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

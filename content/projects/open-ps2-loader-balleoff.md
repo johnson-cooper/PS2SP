@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2025-09-22T10:09:53Z'
   url: 'https://github.com/balleoff/Open-PS2-Loader/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T13:21:21.742Z'
+  lastSynchronized: '2027-01-02T13:49:38.979Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"97fea09949a7a657d4b282b827204efd7f26233977d326db9f2e93123d3e4fa4"
-    releasesEtag: W/"2e90440e144322747364de73c40336beb4a93383dd80bbb979f6ee7844ad2c25"
+    repoEtag: W/"aa8c56e53f50a7c73e2cc66fc40b10cc5f39a2310f48985f1fe00bef35a45df9"
+    releasesEtag: W/"471fbbace42669c8bd77ee3b150de9611bfd35f91c756e8f64994aeac14f48ce"
 discovery:
   method: 'fork-network:ps2homebrew/Open-PS2-Loader'
   confidence: 100

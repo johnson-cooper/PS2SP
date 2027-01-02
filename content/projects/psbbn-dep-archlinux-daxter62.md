@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:22:46.795Z'
+  lastSynchronized: '2027-01-02T13:51:13.326Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ffd4ceef4899cbc64030aeec78391d14a3db8c8a377a4437c7cee6b9bc195b06"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"066a26e8101cd7cafae061614d903103ddf89a560c40a0c955142d3a7c2ff1e0"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:AkikoKumagara/PSBBN-DEP-ArchLinux'
   confidence: 95

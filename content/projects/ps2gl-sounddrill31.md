@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:22:27.275Z'
+  lastSynchronized: '2027-01-02T13:50:53.383Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"fddf1ccb1b34590b1aa8fcb9e59c8cb983e2d4f008d9892a8817318d62e163a1"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"f7ea0a72031852364f80fbdb4a962aa9f5c0623ede808087858b65645ebbc22a"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:raylib4Consoles/ps2gl'
   confidence: 95

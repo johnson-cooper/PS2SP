@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 51
+  stars: 52
   forks: 3
   lastCommit: '2026-10-09T15:28:36Z'
 latestRelease:
@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-09-06T01:09:16Z'
   url: 'https://github.com/bucanero/ps2vmc-tool/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-20T13:22:44.981Z'
+  lastSynchronized: '2027-01-02T13:51:11.617Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"88cd9b3c136e31914651fb83421e5472e2b355c96fa34ef0d9d5cd101dd35fec"
-    releasesEtag: W/"b3bb1921c7ed5eeb624cfc231d6a9b6d83158f566feab550714754859c5abe6f"
+    repoEtag: W/"ddae2fbc22db3123158e25168427c45431e6f4c0bf7e91a4b55699f61411a0e1"
+    releasesEtag: W/"391d0edbb00b2b83ce8eb275522158b626c598ce36ac935d445216b545bb8fe3"
 discovery:
   method: 'starred-curated:NathanNeurotic'
   confidence: 100

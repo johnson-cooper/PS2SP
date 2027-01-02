@@ -34,12 +34,12 @@ latestRelease:
   publishedAt: '2023-04-21T01:08:17Z'
   url: 'https://github.com/Bytezz/mymc/releases/tag/v2.7-AppImage'
 activity:
-  lastSynchronized: '2026-12-20T13:21:13.618Z'
+  lastSynchronized: '2027-01-02T13:49:29.585Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"4846e43cce3214215917af8da1593c632e7487cbcc993864c91f04523e44f0f2"
-    releasesEtag: W/"9e58753a00cc10019a3406133c46b9ee23670cdea64908e0f7c0119307fc51ee"
+    repoEtag: W/"7b2e515d4c06757e044a2f8b20f2fccbbb22d3fdd87d216c3649aa365271acf2"
+    releasesEtag: W/"fabeb29127f95b05c31773cdb8e773c3030f677323a1da47f83ae0d03a6748c9"
 discovery:
   method: 'fork-network:ps2dev/mymc'
   confidence: 100

@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:22:50.265Z'
+  lastSynchronized: '2027-01-02T13:51:16.852Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b51ea632fc8dda501d9c442a301c2b336a88bc3f171875984c15b67b5b0bdb99"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"f306aa9db31768906c37691384cf96c5e1976482acc19535824a9b628dd6abdb"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:gamebitfunx/PSxMemCardGen2'
   confidence: 100

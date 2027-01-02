@@ -18,7 +18,7 @@ source:
 repository:
   archived: false
   defaultBranch: master
-  stars: 1
+  stars: 2
   forks: 0
   lastCommit: '2026-08-13T21:27:44Z'
 latestRelease:
@@ -28,12 +28,12 @@ latestRelease:
   url: 'https://github.com/karasq/PS2InfoGB/releases/tag/rev.6c'
 activity:
   lastChecked: '2026-09-29T00:27:12.222Z'
-  lastSynchronized: '2026-12-20T13:22:28.354Z'
+  lastSynchronized: '2027-01-02T13:50:54.555Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"242c5d77f3374f1d519b915aed913c2343dfae9fb7137729dbe3ac41fb78f09b"
-    releasesEtag: W/"eadf14ab30c856f5a2fe02b4491767dd7588d08304ce749112598350ae2c8947"
+    repoEtag: W/"6fd0580e9e8849349d803d046abe8843a0e8ffe3a85fac8ca24b0eb584d5a077"
+    releasesEtag: W/"b189b387727724afc0365455ae374138891b285edf018cdab700307977a8656d"
 discovery:
   method: github-search
   confidence: 100

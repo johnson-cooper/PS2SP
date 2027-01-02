@@ -29,9 +29,12 @@ latestRelease:
   publishedAt: '2026-12-30T17:11:54Z'
   url: 'https://github.com/abelajrv-stack/ps2droid/releases/tag/v2.1.0'
 activity:
-  lastSynchronized: '2026-12-30T18:04:17.464Z'
+  lastSynchronized: '2027-01-02T13:50:51.550Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"040c75707a7845350806a94f58cff926cd9041adb1309e4fc47f016e6f08733b"
+    releasesEtag: W/"605d64e619964f5cde493c279e0f3d3e2ca1cd15d2d691948a321883eb78909a"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

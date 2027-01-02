@@ -29,12 +29,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:21:11.251Z'
+  lastSynchronized: '2027-01-02T13:49:27.344Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"cf5048d0e01acc06a98eaa2bcc811dda83c9a76a5ea6f924f044f76647f0a42e"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"8b71771dbba629a420de036106ca56c4059a952532a6025223beeddea8679f87"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:amxcs/MechaPwn-v2-unofficial'
   confidence: 95

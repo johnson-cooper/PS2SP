@@ -16,25 +16,25 @@ homepage: 'https://opengoal.dev'
 source:
   provider: github
   repository: TheRealIndianBoi/jak-project
-  repositoryId: '916181367'
+  repositoryId: '1505711801'
 repository:
   archived: false
   defaultBranch: master
   stars: 0
   forks: 0
-  lastCommit: '2025-06-30T13:14:52Z'
+  lastCommit: '2026-12-19T23:10:54Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:20:59.230Z'
+  lastSynchronized: '2027-01-02T13:49:12.946Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ebf7e4621c5646e58f7ce6b7188aaf4bda4a343f1cf290d2a8be757da41973ff"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"e956c09f005dff35c0fdc1de004f3cc9b6c25175b6b2f41c6a6c65699aa0bc36"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:open-goal/jak-project'
   confidence: 95

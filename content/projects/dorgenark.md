@@ -11,7 +11,7 @@ tags:
 features: []
 authors: []
 license: GPL-3.0
-homepage: null
+homepage: 'https://dorgenark.dahmedvall95.workers.dev'
 source:
   provider: github
   repository: DahSidiAbdallah/dorgenark
@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 46
+  stars: 53
   forks: 1
-  lastCommit: '2026-12-20T06:20:58Z'
+  lastCommit: '2026-12-31T00:51:48Z'
 latestRelease:
-  tag: v0.7.0
-  name: Dorgenark 0.7.0 Beta
-  publishedAt: '2026-12-18T22:20:34Z'
-  url: 'https://github.com/DahSidiAbdallah/dorgenark/releases/tag/v0.7.0'
+  tag: v0.8.2
+  name: Dorgenark 0.8.2 Beta
+  publishedAt: '2026-12-31T00:51:56Z'
+  url: 'https://github.com/DahSidiAbdallah/dorgenark/releases/tag/v0.8.2'
 activity:
   lastChecked: '2026-12-13T03:18:38.091Z'
-  lastSynchronized: '2026-12-20T13:20:36.587Z'
+  lastSynchronized: '2027-01-02T13:48:47.861Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"256ef142eca73a33e0974e4c49f9543c6936ebe9c14f8b42620d713b25d8e9b1"
-    releasesEtag: W/"fca8211353e6e2936fc6fc2a3305ff314dbc134d6a23a0360a35417d4777c2c9"
+    repoEtag: W/"3e24de90cff25a3d99e604ab0bf557de63a880e5defdae321c0a7bd9bf8f046c"
+    releasesEtag: W/"eab647e3f4f283a6fbe71005b3ec4e9079159029c7fdbacca45aff8329805653"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

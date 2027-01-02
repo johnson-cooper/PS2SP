@@ -26,21 +26,21 @@ repository:
   defaultBranch: main
   stars: 5
   forks: 0
-  lastCommit: '2026-12-17T01:30:31Z'
+  lastCommit: '2026-12-30T12:10:01Z'
 latestRelease:
-  tag: v0.0.1-alpha
-  name: WWE Crush Hour PC - alpha 0.0.1
-  publishedAt: '2026-10-13T10:47:57Z'
+  tag: v0.0.9-alpha
+  name: WWE Crush Hour PC - alpha 0.0.9
+  publishedAt: '2026-12-30T12:10:01Z'
   url: >-
-    https://github.com/KaikoClanworth1/wwe-crush-hour-pc/releases/tag/v0.0.1-alpha
+    https://github.com/KaikoClanworth1/wwe-crush-hour-pc/releases/tag/v0.0.9-alpha
 activity:
   lastChecked: '2026-10-23T06:28:59.434Z'
-  lastSynchronized: '2026-12-20T13:23:14.260Z'
+  lastSynchronized: '2027-01-02T13:51:46.009Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"d1d3d861e0c1969fdee1d88ee26903f8d771c4a6da5e409ff78892788359806b"
-    releasesEtag: W/"2a0e48318b5fb9ef530daf938841cb8dae17ecd2c978215173c930f545c56dc5"
+    repoEtag: W/"6e99cc0086d4ae3371aa8c2a590e986536286bda204e886c467c6c4e50f76430"
+    releasesEtag: W/"315b81b18c48ece31b844c4f13e0daf156ded80f027b83bd2b0764afe576fd4c"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

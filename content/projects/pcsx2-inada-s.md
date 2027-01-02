@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: '2026-11-29T11:52:54Z'
   url: 'https://github.com/inada-s/pcsx2/releases/tag/zdxsv-1.1.7'
 activity:
-  lastSynchronized: '2026-12-20T13:21:45.940Z'
+  lastSynchronized: '2027-01-02T13:50:05.636Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"840aa3fd702fb55f9c662fcd7fa0b6a33c1efc607a8319da9fd1f3a8f82d7bf1"
-    releasesEtag: W/"7003cf5c0b8665ba0d7765c119d748133a6c4844de6774a6869aa11b3bbecda7"
+    repoEtag: W/"e4d8fd53c7e4d095be97595090e5d83008a7616242acda47136e39d173b636aa"
+    releasesEtag: W/"dd7f22ff74849d9086f7c77a06d53a8af764635cf52ca6fe71295db28a78f0e4"
 discovery:
   method: 'incremental:"PlayStation 2" in:name,description,readme'
   confidence: 95

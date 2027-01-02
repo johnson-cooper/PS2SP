@@ -35,12 +35,12 @@ latestRelease:
   publishedAt: '2025-05-07T16:02:46Z'
   url: 'https://github.com/bulatorr/wLaunchELF_ISR/releases/tag/latest'
 activity:
-  lastSynchronized: '2026-12-20T13:23:12.564Z'
+  lastSynchronized: '2027-01-02T13:51:44.004Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"b93948ac97d67a12a6b588722af95d21480717e740a4e24baedea7b2ba17a7ff"
-    releasesEtag: W/"ff135503f231b3c75ece5c54dec704440db10fca28cd061443e403c4404f2ef2"
+    repoEtag: W/"3fcf477bd34e45ad0442f22f0b04c5238c5b68e9e324a06ef8b5bce31db94547"
+    releasesEtag: W/"f0176c81ea23c002da04a9ad425ef3a35403d9adb5986f9b3c98e9fb014a9664"
 discovery:
   method: 'fork-network:israpps/wLaunchELF_ISR'
   confidence: 100

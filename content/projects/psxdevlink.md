@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-12-16T11:12:56Z'
   url: 'https://github.com/sd2psXtd/PSXDevLink/releases/tag/v0.1.0'
 activity:
-  lastSynchronized: '2026-12-20T13:22:49.130Z'
+  lastSynchronized: '2027-01-02T13:51:15.725Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a81d1cbe3c0c01afd9b9d5d5871fcd60e3af37bfd7e22736a1be17fc3f21b8e5"
-    releasesEtag: W/"30b4173e4c191e6f6934c995037120e21aecb399873db024d6bebaa532938b9b"
+    repoEtag: W/"7494efa554f1ab62a5d6c49a181480e03fff22ad4e8c75ddde37307570055b07"
+    releasesEtag: W/"c53a3dcf8005e03eaa47307ccbe9082409059a35f179ab9c0478fae9d460a149"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

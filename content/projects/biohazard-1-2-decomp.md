@@ -21,21 +21,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 3
-  forks: 1
-  lastCommit: '2026-12-17T23:37:13Z'
+  stars: 14
+  forks: 2
+  lastCommit: '2027-01-01T22:01:27Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: openoutbreak-v0.5.3-beta
+  name: OpenOutbreak 0.5.3 beta
+  publishedAt: '2027-01-01T20:58:51Z'
+  url: >-
+    https://github.com/HAB3X/Biohazard-1-2-Decomp/releases/tag/openoutbreak-v0.5.3-beta
 activity:
-  lastSynchronized: '2026-12-20T13:20:21.075Z'
+  lastSynchronized: '2027-01-02T13:48:31.200Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0e6b87c8ffbebe17338b619feca5a345952a0eeffcc7cde9656325a56b8e0fbc"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"1936cfcf40dfdb420f74ae9bdbfc7172b2ae997da8a1766ff29632df5abe9602"
+    releasesEtag: W/"29b31de8a7407492444570d2f892226b8441ca0edbb74246d4eb32722dbef4b3"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

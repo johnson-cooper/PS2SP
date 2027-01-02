@@ -34,12 +34,12 @@ latestRelease:
     https://github.com/OneTrueHeir-Valentine/BerwickWorkshop/releases/tag/v0.127.0
 activity:
   lastChecked: '2026-11-20T02:36:46.064Z'
-  lastSynchronized: '2026-12-20T13:20:20.566Z'
+  lastSynchronized: '2027-01-02T13:48:30.617Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"51aa75860bccd042c3937744724c2b385d22460c0d45ec154e7870691ade67fd"
-    releasesEtag: W/"f602b30b86eea7c5c0655b114fc9f92782801f9df6db32b835b035e14a6e08d9"
+    repoEtag: W/"13a5d6da9a5a4395e8ed1e49596dcbe3d41caf130b809003c12d634ed8170316"
+    releasesEtag: W/"719fc79d3416a7bd533cd4179ef06430e5ceb1bbae0d79025a6a45e582e5ad33"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

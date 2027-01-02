@@ -31,12 +31,12 @@ latestRelease:
   publishedAt: '2026-11-24T01:35:20Z'
   url: 'https://github.com/marmota94/downhill-revived/releases/tag/v0.8.10-switch.2'
 activity:
-  lastSynchronized: '2026-12-20T13:20:37.149Z'
+  lastSynchronized: '2027-01-02T13:48:48.453Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"0f8d5f9b7752e81034a7c476ac7bc7e05bcf56ed61ae853f836f8a9d8a3c59d1"
-    releasesEtag: W/"f539155a5309c09127d4bafadf7779defa5d3ac8ef9688007a3471dd9798f2c5"
+    repoEtag: W/"47ffda2b69525779f5d1420b9f3d8ea3e24cdc03c245afb4a5b9ffdbb2e45bbd"
+    releasesEtag: W/"b3342670b34a83ec300cce6549e78710b28bb4b071a2a7a1dbcd2575891adaa7"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

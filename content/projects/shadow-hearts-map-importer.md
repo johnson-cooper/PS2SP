@@ -29,9 +29,12 @@ latestRelease:
   url: >-
     https://github.com/SonicBlue555/shadow-hearts-map-importer/releases/tag/v0.1.0
 activity:
-  lastSynchronized: '2026-12-30T18:04:17.464Z'
+  lastSynchronized: '2027-01-02T13:51:26.746Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"9135b7552469b9a5d91f6946588835e063614224003c31ba26ecca572dbaa131"
+    releasesEtag: W/"3e6128aad64d540409f27e1c8c73e1854680e3e42df7ea44f79783a2bbe4f136"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

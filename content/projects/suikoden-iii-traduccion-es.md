@@ -24,21 +24,21 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-11-28T22:17:48Z'
+  lastCommit: '2026-12-28T20:09:03Z'
 latestRelease:
-  tag: v1.0.5
-  name: v1.0.5 — Carrera de caballos
-  publishedAt: '2026-11-28T22:17:48Z'
+  tag: v1.0.11
+  name: Suikoden III · Castellano 1.0.11
+  publishedAt: '2026-12-28T20:09:04Z'
   url: >-
-    https://github.com/johanderohan/suikoden-iii-traduccion-es/releases/tag/v1.0.5
+    https://github.com/johanderohan/suikoden-iii-traduccion-es/releases/tag/v1.0.11
 activity:
   lastChecked: '2026-11-07T07:47:24.766Z'
-  lastSynchronized: '2026-12-20T13:23:01.779Z'
+  lastSynchronized: '2027-01-02T13:51:31.230Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"44430962ef5d41dfc26b1866d0ccb0b4eac3ed80a7ad9345c7ca2943c3448a89"
-    releasesEtag: W/"3e708001c5d89ecb94898ba46085bfa025ca0bbfb7e428c4786e8580aec8773f"
+    repoEtag: W/"a038a95ab15107364bef85048e1451a66d00fe8416594f4c528cccd1f9bfd1ca"
+    releasesEtag: W/"6a4453856676fa4926bd1c0ba29cbbb36305edc425b9488592f59a320b2a5b45"
 discovery:
   method: 'pending-promotion:incremental:"PlayStation 2" in:name,description,readme'
   confidence: 85

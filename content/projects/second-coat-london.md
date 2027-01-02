@@ -20,22 +20,22 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 52
+  stars: 63
   forks: 0
-  lastCommit: '2026-12-13T16:27:13Z'
+  lastCommit: '2026-12-28T01:48:42Z'
 latestRelease:
-  tag: v0.6.3
-  name: 0.6.3
-  publishedAt: '2026-12-03T20:33:28Z'
-  url: 'https://github.com/SecondCoat/second-coat-london/releases/tag/v0.6.3'
+  tag: v0.7.1
+  name: 0.7.1
+  publishedAt: '2026-12-27T21:55:57Z'
+  url: 'https://github.com/SecondCoat/second-coat-london/releases/tag/v0.7.1'
 activity:
   lastChecked: '2026-10-26T14:34:04.716Z'
-  lastSynchronized: '2026-12-20T13:22:57.313Z'
+  lastSynchronized: '2027-01-02T13:51:25.578Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"96cfc9db1384d27df7f96b2a48a521e857c21f4bb20f19527f8488d4a75b5375"
-    releasesEtag: W/"d43c319289e7abf095d0a3f0d88c1116398ace582f8a20ec827eeb57643a5bb0"
+    repoEtag: W/"3e1074e3a42ad9d099b7f40270e2bf47b8064cfc98c2e394cda0e31a5a00de0a"
+    releasesEtag: W/"09c141b3c4b1ff1e6c3c077f9e36aed148074d8bdfbb159b445eddd84f89b9b4"
 discovery:
   method: 'pending-promotion:incremental:ps2 in:name,description'
   confidence: 85

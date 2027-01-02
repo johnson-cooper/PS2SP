@@ -19,19 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-19T16:32:34Z'
+  lastCommit: '2026-12-31T13:50:26Z'
 latestRelease:
   tag: v0.7.0
   name: v0.7.0
   publishedAt: '2026-11-29T20:51:38Z'
   url: 'https://github.com/AlexGalhardo/reforgeon/releases/tag/v0.7.0'
 activity:
-  lastSynchronized: '2026-12-20T13:22:19.107Z'
+  lastSynchronized: '2027-01-02T13:50:43.155Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a475166d087ede5ffa2cb6bbeaaeac4d3a5858a297f02fdfaec26945602fa4ae"
-    releasesEtag: W/"4d5ed59cc25e1f417b392a77570d4d406ebe2235b1d70970934cda53bfae488f"
+    repoEtag: W/"941df3e046c6dc56743abfddba1fe54dce215322de7412253a4724fb9a502b02"
+    releasesEtag: W/"702234a3ce3c96c86e2ce6ffb6e2146eaa023a2e583368e6ce2669ecbb809dc2"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100

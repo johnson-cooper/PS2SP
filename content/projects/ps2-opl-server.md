@@ -21,16 +21,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-22T00:48:32Z'
+  lastCommit: '2026-12-29T23:59:35Z'
 latestRelease:
-  tag: v1.0.0
-  name: PS2 OPL Server v1.0.0
-  publishedAt: '2026-12-22T00:49:08Z'
-  url: 'https://github.com/Vlaeminck/ps2-opl-server/releases/tag/v1.0.0'
+  tag: v2.0.0
+  name: PS2 OPL Server v2.0.0 (UDPFS Ultra-Rápido + SMBv1 + OPL ELF)
+  publishedAt: '2026-12-24T23:23:09Z'
+  url: 'https://github.com/Vlaeminck/ps2-opl-server/releases/tag/v2.0.0'
 activity:
-  lastSynchronized: '2026-12-22T01:52:56.822Z'
+  lastSynchronized: '2027-01-02T13:50:41.379Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"eb34af14c3069aaf1eb60779d70d76c09720fb517999d5ddf61205edc3e81b90"
+    releasesEtag: W/"7fc2671695d9d59ab202ed0c83ee58471ad0a84479e4dfe0232deab0a9f134ee"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,5 +48,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

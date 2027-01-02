@@ -24,7 +24,7 @@ repository:
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-31T09:45:13Z'
+  lastCommit: '2027-01-02T07:19:44Z'
 latestRelease:
   tag: v1.4.0-boss-mod.3
   name: >-
@@ -34,9 +34,12 @@ latestRelease:
   url: >-
     https://github.com/Schryzon/Basara-2-Heroes-Boss-Mod/releases/tag/v1.4.0-boss-mod.3
 activity:
-  lastSynchronized: '2027-01-01T02:09:54.346Z'
+  lastSynchronized: '2027-01-02T13:48:29.968Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"bcdd2f6825f510adf2134df2311872a97fcf121a05701a1389988592879be36b"
+    releasesEtag: W/"03b0043df59767584ae1a5e30fc8296ebfd06387b4ffad744493e59b20637a40"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100
@@ -56,5 +59,4 @@ relationships:
   forkOf: krixsan/Sengoku-Basara-2-Heroes-Port-PC
   source: krixsan/Sengoku-Basara-2-Heroes-Port-PC
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -30,12 +30,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:22:47.428Z'
+  lastSynchronized: '2027-01-02T13:51:13.966Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"c3c14cc4452343c2645437c88085459949691d32bfcdb7c29ed08ca66958e83c"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"03cb417a405fc2569dfc88c7aad2b687afeaff50276bb8e3137e0965d1f7301c"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:bucanero/psv-save-converter'
   confidence: 95

@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Adrak2006/arduino-ps2-kvm-over-ip/releases/tag/v1.0'
 activity:
   lastChecked: '2026-10-22T15:40:02.066Z'
-  lastSynchronized: '2026-12-20T13:20:09.969Z'
+  lastSynchronized: '2027-01-02T13:48:18.757Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"845e5d250dfe92dc6047de0b64395a98c9f135eb45472c2e5c13b895dd1fc0d1"
-    releasesEtag: W/"4b95b4c98394f3fc3c6d6cb4e47d6106955404603c9a12389c2d147da742bfb7"
+    repoEtag: W/"2c3f96eb753992fc9307d7ecccd8cba5819ba617e3297844de8ff1138eb42370"
+    releasesEtag: W/"2e4769ad9b57dbd5f374cd06dadfa77bd90b143e15af84a48c5bc9f719021335"
 discovery:
   method: 'pending-promotion:incremental:topic:ps2'
   confidence: 90

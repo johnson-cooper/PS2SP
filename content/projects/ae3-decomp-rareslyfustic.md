@@ -14,7 +14,7 @@ license: GPL-3.0
 homepage: null
 source:
   provider: github
-  repository: RareSlyFustic/ae3-decomp
+  repository: RareSkyFustik/ae3-decomp
   repositoryId: '1481606121'
 repository:
   archived: false
@@ -28,12 +28,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:20:08.220Z'
+  lastSynchronized: '2027-01-02T13:48:17.046Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"5c959da4270a64e195b6a88ef9e477f6ea8187fbbc971fed5a94e876f6368153"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"413b4f11d3f98cba075fcb9c407dcf8dfac025aeafc8642d96af5ada12b6dd1f"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:Open-Ape/ae3-decomp'
   confidence: 100

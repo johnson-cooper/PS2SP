@@ -26,12 +26,12 @@ latestRelease:
   publishedAt: '2026-11-10T06:29:37Z'
   url: 'https://github.com/andruxaster/NeoGeoCD-ps2/releases/tag/v0.1'
 activity:
-  lastSynchronized: '2026-12-20T13:21:15.675Z'
+  lastSynchronized: '2027-01-02T13:49:32.338Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6d60b22e5a5f17d64db10bc567383f22b38d4db384db192c9e78b6b4f0ec3668"
-    releasesEtag: W/"99ad2c2fa31c20f1cbad6abd3ff028620deb3a8ad06500fe4ca7e1627388dea7"
+    repoEtag: W/"dccb4eb669822046c4e5b16e76d1f429aca38be5029b3c98417c412b9df39dd0"
+    releasesEtag: W/"dbe97a774f1e3ca9e4aa44c8c264629d109b65c6928de18191c689ce9efe2b2c"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 95

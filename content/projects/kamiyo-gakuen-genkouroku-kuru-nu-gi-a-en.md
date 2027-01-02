@@ -18,9 +18,9 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 0
+  stars: 1
   forks: 0
-  lastCommit: '2026-12-27T12:36:21Z'
+  lastCommit: '2026-12-27T20:04:16Z'
 latestRelease:
   tag: v1.0
   name: 'Kamiyo Gakuen Genkouroku: Kuru Nu Gi A English v1.0'
@@ -28,9 +28,12 @@ latestRelease:
   url: >-
     https://github.com/mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en/releases/tag/v1.0
 activity:
-  lastSynchronized: '2026-12-27T14:00:09.342Z'
+  lastSynchronized: '2027-01-02T13:49:14.717Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"25fb673184468dbd51c921ea73d11f5df9168e36c66e8a3413a067b468deb34e"
+    releasesEtag: W/"71285f8b6318a69cac27b2d9af6a2e4a17c5564c7a67b16d454fa3287e707cc2"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -44,5 +47,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

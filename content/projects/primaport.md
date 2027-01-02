@@ -17,18 +17,21 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 7
-  forks: 0
-  lastCommit: '2026-12-30T15:38:56Z'
+  stars: 20
+  forks: 2
+  lastCommit: '2027-01-02T04:15:38Z'
 latestRelease:
-  tag: v3.0
-  name: PrimaPort 3.0
-  publishedAt: '2026-12-30T15:39:26Z'
-  url: 'https://github.com/kanade333/PrimaPort/releases/tag/v3.0'
+  tag: v3.0.1-beta8
+  name: PrimaPort 3.0.1 beta 8
+  publishedAt: '2027-01-02T04:16:04Z'
+  url: 'https://github.com/kanade333/PrimaPort/releases/tag/v3.0.1-beta8'
 activity:
-  lastSynchronized: '2026-12-30T18:04:17.464Z'
+  lastSynchronized: '2027-01-02T13:50:33.196Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"908b89821895c64d27d8b370ffb1599d3ae06e15e31d010c6b31b1a7787cbca2"
+    releasesEtag: W/"ceb56aaa83b8afb25605501244dc2c5522dcfb8d843926df4f6009ee66350c25"
 discovery:
   method: 'incremental:"ps2 port" in:name,description,readme'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

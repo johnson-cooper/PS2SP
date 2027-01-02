@@ -31,12 +31,12 @@ latestRelease:
     https://github.com/PunishedSnake/ps2-magicgate-inspector/releases/tag/0.4.1-Drebin
 activity:
   lastChecked: '2026-09-29T00:27:46.347Z'
-  lastSynchronized: '2026-12-20T13:22:16.854Z'
+  lastSynchronized: '2027-01-02T13:50:40.482Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"a7fb398d22a202c7f7626f1cb80a720a6817608c56701b9ccaa1bcaecda7e56b"
-    releasesEtag: W/"ba163c28eb4fcc392bf66563d2e39d422af23363dee5f315169c0424347435d6"
+    repoEtag: W/"a5b566d69b3e96c9dd61e78053d55761cde839da793d276211c98236295a201f"
+    releasesEtag: W/"bb62f90031f6fe4b96282c9ad837b751f59e5041d23f12559315fb757810d201"
 discovery:
   method: github-search
   confidence: 100

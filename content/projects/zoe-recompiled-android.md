@@ -22,20 +22,20 @@ repository:
   defaultBranch: android
   stars: 2
   forks: 0
-  lastCommit: '2026-12-13T20:32:42Z'
+  lastCommit: '2026-12-21T04:27:45Z'
 latestRelease:
-  tag: v0.7.0
-  name: ZOE Recompiled Android 0.7.0
-  publishedAt: '2026-12-13T20:34:10Z'
+  tag: v0.8.1
+  name: ZOE Recompiled Android 0.8.1 (Open Beta)
+  publishedAt: '2026-12-21T03:48:58Z'
   url: >-
-    https://github.com/almost-drowned-rat/ZOE-Recompiled-Android/releases/tag/v0.7.0
+    https://github.com/almost-drowned-rat/ZOE-Recompiled-Android/releases/tag/v0.8.1
 activity:
-  lastSynchronized: '2026-12-20T13:23:16.016Z'
+  lastSynchronized: '2027-01-02T13:51:47.877Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"6f7a07fb51e30657765579021bcd7b48633b563c0a2c06a063bce50d242cbc45"
-    releasesEtag: W/"7558f1c25c036eba0e91b48da5b793d0b1fd24a07aac9c150b4fa3d9d41901d9"
+    repoEtag: W/"18ca4bd1fe142d2e0bc495a0e95b71a6520fcff5ab85ae618a225d1a34a761da"
+    releasesEtag: W/"cac965057d8a8a7c5272f262af324e24fa57d9863a24afa09c524e535d4059e7"
 discovery:
   method: 'incremental:topic:ps2'
   confidence: 100

@@ -23,8 +23,8 @@ source:
 repository:
   archived: false
   defaultBranch: main
-  stars: 8
-  forks: 3
+  stars: 9
+  forks: 4
   lastCommit: '2026-12-07T10:39:28Z'
 latestRelease:
   tag: mymc++v0.1
@@ -33,12 +33,12 @@ latestRelease:
   url: 'https://github.com/Issung/PS2IODB/releases/tag/mymc%2B%2Bv0.1'
 activity:
   lastChecked: '2026-09-29T00:28:45.199Z'
-  lastSynchronized: '2026-12-20T13:22:29.405Z'
+  lastSynchronized: '2027-01-02T13:50:55.700Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"e079ef3a6285797a146992f8a26f812064347863ca927bd7500b049aa608f495"
-    releasesEtag: W/"3f418b95b856a8b836f5442758d5c4d6c7a6bd60194b4406db1dbb9a4d9e05a4"
+    repoEtag: W/"05c56b0d7ba593170842237da0ddeabb96578ae13e12299a32efbb15d8a736c1"
+    releasesEtag: W/"fdca9e5afff343d2086fb2f29b22ef587b686fa382504c72344babd931960563"
 discovery:
   method: 'pending-promotion:github-search'
   confidence: 90

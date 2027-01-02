@@ -19,16 +19,19 @@ repository:
   defaultBranch: main
   stars: 0
   forks: 0
-  lastCommit: '2026-12-24T21:24:46Z'
+  lastCommit: '2026-12-26T08:28:39Z'
 latestRelease:
-  tag: null
-  name: null
-  publishedAt: null
-  url: null
+  tag: Anw
+  name: Anworthowithout
+  publishedAt: '2026-12-25T18:45:29Z'
+  url: 'https://github.com/anwortho/opticraft-ps2-usb/releases/tag/Anw'
 activity:
-  lastSynchronized: '2026-12-24T23:16:00.121Z'
+  lastSynchronized: '2027-01-02T13:49:54.679Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"3c494f3599f449003692dea957b0b8ac312301d72e7d2dea3af71de332452a84"
+    releasesEtag: W/"ab7a76f78a4bf7e49cddf97697a3f3fd5778de5ae0e86ff716a803006114bc9e"
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -41,5 +44,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

@@ -22,7 +22,7 @@ repository:
   archived: false
   defaultBranch: master
   stars: 153
-  forks: 32
+  forks: 34
   lastCommit: '2026-05-19T20:32:25Z'
 latestRelease:
   tag: v47
@@ -31,12 +31,12 @@ latestRelease:
   url: 'https://github.com/ps2homebrew/hdl-dump/releases/tag/v47'
 activity:
   lastChecked: '2026-09-29T00:27:03.794Z'
-  lastSynchronized: '2026-12-20T13:20:52.027Z'
+  lastSynchronized: '2027-01-02T13:49:05.476Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"af8704b26f05fd83402f22a7cb0d9bd70a644ddef2a23ceb57c529d6f95d471c"
-    releasesEtag: W/"9465c5b5973309a9061a2bc4934a7b5c40a69d05abc5ab361a96c32e387207cc"
+    repoEtag: W/"e1be7bc006220357a4b0aa55e4c82272df40e5ab6bc502a8202e0f234fae92a5"
+    releasesEtag: W/"cb1d55de4703752df420eb14bebc9775c4cfcfd79a9bf2a53845bdeec8f56efb"
 discovery:
   method: curated
   confidence: 100

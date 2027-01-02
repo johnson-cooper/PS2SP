@@ -27,12 +27,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:23:00.619Z'
+  lastSynchronized: '2027-01-02T13:51:29.383Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"ce8615be1e34b340924d63388acbfffba982ede34c4aa73cb448142bf93d7318"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"7795b391d48d497ca898c4f03bf0a48326ba5bd879e960dd481ef4699d92b06d"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:parrado/SoftDev2'
   confidence: 95

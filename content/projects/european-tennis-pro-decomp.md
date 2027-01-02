@@ -13,23 +13,26 @@ license: null
 homepage: null
 source:
   provider: github
-  repository: lemiur/european-tennis-pro-decomp
+  repository: Byrgenwerth-Labs/european-tennis-pro-decomp
   repositoryId: '1509245819'
 repository:
   archived: false
   defaultBranch: main
   stars: 1
   forks: 0
-  lastCommit: '2026-12-24T14:51:44Z'
+  lastCommit: '2027-01-01T12:19:41Z'
 latestRelease:
   tag: null
   name: null
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-24T17:56:33.565Z'
+  lastSynchronized: '2027-01-02T13:48:50.807Z'
 automation:
   sync: true
+  github:
+    repoEtag: W/"6bab00571ecde7097fd01b056c14f66752b95554de695f7a667cae77ecd53ca1"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -42,5 +45,4 @@ verified: false
 featured: false
 hidden: false
 ---
-
 Automatically discovered by PS2SP. Relevance evidence is recorded in frontmatter; human curation can expand this entry without disabling automated repository metadata synchronization.

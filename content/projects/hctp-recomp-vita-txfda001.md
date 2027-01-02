@@ -25,7 +25,7 @@ repository:
   archived: false
   defaultBranch: main
   stars: 0
-  forks: 0
+  forks: 2
   lastCommit: '2026-10-28T08:38:50Z'
 latestRelease:
   tag: null
@@ -33,12 +33,12 @@ latestRelease:
   publishedAt: null
   url: null
 activity:
-  lastSynchronized: '2026-12-20T13:20:48.463Z'
+  lastSynchronized: '2027-01-02T13:49:01.614Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"677972bc658bbd85ca273d2b0bd1fe546cfcf531d217698cbcc79e80b8c34dd7"
-    releasesEtag: '"e5890446b7aeeb5137d19170906f376ba78165f560c7466832967c9ccd38d704"'
+    repoEtag: W/"1592f73a8c4a17d1dd09fd92ef4c82517c2ec638c0bdc5d6fdaeee6a708e86cc"
+    releasesEtag: '"11f6646d41ad1103ec0d94b477079a6c6aa0deff1de01e0af863c5dc4c60ab41"'
 discovery:
   method: 'fork-network:BigDaddyJRich/hctp-recomp'
   confidence: 100
