@@ -2799,6 +2799,19 @@
         ]
       },
       {
+        "name": "ErikAndren/ps2toolchain — branch: master",
+        "url": "https://github.com/ErikAndren/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ErikAndren/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "F0bes/ps2sdk — branch: debug-cursor",
         "url": "https://github.com/F0bes/ps2sdk/tree/debug-cursor",
         "keywords": [
@@ -2965,6 +2978,19 @@
           "repository",
           "fjtrujy/ps2link",
           "master"
+        ]
+      },
+      {
+        "name": "fjtrujy/ps2toolchain — branch: actions",
+        "url": "https://github.com/fjtrujy/ps2toolchain/tree/actions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2toolchain",
+          "actions"
         ]
       },
       {
@@ -4616,6 +4642,19 @@
           "repository",
           "jrandis/ps2-packer",
           "master"
+        ]
+      },
+      {
+        "name": "jrandis/ps2toolchain — branch: v1.y",
+        "url": "https://github.com/jrandis/ps2toolchain/tree/v1.y",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jrandis/ps2toolchain",
+          "v1.y"
         ]
       },
       {

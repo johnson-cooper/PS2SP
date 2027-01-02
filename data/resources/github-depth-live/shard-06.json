@@ -3722,6 +3722,19 @@
         ]
       },
       {
+        "name": "HarmfulBreeze/ps2toolchain — branch: patch-1",
+        "url": "https://github.com/HarmfulBreeze/ps2toolchain/tree/patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "HarmfulBreeze/ps2toolchain",
+          "patch-1"
+        ]
+      },
+      {
         "name": "hedwiggggg/psx-pi-smbshare — branch: hedwiggggg-fix-opl-smb-error-301",
         "url": "https://github.com/hedwiggggg/psx-pi-smbshare/tree/hedwiggggg-fix-opl-smb-error-301",
         "keywords": [
@@ -4902,6 +4915,19 @@
           "repository",
           "jrandis/ps2sdk",
           "gh-pages"
+        ]
+      },
+      {
+        "name": "jrandis/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/jrandis/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jrandis/ps2toolchain",
+          "add-license-1"
         ]
       },
       {

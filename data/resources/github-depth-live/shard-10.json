@@ -4034,6 +4034,19 @@
         ]
       },
       {
+        "name": "ildar/ps2toolchain — branch: master",
+        "url": "https://github.com/ildar/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ildar/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "inada-s/pcsx2 — branch: 1.6.x",
         "url": "https://github.com/inada-s/pcsx2/tree/1.6.x",
         "keywords": [
@@ -5760,6 +5773,19 @@
           "repository",
           "m-2200/pcsx2",
           "master"
+        ]
+      },
+      {
+        "name": "madebr/ps2toolchain — branch: master_gcc5",
+        "url": "https://github.com/madebr/ps2toolchain/tree/master_gcc5",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "madebr/ps2toolchain",
+          "master_gcc5"
         ]
       },
       {

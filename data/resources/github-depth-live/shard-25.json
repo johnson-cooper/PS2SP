@@ -3189,6 +3189,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2toolchain — branch: ee-gcc10",
+        "url": "https://github.com/fjtrujy/ps2toolchain/tree/ee-gcc10",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2toolchain",
+          "ee-gcc10"
+        ]
+      },
+      {
         "name": "fjtrujy/wLaunchELF — branch: master",
         "url": "https://github.com/fjtrujy/wLaunchELF/tree/master",
         "keywords": [
@@ -4538,6 +4551,19 @@
           "repository",
           "Jay-Jay-OPL/newlib",
           "unlabeled-1.27.8"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/ps2toolchain — branch: master",
+        "url": "https://github.com/Jay-Jay-OPL/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/ps2toolchain",
+          "master"
         ]
       },
       {

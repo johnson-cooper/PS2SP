@@ -5763,6 +5763,19 @@
         ]
       },
       {
+        "name": "Maliklar/ps2toolchain — branch: v1.y",
+        "url": "https://github.com/Maliklar/ps2toolchain/tree/v1.y",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Maliklar/ps2toolchain",
+          "v1.y"
+        ]
+      },
+      {
         "name": "MaraLeao/AthenaEnv — branch: main",
         "url": "https://github.com/MaraLeao/AthenaEnv/tree/main",
         "keywords": [
@@ -6111,6 +6124,19 @@
           "repository",
           "mklod/libsmb2",
           "test-merge"
+        ]
+      },
+      {
+        "name": "mlafeldt/ps2toolchain — branch: master",
+        "url": "https://github.com/mlafeldt/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mlafeldt/ps2toolchain",
+          "master"
         ]
       },
       {

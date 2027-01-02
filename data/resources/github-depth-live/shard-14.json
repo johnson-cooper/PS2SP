@@ -3475,6 +3475,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2toolchain — branch: master",
+        "url": "https://github.com/fjtrujy/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "fjtrujy/ps2toolchain-ee — branch: fix_windows",
         "url": "https://github.com/fjtrujy/ps2toolchain-ee/tree/fix_windows",
         "keywords": [
@@ -7021,6 +7034,32 @@
           "repository",
           "neurocontrarian/PS2Recomp",
           "main"
+        ]
+      },
+      {
+        "name": "NewsInside/ps2toolchain — branch: add-license-1",
+        "url": "https://github.com/NewsInside/ps2toolchain/tree/add-license-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NewsInside/ps2toolchain",
+          "add-license-1"
+        ]
+      },
+      {
+        "name": "NewsInside/ps2toolchain — branch: feature/nisphp-add-more-build-scripts",
+        "url": "https://github.com/NewsInside/ps2toolchain/tree/feature/nisphp-add-more-build-scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "NewsInside/ps2toolchain",
+          "feature/nisphp-add-more-build-scripts"
         ]
       },
       {

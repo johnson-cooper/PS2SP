@@ -5087,6 +5087,19 @@
         ]
       },
       {
+        "name": "jpd002/ps2toolchain — branch: master",
+        "url": "https://github.com/jpd002/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "jpd002/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "jpolo1224/pcsx2 — branch: 1.0",
         "url": "https://github.com/jpolo1224/pcsx2/tree/1.0",
         "keywords": [
@@ -5591,6 +5604,19 @@
           "repository",
           "Leebais/libsmb2",
           "test"
+        ]
+      },
+      {
+        "name": "leecloudvictor/ps2toolchain — branch: master",
+        "url": "https://github.com/leecloudvictor/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "leecloudvictor/ps2toolchain",
+          "master"
         ]
       },
       {

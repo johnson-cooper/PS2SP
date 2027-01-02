@@ -3293,6 +3293,19 @@
         ]
       },
       {
+        "name": "fjtrujy/ps2toolchain — branch: master-iop",
+        "url": "https://github.com/fjtrujy/ps2toolchain/tree/master-iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "fjtrujy/ps2toolchain",
+          "master-iop"
+        ]
+      },
+      {
         "name": "flavionm/parallel-gs — branch: main",
         "url": "https://github.com/flavionm/parallel-gs/tree/main",
         "keywords": [
@@ -5620,6 +5633,19 @@
         ]
       },
       {
+        "name": "madebr/ps2toolchain — branch: master",
+        "url": "https://github.com/madebr/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "madebr/ps2toolchain",
+          "master"
+        ]
+      },
+      {
         "name": "madebr/ps2toolchain-ee — branch: main",
         "url": "https://github.com/madebr/ps2toolchain-ee/tree/main",
         "keywords": [
@@ -5733,6 +5759,19 @@
           "branch",
           "repository",
           "Maliklar/ps2dev",
+          "master"
+        ]
+      },
+      {
+        "name": "Maliklar/ps2toolchain — branch: master",
+        "url": "https://github.com/Maliklar/ps2toolchain/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Maliklar/ps2toolchain",
           "master"
         ]
       },
